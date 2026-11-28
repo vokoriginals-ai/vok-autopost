@@ -2,86 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T02:04:57.969768+05:00",
-   "words": [
-    "acquitted",
-    "found",
-    "guilty",
-    "huawei",
-    "racketeering",
-    "secrets",
-    "stealing",
-    "trade"
-   ],
-   "headline": "Huawei found guilty of stealing trade secrets but acquitted of racketeering"
-  },
-  {
-   "at": "2026-11-25T02:06:12.714757+05:00",
-   "words": [
-    "bicycle",
-    "felix",
-    "kick",
-    "man",
-    "riyadh",
-    "sadd",
-    "sinks",
-    "stunning"
-   ],
-   "headline": "Felix’s stunning bicycle kick sinks 10-man Al-Sadd in Riyadh"
-  },
-  {
-   "at": "2026-11-25T02:06:47.835335+05:00",
-   "words": [
-    "aliassime",
-    "auger",
-    "beats",
-    "carry",
-    "cup",
-    "czechs",
-    "davis",
-    "lehecka",
-    "semifinals"
-   ],
-   "headline": "Lehecka beats Auger-Aliassime to carry Czechs into Davis Cup semifinals"
-  },
-  {
-   "at": "2026-11-25T02:07:16.290768+05:00",
-   "words": [
-    "alaska",
-    "concedes",
-    "defeat",
-    "election",
-    "sen",
-    "sullivan"
-   ],
-   "headline": "US Sen. Sullivan concedes defeat in Alaska election"
-  },
-  {
-   "at": "2026-11-25T02:07:17.470599+05:00",
-   "words": [
-    "break",
-    "london",
-    "rmt",
-    "strike",
-    "talks",
-    "underground"
-   ],
-   "headline": "London Underground strike to go ahead after RMT talks break down"
-  },
-  {
-   "at": "2026-11-25T02:08:28.527671+05:00",
-   "words": [
-    "admits",
-    "buyers",
-    "chinese",
-    "information",
-    "military",
-    "selling",
-    "soldier"
-   ],
-   "headline": "US soldier admits selling military information to Chinese buyers"
-  },
-  {
    "at": "2026-11-25T02:19:10.502884+05:00",
    "words": [
     "breach",
@@ -23077,7 +22997,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_man_from_Gaza_standing_on_the_rubble_of_houses_destroyed_in_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-11-29T02:17:30.336202+05:00",
+ "drip_until": "2026-11-29T02:28:24.529579+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
