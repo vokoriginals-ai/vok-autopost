@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lled and 5 others wounded",
   "caption": "One Palestinian has been k!lled and 5 others wounded in ongoing ceasefire violations in Gaza according to Anadolu.\n\nThe incidents add to rising tensions in the region as local authorities monitor the fragile situation.\n\nFurther details on the conditions of the wounded individuals are awaited as medical teams respond.\n\nWhat steps should be taken to enforce the ceasefire agreements effectively? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Palestine #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-28T19:24+05:00",
@@ -23,5 +23,21 @@
   ],
   "issue": 165,
   "decided_at": "2026-11-28T19:35+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185751654988633",
+      "post_id": "790959357430859_122185751678988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185751654988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937157129_122185751660988633_2931054044613560404_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHBcAxFBsv2Kv-SqkZgIIWrqbCzKuO_1uOpsLMq47_W4_IGohE5NZRYJiHfwuVwhJBPZniFNitMK4BvkMZIAOOe&_nc_ohc=yL52G-iPKuIQ7kNvwHRs1iW&_nc_oc=AdqOrSYEoec0rYWGiPs9gFo3KVkcq5CgICw7gXtOMa6Gr_ETrbyaTHUPknh778HfqB8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Ar8omEJpbYpepaHz4baxYw&_nc_tpa=Q5bMBQJGgpNAb32iMCrKKtygD5Ay8U6j_c-LupIaIRGBdefic7Uh63yos-OrdoZPtjTW0Xf5cF4YKPDi7Q&oh=00_AQWnQvVd8crcCwVH1xvvJr0NzN8bOBTdTCTa5Bk9rQQxBg&oe=6B10A00D"
+    },
+    "instagram": {
+      "media_id": "18105079775376269",
+      "permalink": "https://www.instagram.com/p/DgSfgIIEi_l/"
+    },
+    "story": {
+      "media_id": "18099207626151060"
+    }
+  },
+  "published_at": "2026-11-28T19:40+05:00"
 }

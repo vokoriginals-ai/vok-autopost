@@ -2,22 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T19:40:50.286037+05:00",
-   "words": [
-    "aid",
-    "further",
-    "german",
-    "military",
-    "opinion",
-    "public",
-    "shifts",
-    "survey",
-    "turns",
-    "ukraine"
-   ],
-   "headline": "German public turns against further military aid to Ukraine in new survey"
-  },
-  {
    "at": "2026-11-24T19:44:47.655572+05:00",
    "words": [
     "casualties",
@@ -20881,7 +20865,8 @@
   "2026-11-28T16:33+05:00",
   "2026-11-28T17:01+05:00",
   "2026-11-28T17:44+05:00",
-  "2026-11-28T18:45+05:00"
+  "2026-11-28T18:45+05:00",
+  "2026-11-28T19:40+05:00"
  ],
  "photos": [
   {
@@ -21425,7 +21410,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Armed_Myanmar_Military_Police_outside_of_a_Rakhine_State_Courthouse.png"
   }
  ],
- "drip_until": "2026-11-28T19:55:23.782222+05:00",
+ "drip_until": "2026-11-28T20:00:37.878268+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
