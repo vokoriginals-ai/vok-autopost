@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "far right",
   "caption": "Voters in Spain are heading to the polls in a high stakes election that could bring the far right into the national government for the first time in decades. \n\nAccording to Al Jazeera, socialist Prime Minister Pedro Sanchez is seeking re election after eight years in power, while polls suggest the conservative PP and far right Vox could reach a majority. \n\nThe campaign has focused heavily on housing, immigration and the economy, with critics pointing to living costs and corruption controversies while supporters praise Spain's economic growth. \n\nVox leader Santiago Abascal criticized the current administration at a rally, while Sanchez has expressed optimism that left leaning voters will mobilize to prevent a right wing surge. \n\nHow do you think European politics will shift if right wing coalitions take power in major nations? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SpainElection #PedroSanchez #WorldNews\n\n📸 Joe Hall from Takoma Park, MD, USA / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T23:17+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss"
   ],
-  "issue": 170
+  "issue": 170,
+  "decided_at": "2026-11-28T23:33+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
