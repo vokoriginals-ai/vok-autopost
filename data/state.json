@@ -2,27 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T19:24:39.263533+05:00",
-   "words": [
-    "anthropic",
-    "below",
-    "breaks",
-    "debut",
-    "huang",
-    "initial",
-    "ipo",
-    "offering",
-    "price",
-    "rally",
-    "stocks",
-    "tech",
-    "tumbles",
-    "unravels",
-    "wane"
-   ],
-   "headline": "Tech stocks wane a day after a Huang rally as Anthropic tumbles below its initial offering price"
-  },
-  {
    "at": "2026-11-24T19:24:40.455442+05:00",
    "words": [
     "army",
@@ -20674,6 +20653,73 @@
     "shares"
    ],
    "headline": "Has the DWP been hacked? AI expert shares his analysis"
+  },
+  {
+   "at": "2026-11-28T19:24:05.980773+05:00",
+   "words": [
+    "000",
+    "169",
+    "2030",
+    "arabia",
+    "arrests",
+    "campaigns",
+    "deports",
+    "economic",
+    "expatriates",
+    "nearly",
+    "pressure",
+    "saudi",
+    "security",
+    "shifts",
+    "spending",
+    "vision"
+   ],
+   "headline": "Saudi Arabia deports nearly 14,000 expatriates, arrests 9,169 in security campaigns"
+  },
+  {
+   "at": "2026-11-28T19:24:06.962085+05:00",
+   "words": [
+    "historic",
+    "pride",
+    "prompts",
+    "registration",
+    "skepticism",
+    "south",
+    "sudan",
+    "voter"
+   ],
+   "headline": "Historic South Sudan voter registration prompts pride and skepticism"
+  },
+  {
+   "at": "2026-11-28T19:24:07.825166+05:00",
+   "words": [
+    "appliance",
+    "breakfast",
+    "kitchen",
+    "never",
+    "probably",
+    "problem",
+    "small",
+    "solves",
+    "thought",
+    "you"
+   ],
+   "headline": "This small kitchen appliance solves a breakfast problem you probably never thought about"
+  },
+  {
+   "at": "2026-11-28T19:24:09.211560+05:00",
+   "words": [
+    "ceasefire",
+    "gaza",
+    "israel",
+    "killed",
+    "ongoing",
+    "others",
+    "palestinian",
+    "violations",
+    "wounded"
+   ],
+   "headline": "Palestinian killed, 5 others wounded in Israel’s ongoing ceasefire violations in Gaza"
   }
  ],
  "published": [
