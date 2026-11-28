@@ -2,55 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T01:17:00.454787+05:00",
-   "words": [
-    "hit",
-    "injured",
-    "less",
-    "riyadh",
-    "second",
-    "skyscraper",
-    "tallest",
-    "time",
-    "witnesses"
-   ],
-   "headline": "11 injured as Riyadh skyscraper hit second time in less than a week"
-  },
-  {
-   "at": "2026-11-25T01:18:11.077271+05:00",
-   "words": [
-    "battered",
-    "cools",
-    "driven",
-    "huang",
-    "nvidia",
-    "questions",
-    "relief",
-    "remain",
-    "return",
-    "sparks",
-    "stock",
-    "surge",
-    "trade"
-   ],
-   "headline": "Nvidia stock cools after Huang’s return-driven surge"
-  },
-  {
-   "at": "2026-11-25T01:18:59.305924+05:00",
-   "words": [
-    "advanced",
-    "demand",
-    "extinction",
-    "human",
-    "limits",
-    "london",
-    "pause",
-    "protesters",
-    "risk"
-   ],
-   "headline": "London protesters demand pause on advanced AI"
-  },
-  {
    "at": "2026-11-25T01:36:36.653653+05:00",
    "words": [
     "2027",
@@ -23101,7 +23052,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ballot_Box_Close-up_(2239575225).jpg"
   }
  ],
- "drip_until": "2026-11-29T01:34:45.053246+05:00",
+ "drip_until": "2026-11-29T01:39:51.430462+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
