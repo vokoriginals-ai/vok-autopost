@@ -129,7 +129,7 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
                 used.add(cand["page"])
                 continue
             from vok.write import check_photo
-            ok, why = check_photo(str(folder / "render.jpg"), headline, w["caption"][:600], cfg["gemini_models"])
+            ok, why = check_photo(str(folder / "photo.jpg"), headline, w["caption"][:600], cfg["gemini_models"])
             print(f"  photo check ({'generic' if generic else 'main'}): {'OK' if ok else 'REJECTED'} ({why})")
             if ok:
                 photo = cand

@@ -99,11 +99,30 @@ class WriteError(RuntimeError):
     pass
 
 
+_KI = 0      # which Gemini key is in use (extra free keys double/triple the daily limit)
+
+
+def _keys() -> list[str]:
+    ks = [os.environ.get(n, "").strip() for n in
+          ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3")]
+    return [k for k in ks if k]
+
+
 def _key() -> str:
-    k = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not k:
+    ks = _keys()
+    if not ks:
         raise WriteError("GEMINI_API_KEY is not set (GitHub → Settings → Secrets).")
-    return k
+    return ks[_KI % len(ks)]
+
+
+def _next_key() -> bool:
+    """Daily limit reached on this key: switch to the next one. False if there is none."""
+    global _KI
+    if len(_keys()) < 2:
+        return False
+    _KI += 1
+    print(f"gemini: switching to key {_KI % len(_keys()) + 1}")
+    return True
 
 
 def _available_flash_models() -> list[str]:
@@ -128,8 +147,9 @@ def _gemini(prompt: str, models: list[str], budget_s: int = 180) -> dict:
     for m in _GOOD + models + _available_flash_models():
         if m not in order and m not in _DEAD:
             order.append(m)
+    switches = 0
     for model in order[:8]:
-        for attempt in range(3):
+        for attempt in range(3 + len(_keys())):
             if time.time() > deadline:
                 raise WriteError("Gemini is busy right now (took too long).")
             try:
@@ -157,6 +177,9 @@ def _gemini(prompt: str, models: list[str], budget_s: int = 180) -> dict:
                     print(f"gemini {model}: busy, retrying in {wait}s")
                     time.sleep(wait)
                     continue
+                if e.status == 429 and switches < len(_keys()) - 1 and _next_key():
+                    switches += 1
+                    continue                              # same model, next key
                 print(f"gemini {model}: HTTP {e.status}")
                 break                                     # 429 / other: next model
             except (KeyError, IndexError, json.JSONDecodeError) as e:
@@ -252,7 +275,8 @@ person is fine. Return ONLY JSON: {{"ok": true/false, "reason": "short reason"}}
 
 
 def check_photo(image_path: str, headline: str, summary: str, models: list[str]) -> tuple[bool, str]:
-    """Gemini vision check of the finished design. Fails closed: no answer = not ok."""
+    """Gemini vision check of the PHOTO (without our headline on it, so it is never mistaken
+    for a social media post). Fails closed: no answer = not ok."""
     import base64, time
     data = base64.b64encode(open(image_path, "rb").read()).decode()
     prompt = PHOTO_CHECK.format(headline=headline, summary=summary[:600])
@@ -276,5 +300,8 @@ def check_photo(image_path: str, headline: str, summary: str, models: list[str])
             return bool(res.get("ok")), str(res.get("reason", ""))[:200]
         except Exception as e:
             print(f"photo check {model}: {str(e)[:80]}")
+            if "429" in str(e) and _next_key():
+                seen.remove(model)                       # try this model again on the next key
+                continue
             time.sleep(30 if "429" in str(e) else 3)     # free-tier limit resets within a minute
     return False, "photo check unavailable"
