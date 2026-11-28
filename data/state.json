@@ -2,94 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T01:36:36.653653+05:00",
-   "words": [
-    "2027",
-    "accept",
-    "assessment",
-    "capacity",
-    "debate",
-    "estimate",
-    "higher",
-    "iraq",
-    "oil",
-    "opec",
-    "output",
-    "production",
-    "quota",
-    "refuses",
-    "rejects",
-    "seeks",
-    "sources"
-   ],
-   "headline": "Iraq seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate, sources say"
-  },
-  {
-   "at": "2026-11-25T01:36:37.884025+05:00",
-   "words": [
-    "business",
-    "china",
-    "china's",
-    "convicted",
-    "criminal",
-    "huawei",
-    "iran",
-    "sprawling",
-    "stemming",
-    "trial"
-   ],
-   "headline": "China’s Huawei convicted at US criminal trial stemming from Iran business"
-  },
-  {
-   "at": "2026-11-25T01:37:38.800724+05:00",
-   "words": [
-    "anthropic",
-    "back",
-    "drag",
-    "dragging",
-    "get",
-    "lower",
-    "market",
-    "nvidia",
-    "other",
-    "stocks",
-    "tumble",
-    "tumbling"
-   ],
-   "headline": "Nvidia, Anthropic and other AI stocks tumble, dragging down US market"
-  },
-  {
-   "at": "2026-11-25T01:37:39.789951+05:00",
-   "words": [
-    "admits",
-    "anthony",
-    "boss",
-    "child",
-    "given",
-    "guilty",
-    "huntley",
-    "ian",
-    "inmate",
-    "killer",
-    "life",
-    "london",
-    "moment",
-    "murdered",
-    "murdering",
-    "pleads",
-    "pride",
-    "prison",
-    "russell",
-    "sacked",
-    "second",
-    "sentence",
-    "soham",
-    "suspended",
-    "whole"
-   ],
-   "headline": "Sacked London Pride boss given suspended prison sentence"
-  },
-  {
    "at": "2026-11-25T01:41:56.770833+05:00",
    "words": [
     "britain",
@@ -23110,7 +23022,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_man_from_Gaza_standing_on_the_rubble_of_houses_destroyed_in_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-11-29T01:55:44.860982+05:00",
+ "drip_until": "2026-11-29T02:01:24.247105+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
