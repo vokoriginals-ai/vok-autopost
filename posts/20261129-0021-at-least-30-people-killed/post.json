@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "30 people k!lled",
   "caption": "At least 30 people have been k!lled in two separate air attacks by the Myanmar military according to witnesses and rescue officials. A strike on a wedding venue in Moe Bye district k!lled 21 people including five children according to a local aid group, and another nine people d!ed in a second bombing in western Rakhine state according to the AFP news agency. The self declared National Unity Government in exile said 29 more people were k!lled in another attack on Thursday in central Myanmar. The civil war follows the 2021 coup that deposed the elected government, and monitoring group ACLED says more than 100,000 people have been k!lled on all sides in the conflict. Al Jazeera reached out to the Myanmar military for comment and is awaiting a response.\n\nWhat measures should international b0dies take to protect civilians in conflict zones?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Myanmar #Airstrike #CivilWar",
-  "status": "pending",
+  "status": "rejected",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-29T00:22+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
   ],
-  "issue": 172
+  "issue": 172,
+  "decided_at": "2026-11-29T00:32+05:00",
+  "note": "VOK already posted this story"
 }
