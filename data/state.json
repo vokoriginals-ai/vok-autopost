@@ -2,41 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T20:44:01.221765+05:00",
-   "words": [
-    "detained",
-    "group",
-    "held",
-    "israel",
-    "prisoner",
-    "prisoners",
-    "qalqilya",
-    "released",
-    "releases",
-    "society",
-    "starvation",
-    "torture",
-    "warns",
-    "worshippers"
-   ],
-   "headline": "Worshippers detained in Qalqilya released as prisoner society warns of torture"
-  },
-  {
-   "at": "2026-11-24T20:45:04.302314+05:00",
-   "words": [
-    "children",
-    "gaza",
-    "grief",
-    "macklemore",
-    "mothers",
-    "palestinian",
-    "song",
-    "supporting",
-    "turns"
-   ],
-   "headline": "Macklemore turns Gaza grief into song supporting Palestinian mothers and children"
-  },
-  {
    "at": "2026-11-24T20:46:50.349871+05:00",
    "words": [
     "alert",
@@ -20984,6 +20949,130 @@
     "stars"
    ],
    "headline": "Global stars attend Marrakech International Film Festival"
+  },
+  {
+   "at": "2026-11-28T20:44:33.509754+05:00",
+   "words": [
+    "849",
+    "allocated",
+    "committed",
+    "detained",
+    "guantanamo",
+    "held",
+    "migrant",
+    "million",
+    "mission",
+    "operation",
+    "pentagon",
+    "people"
+   ],
+   "headline": "US allocated $81 million to Guantanamo migrant operation that detained just 849 people"
+  },
+  {
+   "at": "2026-11-28T20:45:02.648329+05:00",
+   "words": [
+    "access",
+    "block",
+    "farmland",
+    "forces",
+    "israeli",
+    "quneitra",
+    "syria"
+   ],
+   "headline": "Israeli forces block access to farmland in Syria’s Quneitra"
+  },
+  {
+   "at": "2026-11-28T20:45:03.609050+05:00",
+   "words": [
+    "berbera",
+    "debunking",
+    "narrative",
+    "somaliland",
+    "threat"
+   ],
+   "headline": "Berbera Is Not the Threat: Debunking the Narrative Against Somaliland"
+  },
+  {
+   "at": "2026-11-28T20:45:04.621932+05:00",
+   "words": [
+    "idea",
+    "one",
+    "positive",
+    "power",
+    "tafsir",
+    "thought"
+   ],
+   "headline": "One Idea Tafsir No. 21 – Power of Positive Thought"
+  },
+  {
+   "at": "2026-11-28T20:45:05.515962+05:00",
+   "words": [
+    "concludes",
+    "greek",
+    "istanbul",
+    "meeting",
+    "presidents",
+    "turkish"
+   ],
+   "headline": "Turkish, Greek presidents' meeting concludes in Istanbul"
+  },
+  {
+   "at": "2026-11-28T20:45:06.106936+05:00",
+   "words": [
+    "alaska",
+    "beer",
+    "cloud",
+    "court",
+    "deaths",
+    "hits",
+    "migrant",
+    "podcast",
+    "row",
+    "savvy",
+    "shoppers",
+    "spain's",
+    "supreme",
+    "vote"
+   ],
+   "headline": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court"
+  },
+  {
+   "at": "2026-11-28T20:45:06.952900+05:00",
+   "words": [
+    "answers",
+    "azide",
+    "blast",
+    "iowa",
+    "lead",
+    "nervous",
+    "residents",
+    "want"
+   ],
+   "headline": "After Iowa lead azide blast, nervous residents still want answers"
+  },
+  {
+   "at": "2026-11-28T20:45:07.748190+05:00",
+   "words": [
+    "finances",
+    "help",
+    "manage",
+    "moneymaxxing",
+    "you"
+   ],
+   "headline": "How moneymaxxing can help you manage your finances"
+  },
+  {
+   "at": "2026-11-28T20:45:08.964552+05:00",
+   "words": [
+    "assets",
+    "bank",
+    "control",
+    "failing",
+    "indiana",
+    "regulator",
+    "takes"
+   ],
+   "headline": "US regulator takes control of failing Indiana bank with $5.9B in assets"
   }
  ],
  "published": [
