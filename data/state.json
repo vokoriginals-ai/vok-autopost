@@ -2,58 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T01:41:56.770833+05:00",
-   "words": [
-    "britain",
-    "candidacy",
-    "firm",
-    "must",
-    "nusseibeh's",
-    "stand"
-   ],
-   "headline": "Britain must stand firm against Nusseibeh's UN candidacy"
-  },
-  {
-   "at": "2026-11-25T01:42:40.798152+05:00",
-   "words": [
-    "claims",
-    "drones",
-    "gulf",
-    "iran",
-    "shooting",
-    "skies"
-   ],
-   "headline": "Iran claims shooting down 2 US drones over Gulf skies"
-  },
-  {
-   "at": "2026-11-25T01:42:41.610117+05:00",
-   "words": [
-    "cdc",
-    "director",
-    "doubts",
-    "draws",
-    "employees",
-    "ire",
-    "legislators"
-   ],
-   "headline": "CDC director draws doubts from employees and ire from legislators"
-  },
-  {
-   "at": "2026-11-25T01:42:42.544594+05:00",
-   "words": [
-    "board",
-    "denies",
-    "him",
-    "huang",
-    "nvidia's",
-    "nyt",
-    "pressured",
-    "reinstate",
-    "trump"
-   ],
-   "headline": "Nvidia's Huang denies Trump pressured board to reinstate him: NYT"
-  },
-  {
    "at": "2026-11-25T01:57:08.419277+05:00",
    "words": [
     "caesar",
@@ -22354,10 +22302,90 @@
     "wiped"
    ],
    "headline": "Israel dropped 100,000 tons of explosives over Gaza, wiped out 2,200 families: Media office"
+  },
+  {
+   "at": "2026-11-29T01:46:39.346444+05:00",
+   "words": [
+    "business",
+    "challenging",
+    "customer",
+    "economy",
+    "emphasize",
+    "owners",
+    "saturday",
+    "small",
+    "supporting"
+   ],
+   "headline": "Customer, business owners emphasize supporting Small Business Saturday amid a challenging economy"
+  },
+  {
+   "at": "2026-11-29T01:46:40.281977+05:00",
+   "words": [
+    "134",
+    "bowers",
+    "cyncir",
+    "defeats",
+    "runs",
+    "scores",
+    "twice",
+    "uconn",
+    "wyoming",
+    "yards"
+   ],
+   "headline": "Cyncir Bowers scores twice, runs for 134 yards and UConn defeats Wyoming 17-10"
+  },
+  {
+   "at": "2026-11-29T01:46:41.118005+05:00",
+   "words": [
+    "drenches",
+    "ecuador",
+    "overflow",
+    "peru",
+    "powerful",
+    "region",
+    "rivers"
+   ],
+   "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region"
+  },
+  {
+   "at": "2026-11-29T01:46:42.040945+05:00",
+   "words": [
+    "fire",
+    "officer",
+    "police",
+    "protests",
+    "set",
+    "tirana"
+   ],
+   "headline": "Police officer set on fire during protests in Tirana"
+  },
+  {
+   "at": "2026-11-29T01:46:42.728405+05:00",
+   "words": [
+    "dame",
+    "dominating",
+    "notre",
+    "playoff",
+    "position",
+    "solidifies",
+    "syracuse",
+    "victory"
+   ],
+   "headline": "Notre Dame solidifies playoff position in dominating 52-17 victory over Syracuse"
+  },
+  {
+   "at": "2026-11-29T01:46:43.994654+05:00",
+   "words": [
+    "around",
+    "daily",
+    "life",
+    "photos",
+    "world"
+   ],
+   "headline": "Daily life around the world, in photos"
   }
  ],
  "published": [
-  "2026-11-25T01:42+05:00",
   "2026-11-25T02:34+05:00",
   "2026-11-25T03:14+05:00",
   "2026-11-25T03:51+05:00",
