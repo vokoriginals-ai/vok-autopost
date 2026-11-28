@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lled in Kuwait drone strike",
   "caption": "Two Italian contractors working at a military site in Kuwait have been k!lled in a drone attack. 🇮🇹\n\nAntonio Saccoccio and Emanuele Lo Russo were servicing radar systems for a European defence company when the strike occurred. Italy and Kuwait have stated that an Iranian drone was involved in the attack.\n\nIran's Ministry of Foreign Affairs quickly rejected responsibility for the incident. Chief diplomat Abbas Araghchi called the event suspicious and claimed it resembles a precooked recipe for war.\n\nState aligned commentators in Tehran also suggested the attack could be a false flag operation intended to draw European countries deeper into the ongoing regional conflict. Meanwhile, experts warn that the de@ths could further strain diplomatic relations between Iran and the European Union.\n\nHow should European nations respond to rising security risks in the region? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #KuwaitAttack #IranNews #MiddleEastConflict",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-29T00:21+05:00",
@@ -26,5 +26,21 @@
   ],
   "issue": 171,
   "decided_at": "2026-11-29T00:32+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185778000988633",
+      "post_id": "790959357430859_122185778024988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185778000988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934808123_122185778006988633_3845479303118087873_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHVg_bwId7XsTiL-EY2jAkrpZDyowvMjkylkPKjC8yOTK5owaDr1iV-zVkjfab81qkQ_Q86QB37RsT3al9jDjA5&_nc_ohc=667i6iDkaB0Q7kNvwERdHMw&_nc_oc=AdpfTvEIfna4Yc9lGq3-6tvrVn7TC1Q3AJ5tNR5i_Y2yXZXLXvPQ74ia0EYHZ_NXS4E&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=tSYldN83vG8YzST3TyH7eg&_nc_tpa=Q5bMBQLOP6vbSdBIXFXeaTaB1hmKZ9xtNNOhxTiBo2D_KDgbUh0W4-ONp6Xggdio4XVb_-MSda3Oi5yA9A&oh=00_AQVU3I7dkWHxpOmdS8Z3aVpIXV10IsiYESgIOzTnYjZJ0A&oe=6B110E52"
+    },
+    "instagram": {
+      "media_id": "18108410054371552",
+      "permalink": "https://www.instagram.com/p/DgTBhoGHHOp/"
+    },
+    "story": {
+      "media_id": "18080922476446442"
+    }
+  },
+  "published_at": "2026-11-29T00:38+05:00"
 }
