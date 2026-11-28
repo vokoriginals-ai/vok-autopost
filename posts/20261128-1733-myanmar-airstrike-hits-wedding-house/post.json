@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lls at least six",
   "caption": "An airstrike in Myanmar hit a wedding house and k!lled at least six people according to Gulf News. \n\nThe attack struck the venue during the event, leaving multiple casualties in the area. \n\nLocal reports and sources confirmed the de@th toll following the strike on the building.\n\nWhat are your thoughts on this tragic incident? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Myanmar #Airstrike #WorldNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-28T17:33+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanNSY2tFeTNOYmVYNkNZbzQzT3N1aTdRazN1ekxBYWlwNzRCYTBmWEh5ZjhUY2lteGJ1aEtDdHRVOGRjTmEtVGlUZWRjWDRfdW5uZm9abzVsVEpOOXpFUF9NelFrY1VhMTZONFpwNmFINzlqdWRJWGRSaTRaR0lyWGlOMUpBd1M3bjR1OUhNdVBPakFwdHhaUWFvYmptYTMzaW9R0gG2AUFVX3lxTE5ZRnhNcFgtMGtEOEdYbU0zcnJSVnpYU2lqdU5MNU44OXFmZDEwNWtpbFUxZk5JQVZsMTFEVHE3MS1MT2hEalp0enFVb0lkVmVGNEQxelNmVFVSWEl2cHRobHRqYm9OWHhCUENIdnk3LVlkQ29vbWczNHUyZGM5aktqVDFENXFXb3hBNEdJcW1GemdjT04wU1JQandDRFZ4WEZ4TTJQb3M2TGtlSXA3M1FtZks1a2RB?oc=5"
   ],
-  "issue": 160
+  "issue": 160,
+  "decided_at": "2026-11-28T17:44+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185741076988633",
+      "post_id": "790959357430859_122185741100988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185741076988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935741608_122185741082988633_4943414276846877030_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGHJr2SSje8nlG4cTco5dQsZxD8AlM65WZnEPwCUzrlZhmdjRp61weCMykTk4iLE_8recM1Bye0pMIIhhqC8qAv&_nc_ohc=Eo2xUPOtzBoQ7kNvwFQUEXj&_nc_oc=AdprMg2Jhy4Mhelg3hEDFvDZ3dh2HnBmuHcSlGOlcMPLsfil0mW2dihq1GeSY7uLwao&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=z2K1lhmTt9sgWR899O9eBw&_nc_tpa=Q5bMBQLZUPbk8WmcEWVGW7qCd9GZUnPfFoBhUnyvnRBtDA-9PqlXr31WPwx_Gv9f9Tuh4UxrLvy6JOgNPw&oh=00_AQVtcGMkhsouZQi2KQb3SXmyW9wPafK-bEsp3LlFwWhONQ&oe=6B10A9CB"
+    },
+    "instagram": {
+      "media_id": "17994651579081351",
+      "permalink": "https://www.instagram.com/p/DgSSNmjkk78/"
+    },
+    "story": {
+      "media_id": "18117060887154989"
+    }
+  },
+  "published_at": "2026-11-28T17:44+05:00"
 }
