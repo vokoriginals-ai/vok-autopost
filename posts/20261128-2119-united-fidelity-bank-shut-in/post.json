@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "biggest US bank failure",
   "caption": "United Fidelity Bank has been shut down in the biggest US bank failure in two years 🏦\n\nRegulators closed the institution and First Citizens has agreed to buy its assets according to Reuters.\n\nThe collapse marks a significant event for the American financial sector and follows previous major banking struggles.\n\nWhat does this mean for the stability of US financial institutions moving forward?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Banking #USNews #Business\n\n📸 Tim Evanson from Cleveland Heights, Ohio, USA / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T21:19+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 168,
   "decided_at": "2026-11-28T21:38+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185792568988633",
+      "post_id": "790959357430859_122185792592988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185792568988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/929223726_122185792574988633_1887383174003262374_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHzWPUjqi-9ib4dQvPE95_eV5YjO0fANcdXliM7R8A1x4PF0GhCXfpgTkij0BhwqW8eWXKjIMFxzKC1diE8fFNT&_nc_ohc=FqON9UsCRxcQ7kNvwGvjwCc&_nc_oc=Adq5_4hOdLCh_hlxVxyNdMhhPM3bwsXWfbrce5_RHoYHEr6AI1MYcgUsXvopnSGwSgA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=cahuC_x-hCh7ZM0ba3mjJA&_nc_tpa=Q5bMBQIlg6B61vWg2eFagdZlM2fzKcWa2wk41rtM2bSzrLzzafnEBMJ2bahwDHEHooqIXDhItiC1fN64-w&oh=00_AQWWxbasMYQy7Q_qUS4P-8GxhwDQ9M-1Nl58uQlGvHsNjQ&oe=6B1126BA"
+    },
+    "instagram": {
+      "media_id": "17917692822589742",
+      "permalink": "https://www.instagram.com/p/DgTWouoCfAm/"
+    },
+    "story": {
+      "media_id": "18117507743161107"
+    }
+  },
+  "published_at": "2026-11-29T03:42+05:00"
 }
