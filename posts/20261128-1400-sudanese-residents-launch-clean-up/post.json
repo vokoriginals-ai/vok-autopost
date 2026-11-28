@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "rubbish overwhelms Khartoum",
   "caption": "Piles of rubbish and toxic smoke threaten health across war torn Khartoum 🗑️\n\nAccording to Al Jazeera, returning residents in Sudan have launched clean up drives as waste collection trucks fail to arrive and neighbourhoods turn into open dumps. The ongoing conflict between the Sudanese Armed Forces and the Rapid Support Forces has left basic infrastructure and public services ruined.\n\nPublic health specialist Dr Al Fatih Mahmoud warned that repeated exposure to toxic fumes from burning rubbish poses long term health risks and creates favourable conditions for disease transmission. Residents have appealed to the authorities to provide waste collection trucks and containers in residential areas.\n\nWould you return home if basic services were not restored yet? 👇\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Sudan #Khartoum #MiddleEastNews\n\n📸 Bru-nO / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T14:00+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 152,
   "decided_at": "2026-11-28T14:16+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185747508988633",
+      "post_id": "790959357430859_122185747532988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185747508988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935741159_122185747514988633_2530178548542965308_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG-YYlAIVi2BLLy5bOpxBM_uS4rJemG_525Lisl6Yb_naU_8UGKH9lVG7oWtTxfWGGrw53jKCWg_YtYhmXV87__&_nc_ohc=TLIY-ex_6KoQ7kNvwE_qT0R&_nc_oc=AdqLKaCeI2f1pSRCWqn5vDbBT6WPByqEic3lSPkgxaoocvb5LlKojTfc_9XKNCvkPSM&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=tr5qcglueXl-5MwtdOt7Gw&_nc_tpa=Q5bMBQKPUGvmPSgKfOwp67-eFurvR0rKNBWUS0zZRRJLNpIRlHE8UJF42ylR6b7CDIS9y5WXAA4wq7FpWA&oh=00_AQXsnnKM7uo2N0UvFZKnUydTrm706njDvDgjQdGC8qjncQ&oe=6B10A2FB"
+    },
+    "instagram": {
+      "media_id": "17941836378122330",
+      "permalink": "https://www.instagram.com/p/DgSZNVUEpiq/"
+    },
+    "story": {
+      "media_id": "18117364850119323"
+    }
+  },
+  "published_at": "2026-11-28T18:45+05:00"
 }
