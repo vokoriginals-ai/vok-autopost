@@ -2,35 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T20:06:17.623623+05:00",
-   "words": [
-    "2025",
-    "afcon",
-    "appeal",
-    "caf",
-    "cas",
-    "champions",
-    "court",
-    "decision",
-    "favor",
-    "federation",
-    "final",
-    "incident",
-    "moroccan",
-    "morocco",
-    "overturns",
-    "reasserts",
-    "referee",
-    "reinstates",
-    "reveals",
-    "ruling",
-    "senegal",
-    "source",
-    "won"
-   ],
-   "headline": "CAS overturns CAF decision, reinstates Senegal as 2025 AFCON champions"
-  },
-  {
    "at": "2026-11-24T20:17:48.215614+05:00",
    "words": [
     "000",
@@ -20848,6 +20819,142 @@
     "team"
    ],
    "headline": "Clayton says he has Labuschagne's support after making Australian team"
+  },
+  {
+   "at": "2026-11-28T20:08:21.257530+05:00",
+   "words": [
+    "assist",
+    "deal",
+    "disclosed",
+    "funding",
+    "gaza",
+    "ink",
+    "japan",
+    "palestinian",
+    "recovery",
+    "technocrats"
+   ],
+   "headline": "Palestinian technocrats ink deal for Japan to assist in Gaza recovery; funding not disclosed"
+  },
+  {
+   "at": "2026-11-28T20:08:22.429993+05:00",
+   "words": [
+    "albania",
+    "anti",
+    "erupts",
+    "government",
+    "protests",
+    "violence"
+   ],
+   "headline": "Violence erupts at anti-government protests in Albania"
+  },
+  {
+   "at": "2026-11-28T20:08:23.339827+05:00",
+   "words": [
+    "ban",
+    "chemicals",
+    "earth",
+    "exports",
+    "issue",
+    "mining",
+    "monday",
+    "myanmar",
+    "rare",
+    "thailand",
+    "used"
+   ],
+   "headline": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday"
+  },
+  {
+   "at": "2026-11-28T20:08:24.343359+05:00",
+   "words": [
+    "adam",
+    "encounter",
+    "gift",
+    "handshake",
+    "memorable",
+    "mohammed",
+    "photograph",
+    "sheikh",
+    "special",
+    "young"
+   ],
+   "headline": "A handshake, a photograph and a special gift: Young Adam’s memorable encounter with Sheikh Mohammed"
+  },
+  {
+   "at": "2026-11-28T20:08:25.303707+05:00",
+   "words": [
+    "coming",
+    "date",
+    "december",
+    "features",
+    "huawei",
+    "launch",
+    "max",
+    "orders",
+    "pre",
+    "price",
+    "pura",
+    "soon",
+    "top",
+    "uae",
+    "unveiled"
+   ],
+   "headline": "Huawei Pura X Max UAE launch date, top features unveiled; pre-orders from December 23, price coming soon"
+  },
+  {
+   "at": "2026-11-28T20:08:26.034957+05:00",
+   "words": [
+    "arrested",
+    "east",
+    "girl",
+    "london",
+    "man",
+    "murdering",
+    "old",
+    "suspicion"
+   ],
+   "headline": "Man arrested on suspicion of murdering 16-year-old girl in east London"
+  },
+  {
+   "at": "2026-11-28T20:08:26.875690+05:00",
+   "words": [
+    "communication",
+    "dwp",
+    "govt",
+    "lack",
+    "outage"
+   ],
+   "headline": "'Lack of communication from govt' over DWP outage"
+  },
+  {
+   "at": "2026-11-28T20:08:27.892181+05:00",
+   "words": [
+    "afp",
+    "head",
+    "millions",
+    "ngo",
+    "north",
+    "starving",
+    "tells",
+    "yemen's"
+   ],
+   "headline": "'Millions starving' in Yemen's north, NGO head tells AFP"
+  },
+  {
+   "at": "2026-11-28T20:08:28.752982+05:00",
+   "words": [
+    "give",
+    "india",
+    "kurien's",
+    "milk",
+    "milkman",
+    "revolution",
+    "unfinished",
+    "verghese",
+    "wanted"
+   ],
+   "headline": "The milkman who wanted to give India more than milk: Verghese Kurien's unfinished revolution"
   }
  ],
  "published": [
