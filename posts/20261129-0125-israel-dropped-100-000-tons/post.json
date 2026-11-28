@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "100,000 tons",
   "caption": "Israel dropped 100,000 tons of explosives over Gaza and wiped out 2,200 families according to the Gaza media office. \n\nThe devastating bombardment has caused unprecedented destruction across the Palestinian enclave. \n\nAuthorities have released these figures as the humanitarian crisis in the region continues to worsen.\n\nWhat are your thoughts on this situation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Israel #MiddleEast\n\n📸 Jaber Jehad Badwan / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-29T01:25+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUTBKSVN4d3JjWG5FYi1KUlVXNkxJaGZSNHhQYkFRRzcwUktUbXV5TGJBbHpsdFhPZTUta3Z5SC12UXZicVA5aTJhaU9OMTRYVGNDak1MTC1GdmdGdnd5UWZKZHdWWHJ6NEsyQzJfUjNZZFQ3RlRBcjBlelFtbkFVVnNISjNnQjkwMUd3S2xpR3RKclA0bzFUaTZzTVhlSnd0RHBQZDRuS1cyUlJsNGJYaldqRkdvUmo5bFMtbkJsOFRzb04xVC1MWFZ4V3cxVGNPZWJF?oc=5"
   ],
-  "issue": 173
+  "issue": 173,
+  "decided_at": "2026-11-29T01:35+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185782434988633",
+      "post_id": "790959357430859_122185782458988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185782434988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/930601557_122185782440988633_7257908780498364015_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEhzKCcnL26zjpWgMzxQS8yssarU0UzlTuyxqtTRTOVO93D4wtmDNxyGmGLntnk-mKcnFPFcLldHgbcPib7l19T&_nc_ohc=3aEkIFXConQQ7kNvwFyiQy0&_nc_oc=Adoqtru874CGopOxrJFherUvyHoPbAUri-3H1VUQ9n2E2Ek12kl8FuF_eLKwiyFjkGE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=ljx7p-z3ZUOZXE-KlQ_ofQ&_nc_tpa=Q5bMBQJElneBH2dnxziKgbU0xM1iBrlm290sexIKA2fgw3PEPbe4FtaOjqozCEpSZGAKM6oE4Oujz5zMdA&oh=00_AQVA72xhhOHfOLqcTGUOZmpF-XkYj1Qgph2ensiymnf5FQ&oe=6B1120B0"
+    },
+    "instagram": {
+      "media_id": "18085275722436285",
+      "permalink": "https://www.instagram.com/p/DgTII_Rj9og/"
+    },
+    "story": {
+      "media_id": "18131894959850478"
+    }
+  },
+  "published_at": "2026-11-29T01:35+05:00"
 }
