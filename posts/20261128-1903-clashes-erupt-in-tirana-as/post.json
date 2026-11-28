@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Clashes erupt",
   "caption": "Anti government protesters clashed with police in Tirana during demonstrations calling for the resignation of Prime Minister Edi Rama 🇦🇱\n\nAccording to AP News, violent confrontations broke out on the streets as demonstrators gathered to voice their anger against the government.\n\nProtesters are demanding that Prime Minister Edi Rama step down from office amid growing political tensions.\n\nAuthorities have not yet released official figures regarding injuries or arrests resulting from the street clashes.\n\nWhat do you think will happen next in this political standoff? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Albania #Tirana #Protests\n\n📸 Vyolltsa / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T19:03+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 164,
   "decided_at": "2026-11-28T19:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185787912988633",
+      "post_id": "790959357430859_122185787936988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185787912988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/935832012_122185787918988633_5607530877991958099_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHmwg9YIUfNZ6Sf9UQ8KeoyWteyZrRErjha17JmtESuOLC75o9C5fJH51z7kaeIKDoX_D4bxRkfBprLg83GRnih&_nc_ohc=tJYwt8VuHn0Q7kNvwEWzB9s&_nc_oc=AdoKr7MNHk7LkT6Xl9V7fL9A5U3F1GtFw4ev7bnuOro8mglo8L8W5sQVG0oNT7Ld0F8&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=-VvEruIlLkjTryq3G2LUCQ&_nc_tpa=Q5bMBQKWGSje2MYswCEfBNcUr6hnaBHB-oBui5kBy5n6hMVhLQlUMkZGGNuDT04HcSz4bOdpC_gQY529Kg&oh=00_AQVxS9L3aHsLqghuSgiFGLThqgXM_y43XqLHq0NILcbbqw&oe=6B1128FD"
+    },
+    "instagram": {
+      "media_id": "18110321087526740",
+      "permalink": "https://www.instagram.com/p/DgTPoHnjwYl/"
+    },
+    "story": {
+      "media_id": "18137636500786855"
+    }
+  },
+  "published_at": "2026-11-29T02:41+05:00"
 }
