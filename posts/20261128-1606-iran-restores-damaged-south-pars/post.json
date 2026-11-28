@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "20 million cubic metres",
   "caption": "Iran brings repaired gas pipelines back to life to boost winter energy supply ⚡\n\nIran has repaired three gas pipelines damaged in the early weeks of the US Israeli war, returning them to production at the South Pars gas field according to the country's state run Mehr news agency.\n\nThe agency reported that lines 1 and 4 of the fourth refinery and line 3 of the sixth refinery are back in operation, adding 20 million cubic metres of gas a day to Iran's gas output capacity.\n\nPresident Masoud Pezeshkian announced the development, saying getting through the winter without cutting off electricity and fuel requires public support and infrastructure improvement.\n\nWar damage to Iran energy infrastructure has compounded energy shortages, leading authorities to announce two hour electricity cuts in parts of the country as winter draws close.\n\nHow do you think this will impact regional energy supplies this winter? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n#Vok #VokOriginals #Iran #GasPipelines #SouthPars\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T16:06+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 156,
   "decided_at": "2026-11-28T16:22+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185759208988633",
+      "post_id": "790959357430859_122185759238988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185759208988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/926567405_122185759214988633_5812365931118137352_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGVg6Jc-A_aqh8Q3rPwPbAlhKxWA-TlA7eErFYD5OUDt5gGQ_BJ_m-y1Uta8J45NDcjjpq-PjpiTGE3oCDE50EG&_nc_ohc=G210gPs_uc0Q7kNvwGwqVWs&_nc_oc=Adp_U_s5JRnnQ8W0caTl4Eq72bcu_v08ribBQB18KXjzn1RqNKhP-a6aLK7jRooHFTQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=mtAfi1rFymQ61ZvqC47UpQ&_nc_tpa=Q5bMBQLuxFRIcCN5uxxjaI0wfXe_0r8xq3WV_Xl9xAUUgcZmyXoCLb_rBdSEYyfpAbKCMqWOhwHjeCfh1g&oh=00_AQXKn-wD-6M5hf0yzS0CJQXf-DPuMhMMCOPAnJnJbbU6rw&oe=6B10DFE3"
+    },
+    "instagram": {
+      "media_id": "18112574164908424",
+      "permalink": "https://www.instagram.com/p/DgSopz7jFkj/"
+    },
+    "story": {
+      "media_id": "18022265087952620"
+    }
+  },
+  "published_at": "2026-11-28T21:00+05:00"
 }
