@@ -2,49 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T22:15:03.801641+05:00",
-   "words": [
-    "bird",
-    "cases",
-    "cdc",
-    "death",
-    "flu",
-    "one",
-    "recent",
-    "state",
-    "three",
-    "washington"
-   ],
-   "headline": "US reports three bird flu cases, one death in Washington state, WHO says"
-  },
-  {
-   "at": "2026-11-24T22:15:04.681061+05:00",
-   "words": [
-    "change",
-    "fortune",
-    "gaza",
-    "longer",
-    "much",
-    "must",
-    "wait"
-   ],
-   "headline": "How much longer must Gaza wait for a change of fortune?"
-  },
-  {
-   "at": "2026-11-24T22:15:26.006130+05:00",
-   "words": [
-    "adds",
-    "blacklist",
-    "compliance",
-    "hormuz",
-    "iran",
-    "list",
-    "non",
-    "tugboats"
-   ],
-   "headline": "Iran adds 26 tugboats to Hormuz blacklist"
-  },
-  {
    "at": "2026-11-24T22:40:15.622704+05:00",
    "words": [
     "aden",
@@ -22349,7 +22306,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:E_6th_St_resident_lobby_-_Garfield_Building_(43028929025).jpg"
   }
  ],
- "drip_until": "2026-11-28T22:30:21.643586+05:00",
+ "drip_until": "2026-11-28T22:37:28.633244+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
