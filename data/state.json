@@ -2,40 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T21:54:28.223204+05:00",
-   "words": [
-    "china",
-    "countries",
-    "exclusive",
-    "hybrid",
-    "imports",
-    "limits",
-    "other",
-    "prepares",
-    "raise",
-    "sets",
-    "tariffs",
-    "vehicle"
-   ],
-   "headline": "EU sets limits on hybrid vehicle imports from China and other countries"
-  },
-  {
-   "at": "2026-11-24T21:54:29.349353+05:00",
-   "words": [
-    "alibaba",
-    "blacklists",
-    "chip",
-    "company",
-    "concerns",
-    "diversion",
-    "firms",
-    "including",
-    "megaspeed",
-    "owned"
-   ],
-   "headline": "US blacklists 7 firms, including Alibaba-owned company, over chip diversion concerns"
-  },
-  {
    "at": "2026-11-24T22:15:03.801641+05:00",
    "words": [
     "bird",
@@ -22244,7 +22210,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:E_6th_St_resident_lobby_-_Garfield_Building_(43028929025).jpg"
   }
  ],
- "drip_until": "2026-11-28T22:09:09.293593+05:00",
+ "drip_until": "2026-11-28T22:14:32.221154+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
