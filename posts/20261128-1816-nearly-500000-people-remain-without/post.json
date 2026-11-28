@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "without power",
   "caption": "A powerful severe storm has left hundreds of thousands of people facing major disruptions across the region 🌩️\n\nAccording to Gulf News and Anadolu Ajansi, nearly 500,000 customers were left without electricity as the severe weather system battered the eastern United States.\n\nEmergency crews and local authorities are currently working around the clock to clear debris, restore power lines, and assist affected residents as recovery efforts continue.\n\nHave you ever experienced a major power outage that lasted for days? Let us know in the comments? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #USStorm #PowerOutage #WeatherNews\n\n📸 artellliii72 / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T18:16+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 161,
   "decided_at": "2026-11-28T18:33+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185771022988633",
+      "post_id": "790959357430859_122185771046988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185771022988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/929395901_122185771028988633_8939451507410789004_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGMJ3oEZYUSjcc6dYBzATiQMsG1hAGXSuoywbWEAZdK6h53qJXihEoxMPY2GQ-yJHSJkrvdO8CIBjR_oitxc0gf&_nc_ohc=a1IUEfUW_IUQ7kNvwEuDVyW&_nc_oc=AdpEHxfAwjg-pTVw-4TX74N7KOdT4ecsCb3W0qlwdMPKB2oLBiVuGo3mTORap1HtS1Y&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=uBX3xpZjBL5N3Xcnk6WAyg&_nc_tpa=Q5bMBQKrXxSsJATsAoGEqXFgxZiGNwCZ_BPY5F_e5KD-Bj3whBFB3ixqJoDu98BroBl7tB5GnkVnaXqGLQ&oh=00_AQX0pgZrwXbhWlCYF9gtUZBK0Sp9xh0LpRcui8FRnPg2xw&oe=6B10E8CD"
+    },
+    "instagram": {
+      "media_id": "17914636962657621",
+      "permalink": "https://www.instagram.com/p/DgS3hFVoSI7/"
+    },
+    "story": {
+      "media_id": "18140127055661727"
+    }
+  },
+  "published_at": "2026-11-28T23:10+05:00"
 }
