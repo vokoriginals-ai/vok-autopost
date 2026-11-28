@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demanding Palestinian elections",
   "caption": "Eight nations have officially called for democratic elections in Palestine by the beginning of 2027. 🗳️\n\nAccording to Arab News, France and the UK are among the group of eight countries urging the scheduling of these elections.\n\nThe joint push aims to bring renewed political direction to the region.\n\nFurther details on how the election process will be monitored or supported have not yet been fully outlined.\n\nHow important are elections for the future of Palestine right now? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Palestine #France #UK\n\n📸 Wyslijp16 / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T22:54+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 169,
   "decided_at": "2026-11-28T23:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185823198988633",
+      "post_id": "790959357430859_122185823222988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185823198988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/923838429_122185823204988633_7767154688341880531_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGHszwdi8TnWg9bIE0oRrF4bsvOc1QBQ3huy85zVAFDeCl4iHAXGtQLq6wsC3l-tUIJqiylrj2iePvgY_q7e-aN&_nc_ohc=cDn-pRBNNVkQ7kNvwEX7n6N&_nc_oc=AdoIh-WTOMsQLgic7qx5MTl_y8LZ9fxHT4AZZ9ZDKsT9hiKEutq3gay5KLNlj9xVYA0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Y1o24TENvVL5UC9qe097mg&_nc_tpa=Q5bMBQKUWnqj4ptsbwCqnQQFi3UVZgZYBDo2OPlWSyobDeDG6lYixe-WeSFM2_ydnB5SAD7eYj0l-2peLg&oh=00_AQXJF0cP65mfbiVnICYvp6THQpJKdf-mACBjTFBV3ysIlg&oe=6B114A54"
+    },
+    "instagram": {
+      "media_id": "18132221731875912",
+      "permalink": "https://www.instagram.com/p/DgTd6KLFN6X/"
+    },
+    "story": {
+      "media_id": "18402445456203145"
+    }
+  },
+  "published_at": "2026-11-29T04:46+05:00"
 }
