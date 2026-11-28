@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T18:33:52.877723+05:00",
-   "words": [
-    "foreign",
-    "german",
-    "intervention",
-    "minister",
-    "nvidia",
-    "shocked",
-    "stake",
-    "trump"
-   ],
-   "headline": "Trump’s Nvidia intervention: What’s at stake?"
-  },
-  {
    "at": "2026-11-24T18:54:56.045088+05:00",
    "words": [
     "2026",
@@ -21069,7 +21055,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_U.S._Navy_ship_with_Brazilian_ship..jpg"
   }
  ],
- "drip_until": "2026-11-28T18:48:39.655418+05:00",
+ "drip_until": "2026-11-28T18:53:47.214350+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
