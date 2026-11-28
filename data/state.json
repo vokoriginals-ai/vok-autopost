@@ -2,62 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T01:57:08.419277+05:00",
-   "words": [
-    "caesar",
-    "chinafile",
-    "civil",
-    "film",
-    "group",
-    "helped",
-    "planned",
-    "presents",
-    "rejects",
-    "syria",
-    "uyghurs",
-    "war",
-    "whistleblower",
-    "win"
-   ],
-   "headline": "Syria group rejects planned film about ‘Caesar’ civil war whistleblower"
-  },
-  {
-   "at": "2026-11-25T01:57:31.039115+05:00",
-   "words": [
-    "africa",
-    "convicted",
-    "convicts",
-    "fight",
-    "russia",
-    "south",
-    "travel",
-    "tried",
-    "trying",
-    "ukraine",
-    "zimbabwean"
-   ],
-   "headline": "South Africa convicts Zimbabwean who tried to travel to Russia to fight against Ukraine"
-  },
-  {
-   "at": "2026-11-25T02:01:59.140288+05:00",
-   "words": [
-    "ally",
-    "awards",
-    "fierce",
-    "freedom",
-    "giuliani",
-    "gives",
-    "led",
-    "medal",
-    "political",
-    "rudy",
-    "through",
-    "trump",
-    "york"
-   ],
-   "headline": "Trump awards Rudy Giuliani the Medal of Freedom"
-  },
-  {
    "at": "2026-11-25T02:04:57.969768+05:00",
    "words": [
     "acquitted",
@@ -22383,6 +22327,89 @@
     "world"
    ],
    "headline": "Daily life around the world, in photos"
+  },
+  {
+   "at": "2026-11-29T02:00:33.275761+05:00",
+   "words": [
+    "contract",
+    "cost",
+    "deposit",
+    "pre",
+    "you"
+   ],
+   "headline": "The pre-contract that can cost you your deposit"
+  },
+  {
+   "at": "2026-11-29T02:03:11.638832+05:00",
+   "words": [
+    "dreams",
+    "fairy",
+    "jerusalem",
+    "light",
+    "tale",
+    "winter"
+   ],
+   "headline": "Winter Dreams in Jerusalem: A Fairy Tale of Light"
+  },
+  {
+   "at": "2026-11-29T02:03:12.516439+05:00",
+   "words": [
+    "abbas",
+    "bloc",
+    "coalition",
+    "don't",
+    "foreign",
+    "israel's",
+    "operating",
+    "part",
+    "policy",
+    "ra'am's",
+    "run",
+    "want"
+   ],
+   "headline": "Ra'am's Abbas: We don't want to run Israel's foreign policy; we are operating as part of the would-be coalition bloc"
+  },
+  {
+   "at": "2026-11-29T02:03:13.420543+05:00",
+   "words": [
+    "end",
+    "game",
+    "illinois",
+    "marchiol",
+    "nicco",
+    "northwestern",
+    "one",
+    "passes",
+    "runs",
+    "slide",
+    "tds",
+    "tops"
+   ],
+   "headline": "Nicco Marchiol passes for 2 TDs, runs in one; Northwestern tops Illinois 31-17 to end 4-game slide"
+  },
+  {
+   "at": "2026-11-29T02:03:14.243687+05:00",
+   "words": [
+    "kislev",
+    "reset",
+    "spiritual",
+    "tanya",
+    "tes",
+    "via",
+    "yud"
+   ],
+   "headline": "Yud Tes Kislev: A Spiritual Reset via Tanya"
+  },
+  {
+   "at": "2026-11-29T02:03:15.425287+05:00",
+   "words": [
+    "israel",
+    "monitored",
+    "secretly",
+    "standing",
+    "university"
+   ],
+   "headline": "My university secretly monitored me for standing with Israel"
   }
  ],
  "published": [
@@ -23050,7 +23077,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_man_from_Gaza_standing_on_the_rubble_of_houses_destroyed_in_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-11-29T02:11:51.281025+05:00",
+ "drip_until": "2026-11-29T02:17:30.328200+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
