@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "biggest US bank failure",
   "caption": "United Fidelity Bank has been shut down in the biggest US bank failure in two years 🏦\n\nRegulators closed the institution and First Citizens has agreed to buy its assets according to Reuters.\n\nThe collapse marks a significant event for the American financial sector and follows previous major banking struggles.\n\nWhat does this mean for the stability of US financial institutions moving forward?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Banking #USNews #Business\n\n📸 Tim Evanson from Cleveland Heights, Ohio, USA / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T21:19+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5"
   ],
-  "issue": 168
+  "issue": 168,
+  "decided_at": "2026-11-28T21:38+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
