@@ -2,23 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T19:24:40.455442+05:00",
-   "words": [
-    "army",
-    "commander",
-    "defects",
-    "fighters",
-    "group",
-    "joins",
-    "khartoum",
-    "rsf",
-    "sides",
-    "sudanese",
-    "switches"
-   ],
-   "headline": "New group defects from RSF and joins Sudanese army in Khartoum"
-  },
-  {
    "at": "2026-11-24T19:40:50.286037+05:00",
    "words": [
     "aid",
@@ -20720,6 +20703,39 @@
     "wounded"
    ],
    "headline": "Palestinian killed, 5 others wounded in Israel’s ongoing ceasefire violations in Gaza"
+  },
+  {
+   "at": "2026-11-28T19:24:42.735878+05:00",
+   "words": [
+    "dubai",
+    "eurovision",
+    "fairy",
+    "jeffrey",
+    "joe",
+    "melissa",
+    "proposes",
+    "setting",
+    "star",
+    "tale",
+    "woolford"
+   ],
+   "headline": "Eurovision star Joe Woolford proposes to Melissa Jeffrey in a fairy-tale Dubai setting"
+  },
+  {
+   "at": "2026-11-28T19:24:44.260646+05:00",
+   "words": [
+    "bombs",
+    "compound",
+    "dead",
+    "held",
+    "least",
+    "military",
+    "myanmar",
+    "rebel",
+    "school",
+    "village"
+   ],
+   "headline": "At least 30 dead as Myanmar military bombs school compound in rebel-held village"
   }
  ],
  "published": [
@@ -21360,6 +21376,10 @@
   {
    "at": "2026-11-28T19:03:22.451000+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Protests_in_Tirana,_Albania,_2026.jpg"
+  },
+  {
+   "at": "2026-11-28T19:25:01.838723+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Armed_Myanmar_Military_Police_outside_of_a_Rakhine_State_Courthouse.png"
   }
  ],
  "drip_until": "2026-11-28T19:38:47.894701+05:00",
