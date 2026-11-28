@@ -2,24 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-24T20:28:45.912463+05:00",
-   "words": [
-    "activist",
-    "arrest",
-    "dorm",
-    "israel",
-    "jail",
-    "jerusalem",
-    "palestinian",
-    "protests",
-    "seeks",
-    "student",
-    "trial",
-    "without"
-   ],
-   "headline": "Protests in Jerusalem after Palestinian student activist’s arrest"
-  },
-  {
    "at": "2026-11-24T20:29:47.121689+05:00",
    "words": [
     "companies",
@@ -20915,6 +20897,108 @@
     "wanted"
    ],
    "headline": "The milkman who wanted to give India more than milk: Verghese Kurien's unfinished revolution"
+  },
+  {
+   "at": "2026-11-28T20:27:49.329105+05:00",
+   "words": [
+    "dead",
+    "nigerian",
+    "raid",
+    "seven",
+    "village"
+   ],
+   "headline": "Seven dead in new Nigerian village raid"
+  },
+  {
+   "at": "2026-11-28T20:28:58.007777+05:00",
+   "words": [
+    "final",
+    "france",
+    "pressure",
+    "ready",
+    "springboks"
+   ],
+   "headline": "Springboks ready for pressure of a final against France"
+  },
+  {
+   "at": "2026-11-28T20:28:58.804487+05:00",
+   "words": [
+    "bezzecchi",
+    "bike",
+    "fire",
+    "leads",
+    "marquez's",
+    "penalty",
+    "sprint",
+    "valencia",
+    "wins"
+   ],
+   "headline": "Bezzecchi wins Valencia sprint as Marquez's bike fire leads to penalty"
+  },
+  {
+   "at": "2026-11-28T20:28:59.608510+05:00",
+   "words": [
+    "concern",
+    "election",
+    "housing",
+    "key",
+    "madrid",
+    "renter",
+    "right"
+   ],
+   "headline": "'Housing is a right': key concern for Madrid renter ahead of election"
+  },
+  {
+   "at": "2026-11-28T20:29:00.341732+05:00",
+   "words": [
+    "abraham",
+    "claims",
+    "denies",
+    "hormuz",
+    "iran",
+    "lincoln",
+    "strike",
+    "tolls",
+    "uss"
+   ],
+   "headline": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls"
+  },
+  {
+   "at": "2026-11-28T20:29:01.347975+05:00",
+   "words": [
+    "channel",
+    "defends",
+    "documentary",
+    "edwards",
+    "executive",
+    "huw"
+   ],
+   "headline": "Channel 4 executive defends Huw Edwards documentary"
+  },
+  {
+   "at": "2026-11-28T20:29:02.137552+05:00",
+   "words": [
+    "agenda",
+    "delivered",
+    "rebuke",
+    "sticking",
+    "trump",
+    "voters"
+   ],
+   "headline": "Voters delivered a rebuke. But Trump is sticking to his agenda"
+  },
+  {
+   "at": "2026-11-28T20:29:02.927463+05:00",
+   "words": [
+    "attend",
+    "festival",
+    "film",
+    "global",
+    "international",
+    "marrakech",
+    "stars"
+   ],
+   "headline": "Global stars attend Marrakech International Film Festival"
   }
  ],
  "published": [
@@ -21566,7 +21650,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Landmine_warning_sign_20190408.jpg"
   }
  ],
- "drip_until": "2026-11-28T20:38:43.948738+05:00",
+ "drip_until": "2026-11-28T20:43:10.194049+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
