@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raze entire Jordan Valley community",
   "caption": "Palestinian families in the Jordan Valley refuse to leave despite losing everything. 🏠\n\nAccording to Middle East Eye, Israeli forces demolished all structures in the West Bank community of Khirbet Samra on Sunday. Residents stated they received no prior notice and were given only ten minutes to retrieve their belongings before bulldozers destroyed homes, animal shelters, and water tanks.\n\nFamilies are now living in tents provided by human rights organisations as winter approaches. Residents reported that the army even buried the debris to ensure nothing could be reused, leaving them sleeping in the open with their livestock.\n\nThe United Nations Office for the Coordination of Humanitarian Affairs reported that approximately 6,800 Palestinians have been displaced since the beginning of 2023 due to settler attacks and land restrictions.\n\nWill these families be able to rebuild their homes? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #WestBank #Palestine #JordanValley\n\n📸 Ishai Parasol from Israel / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T16:06+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 157,
   "decided_at": "2026-11-28T16:22+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185765364988633",
+      "post_id": "790959357430859_122185765388988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185765364988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/922638865_122185765370988633_3255101687326736912_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFx-4vJy3tL6RchkxsT4TmXVIHlD3fnGpVUgeUPd-calSMvWDoOgoX4WjHwUmuoCFhxhwTBBfra7o59fQmIyYO4&_nc_ohc=QIBWmePp8DkQ7kNvwGFwBM9&_nc_oc=AdrI_yRLCyBzOwdAgACMMLu1d5eRd6j_LUrQtWXkWCgtUG9iJHZI5PtPMh1eB8JGErU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=H4z3tCDFekViZDHi7XWnDQ&_nc_tpa=Q5bMBQKrV4YTv19PFuIxs-S94RGxvwRDeJZREAOSc9YLAa65hLDq4_MnGIxmDUscORbwkLnYWRqShe749A&oh=00_AQXypSFlL71oG_TTWuMBwLtnJnuka-Ov-8ksl3sMtQV15g&oe=6B10DD90"
+    },
+    "instagram": {
+      "media_id": "18001918397825802",
+      "permalink": "https://www.instagram.com/p/DgSv_Vflewf/"
+    },
+    "story": {
+      "media_id": "17891132289689372"
+    }
+  },
+  "published_at": "2026-11-28T22:04+05:00"
 }
