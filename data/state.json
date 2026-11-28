@@ -2,125 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T02:29:36.490538+05:00",
-   "words": [
-    "active",
-    "cases",
-    "health",
-    "measles",
-    "mexico",
-    "minister",
-    "population",
-    "vaccinated"
-   ],
-   "headline": "Mexico reports 12 active measles cases, 90% of population vaccinated"
-  },
-  {
-   "at": "2026-11-25T02:29:38.361646+05:00",
-   "words": [
-    "attorney",
-    "dodges",
-    "general",
-    "investigation",
-    "nvidia",
-    "questions"
-   ],
-   "headline": "US attorney general dodges questions about Nvidia investigation"
-  },
-  {
-   "at": "2026-11-25T02:30:20.635251+05:00",
-   "words": [
-    "cdc",
-    "director",
-    "erica",
-    "interview",
-    "schwartz",
-    "takeaways"
-   ],
-   "headline": "Takeaways from AP interview with CDC Director Erica Schwartz"
-  },
-  {
-   "at": "2026-11-25T02:30:21.777675+05:00",
-   "words": [
-    "birth",
-    "boost",
-    "brazil",
-    "chick",
-    "hails",
-    "macaw",
-    "recovery",
-    "species",
-    "spix",
-    "zoo"
-   ],
-   "headline": "Brazil zoo hails birth of Spix’s macaw chick as boost for species’ recovery"
-  },
-  {
-   "at": "2026-11-25T02:33:08.443970+05:00",
-   "words": [
-    "centre",
-    "opens",
-    "performance",
-    "qatar",
-    "retail",
-    "store",
-    "whoop"
-   ],
-   "headline": "Whoop opens retail store and performance centre in Qatar"
-  },
-  {
-   "at": "2026-11-25T02:33:20.198654+05:00",
-   "words": [
-    "brazil",
-    "doctor",
-    "flood",
-    "rescue",
-    "sledgehammer",
-    "surfboard",
-    "uses"
-   ],
-   "headline": "Brazil doctor uses surfboard and sledgehammer in flood rescue"
-  },
-  {
-   "at": "2026-11-25T02:33:41.653745+05:00",
-   "words": [
-    "code",
-    "conduct",
-    "huang",
-    "nvidia's",
-    "source",
-    "violated"
-   ],
-   "headline": "Nvidia's Huang said he violated code of conduct, source says"
-  },
-  {
-   "at": "2026-11-25T02:33:42.557427+05:00",
-   "words": [
-    "2026",
-    "abu",
-    "dhabi",
-    "gitex",
-    "projects",
-    "showcase"
-   ],
-   "headline": "Abu Dhabi to showcase more than 80 AI projects at GITEX 2026"
-  },
-  {
-   "at": "2026-11-25T02:33:43.918758+05:00",
-   "words": [
-    "100",
-    "claims",
-    "customer",
-    "million",
-    "pay",
-    "service",
-    "settle",
-    "shein",
-    "shipping"
-   ],
-   "headline": "Shein to pay $100 million to settle US shipping, customer service claims"
-  },
-  {
    "at": "2026-11-25T02:50:42.279175+05:00",
    "words": [
     "237",
@@ -22270,7 +22151,6 @@
   }
  ],
  "published": [
-  "2026-11-25T02:34+05:00",
   "2026-11-25T03:14+05:00",
   "2026-11-25T03:51+05:00",
   "2026-11-25T04:28+05:00",
@@ -22934,7 +22814,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_man_from_Gaza_standing_on_the_rubble_of_houses_destroyed_in_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-11-29T02:49:11.490478+05:00",
+ "drip_until": "2026-11-29T02:54:32.137434+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
