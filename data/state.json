@@ -2,39 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T20:29:16.774046+05:00",
-   "words": [
-    "broken",
-    "car",
-    "dundee",
-    "fatally",
-    "found",
-    "hospital",
-    "injured",
-    "mother",
-    "park",
-    "pays",
-    "son",
-    "tribute",
-    "utterly"
-   ],
-   "headline": "'Utterly broken' mother pays tribute to son found fatally injured in Dundee hospital car park"
-  },
-  {
-   "at": "2026-11-25T20:33:26.724912+05:00",
-   "words": [
-    "conclude",
-    "falconers",
-    "kick",
-    "preliminary",
-    "races",
-    "season",
-    "sixth",
-    "telwah"
-   ],
-   "headline": "Falconers kick off season as sixth Telwah preliminary races conclude"
-  },
-  {
    "at": "2026-11-25T20:34:50.421025+05:00",
    "words": [
     "advisory",
@@ -21903,7 +21870,6 @@
   }
  ],
  "published": [
-  "2026-11-25T20:34+05:00",
   "2026-11-25T23:58+05:00",
   "2026-11-26T00:27+05:00",
   "2026-11-26T01:29+05:00",
@@ -22610,7 +22576,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Paris_riots,_17_October_2026_-_Crowd_outside_a_looted_shop_-_JJxFile_0020.jpg"
   }
  ],
- "drip_until": "2026-11-29T20:48:38.613149+05:00",
+ "drip_until": "2026-11-29T20:53:46.238703+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
