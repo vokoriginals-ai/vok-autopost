@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "magnitude 5.0 earthquake",
   "caption": "A strong earthquake shook southern California and caused panic at the local airport 🌋\n\nA magnitude 5.0 earthquake struck off the coast of Manhattan Beach, rattling windows across the Los Angeles area and forcing a Delta Airlines plane to abort its landing, according to the US Geological Survey and local reports.\n\nThe tremor shattered windows at the airport, knocked out a ceiling panel, and triggered safety flaring at a nearby Chevron refinery as automated safety procedures activated.\n\nThe Los Angeles Fire Department stated that no significant infrastructure damage or injuries were noted after personnel inspected critical infrastructure across the city.\n\nHave you ever experienced a major earthquake while traveling? Let us know below? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #LosAngeles #Earthquake #California\n\n📸 ClickerHappy / Pixabay",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-29T20:01+05:00",
@@ -22,5 +22,23 @@
     "https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlEwSXVoX1Nfc19vU0tyZUhwdmdncGJYTjR0Sk5TUmZmWWZDWE4yOHVNbkE1NDlxRUpXTVFGZjRHNEROQkNQOXJQdkFPRTJmRFlsQU0wQm9yUEhaSWxkdE1BVXI3VHpmbldGQTAtdlMxZGdQT2VWbTVEQ2c5V3NVMW9TalJYc3N2Q0ctSi16NzRncXpvNlBTaFBXZnZLTm9RN2xfTmpfQUVnWlBKZVZ5dXhVQ09DSzhqUU9rLTJR0gG-AUFVX3lxTFB2UTBJdWhfU19zX29TS3JlSHB2Z2dwYlhONHRKTlNSZmZZZkNYTjI4dU1uQTU0OXFFSldNUUZmNEc0RE5CQ1A5clB2QU9FMmZEWWxBTTBCb3JQSFpJbGR0TUFVcjdUemZuV0ZBMC12UzFkZ1BPZVZtNURDZzlXc1Uxb1NqUlhzc3ZDRy1KLXo3NGdxem82UFNoUFdmdktOb1E3bF9Oal9BRWdaUEplVnl1eFVDT0NLOGpRT2stMlE?oc=5"
   ],
-  "issue": 187
+  "issue": 187,
+  "decided_at": "2026-11-29T20:12+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185908176988633",
+      "post_id": "790959357430859_122185908200988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185908176988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/931979534_122185908182988633_7818696369618386995_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE5Hzy6qiUQv3cMiIcVRR7p22nT16zKLtbbadPXrMou1mdVnJQ8CatCoPiilNcylE2nAVhcDOF6ViMtMTiXENhD&_nc_ohc=cRZ2cDj-UMMQ7kNvwEJJCgz&_nc_oc=AdphSh1i5gRSRwikOgR-9siPCDfLeeifnQj4lOZa2GNer-QdcQNHjW8BUKzNTQdkLXE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=5GwxjZk2zHUqqOcKCAitXQ&_nc_tpa=Q5bMBQKPMQb1mKkkKpkFqWck25d3pIkY31yzc-2QFYEFUHeiIWHoNeQg8WrIPGYoHRGO4p8TE-Y1zmQCdA&oh=00_AQWnOc5cdWKEyU36kIajj6gswEZ48gC8Cj_rTE3ZP1zV4w&oe=6B122BB1"
+    },
+    "instagram": {
+      "media_id": "18155886097551863",
+      "permalink": "https://www.instagram.com/p/DgVH72sm6Pr/"
+    },
+    "story": {
+      "media_id": "17916737361483218"
+    }
+  },
+  "published_at": "2026-11-29T20:12+05:00"
 }
