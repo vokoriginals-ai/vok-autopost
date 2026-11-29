@@ -2,52 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T00:19:52.594575+05:00",
-   "words": [
-    "accusations",
-    "allegations",
-    "another",
-    "araghchi",
-    "attempting",
-    "chemical",
-    "claim",
-    "clear",
-    "deceive",
-    "developing",
-    "diplomat",
-    "french",
-    "hoodwinking",
-    "imminently",
-    "intelligence",
-    "iran",
-    "israel",
-    "lead",
-    "leader",
-    "netanyahu",
-    "push",
-    "takes",
-    "to",
-    "trying",
-    "war",
-    "weapons"
-   ],
-   "headline": "Will Netanyahu lead Israel into another war with Iran before a new leader takes over?"
-  },
-  {
-   "at": "2026-11-26T00:19:54.381892+05:00",
-   "words": [
-    "bound",
-    "captagon",
-    "congratulates",
-    "intercepting",
-    "iranian",
-    "lebanon",
-    "syria",
-    "weapons"
-   ],
-   "headline": "US congratulates Syria on intercepting Captagon, Iranian weapons bound for Lebanon"
-  },
-  {
    "at": "2026-11-26T00:23:19.639484+05:00",
    "words": [
     "reacts",
@@ -22497,6 +22451,80 @@
     "rallies"
    ],
    "headline": "Oklahoma rallies from a 20-0 first-half deficit to beat No. 24 Missouri 34-31"
+  },
+  {
+   "at": "2026-11-30T00:19:42.782433+05:00",
+   "words": [
+    "coalition",
+    "houthis",
+    "led",
+    "negotiations",
+    "pakistan",
+    "return",
+    "saudi",
+    "support",
+    "troops",
+    "urges"
+   ],
+   "headline": "Saudi-led coalition urges Houthis to return to negotiations"
+  },
+  {
+   "at": "2026-11-30T00:19:43.781973+05:00",
+   "words": [
+    "appears",
+    "course",
+    "election",
+    "important",
+    "majority",
+    "right",
+    "shows",
+    "spain's",
+    "survey"
+   ],
+   "headline": "Spain's right appears on course for majority in election, survey shows"
+  },
+  {
+   "at": "2026-11-30T00:19:44.792949+05:00",
+   "words": [
+    "americans",
+    "automation",
+    "causes",
+    "delays",
+    "delta",
+    "flight",
+    "problem",
+    "system",
+    "thanksgiving",
+    "travel"
+   ],
+   "headline": "Automation system problem at Delta causes flight delays as Americans travel for Thanksgiving"
+  },
+  {
+   "at": "2026-11-30T00:19:45.720821+05:00",
+   "words": [
+    "build",
+    "children",
+    "disabilities",
+    "doll",
+    "helped",
+    "maker",
+    "school",
+    "turkish"
+   ],
+   "headline": "How a Turkish doll-maker helped build a school for children with disabilities"
+  },
+  {
+   "at": "2026-11-30T00:19:47.162818+05:00",
+   "words": [
+    "beach",
+    "found",
+    "grail",
+    "guernsey",
+    "holy",
+    "lego",
+    "octopus"
+   ],
+   "headline": "'Holy grail' Lego octopus found up on Guernsey beach"
   }
  ],
  "published": [
@@ -23218,6 +23246,10 @@
   {
    "at": "2026-11-29T23:58:49.131435+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Sea_rescue_ship_near_the_beach_of_Palam%C3%B3s.jpg"
+  },
+  {
+   "at": "2026-11-30T00:20:05.821740+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Guernsey_July_2010_58,_Vazon_Bay_beach.jpg"
   }
  ],
  "drip_until": "2026-11-30T00:34:19.810162+05:00",
