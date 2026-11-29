@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Thousands of Sudanese",
   "caption": "Thousands of Sudanese remain missing as conflict tears families apart across the country 💔\n\nAccording to Al Jazeera, individuals like Hussam Sid Ahmed have spent over 100 days searching for their missing relatives after displacement and sudden detentions. The International Committee of the Red Cross stated it has registered about 11,000 active cases of missing people in Sudan, with more than 9,000 documented cases since fighting began.\n\nCivilians are routinely detained by rival forces during sweeps, with families left to endure prolonged periods of anguish and uncertainty. Released detainees have reported severe ab*se and executions in militia run facilities while organizations struggle to access prisoner databases.\n\nWith telecommunications decimated and many areas too dangerous for NGOs, finding missing loved ones has become a perilous task for communities across the nation.\n\nHow can communities better support families searching for missing loved ones in active conflict zones? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Sudan #SudanWar #MissingPersons\n\n📸 Marco Gualazzini / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T18:32+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 183,
   "decided_at": "2026-11-29T18:50+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185905488988633",
+      "post_id": "790959357430859_122185905512988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185905488988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/931660760_122185905494988633_5465702060585029487_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHAHQNw6ZOSI8DjovvGnpp-NWS5yLSyeK81ZLnItLJ4r8iUaDAHBJ7x3k2NDQhtfZtO-1v6hd6JkdU9pcITrmQe&_nc_ohc=qnDFZm9srZYQ7kNvwFF0hRQ&_nc_oc=AdozIx5zA5n5Bn3YIfMUqLjXEkQ__T1Q5llZLzzxpguKij_-0UHisz8dMVBsTC7Ga4w&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=ODZicKdcRS13_u2hgECeEg&_nc_tpa=Q5bMBQJC30dwe4-7RlJTOpfRaht2K6FwS0b5HTCnLMxTKdGb-G-__II_hoE80qArjVLla-Zay_MkDAFc0w&oh=00_AQXkjM0c3k_ond-kBlmRH2hNIQ5hcv8YlsByq5npoYvzOA&oe=6B121C8D"
+    },
+    "instagram": {
+      "media_id": "18353273440269347",
+      "permalink": "https://www.instagram.com/p/DgVFLUDCQPI/"
+    },
+    "story": {
+      "media_id": "18104611382652356"
+    }
+  },
+  "published_at": "2026-11-29T19:48+05:00"
 }

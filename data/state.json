@@ -2,82 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T19:43:52.416197+05:00",
-   "words": [
-    "across",
-    "demonstrate",
-    "greece",
-    "public",
-    "services",
-    "strike",
-    "thousands",
-    "wages"
-   ],
-   "headline": "Thousands demonstrate across Greece in strike over wages, public services"
-  },
-  {
-   "at": "2026-11-25T19:43:55.161164+05:00",
-   "words": [
-    "africa",
-    "appease",
-    "china",
-    "firstpost",
-    "hope",
-    "india",
-    "loses",
-    "ramaphosa",
-    "south",
-    "trump",
-    "turns"
-   ],
-   "headline": "Ramaphosa Loses Hope to Appease Trump?: South Africa Turns to India, China | Firstpost Africa"
-  },
-  {
-   "at": "2026-11-25T19:43:56.475191+05:00",
-   "words": [
-    "eisenkot",
-    "iran",
-    "netanyahu",
-    "oust",
-    "pushing",
-    "sharpens",
-    "strikes",
-    "warnings"
-   ],
-   "headline": "Eisenkot, pushing to oust Netanyahu, sharpens warnings over new Iran strikes"
-  },
-  {
-   "at": "2026-11-25T19:43:57.184584+05:00",
-   "words": [
-    "countries",
-    "economy",
-    "halal",
-    "oic",
-    "rkiye's",
-    "spotlight",
-    "surges",
-    "takes",
-    "trade"
-   ],
-   "headline": "Türkiye's trade with OIC countries surges as halal economy takes spotlight"
-  },
-  {
-   "at": "2026-11-25T19:46:24.465964+05:00",
-   "words": [
-    "economic",
-    "finance",
-    "forum",
-    "gather",
-    "global",
-    "leaders",
-    "palandoken",
-    "policymakers",
-    "rkiye",
-    "second"
-   ],
-   "headline": "Global policymakers, finance leaders to gather in Türkiye for second Palandoken Economic Forum"
-  },
-  {
    "at": "2026-11-25T20:04:57.811165+05:00",
    "words": [
     "000",
@@ -21942,7 +21866,8 @@
   "2026-11-29T17:16+05:00",
   "2026-11-29T17:27+05:00",
   "2026-11-29T18:33+05:00",
-  "2026-11-29T18:44+05:00"
+  "2026-11-29T18:44+05:00",
+  "2026-11-29T19:48+05:00"
  ],
  "photos": [
   {
@@ -22546,7 +22471,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Black_Desert_mountain,_Bahariya_Oasis,_Egypt.jpg"
   }
  ],
- "drip_until": "2026-11-29T20:03:13.515257+05:00",
+ "drip_until": "2026-11-29T20:08:21.172442+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
