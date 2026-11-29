@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "300,000 immigrants",
   "caption": "Up to 300,000 immigrants in the United States could lose their medicare coverage under a new law pushed by the administration.\n\nAccording to Firstpost, the proposed changes target immigrant healthcare access and spark major concerns over public health and welfare.\n\nCritics warn that the policy shift will leave vulnerable populations without essential medical support and care.\n\nWhat are your thoughts on this major healthcare policy change? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #USImmigration #DonaldTrump #Medicare\n\n📸 Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T15:38+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 178,
   "decided_at": "2026-11-29T15:53+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185882610988633",
+      "post_id": "790959357430859_122185882634988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185882610988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/929676658_122185882616988633_162758577747078726_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHWPhqJzyemdrYfhFCEiiPxj4pqouqjtJaPimqi6qO0lm1SfFxOJ-Bi8fJBg9iLwsOdBa-GxdBeIFhptydz4hel&_nc_ohc=bvDkHWWPQUIQ7kNvwGXXsIQ&_nc_oc=AdqGMm4TFfzDMmgyglgUFfS9-F7YA2h8j_m6NAT9zIGIsSBw3e00bCVqDDA1DRW9ABk&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=iJrdhzTKyt0nxg5mCgZJ-g&_nc_tpa=Q5bMBQKHAcCEtRlBtF5HDDHBeB1FPMZB6lu5jj4Aw5HT7TPOVQYObr4gd5IhNPD2Sm4cRIVzXqQpq-QlCQ&oh=00_AQXaJfZZfEjwZdvtpHzc-2gHIYykfOdVyqgFC9yI-yIndQ&oe=6B11CC4B"
+    },
+    "instagram": {
+      "media_id": "18117748448594753",
+      "permalink": "https://www.instagram.com/p/DgUuC4IjfXb/"
+    },
+    "story": {
+      "media_id": "18123291049758189"
+    }
+  },
+  "published_at": "2026-11-29T16:26+05:00"
 }
