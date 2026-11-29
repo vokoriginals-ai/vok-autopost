@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "far right",
   "caption": "Voters in Spain are heading to the polls in a high stakes election that could bring the far right into the national government for the first time in decades. \n\nAccording to Al Jazeera, socialist Prime Minister Pedro Sanchez is seeking re election after eight years in power, while polls suggest the conservative PP and far right Vox could reach a majority. \n\nThe campaign has focused heavily on housing, immigration and the economy, with critics pointing to living costs and corruption controversies while supporters praise Spain's economic growth. \n\nVox leader Santiago Abascal criticized the current administration at a rally, while Sanchez has expressed optimism that left leaning voters will mobilize to prevent a right wing surge. \n\nHow do you think European politics will shift if right wing coalitions take power in major nations? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SpainElection #PedroSanchez #WorldNews\n\n📸 Joe Hall from Takoma Park, MD, USA / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-28T23:17+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 170,
   "decided_at": "2026-11-28T23:33+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185829132988633",
+      "post_id": "790959357430859_122185829156988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185829132988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/928222600_122185829138988633_2902817213955403219_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFPw-UIA6jwQdfe0DgyJ1_XV3_5P2kHNptXf_k_aQc2mxVPO22b5PllUIhZ8XDdyclNVjlFtlI9GdiIsIuY8oVX&_nc_ohc=AV_KVTch-coQ7kNvwEK5byi&_nc_oc=AdrkGmsm3ApIXCshtF-ejRV6LKnm-2AoBIxA5WoOHugcfMOEFlT6N8g2oAnEQKEmiRQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=o8PEkT6ITtWfBPgi87SmZA&_nc_tpa=Q5bMBQLIuVEjc9s5oV6LwYl1Jb6q_fAWbAEcqXdTY1qBdV0b1benttA7BzpnK3ms5uJPgC5bO1nNMNsizg&oh=00_AQV4eHutmaHIFnwG4edDWyNp_0E8z2-BebsWXjaFyFEFsw&oe=6B1163CA"
+    },
+    "instagram": {
+      "media_id": "17991869667078774",
+      "permalink": "https://www.instagram.com/p/DgTk8XWlKKd/"
+    },
+    "story": {
+      "media_id": "18128203894912282"
+    }
+  },
+  "published_at": "2026-11-29T05:47+05:00"
 }
