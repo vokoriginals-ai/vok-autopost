@@ -2,122 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T14:43:50.913280+05:00",
-   "words": [
-    "becomes",
-    "belonging",
-    "food",
-    "india",
-    "test"
-   ],
-   "headline": "When food becomes a test of belonging in India"
-  },
-  {
-   "at": "2026-11-25T14:43:52.125065+05:00",
-   "words": [
-    "agree",
-    "defend",
-    "egypt",
-    "nile",
-    "rights",
-    "sudan",
-    "water"
-   ],
-   "headline": "Egypt and Sudan agree to defend their water rights on the Nile"
-  },
-  {
-   "at": "2026-11-25T14:43:56.137606+05:00",
-   "words": [
-    "board",
-    "concerns",
-    "easy",
-    "former",
-    "member",
-    "openai",
-    "rogue",
-    "safety",
-    "shut",
-    "warns",
-    "way"
-   ],
-   "headline": "No easy way to shut down rogue AI, warns former OpenAI board member amid safety concerns"
-  },
-  {
-   "at": "2026-11-25T14:44:00.073424+05:00",
-   "words": [
-    "boat",
-    "egypt",
-    "fate",
-    "libya",
-    "migrant",
-    "nationals",
-    "seeks",
-    "sinks"
-   ],
-   "headline": "Egypt seeks fate of 27 nationals after migrant boat sinks off Libya"
-  },
-  {
-   "at": "2026-11-25T14:44:35.299974+05:00",
-   "words": [
-    "citizens",
-    "escalate",
-    "fast",
-    "hostilities",
-    "iran",
-    "leave",
-    "tells",
-    "warns"
-   ],
-   "headline": "US tells citizens to leave Iran, warns hostilities could escalate fast"
-  },
-  {
-   "at": "2026-11-25T14:44:43.732096+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-11-25T14:44:46.115255+05:00",
-   "words": [
-    "brink",
-    "families",
-    "hodeidah",
-    "prices",
-    "push",
-    "rising",
-    "yemen"
-   ],
-   "headline": "Rising prices push families to the brink in Yemen’s Hodeidah"
-  },
-  {
-   "at": "2026-11-25T14:45:15.438176+05:00",
-   "words": [
-    "air",
-    "cause",
-    "disruption",
-    "identify",
-    "investigators",
-    "nationwide",
-    "suspected",
-    "traffic"
-   ],
-   "headline": "Investigators identify suspected cause of US nationwide air traffic disruption: Report"
-  },
-  {
-   "at": "2026-11-25T14:45:17.305012+05:00",
-   "words": [
-    "complaint",
-    "labour",
-    "plans",
-    "resolution",
-    "speed",
-    "uae",
-    "use"
-   ],
-   "headline": "UAE plans to use AI to speed up labour complaint resolution"
-  },
-  {
    "at": "2026-11-25T15:07:10.809014+05:00",
    "words": [
     "accused",
@@ -22037,7 +21921,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_man_from_Gaza_standing_on_the_rubble_of_houses_destroyed_in_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-11-29T15:01:13.967125+05:00",
+ "drip_until": "2026-11-29T15:06:21.321079+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
