@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Clip Wings",
   "caption": "Two American Airlines planes collided on the ground at a Washington airport, breaking the wing of one aircraft. ✈️\n\nAccording to reports from Gulf News and UrduPoint, the incident occurred while the two Boeing aircraft were taxiing.\n\nNo injuries have been reported so far, and airport officials are currently looking into how the collision happened.\n\nWhat is your go to airline for long haul flights?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #AmericanAirlines #AviationNews #WashingtonAirport\n\n📸 Matthew T Rader / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-11-28T16:06+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 155,
   "decided_at": "2026-11-28T16:22+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185847888988633",
+      "post_id": "790959357430859_122185847912988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185847888988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/934567073_122185847894988633_5449207132798896621_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF-DYMGt45spLMTvkZIgsChWxyR0zEr0khbHJHTMSvSSHprPeroerAxkmCyigQek09CmHFDEje6Osck3VN7N8_y&_nc_ohc=8_q1G4k-JzUQ7kNvwH7J9Bj&_nc_oc=Adp6InGMWO3dj6CwBBvrKydOTyLQHtPyf5oPCBDc4sLQouxc67jwkBd6z1l1zq-ClkA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=l9jH09ZTHC-WntIbgLz0lw&_nc_tpa=Q5bMBQI5xPlMunDErDTmges5SV1lIUTGaYrcM4wGxYITKohEAq1U-sLXMxwyrLZIVFN3YjCCNnc2n5KRtw&oh=00_AQWJPmtfOjIItEzLLSC_0S0Q4LCN5rvatj0bqHXVDszkvQ&oe=6B115BCD"
+    },
+    "instagram": {
+      "media_id": "18108963380577017",
+      "permalink": "https://www.instagram.com/p/DgT7P6viQcF/"
+    },
+    "story": {
+      "media_id": "18136372069796648"
+    }
+  },
+  "published_at": "2026-11-29T09:02+05:00"
 }
