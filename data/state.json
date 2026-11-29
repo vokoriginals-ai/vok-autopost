@@ -2,27 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T13:54:50.583837+05:00",
-   "words": [
-    "abuse",
-    "action",
-    "claims",
-    "denies",
-    "department",
-    "disciplinary",
-    "division",
-    "education",
-    "ministry",
-    "scandal",
-    "school",
-    "student",
-    "takes",
-    "uae",
-    "virginia"
-   ],
-   "headline": "UAE Ministry of Education denies claims over school disciplinary action"
-  },
-  {
    "at": "2026-11-25T13:55:15.979697+05:00",
    "words": [
     "ethiopia",
@@ -21304,6 +21283,87 @@
     "visit"
    ],
    "headline": "QB Faizon Brandon rejoined Tennessee for trip home after hospital visit with injured knee"
+  },
+  {
+   "at": "2026-11-29T13:54:23.367222+05:00",
+   "words": [
+    "democracy",
+    "east",
+    "hope",
+    "middle",
+    "monitor",
+    "there"
+   ],
+   "headline": "Is there still hope for democracy in the Middle East?"
+  },
+  {
+   "at": "2026-11-29T13:54:24.264792+05:00",
+   "words": [
+    "international",
+    "palestinian",
+    "people",
+    "reiterates",
+    "rkiye",
+    "solidarity",
+    "support",
+    "unwavering"
+   ],
+   "headline": "Türkiye reiterates unwavering support for Palestinian people on international solidarity day"
+  },
+  {
+   "at": "2026-11-29T13:54:25.450231+05:00",
+   "words": [
+    "blogs",
+    "diaspora",
+    "differ",
+    "israeli",
+    "jewish",
+    "mentalities"
+   ],
+   "headline": "The Blogs: Why Israeli and Diaspora Jewish Mentalities Differ"
+  },
+  {
+   "at": "2026-11-29T13:54:26.332680+05:00",
+   "words": [
+    "breaks",
+    "ceiling",
+    "chinese",
+    "efficiency",
+    "making",
+    "mars",
+    "oxygen",
+    "prototype"
+   ],
+   "headline": "Chinese prototype breaks efficiency ceiling for making oxygen on Mars"
+  },
+  {
+   "at": "2026-11-29T13:54:27.517854+05:00",
+   "words": [
+    "access",
+    "expand",
+    "financial",
+    "free",
+    "issues",
+    "law",
+    "mainland",
+    "uae",
+    "zone"
+   ],
+   "headline": "UAE issues financial free zone law to expand mainland access"
+  },
+  {
+   "at": "2026-11-29T13:54:29.005393+05:00",
+   "words": [
+    "along",
+    "ceasefire",
+    "current",
+    "front",
+    "line",
+    "ready",
+    "ukraine",
+    "zelenskyy"
+   ],
+   "headline": "Zelenskyy says Ukraine ready for ceasefire along current front line"
   }
  ],
  "published": [
