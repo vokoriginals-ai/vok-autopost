@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Jewish temple",
   "caption": "A controversial move is stirring tensions in occupied East Jerusalem. 🕌\n\nAccording to Al Jazeera, Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al Aqsa Mosque.\n\nThe site is one of the most sensitive locations in the region and holds immense religious significance for Muslims worldwide.\n\nNo further details were immediately provided regarding the timeline or official backing for the vow.\n\nWould actions like this threaten regional stability further? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #AlAqsa #Jerusalem #Israel\n\n📸 Godot13 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T22:53+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 189,
   "decided_at": "2026-11-29T23:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185922108988633",
+      "post_id": "790959357430859_122185922132988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185922108988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/928238171_122185922114988633_2387313085873621248_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH6aca0mtTwZYJTaiCSTys-O0g1-Opij087SDX46mKPTz0tPOfGq3O_BuMQkIgqlMxsNwaB62d707SzNI1vO5-D&_nc_ohc=ozD5ezgBepgQ7kNvwGa3iTU&_nc_oc=Adq3-OVelrbv2UvSOaG4Cxx_0X9dvN5NX2Wx7ryTM-S7BpGYtMT53OBNlwd1_-rU-4k&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8vuxu2C9j5hhh5y7DVcEsQ&_nc_tpa=Q5bMBQIchqnX76dLqn_Br0JG0YDWvQEAMGQSY-7nZ3O58WA5oqj-st7f6FBD49CvlBbE7K_zePs5E8QYOg&oh=00_AQUti1EW-6XxzuwB-2p3Vx234LgzPbIduImGYvuxpcCFAg&oe=6B124EC7"
+    },
+    "instagram": {
+      "media_id": "18122858165077384",
+      "permalink": "https://www.instagram.com/p/DgVc1Ylkfet/"
+    },
+    "story": {
+      "media_id": "18137338015811951"
+    }
+  },
+  "published_at": "2026-11-29T23:15+05:00"
 }
