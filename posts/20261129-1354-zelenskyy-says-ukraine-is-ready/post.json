@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "ready for a ceasefire",
   "caption": "Ukraine is reportedly open to halting fighting right where troops currently stand. 🇺🇦\n\nAccording to Anadolu, Ukrainian President Volodymyr Zelenskyy has stated that Ukraine is ready for a ceasefire along the current front line.\n\nThe announcement marks a potential shift in the ongoing conflict stance regarding territorial lines.\n\nFurther details on international reactions and terms remain to be seen as diplomatic efforts continue.\n\nWhat do you think of this potential ceasefire term? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Ukraine #Ceasefire #Zelenskyy",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-29T13:54+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3dkZzRLbnl1WVFlalNDRjhldWdzYjJjZnBUQUdzSkptZU9KU0EtQnVWbjkyWXM1aEVOUUIzM3QxeFV2M3hFZzk5bGduZV9Ka0ZDYW9QMVpvR25jUVViX3JFRFNUM25TdlAwRkdzcnNEOVNId0Q0b0lnNktGcDJ4eGdXM3hGZVJTQXNTYm4xQS1xdEtzb1Bxb0gxVzRlTTRYbXEtZnF4NGRRcnBs?oc=5"
   ],
-  "issue": 176
+  "issue": 176,
+  "decided_at": "2026-11-29T14:05+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185869950988633",
+      "post_id": "790959357430859_122185869974988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185869950988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933881024_122185869956988633_6443952888839415727_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH-L5U2g2qvVNCQJYFcK1AEg6PLksgdj4CDo8uSyB2PgFlGbX-lHkcOCVrghR_JRQkCX5wMBaP5z3um6AbWxW4M&_nc_ohc=US6z29tsm2sQ7kNvwHv74PV&_nc_oc=AdrfjtEpIv0sHbI1MfubFi6nh5-syOgGs6Y2ow7tL0A8X7Z2VDaEfxlcGWIzDR3InSA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=Xym4wCOUd2iOjXmFwAu7Eg&_nc_tpa=Q5bMBQIrvZwL5JrJQd52t4FEfkb94y8izCpgol938YVlEJ07g9VczLXBNJkIax33NJQs6J6HKbWveTGV2Q&oh=00_AQW6lKNK36JIhp4yM7SXXME3I4txpXee2XbGd20qBtWP-g&oe=6B11ACCC"
+    },
+    "instagram": {
+      "media_id": "18136190407780704",
+      "permalink": "https://www.instagram.com/p/DgUd82RFnyy/"
+    },
+    "story": {
+      "media_id": "18016870397762558"
+    }
+  },
+  "published_at": "2026-11-29T14:05+05:00"
 }
