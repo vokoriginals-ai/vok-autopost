@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "29 Jordanian tourists injured",
   "caption": "A tragic bus accident leaves dozens injured on a slick highway. 🚌\n\nAccording to Gulf News, 29 Jordanian tourists were injured when their bus overturned on a rain soaked highway in Syria.\n\nAuthorities and emergency services responded to the scene following the highway incident.\n\nFurther details regarding the exact condition of the injured tourists have not yet been fully detailed.\n\nHave you ever encountered dangerous driving conditions during heavy rain? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Jordan #Syria #Accident\n\n📸 NTSBgov / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T17:49+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 182,
   "decided_at": "2026-11-29T18:04+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185898330988633",
+      "post_id": "790959357430859_122185898354988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185898330988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/927679467_122185898336988633_4379493356609163856_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeETx7Asim3ksNB0sXGEfYC3XwuN97CPVjFfC433sI9WMQnNx5fSKf5S3j2lED_Bwrd8HB755-RDbT6tH8COue3d&_nc_ohc=f27bbL6IIyMQ7kNvwGkaXxf&_nc_oc=AdoRW_rS3fNYkU0stNkYH9bElMq3Je4q_3uDX1c59TOoVNZhO_p_78fO75BEUaHEtxM&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=WDUmP46V63FMAlcIYbKvRg&_nc_tpa=Q5bMBQKloVHgSEWox64hIUaNoUOHsXcdHvj1DOOtN71Zx-O_vonB9stsQoYugnknd7d1HovyqbrwohRawg&oh=00_AQUX6BhJU2THWz2uF9Y6Xm2v7iYWOKi3bF4g3FKNlTg17w&oe=6B11EBAD"
+    },
+    "instagram": {
+      "media_id": "18386486458241722",
+      "permalink": "https://www.instagram.com/p/DgU8mY4DSKP/"
+    },
+    "story": {
+      "media_id": "18106321919548623"
+    }
+  },
+  "published_at": "2026-11-29T18:33+05:00"
 }
