@@ -2,111 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T15:31:25.007225+05:00",
-   "words": [
-    "close",
-    "coastline",
-    "damage",
-    "dozens",
-    "peru",
-    "ports",
-    "powerful",
-    "waves"
-   ],
-   "headline": "Dozens of ports close as powerful waves damage Peru’s coastline"
-  },
-  {
-   "at": "2026-11-25T15:32:39.179722+05:00",
-   "words": [
-    "accused",
-    "attack",
-    "chopped",
-    "court",
-    "daylight",
-    "hand",
-    "horror",
-    "murder",
-    "pune"
-   ],
-   "headline": "Pune court horror: Murder accused’s hand chopped off in daylight attack"
-  },
-  {
-   "at": "2026-11-25T15:32:42.688041+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-11-25T15:32:46.875895+05:00",
-   "words": [
-    "1986",
-    "affair",
-    "contra",
-    "erupts",
-    "front",
-    "iran",
-    "nov",
-    "page"
-   ],
-   "headline": "From the Front Page: The Iran-Contra Affair Erupts on Nov. 25, 1986"
-  },
-  {
-   "at": "2026-11-25T15:33:12.442371+05:00",
-   "words": [
-    "12th",
-    "expo",
-    "halal",
-    "istanbul",
-    "open",
-    "summit",
-    "world"
-   ],
-   "headline": "12th World Halal Summit, Halal Expo open in Istanbul"
-  },
-  {
-   "at": "2026-11-25T15:33:17.812115+05:00",
-   "words": [
-    "approves",
-    "bin",
-    "cabinet",
-    "chairs",
-    "meeting",
-    "mohammed",
-    "rashid",
-    "strategy",
-    "uae"
-   ],
-   "headline": "Mohammed bin Rashid chairs UAE Cabinet meeting, approves AI strategy"
-  },
-  {
-   "at": "2026-11-25T15:33:22.492008+05:00",
-   "words": [
-    "cannot",
-    "dictate",
-    "dilemma",
-    "mbs",
-    "peace",
-    "war",
-    "win",
-    "yemen"
-   ],
-   "headline": "MBS’s Yemen dilemma: A war he cannot win, a peace he cannot dictate"
-  },
-  {
-   "at": "2026-11-25T15:33:26.689230+05:00",
-   "words": [
-    "darfur",
-    "defector",
-    "forces",
-    "hemedti",
-    "israelis",
-    "rsf",
-    "training"
-   ],
-   "headline": "RSF defector says Israelis training Hemedti’s forces in Darfur"
-  },
-  {
    "at": "2026-11-25T15:48:56.855758+05:00",
    "words": [
     "blasts",
@@ -21415,6 +21310,127 @@
     "ties"
    ],
    "headline": "Nigeria eyes major role in $8T global halal economy, seeks deeper livestock ties with Türkiye: Government minister"
+  },
+  {
+   "at": "2026-11-29T15:36:22.233630+05:00",
+   "words": [
+    "africa"
+   ],
+   "headline": "Africa News Reports | Latest News in Africa"
+  },
+  {
+   "at": "2026-11-29T15:36:27.205031+05:00",
+   "words": [
+    "40km",
+    "begins",
+    "chances",
+    "continue",
+    "cooler",
+    "holidays",
+    "increased",
+    "national",
+    "rain",
+    "reach",
+    "temperatures",
+    "throughout",
+    "tuesday",
+    "uae",
+    "weather",
+    "winds",
+    "winter"
+   ],
+   "headline": "UAE winter begins on Tuesday, with cooler temperatures and increased chances of rain"
+  },
+  {
+   "at": "2026-11-29T15:36:28.622451+05:00",
+   "words": [
+    "break",
+    "expected",
+    "gen",
+    "get",
+    "much",
+    "nobody",
+    "pathak",
+    "ratna",
+    "same",
+    "shah",
+    "she",
+    "wants"
+   ],
+   "headline": "Nobody expected much of Ratna Pathak Shah, and she wants Gen Z to get the same break"
+  },
+  {
+   "at": "2026-11-29T15:36:56.687211+05:00",
+   "words": [
+    "award",
+    "children",
+    "dedicates",
+    "draws",
+    "envoy's",
+    "filmmaker",
+    "gaza",
+    "iffi",
+    "ire",
+    "israel",
+    "turkish"
+   ],
+   "headline": "Turkish filmmaker dedicates IFFI award to Gaza children, draws Israel envoy's ire"
+  },
+  {
+   "at": "2026-11-29T15:37:03.171701+05:00",
+   "words": [
+    "america",
+    "armoury",
+    "europe",
+    "holds",
+    "own",
+    "shield",
+    "wants"
+   ],
+   "headline": "Europe wants its own shield, but America still holds the armoury"
+  },
+  {
+   "at": "2026-11-29T15:37:29.674401+05:00",
+   "words": [
+    "abu",
+    "aims",
+    "businesses",
+    "dhabi",
+    "halve",
+    "open",
+    "takes",
+    "time"
+   ],
+   "headline": "How Abu Dhabi aims to halve the time it takes businesses to open"
+  },
+  {
+   "at": "2026-11-29T15:37:33.831702+05:00",
+   "words": [
+    "bajaj",
+    "boost",
+    "ceo",
+    "efficiency",
+    "energy",
+    "operations",
+    "plant",
+    "power",
+    "transform"
+   ],
+   "headline": "AI to transform power plant operations, boost efficiency, says Bajaj Energy CEO"
+  },
+  {
+   "at": "2026-11-29T15:37:40.756155+05:00",
+   "words": [
+    "000",
+    "300",
+    "coverage",
+    "immigrants",
+    "law",
+    "lose",
+    "medicare",
+    "trump's"
+   ],
+   "headline": "300,000 immigrants might lose medicare coverage in US under Trump's new law"
   }
  ],
  "published": [
@@ -22078,6 +22094,10 @@
   {
    "at": "2026-11-29T15:01:14.132982+05:00",
    "page": "library:netanyahu-2.png"
+  },
+  {
+   "at": "2026-11-29T15:38:14.250756+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
   }
  ],
  "drip_until": "2026-11-29T15:51:02.307445+05:00",
