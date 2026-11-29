@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T15:30:07.260913+05:00",
-   "words": [
-    "blockade",
-    "curb",
-    "iran",
-    "prepared",
-    "price",
-    "rises",
-    "seeks",
-    "withstand"
-   ],
-   "headline": "Iran says it is prepared to withstand US blockade, seeks to curb price rises"
-  },
-  {
    "at": "2026-11-25T15:31:25.007225+05:00",
    "words": [
     "close",
@@ -22094,7 +22080,7 @@
    "page": "library:netanyahu-2.png"
   }
  ],
- "drip_until": "2026-11-29T15:45:16.993935+05:00",
+ "drip_until": "2026-11-29T15:51:02.307445+05:00",
  "quotes_used": [
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
