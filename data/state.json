@@ -2,87 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T07:51:04.557708+05:00",
-   "words": [
-    "centric",
-    "conflicts",
-    "flags",
-    "human",
-    "india",
-    "misuse",
-    "risks",
-    "stresses",
-    "use"
-   ],
-   "headline": "India stresses human-centric AI use in conflicts, flags risks of misuse at UN"
-  },
-  {
-   "at": "2026-11-25T07:51:05.869640+05:00",
-   "words": [
-    "emirati",
-    "hope",
-    "oxford",
-    "public",
-    "rhodes",
-    "scholars",
-    "service",
-    "studies",
-    "turn"
-   ],
-   "headline": "Emirati Rhodes scholars hope to turn Oxford studies into public service"
-  },
-  {
-   "at": "2026-11-25T07:51:07.712655+05:00",
-   "words": [
-    "chinese",
-    "first",
-    "historic",
-    "launch",
-    "rocket",
-    "significant"
-   ],
-   "headline": "'Historic first': Why this Chinese rocket launch is so significant"
-  },
-  {
-   "at": "2026-11-25T07:51:09.137607+05:00",
-   "words": [
-    "loom",
-    "rebound",
-    "retreat",
-    "stocks",
-    "stumbles",
-    "tariff",
-    "threats"
-   ],
-   "headline": "Stocks retreat as AI rebound stumbles, tariff threats loom"
-  },
-  {
-   "at": "2026-11-25T07:51:29.009318+05:00",
-   "words": [
-    "comes",
-    "living",
-    "mutual",
-    "peace",
-    "purpose",
-    "responsibility"
-   ],
-   "headline": "Mutual Responsibility: The Peace that Comes With Living My Purpose"
-  },
-  {
-   "at": "2026-11-25T07:51:30.227811+05:00",
-   "words": [
-    "blessed",
-    "blogs",
-    "choice",
-    "election",
-    "impasse",
-    "israel",
-    "post",
-    "you"
-   ],
-   "headline": "The Blogs: Israel’s Post-Election Impasse Is a Choice"
-  },
-  {
    "at": "2026-11-25T08:03:04.898365+05:00",
    "words": [
     "blasts",
@@ -21980,10 +21899,36 @@
     "victory"
    ],
    "headline": "Sarah Strong's 25 points and 13 rebounds carries No. 7 UConn to 65-48 victory over No. 5 Duke"
+  },
+  {
+   "at": "2026-11-29T07:56:40.850663+05:00",
+   "words": [
+    "blues",
+    "capitals",
+    "dubois",
+    "jenner",
+    "score",
+    "top"
+   ],
+   "headline": "Dubois, Jenner score as Capitals top Blues 4-1"
+  },
+  {
+   "at": "2026-11-29T07:58:26.726061+05:00",
+   "words": [
+    "clearing",
+    "crimes",
+    "erase",
+    "evidence",
+    "israel",
+    "lebanese",
+    "minister",
+    "rubble",
+    "war"
+   ],
+   "headline": "Lebanese minister says Israel is clearing rubble to erase war crimes evidence"
   }
  ],
  "published": [
-  "2026-11-25T07:51+05:00",
   "2026-11-25T08:24+05:00",
   "2026-11-25T08:56+05:00",
   "2026-11-25T09:28+05:00",
