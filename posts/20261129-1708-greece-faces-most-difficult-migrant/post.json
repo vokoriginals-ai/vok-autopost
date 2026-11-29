@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "most difficult",
   "caption": "Greece is facing its most difficult migrant influx as 1,700 people have been rescued or arrived near Crete. 🌊\n\nAccording to Reuters, authorities reported that the surge marks a severe challenge for the region as rescue operations continue.\n\nOfficials stated that the arrivals near Crete represent one of the largest recent concentrations of migrants in the area.\n\nWhat measures should European nations take to handle rising migration numbers? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Greece #MigrantCrisis #Crete\n\n📸 Tsui / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-29T17:08+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 181,
   "decided_at": "2026-11-29T17:21+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185889426988633",
+      "post_id": "790959357430859_122185889450988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185889426988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/925407212_122185889432988633_8520550267018955562_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFUNz5q6NzX4WGhEI1O2phExOzi4NqtFyzE7OLg2q0XLJicX3XVQohnUr0pEaXW7j56ymxsqgtxH235r8ZaaCQw&_nc_ohc=m2Spo8IyI9QQ7kNvwHoscAp&_nc_oc=AdqUR1FB9LupNo7mBS1XQX0dSCjUxGNuKDeXXLaQqKgpH-7w5MkOBnZmzOFXeNdbNB0&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=kzDD92xesODYh_B5ytOVjA&_nc_tpa=Q5bMBQLF6lzgqTr1w7O0_1ol1Pkmk0q6bk6BkVV2VnC4OCzTMFNcIxMQX0qc51mPQKLV3im0kQ7cBffAKQ&oh=00_AQXWbxOITYK01_5Eo92UeWEdFqzUGB6_Kg7yJ6NHkal7pQ&oe=6B11D20F"
+    },
+    "instagram": {
+      "media_id": "17917197609507390",
+      "permalink": "https://www.instagram.com/p/DgU1DW_jQMV/"
+    },
+    "story": {
+      "media_id": "18149604100599795"
+    }
+  },
+  "published_at": "2026-11-29T17:27+05:00"
 }
