@@ -2,65 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T23:12:29.002485+05:00",
-   "words": [
-    "case",
-    "channel",
-    "court",
-    "joyful",
-    "nixing",
-    "pundit",
-    "tearfully",
-    "urges"
-   ],
-   "headline": "Channel 14 pundit tearfully joyful as court urges nixing case against PM"
-  },
-  {
-   "at": "2026-11-25T23:13:01.779912+05:00",
-   "words": [
-    "chad",
-    "crisis",
-    "filled",
-    "gold",
-    "hold",
-    "key",
-    "libya's",
-    "mountains",
-    "sudan's",
-    "war"
-   ],
-   "headline": "The gold-filled mountains of Chad that hold the key to Libya's crisis and Sudan's war"
-  },
-  {
-   "at": "2026-11-25T23:13:40.518405+05:00",
-   "words": [
-    "500",
-    "administration",
-    "collapse",
-    "collapses",
-    "jobs",
-    "leaves",
-    "poundland",
-    "putting",
-    "risk"
-   ],
-   "headline": "Poundland collapse leaves 10,500 jobs at risk"
-  },
-  {
-   "at": "2026-11-25T23:13:41.543081+05:00",
-   "words": [
-    "citizens",
-    "considers",
-    "economic",
-    "fund",
-    "gains",
-    "malaysia",
-    "share",
-    "wealth"
-   ],
-   "headline": "Malaysia considers AI wealth fund to share economic gains with citizens"
-  },
-  {
    "at": "2026-11-25T23:39:58.452148+05:00",
    "words": [
     "challenges",
@@ -22425,6 +22366,76 @@
     "whatsapp's"
    ],
    "headline": "WhatsApp's new fees gets UAE SMEs to explore alternatives"
+  },
+  {
+   "at": "2026-11-29T23:14:28.088412+05:00",
+   "words": [
+    "2023",
+    "election",
+    "higher",
+    "pivotal",
+    "record",
+    "spanish",
+    "turnout",
+    "voter"
+   ],
+   "headline": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election"
+  },
+  {
+   "at": "2026-11-29T23:14:29.099969+05:00",
+   "words": [
+    "bournemouth",
+    "extend",
+    "fulham",
+    "games",
+    "point",
+    "predators",
+    "red",
+    "streak",
+    "victory",
+    "win",
+    "wings",
+    "winning"
+   ],
+   "headline": "Bournemouth extend winning streak to 11 games with victory at Fulham"
+  },
+  {
+   "at": "2026-11-29T23:14:29.918530+05:00",
+   "words": [
+    "hanukkah",
+    "israel",
+    "stopped",
+    "story",
+    "telling"
+   ],
+   "headline": "The Hanukkah Story about Israel We Stopped Telling"
+  },
+  {
+   "at": "2026-11-29T23:14:30.687302+05:00",
+   "words": [
+    "adding",
+    "deal",
+    "enyel",
+    "los",
+    "reds",
+    "rhp",
+    "santos"
+   ],
+   "headline": "Reports: Reds adding RHP Enyel De Los Santos on 2-year deal"
+  },
+  {
+   "at": "2026-11-29T23:14:32.203018+05:00",
+   "words": [
+    "900",
+    "assad",
+    "back",
+    "factories",
+    "fall",
+    "operation",
+    "since",
+    "syria"
+   ],
+   "headline": "Syria says more than 3,900 factories back in operation since Assad’s fall"
   }
  ],
  "published": [
@@ -23138,6 +23149,10 @@
   {
    "at": "2026-11-29T22:53:22.888280+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg"
+  },
+  {
+   "at": "2026-11-29T23:14:57.511820+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg"
   }
  ],
  "drip_until": "2026-11-29T23:28:51.411696+05:00",
