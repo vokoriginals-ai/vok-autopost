@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Thousands of Sudanese",
   "caption": "Thousands of Sudanese remain missing as conflict tears families apart across the country 💔\n\nAccording to Al Jazeera, individuals like Hussam Sid Ahmed have spent over 100 days searching for their missing relatives after displacement and sudden detentions. The International Committee of the Red Cross stated it has registered about 11,000 active cases of missing people in Sudan, with more than 9,000 documented cases since fighting began.\n\nCivilians are routinely detained by rival forces during sweeps, with families left to endure prolonged periods of anguish and uncertainty. Released detainees have reported severe ab*se and executions in militia run facilities while organizations struggle to access prisoner databases.\n\nWith telecommunications decimated and many areas too dangerous for NGOs, finding missing loved ones has become a perilous task for communities across the nation.\n\nHow can communities better support families searching for missing loved ones in active conflict zones? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Sudan #SudanWar #MissingPersons\n\n📸 Marco Gualazzini / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T18:32+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
   ],
-  "issue": 183
+  "issue": 183,
+  "decided_at": "2026-11-29T18:50+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
