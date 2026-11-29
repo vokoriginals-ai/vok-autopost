@@ -2,24 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T20:23:02.291808+05:00",
-   "words": [
-    "aircraft",
-    "drone",
-    "hangars",
-    "media",
-    "military",
-    "moving",
-    "night",
-    "possible",
-    "protect",
-    "raf",
-    "them",
-    "threats"
-   ],
-   "headline": "UK moving military aircraft to hangars at night over possible drone threats, media reports say"
-  },
-  {
    "at": "2026-11-25T20:25:46.148536+05:00",
    "words": [
     "2024",
@@ -21817,6 +21799,121 @@
     "weizmann"
    ],
    "headline": "Weizmann Limited (WEIZ.BO) | Stock Price & Latest News"
+  },
+  {
+   "at": "2026-11-29T20:23:22.110960+05:00",
+   "words": [
+    "accident",
+    "follow",
+    "fujairah",
+    "motorists",
+    "police",
+    "reopens",
+    "road",
+    "rules",
+    "traffic",
+    "urge"
+   ],
+   "headline": "Fujairah reopens road after accident as police urge motorists to follow traffic rules"
+  },
+  {
+   "at": "2026-11-29T20:23:23.155979+05:00",
+   "words": [
+    "2034",
+    "developed",
+    "economies",
+    "emerging",
+    "markets",
+    "overtake"
+   ],
+   "headline": "Emerging markets will overtake developed economies by 2034, report says"
+  },
+  {
+   "at": "2026-11-29T20:23:24.072993+05:00",
+   "words": [
+    "borrowing",
+    "costs",
+    "falls",
+    "france",
+    "recession",
+    "rising"
+   ],
+   "headline": "France falls into recession amid rising borrowing costs"
+  },
+  {
+   "at": "2026-11-29T20:23:25.152605+05:00",
+   "words": [
+    "get",
+    "stop",
+    "tell",
+    "you"
+   ],
+   "headline": "How to Get AI to Tell You When to Stop"
+  },
+  {
+   "at": "2026-11-29T20:23:26.117439+05:00",
+   "words": [
+    "afford",
+    "cannot",
+    "conversation",
+    "lose"
+   ],
+   "headline": "The Conversation We Cannot Afford to Lose"
+  },
+  {
+   "at": "2026-11-29T20:23:27.034459+05:00",
+   "words": [
+    "determination",
+    "palestinians",
+    "president",
+    "reaffirms",
+    "right",
+    "self",
+    "support",
+    "uae"
+   ],
+   "headline": "UAE President reaffirms support for Palestinians’ right to self-determination"
+  },
+  {
+   "at": "2026-11-29T20:23:28.142769+05:00",
+   "words": [
+    "concerns",
+    "coverage",
+    "freedom",
+    "press",
+    "restrictions",
+    "stir",
+    "ukraine",
+    "war"
+   ],
+   "headline": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine"
+  },
+  {
+   "at": "2026-11-29T20:23:29.272349+05:00",
+   "words": [
+    "board",
+    "college",
+    "hack",
+    "investigating",
+    "possible"
+   ],
+   "headline": "College Board says it is investigating possible AI hack"
+  },
+  {
+   "at": "2026-11-29T20:23:30.155373+05:00",
+   "words": [
+    "comeback",
+    "expansion",
+    "morelia",
+    "paz",
+    "prize",
+    "promotion",
+    "survive",
+    "title",
+    "win",
+    "without"
+   ],
+   "headline": "Morelia survive La Paz comeback to win Expansion title without promotion prize"
   }
  ],
  "published": [
