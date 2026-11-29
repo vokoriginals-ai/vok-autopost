@@ -2,66 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T14:23:49.513405+05:00",
-   "words": [
-    "7bn",
-    "aramco",
-    "chemicals",
-    "opens",
-    "project",
-    "seoul",
-    "shaheen"
-   ],
-   "headline": "Aramco opens $7bn Shaheen chemicals project in Seoul"
-  },
-  {
-   "at": "2026-11-25T14:27:16.126106+05:00",
-   "words": [
-    "huawei",
-    "jury",
-    "legal",
-    "options",
-    "pursue",
-    "responds",
-    "verdict"
-   ],
-   "headline": "Huawei responds to US jury verdict, says it will pursue legal options"
-  },
-  {
-   "at": "2026-11-25T14:27:17.380968+05:00",
-   "words": [
-    "becoming",
-    "collateral",
-    "conflict",
-    "houthi",
-    "indians",
-    "saudi",
-    "victims"
-   ],
-   "headline": "How Indians are becoming collateral victims of the Houthi-Saudi conflict"
-  },
-  {
-   "at": "2026-11-25T14:27:23.585764+05:00",
-   "words": [
-    "boost",
-    "bus",
-    "calls",
-    "crash",
-    "deadly",
-    "death",
-    "driver",
-    "fatigue",
-    "khaimah",
-    "lorry",
-    "maintenance",
-    "ras",
-    "rises",
-    "tackle",
-    "toll"
-   ],
-   "headline": "Ras Al Khaimah bus-lorry crash death toll rises to 13"
-  },
-  {
    "at": "2026-11-25T14:43:50.913280+05:00",
    "words": [
     "becomes",
@@ -21313,6 +21253,130 @@
     "zionist"
    ],
    "headline": "Jesus’s Jewishness Is Not a Zionist Talking Point"
+  },
+  {
+   "at": "2026-11-29T14:30:35.254205+05:00",
+   "words": [
+    "china",
+    "december",
+    "desirable",
+    "early",
+    "hard",
+    "korea",
+    "korea's",
+    "korean",
+    "leader",
+    "lee",
+    "north",
+    "predict",
+    "south",
+    "summit",
+    "though",
+    "visit"
+   ],
+   "headline": "South Korea's Lee says North Korea-China summit hard to predict, though desirable"
+  },
+  {
+   "at": "2026-11-29T14:30:36.355199+05:00",
+   "words": [
+    "bridges",
+    "congestion",
+    "dubai",
+    "open",
+    "ramps",
+    "reduced"
+   ],
+   "headline": "Congestion to be reduced as new bridges and ramps open in Dubai"
+  },
+  {
+   "at": "2026-11-29T14:30:37.780410+05:00",
+   "words": [
+    "city",
+    "comment",
+    "gaza",
+    "idf",
+    "injured",
+    "strike"
+   ],
+   "headline": "2 said injured in Gaza City strike; no comment from IDF"
+  },
+  {
+   "at": "2026-11-29T14:30:39.722710+05:00",
+   "words": [
+    "bibi",
+    "gadi",
+    "government",
+    "needed",
+    "serious"
+   ],
+   "headline": "What’s needed for a serious Gadi-Bibi government"
+  },
+  {
+   "at": "2026-11-29T14:30:41.050390+05:00",
+   "words": [
+    "coverage",
+    "full",
+    "heads",
+    "polls",
+    "spain"
+   ],
+   "headline": "Watch full coverage as Spain heads to polls"
+  },
+  {
+   "at": "2026-11-29T14:30:42.779801+05:00",
+   "words": [
+    "diabetes",
+    "four",
+    "kuwait",
+    "one",
+    "people",
+    "type"
+   ],
+   "headline": "One in four people in Kuwait has Type 2 diabetes"
+  },
+  {
+   "at": "2026-11-29T14:30:46.930424+05:00",
+   "words": [
+    "bar",
+    "big",
+    "derail",
+    "election",
+    "france's",
+    "like",
+    "maverick",
+    "musk",
+    "presidency",
+    "rules",
+    "runs",
+    "spenders"
+   ],
+   "headline": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency"
+  },
+  {
+   "at": "2026-11-29T14:30:53.960731+05:00",
+   "words": [
+    "britain",
+    "flow",
+    "houthis",
+    "official",
+    "restrict",
+    "weapons",
+    "working"
+   ],
+   "headline": "Britain is working to restrict the flow of weapons to the Houthis – UK official"
+  },
+  {
+   "at": "2026-11-29T14:30:57.336994+05:00",
+   "words": [
+    "228",
+    "councils",
+    "elections",
+    "kazakhstan",
+    "local",
+    "snap",
+    "votes"
+   ],
+   "headline": "Kazakhstan votes in snap elections for 228 local councils"
   }
  ],
  "published": [
@@ -21973,7 +22037,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_man_from_Gaza_standing_on_the_rubble_of_houses_destroyed_in_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-11-29T14:43:14.702359+05:00",
+ "drip_until": "2026-11-29T14:49:11.233061+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
