@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "injure five Palestinians",
   "caption": "Israeli drone strikes in Gaza have left five Palestinians injured on Sunday evening.\n\nAccording to the Wafa news agency, two Israeli drone attacks hit areas west of Gaza City leaving one person in critical condition.\n\nLocal sources reported that the first strike hit the al Nasr neighbourhood while the second targeted Eidiya Street in the al Shati refugee camp.\n\nTwo explosions were also heard near al Shifa Hospital in western Gaza City according to the same sources.\n\nHow can peace efforts move forward while these attacks continue in Gaza?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Israel #MiddleEast\n\n📸 Marius Arnesen from Oslo, Norway / Wikimedia Commons (CC BY-SA 3.0 no)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T02:59+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 195,
   "decided_at": "2026-11-30T03:15+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185944902988633",
+      "post_id": "790959357430859_122185944926988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185944902988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/921130907_122185944908988633_7050565223585979318_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeESgEh1ZSVOLnQbCPjU48yZhx7VqQWJPiqHHtWpBYk-Kk3Vgz14lcqGyb4GlyCUbI4TXMmVXZVpfbJd8wXEnMxk&_nc_ohc=2stXHAjZaXwQ7kNvwH73VqQ&_nc_oc=AdrLqCHJb1Bs4P6fv4I_aDctiCypiff64mEOVyVYSwq1I5hSAkcYUpnhMrpFWtuWUHE&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=mly9BXxr_WpjAW1DFlptlA&_nc_tpa=Q5bMBQJIplaGsE28XxuvW6WWo_TO-zY7pXAsko9shiYZWmUpVZ0oqsPv_q8ejlU0uPTsaLqvEodEYMeg2w&oh=00_AQVIgyQx9h0_uU_Fb1_KWOXKIrdyXGsVDcgzWBdIdh_bKw&oe=6B1269A3"
+    },
+    "instagram": {
+      "media_id": "18113191433214202",
+      "permalink": "https://www.instagram.com/p/DgV7XgIDcMP/"
+    },
+    "story": {
+      "media_id": "18440028436144056"
+    }
+  },
+  "published_at": "2026-11-30T03:41+05:00"
 }
