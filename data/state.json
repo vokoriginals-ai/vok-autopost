@@ -2,72 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T05:21:52.028673+05:00",
-   "words": [
-    "abuse",
-    "barnet",
-    "charged",
-    "child",
-    "communication",
-    "counts",
-    "engaging",
-    "estranged",
-    "father",
-    "formally",
-    "indicted",
-    "isiah",
-    "markle",
-    "markle's",
-    "material",
-    "meghan",
-    "noel",
-    "player",
-    "possessing",
-    "rape",
-    "sexual",
-    "thomas",
-    "two",
-    "williams"
-   ],
-   "headline": "Meghan Markle's estranged father indicted in US on two counts of possessing child abuse material"
-  },
-  {
-   "at": "2026-11-25T05:21:53.936800+05:00",
-   "words": [
-    "bruni",
-    "carla",
-    "face",
-    "french",
-    "murder",
-    "officer",
-    "police",
-    "president",
-    "sarkozy",
-    "shot",
-    "tampering",
-    "teenager",
-    "trial",
-    "tried",
-    "wife",
-    "witness"
-   ],
-   "headline": "French ex-President Sarkozy and wife Carla Bruni to face trial"
-  },
-  {
-   "at": "2026-11-25T05:22:10.406946+05:00",
-   "words": [
-    "clashes",
-    "congo",
-    "forces",
-    "government",
-    "group",
-    "heavy",
-    "rebel",
-    "retreats"
-   ],
-   "headline": "Rebel group retreats in DR Congo after heavy clashes with government forces"
-  },
-  {
    "at": "2026-11-25T05:43:04.254504+05:00",
    "words": [
     "carolinas",
@@ -22481,6 +22415,42 @@
     "two"
    ],
    "headline": "Thousands march in Tbilisi to mark two years of non-stop protests"
+  },
+  {
+   "at": "2026-11-29T05:20:52.135432+05:00",
+   "words": [
+    "austin",
+    "furman",
+    "peay",
+    "wins"
+   ],
+   "headline": "Furman wins 90-86 in OT against Austin Peay"
+  },
+  {
+   "at": "2026-11-29T05:21:56.414125+05:00",
+   "words": [
+    "ahrens",
+    "boise",
+    "north",
+    "state",
+    "takes",
+    "texas"
+   ],
+   "headline": "Ahrens has 20 as Boise State takes down North Texas 84-71"
+  },
+  {
+   "at": "2026-11-29T05:23:53.837943+05:00",
+   "words": [
+    "crown",
+    "estudiantes",
+    "fourth",
+    "libertadores",
+    "palmeiras",
+    "seals",
+    "sosa",
+    "win"
+   ],
+   "headline": "Sosa seals Palmeiras' fourth Libertadores crown with win over Estudiantes"
   }
  ],
  "published": [
