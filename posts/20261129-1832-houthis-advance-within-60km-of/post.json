@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "aid lifeline at risk",
   "caption": "Yemen faces a worsening humanitarian crisis as Houthi forces advance toward the key aid hub of Aden. \n\nAccording to Al Jazeera, the Iran backed Houthis are now within 60km of the interim government capital after capturing the Red Sea coast. \n\nUnited Nations officials warn that any fighting in Aden could disrupt vital port and airport entry points used for humanitarian staff and supplies. \n\nSaudi led coalition spokesperson Major General Turki al Malki stated that Aden is a red line and the military force will defend it.\n\nHow can international organizations protect vital aid routes in active conflict zones? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Yemen #Houthis #MiddleEastNews\n\n📸 Farid mernissi / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-29T18:32+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss"
   ],
-  "issue": 184
+  "issue": 184,
+  "decided_at": "2026-11-29T18:44+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185899062988633",
+      "post_id": "790959357430859_122185899086988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185899062988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/916504348_122185899068988633_4863213536081606978_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE8p2Nu0HPWn0QzdleKpGK3-EQB3tMXgdX4RAHe0xeB1XdO_WyNoEISR5MsQ0zNHUGfFFngnXSXPFG4jlbDaWKz&_nc_ohc=ql1VGM6Yak4Q7kNvwEBLfZE&_nc_oc=AdqRifGAxWiCQUGmCB18bbeX7If_1m0SFFGxDpcxscv4vGPY3ucj1zQf6S721V5RL-o&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8zJ28iikiJYkSYlXjM_VMw&_nc_tpa=Q5bMBQJ2anCbBr9_HwKiwC1yseo5KO9EFxyo0WrY3_Z3AvfYPfG7vMRIRla6p4h3C4czImTFVxlfpTIKwQ&oh=00_AQUJ6IjPIPsoX0cJ_UecfA6tlfMh0q1d-3Wl6FwHvsC1vw&oe=6B1209D6"
+    },
+    "instagram": {
+      "media_id": "18160156159475342",
+      "permalink": "https://www.instagram.com/p/DgU916wjWMi/"
+    },
+    "story": {
+      "media_id": "18127754704898823"
+    }
+  },
+  "published_at": "2026-11-29T18:44+05:00"
 }
