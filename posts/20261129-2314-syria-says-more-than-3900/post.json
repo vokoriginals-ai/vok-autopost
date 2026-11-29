@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "3900 factories",
   "caption": "Syria is seeing industrial recovery as thousands of production sites restart operations. 🏭\n\nAccording to Arab News, Syria announced that more than 3,900 factories are back in operation since the fall of Bashar al Assad.\n\nSyria has been working to revive its economy and industrial sector following the major political transition in the country.\n\nAuthorities report that this reopening of industrial facilities marks a notable step forward for local production and employment.\n\nDo you think this industrial revival can bring long term stability to Syria? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #MiddleEast #Economy\n\n📸 Greg Walters / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T23:14+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 190,
   "decided_at": "2026-11-29T23:31+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185927430988633",
+      "post_id": "790959357430859_122185927454988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185927430988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/929822342_122185927436988633_4859292621243526948_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGmcCUZ80omZgJ-WX0M1UfE7OR8b1LAJhTs5HxvUsAmFJjKTqBaZwk58znxP2WAyT5R7NMnQ0_dTGW9s2Ju4ESh&_nc_ohc=Wqq_x6BnLv0Q7kNvwGzzLGZ&_nc_oc=AdoUTO0WSlnMypJ6cdhJnpVr-b4LvAHmw8iJT8-iZn_PR4TUb36g76KPvLklDq36hz0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=vxyUDwkUQ6Eqaci_icgniw&_nc_tpa=Q5bMBQLD7VzwZlm3IX6ASLSZTHkiiQ9-nMq7Rt9k0ojFIpDAG2OIKCrc32WqmlCHReu9SHxcSqmkegRkuw&oh=00_AQXtrBV1JjQBNuCtgRGGkZs6yZeTvG_91vNq1oZitjQcOw&oe=6B123B9F"
+    },
+    "instagram": {
+      "media_id": "18120695273611396",
+      "permalink": "https://www.instagram.com/p/DgVkSgDDaNF/"
+    },
+    "story": {
+      "media_id": "17969115618228354"
+    }
+  },
+  "published_at": "2026-11-30T00:20+05:00"
 }
