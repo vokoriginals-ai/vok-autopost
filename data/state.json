@@ -2,130 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T15:07:10.809014+05:00",
-   "words": [
-    "accused",
-    "antisemitism",
-    "berlin",
-    "boots",
-    "clearing",
-    "coalition",
-    "expels",
-    "far",
-    "german",
-    "hurdle",
-    "lawmaker",
-    "left",
-    "party",
-    "talks"
-   ],
-   "headline": "German far-left party boots Berlin lawmaker accused of antisemitism"
-  },
-  {
-   "at": "2026-11-25T15:07:13.634180+05:00",
-   "words": [
-    "airport",
-    "attack",
-    "bank",
-    "customers",
-    "cyber",
-    "details",
-    "exposed",
-    "gatwick",
-    "hacked"
-   ],
-   "headline": "Gatwick Airport hacked: Cyber-attack may have exposed customers’ bank details"
-  },
-  {
-   "at": "2026-11-25T15:07:15.229816+05:00",
-   "words": [
-    "anti",
-    "arab",
-    "beyond",
-    "colonialism",
-    "deeper",
-    "roots",
-    "western",
-    "zionism"
-   ],
-   "headline": "Beyond Anti-Colonialism: The Deeper Roots of Arab and Western Anti-Zionism"
-  },
-  {
-   "at": "2026-11-25T15:07:18.464688+05:00",
-   "words": [
-    "afraid",
-    "bingo",
-    "don",
-    "home",
-    "see",
-    "you"
-   ],
-   "headline": "Don’t Be Afraid to Say Bingo to the First Home You See"
-  },
-  {
-   "at": "2026-11-25T15:07:21.907318+05:00",
-   "words": [
-    "culmination",
-    "transformation",
-    "yaakov",
-    "yisrael"
-   ],
-   "headline": "From Yaakov to Yisrael: The Culmination of Yaakov’s Transformation"
-  },
-  {
-   "at": "2026-11-25T15:07:24.539575+05:00",
-   "words": [
-    "361bn",
-    "banks",
-    "european",
-    "financing",
-    "firms",
-    "israeli",
-    "linked",
-    "occupation",
-    "provide"
-   ],
-   "headline": "European banks provide $361bn in financing to firms linked to Israeli occupation: report"
-  },
-  {
-   "at": "2026-11-25T15:08:07.985935+05:00",
-   "words": [
-    "brazilian",
-    "confront",
-    "detention",
-    "forum",
-    "israel",
-    "latin",
-    "lula",
-    "palestinian",
-    "urges"
-   ],
-   "headline": "Latin-Palestinian Forum urges Lula to confront Israel over detention of Brazilian MP"
-  },
-  {
-   "at": "2026-11-25T15:08:30.000250+05:00",
-   "words": [
-    "fallen",
-    "journey",
-    "leaves",
-    "mangrove",
-    "wasted"
-   ],
-   "headline": "Fallen But Not Wasted: Journey of Mangrove Leaves"
-  },
-  {
-   "at": "2026-11-25T15:08:31.010493+05:00",
-   "words": [
-    "blog",
-    "blogs",
-    "boat",
-    "jewish",
-    "power",
-    "same"
-   ],
-   "headline": "The Blogs: The Jewish Power Blog: In the Same Boat"
-  },
-  {
    "at": "2026-11-25T15:30:07.260913+05:00",
    "words": [
     "blockade",
@@ -21412,6 +21288,31 @@
     "tulisa"
    ],
    "headline": "Tulisa Contostavlos on docu-series seeking tighter press regulation"
+  },
+  {
+   "at": "2026-11-29T15:12:20.199461+05:00",
+   "words": [
+    "army",
+    "boat",
+    "drone",
+    "fishing",
+    "hit",
+    "hormuz",
+    "hostile",
+    "iran",
+    "iranian",
+    "media",
+    "missing",
+    "one",
+    "owner",
+    "person",
+    "shafaq",
+    "sirik",
+    "state",
+    "strikes",
+    "struck"
+   ],
+   "headline": "Shafaq News..Iran: US drone hit fishing boat"
   }
  ],
  "published": [
