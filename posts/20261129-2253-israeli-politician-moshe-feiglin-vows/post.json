@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Jewish temple",
   "caption": "A controversial move is stirring tensions in occupied East Jerusalem. 🕌\n\nAccording to Al Jazeera, Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al Aqsa Mosque.\n\nThe site is one of the most sensitive locations in the region and holds immense religious significance for Muslims worldwide.\n\nNo further details were immediately provided regarding the timeline or official backing for the vow.\n\nWould actions like this threaten regional stability further? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #AlAqsa #Jerusalem #Israel\n\n📸 Godot13 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T22:53+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss"
   ],
-  "issue": 189
+  "issue": 189,
+  "decided_at": "2026-11-29T23:09+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
