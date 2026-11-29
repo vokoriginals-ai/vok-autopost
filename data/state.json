@@ -2,146 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T13:08:44.343232+05:00",
-   "words": [
-    "2027",
-    "2029",
-    "609",
-    "approves",
-    "backs",
-    "billion",
-    "budget",
-    "civilian",
-    "defense",
-    "military",
-    "rises",
-    "russia",
-    "sees",
-    "slashing",
-    "soar",
-    "spending",
-    "tax",
-    "through"
-   ],
-   "headline": "Russia Approves $609 Billion Defense Budget Through 2029 While Slashing Civilian Spending"
-  },
-  {
-   "at": "2026-11-25T13:09:55.437526+05:00",
-   "words": [
-    "calls",
-    "control",
-    "decisions",
-    "human",
-    "nuclear",
-    "pakistan",
-    "use",
-    "weapons"
-   ],
-   "headline": "Pakistan calls for human control over decisions on nuclear weapons use"
-  },
-  {
-   "at": "2026-11-25T13:10:00.430693+05:00",
-   "words": [
-    "amman",
-    "attacker",
-    "court",
-    "deadly",
-    "death",
-    "hands",
-    "jordan",
-    "knife",
-    "sentence"
-   ],
-   "headline": "Jordan court hands down death sentence to Amman deadly knife attacker"
-  },
-  {
-   "at": "2026-11-25T13:10:04.082597+05:00",
-   "words": [
-    "assault",
-    "claim",
-    "jordanian",
-    "made",
-    "police",
-    "soldier"
-   ],
-   "headline": "Jordanian soldier made up assault claim, police say"
-  },
-  {
-   "at": "2026-11-25T13:10:16.920470+05:00",
-   "words": [
-    "bars",
-    "behind",
-    "gaza",
-    "israeli",
-    "prisoners",
-    "remain",
-    "sentences",
-    "served"
-   ],
-   "headline": "Sentences served, but Gaza prisoners remain behind Israeli bars"
-  },
-  {
-   "at": "2026-11-25T13:12:03.362744+05:00",
-   "words": [
-    "brain",
-    "city",
-    "desert",
-    "drain",
-    "effort",
-    "inside",
-    "israel",
-    "stop",
-    "tech"
-   ],
-   "headline": "Inside the effort to stop the tech brain drain from Israel’s desert city"
-  },
-  {
-   "at": "2026-11-25T13:12:08.036801+05:00",
-   "words": [
-    "asian",
-    "decline",
-    "mostly",
-    "retreat",
-    "shares",
-    "stocks",
-    "street",
-    "tumble",
-    "wall"
-   ],
-   "headline": "Asian stocks mostly decline as AI shares tumble after a retreat on Wall Street"
-  },
-  {
-   "at": "2026-11-25T13:12:16.988199+05:00",
-   "words": [
-    "collapses",
-    "dozens",
-    "feared",
-    "gold",
-    "illegal",
-    "indonesia",
-    "mine",
-    "trapped"
-   ],
-   "headline": "Dozens feared trapped after illegal gold mine collapses in Indonesia"
-  },
-  {
-   "at": "2026-11-25T13:12:21.312250+05:00",
-   "words": [
-    "analyses",
-    "cap",
-    "energy",
-    "households",
-    "increase",
-    "it's",
-    "kelso",
-    "paul",
-    "price",
-    "rise",
-    "steep"
-   ],
-   "headline": "'It's a steep increase for households': Paul Kelso analyses energy price cap rise"
-  },
-  {
    "at": "2026-11-25T13:35:34.776867+05:00",
    "words": [
     "cities",
@@ -21321,10 +21181,137 @@
     "visa"
    ],
    "headline": "Studying in UK becomes tougher for Indians as visa numbers crash"
+  },
+  {
+   "at": "2026-11-29T13:13:06.496500+05:00",
+   "words": [
+    "agree",
+    "agrees",
+    "bring",
+    "close",
+    "defense",
+    "discuss",
+    "ending",
+    "herzog",
+    "hosted",
+    "lawyers",
+    "meet",
+    "netanyahu's",
+    "pm's",
+    "potentially",
+    "talks",
+    "team",
+    "trial"
+   ],
+   "headline": "Netanyahu's lawyers agree to meet with Herzog, AG to discuss how to potentially bring PM's trial to a close"
+  },
+  {
+   "at": "2026-11-29T13:18:33.401874+05:00",
+   "words": [
+    "attack",
+    "australia",
+    "australia's",
+    "award",
+    "awarded",
+    "beach",
+    "bondi",
+    "bravery",
+    "civilian",
+    "hero",
+    "heroes",
+    "highest",
+    "honors",
+    "receives"
+   ],
+   "headline": "4 Bondi Beach attack heroes awarded Australia’s highest honors for civilian bravery"
+  },
+  {
+   "at": "2026-11-29T13:18:34.698801+05:00",
+   "words": [
+    "american",
+    "loves",
+    "pilot",
+    "swears",
+    "trump"
+   ],
+   "headline": "Why Trump loves F-22 while American pilot swears by F-16"
+  },
+  {
+   "at": "2026-11-29T13:18:35.668997+05:00",
+   "words": [
+    "information",
+    "never",
+    "schools",
+    "seven",
+    "share",
+    "should",
+    "students",
+    "tools",
+    "types",
+    "uae"
+   ],
+   "headline": "UAE schools: Seven types of information students should never share with AI tools"
+  },
+  {
+   "at": "2026-11-29T13:18:36.677605+05:00",
+   "words": [
+    "850",
+    "delimitation",
+    "kharge",
+    "pawar",
+    "plan",
+    "rahul",
+    "reach",
+    "row",
+    "seat",
+    "stalin"
+   ],
+   "headline": "Delimitation row: Rahul, Kharge reach out to Stalin, Pawar over 850-seat plan"
+  },
+  {
+   "at": "2026-11-29T13:18:37.908491+05:00",
+   "words": [
+    "2032",
+    "build",
+    "develop",
+    "dubai",
+    "khawaneej",
+    "parks"
+   ],
+   "headline": "Dubai to build and develop 44 parks in Al Khawaneej by 2032"
+  },
+  {
+   "at": "2026-11-29T13:18:39.786319+05:00",
+   "words": [
+    "car",
+    "claim",
+    "import",
+    "india",
+    "misleading",
+    "parts",
+    "rivals",
+    "same",
+    "vw's",
+    "way"
+   ],
+   "headline": "India says VW's claim rivals import car parts the same way is 'misleading'"
+  },
+  {
+   "at": "2026-11-29T13:18:40.816136+05:00",
+   "words": [
+    "approval",
+    "burj",
+    "ede",
+    "following",
+    "foundayo",
+    "illuminates",
+    "khalifa",
+    "lilly"
+   ],
+   "headline": "Burj Khalifa illuminates following EDE’s approval of Lilly’s Foundayo"
   }
  ],
  "published": [
-  "2026-11-25T13:12+05:00",
   "2026-11-25T14:13+05:00",
   "2026-11-25T14:55+05:00",
   "2026-11-25T15:55+05:00",
