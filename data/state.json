@@ -2,37 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T13:55:15.979697+05:00",
-   "words": [
-    "ethiopia",
-    "government",
-    "host",
-    "inclusive",
-    "national",
-    "offers",
-    "peace",
-    "proposes",
-    "sudan",
-    "talks",
-    "unity"
-   ],
-   "headline": "Ethiopia offers to host inclusive Sudan talks, proposes unity government"
-  },
-  {
-   "at": "2026-11-25T13:55:17.007374+05:00",
-   "words": [
-    "agencies",
-    "breach",
-    "data",
-    "fail",
-    "full",
-    "government",
-    "philippines",
-    "submit"
-   ],
-   "headline": "Philippines: 11 government agencies fail to submit full data-breach reports"
-  },
-  {
    "at": "2026-11-25T13:55:23.307932+05:00",
    "words": [
     "cooperation",
@@ -21364,6 +21333,49 @@
     "zelenskyy"
    ],
    "headline": "Zelenskyy says Ukraine ready for ceasefire along current front line"
+  },
+  {
+   "at": "2026-11-29T13:55:11.402320+05:00",
+   "words": [
+    "genocide",
+    "icj",
+    "myanmar",
+    "nationalist",
+    "protesters",
+    "reject",
+    "rohingya",
+    "ruling"
+   ],
+   "headline": "Myanmar nationalist protesters reject ICJ ruling on Rohingya genocide"
+  },
+  {
+   "at": "2026-11-29T13:55:16.291835+05:00",
+   "words": [
+    "core",
+    "enjoys",
+    "fans",
+    "greets",
+    "jeep",
+    "kolara",
+    "sachin",
+    "safari",
+    "tendulkar"
+   ],
+   "headline": "Sachin Tendulkar enjoys Kolara Core Safari, greets fans from jeep"
+  },
+  {
+   "at": "2026-11-29T13:55:17.422829+05:00",
+   "words": [
+    "between",
+    "bridge",
+    "friendship",
+    "greece",
+    "israel",
+    "kanaani",
+    "living",
+    "royal"
+   ],
+   "headline": "The Royal Kanaani: A Living Bridge of Friendship Between Greece and Israel"
   }
  ],
  "published": [
