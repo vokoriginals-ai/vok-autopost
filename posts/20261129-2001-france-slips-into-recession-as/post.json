@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Slips Into Recession",
   "caption": "France has slipped into a technical recession months before a presidential election amid widespread protests against the cost of living 🇫🇷\n\nAccording to the national statistics office INSEE, the economy contracted by 0.2 percent in the third quarter compared with the previous three months, making it harder for Prime Minister Sebastien Lecornu to control the budget deficit.\n\nFinance Minister Roland Lescure stated that a budget must be adopted as soon as possible with a non negotiable deficit target of 5 percent to restore visibility for economic stakeholders.\n\nIn response to the data, S&P Global Ratings revised France sovereign credit outlook from stable to negative due to larger than expected budget deficits and subdued economic growth.\n\nHow will this economic downturn impact political stability in Europe this year? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #FranceEconomy #Recession #FranceNews\n\n📸 Jorge Jaramillo / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-29T20:01+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 188,
   "decided_at": "2026-11-29T20:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185918610988633",
+      "post_id": "790959357430859_122185918634988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185918610988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928181028_122185918616988633_2056774460728934600_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGtnaRRs7y1UBFmgfKg-m-SEC0DZAeAvMMQLQNkB4C8wzATaS5xnG8bNL45t0nzR5yWRR0TXhK6aQUfMf0iGc10&_nc_ohc=elCYX-xNtO4Q7kNvwECsgZp&_nc_oc=Adq4wtDW-QUhEzRasZmm-VIvGEBmlj5cVnw4_jagc3yBbSCxxGgCgNUQgqvFqN_guLE&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=d9kGzIXc79yKX4BDNBgd0w&_nc_tpa=Q5bMBQKR8yQZ53PqIVw2QFQRsvFSVn0S8cV9ogKYbu9r2in-PT-f3XeU1xA_wkNdhKvjnMkgLNQbnGCw3Q&oh=00_AQX5G-DRMjuVdUU_3anC4TcN-7mV3QRQEZHfVjmCiCSSxg&oe=6B1219E4"
+    },
+    "instagram": {
+      "media_id": "18128763754932779",
+      "permalink": "https://www.instagram.com/p/DgVV9MUDa5i/"
+    },
+    "story": {
+      "media_id": "18118605269609742"
+    }
+  },
+  "published_at": "2026-11-29T22:15+05:00"
 }
