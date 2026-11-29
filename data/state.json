@@ -2,82 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T01:27:39.047980+05:00",
-   "words": [
-    "37rd",
-    "buffer",
-    "cannot",
-    "change",
-    "converge",
-    "doable",
-    "endgame",
-    "friday",
-    "gazans",
-    "goal",
-    "iran",
-    "iranian",
-    "israel",
-    "katz",
-    "main",
-    "nov",
-    "objective",
-    "probably",
-    "regime",
-    "rules",
-    "toppling",
-    "trump",
-    "trusted",
-    "tv7",
-    "withdrawals",
-    "zone"
-   ],
-   "headline": "Katz rules out buffer zone withdrawals; Trump: Iran regime cannot be trusted TV7 Israel News 25 Nov."
-  },
-  {
-   "at": "2026-11-26T01:28:06.677804+05:00",
-   "words": [
-    "airport",
-    "bad",
-    "facing",
-    "lines",
-    "long",
-    "run",
-    "thanksgiving",
-    "travelers",
-    "weather"
-   ],
-   "headline": "US travelers facing long airport lines, bad weather in the run up to Thanksgiving"
-  },
-  {
-   "at": "2026-11-26T01:28:29.429708+05:00",
-   "words": [
-    "authority",
-    "desalination",
-    "gaza",
-    "palestinian",
-    "plant",
-    "power",
-    "restores"
-   ],
-   "headline": "Palestinian authority restores power to Gaza desalination plant"
-  },
-  {
-   "at": "2026-11-26T01:29:32.489834+05:00",
-   "words": [
-    "bangladesh",
-    "great",
-    "importance",
-    "pakistan",
-    "parliament",
-    "president",
-    "speaker",
-    "tell",
-    "ties",
-    "visiting"
-   ],
-   "headline": "Bangladesh ties of 'great importance' to Pakistan, President and PM tell visiting parliament speaker"
-  },
-  {
    "at": "2026-11-26T01:50:57.406485+05:00",
    "words": [
     "approval",
@@ -22910,10 +22834,52 @@
     "work"
    ],
    "headline": "IDF and Moroccan military sign joint work plan for 2027 amid growing defense ties"
+  },
+  {
+   "at": "2026-11-30T01:34:10.028859+05:00",
+   "words": [
+    "ahmad",
+    "bill",
+    "hamas",
+    "inquiry",
+    "october",
+    "signature",
+    "tibi",
+    "withdraws",
+    "wording"
+   ],
+   "headline": "Ahmad Tibi withdraws signature from 7 October inquiry bill over Hamas wording, report says"
+  },
+  {
+   "at": "2026-11-30T01:34:34.001021+05:00",
+   "words": [
+    "2026",
+    "29th",
+    "bulletin",
+    "evening",
+    "midday",
+    "morning",
+    "november"
+   ],
+   "headline": "Video. Latest news bulletin | November 29th, 2026 – Evening"
+  },
+  {
+   "at": "2026-11-30T01:34:36.226950+05:00",
+   "words": [
+    "bank",
+    "damaged",
+    "injured",
+    "palestinians",
+    "properties",
+    "settler",
+    "several",
+    "violence",
+    "west"
+   ],
+   "headline": "Several Palestinians injured, properties damaged in West Bank settler violence"
   }
  ],
  "published": [
-  "2026-11-26T01:29+05:00",
   "2026-11-26T02:33+05:00",
   "2026-11-26T03:35+05:00",
   "2026-11-26T04:41+05:00",
@@ -23636,9 +23602,13 @@
   {
    "at": "2026-11-30T00:20:05.821740+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Guernsey_July_2010_58,_Vazon_Bay_beach.jpg"
+  },
+  {
+   "at": "2026-11-30T01:34:58.514666+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:A_burned-out_house_and_the_remains_of_a_car_after_a_UAV_attack_on_January_9,_2026.jpg"
   }
  ],
- "drip_until": "2026-11-30T01:44:08.499274+05:00",
+ "drip_until": "2026-11-30T01:52:16.650773+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
