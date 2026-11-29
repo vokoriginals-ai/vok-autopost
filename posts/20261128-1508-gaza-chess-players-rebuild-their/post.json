@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "return to the board",
   "caption": "Chess is making a powerful return in Gaza as players rebuild their community after years of devastation. ♟️\n\nAccording to Al Jazeera, 18 year old Raghad Rabie began learning chess while displaced in southern Gaza and now dreams of becoming a grandmaster. She joined a training course run by Raghad Adas, who established a community chess initiative called Stalemate that now boasts 470 members in its messaging group.\n\nAdas told Al Jazeera that the initiative provides a space for people traumatised by the conflict to leave their homes and connect with others. Tournaments have resumed, including an individual competition in November in Gaza City and official events organised by the Palestinian Chess Federation.\n\nHowever, players still face major hurdles including a shortage of equipment, soaring prices, and destroyed facilities under the ongoing Israeli siege and blockade. Nelly al Masri, a spokesperson for the federation, noted that while activities are restarting at the request of players, the catastrophic situation requires extensive humanitarian relief work.\n\nWould you play chess to find community during hard times? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Chess #Palestine\n\n📸 moritz320 / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-11-28T15:09+05:00",
@@ -23,5 +23,21 @@
   ],
   "issue": 153,
   "decided_at": "2026-11-28T15:28+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185842926988633",
+      "post_id": "790959357430859_122185842950988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185842926988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/930505240_122185842932988633_7958362650145588804_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHVf-W43SC7KPc5OqfIJb9SmGTSpT8LPfOYZNKlPws98wPcyWYuURf_s1IKKa42mscqR5M53zBUL007OfMWXj9e&_nc_ohc=r2XiPwiidmIQ7kNvwHKv2X4&_nc_oc=AdreXgdKDDaRcA-bswYQd6KHXR1dTHWGIYhEeGRDlyGJvzBh7ZtjmrTKgSWGPd_nnF8&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=Y9J3UUTbEIq74XTh7OoJiQ&_nc_tpa=Q5bMBQIphxBjAcgKjE38obU737PNdHbP9h-0_fgYXL-W7tkIp7ERUxpOOOTDoi5amvdZePjB85ldo5WBVw&oh=00_AQWZkcNLwaOeu91EinGsH8-Y_FwBeZHnaHm0YeNRI1DNRQ&oe=6B116F57"
+    },
+    "instagram": {
+      "media_id": "18421281898085531",
+      "permalink": "https://www.instagram.com/p/DgT0I-ZjUBn/"
+    },
+    "story": {
+      "media_id": "17888136993626414"
+    }
+  },
+  "published_at": "2026-11-29T08:00+05:00"
 }
