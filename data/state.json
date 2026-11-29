@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-25T12:04:14.616546+05:00",
-   "words": [
-    "east",
-    "journey",
-    "middle",
-    "pepsico",
-    "showing"
-   ],
-   "headline": "PepsiCo has been showing up in the Middle East for 75 years"
-  },
-  {
-   "at": "2026-11-25T12:05:08.986119+05:00",
-   "words": [
-    "accused",
-    "bet",
-    "confessions",
-    "extract",
-    "israel",
-    "palestinians",
-    "rejects",
-    "shin",
-    "torturing"
-   ],
-   "headline": "Shin Bet accused of torturing Palestinians to extract confessions; Israel rejects report"
-  },
-  {
-   "at": "2026-11-25T12:05:14.807526+05:00",
-   "words": [
-    "businesses",
-    "compass",
-    "defining",
-    "exit",
-    "generation",
-    "leaves",
-    "london",
-    "next",
-    "seeking"
-   ],
-   "headline": "Compass exit leaves London seeking next generation of defining businesses"
-  },
-  {
    "at": "2026-11-25T12:23:48.945822+05:00",
    "words": [
     "asim",
@@ -21350,7 +21309,6 @@
   }
  ],
  "published": [
-  "2026-11-25T12:06+05:00",
   "2026-11-25T13:12+05:00",
   "2026-11-25T14:13+05:00",
   "2026-11-25T14:55+05:00",
@@ -22009,7 +21967,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_man_from_Gaza_standing_on_the_rubble_of_houses_destroyed_in_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-11-29T12:20:12.875885+05:00",
+ "drip_until": "2026-11-29T12:28:59.047096+05:00",
  "quotes_used": [
   "donald trump i'm just going to veto everything there is, and then at some point, i think they're going to want to negoti",
   "donald trump it's always an option, i guess, but i don't think it'll be necessary",
