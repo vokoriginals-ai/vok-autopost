@@ -28,6 +28,8 @@ def _save_to_github(post_id: str) -> None:
 
 def main(count: int | None = None, auto_approve: bool = False, hold: bool = False) -> int:
     cfg = config()
+    from vok import write as _w
+    print(f"gemini keys available: {len(_w._keys())}")
     st = load_state()
     from vok.state import cycle_day
     from datetime import datetime as _dt
