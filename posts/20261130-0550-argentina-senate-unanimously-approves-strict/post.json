@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Strict Online Gambling Restrictions",
   "caption": "Argentina just banned online betting ads for minors and influencers in a landmark political shift. 🎰\n\nAccording to Al Jazeera, the Senate passed the bill in a rare unanimous vote on Thursday after years of deadlock. The legislation introduces biometric age verification and bans social media influencers and athletes from promoting online gambling.\n\nPolitical insiders credit Pope Leo XIV with helping the long stagnant bill get approved following his recent visit to the country. President Javier Milei's government changed course to back the legislation after heavy lobbying from the Catholic Church.\n\nLawmakers and experts pointed to surging addiction rates and economic pressures as key factors behind the push. President Milei still needs to sign the bill into law before it officially takes effect.\n\nCould similar bans help protect youth in your country?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Argentina #GamblingBan #PopeLeoXIV\n\n📸 Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T05:50+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 197,
   "decided_at": "2026-11-30T06:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185984844988633",
+      "post_id": "790959357430859_122185984868988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185984844988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/920702647_122185984850988633_2251765897480748348_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGTBU99mQ7VVfOlOaY_8RrA7R1wzE48Yl3tHXDMTjxiXU-qihtS93YATfsC4LYwPOZmjusfLfoNZepCTcLzkaLV&_nc_ohc=y6H--oiJizcQ7kNvwH26mlv&_nc_oc=AdpM8ChIZXozvsRFAvDfdObAu3JLASuSxoJT9OzIVnPnisyKakROSrOz-PaFqNzKt7Q&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=PxfmGZVd43u7z_YHu0q3JA&_nc_tpa=Q5bMBQIqrH5-5G3To_VOx-fQ44rIz6h3HbfCmWnGzGjMs9H3C2JjZn5uB3Rz8-zcPU91PwhzvnzPnrKEzw&oh=00_AQW-k57hT5qjyPTXRoMHxOVkfGuntSpAVKOyukVOg4nZVg&oe=6B128647"
+    },
+    "instagram": {
+      "media_id": "18126730034314602",
+      "permalink": "https://www.instagram.com/p/DgWNI2bDReb/"
+    },
+    "story": {
+      "media_id": "18111494924360257"
+    }
+  },
+  "published_at": "2026-11-30T06:17+05:00"
 }
