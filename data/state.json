@@ -2,155 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T15:58:07.417348+05:00",
-   "words": [
-    "anti",
-    "arrests",
-    "brooklyn",
-    "clash",
-    "deli",
-    "demonstrators",
-    "erupts",
-    "israel",
-    "jewish",
-    "made",
-    "neighborhood",
-    "nypd",
-    "outside",
-    "protest",
-    "protesters",
-    "riot",
-    "scuffle",
-    "violent",
-    "zionist"
-   ],
-   "headline": "Arrests made as violent anti-Israel riot erupts, protesters clash with NYPD outside Brooklyn deli"
-  },
-  {
-   "at": "2026-11-26T15:58:08.402442+05:00",
-   "words": [
-    "mena",
-    "november",
-    "stories",
-    "top"
-   ],
-   "headline": "AP Top Stories November 26"
-  },
-  {
-   "at": "2026-11-26T15:58:12.130725+05:00",
-   "words": [
-    "2027",
-    "abu",
-    "cafes",
-    "calorie",
-    "counts",
-    "dhabi",
-    "display",
-    "food",
-    "june",
-    "labelling",
-    "make",
-    "mandatory",
-    "menus",
-    "outlets",
-    "restaurants"
-   ],
-   "headline": "Abu Dhabi restaurants and cafes to display calorie counts on menus from June 2027"
-  },
-  {
-   "at": "2026-11-26T15:58:13.306782+05:00",
-   "words": [
-    "complaint",
-    "criminal",
-    "files",
-    "foundation",
-    "hind",
-    "israeli",
-    "rajab",
-    "soldiers",
-    "spain"
-   ],
-   "headline": "Hind Rajab Foundation files criminal complaint against 2 Israeli soldiers in Spain"
-  },
-  {
-   "at": "2026-11-26T15:59:39.589670+05:00",
-   "words": [
-    "best",
-    "closed",
-    "higher",
-    "inch",
-    "indian",
-    "markets",
-    "month",
-    "push",
-    "shares",
-    "six",
-    "thanksgiving",
-    "track",
-    "world"
-   ],
-   "headline": "World shares push higher, while markets in US will be closed for Thanksgiving"
-  },
-  {
-   "at": "2026-11-26T15:59:41.623102+05:00",
-   "words": [
-    "621",
-    "approves",
-    "package",
-    "sale",
-    "sustainment",
-    "ukraine"
-   ],
-   "headline": "US approves $621.9m F-16 sustainment package for Ukraine"
-  },
-  {
-   "at": "2026-11-26T16:00:10.600884+05:00",
-   "words": [
-    "birthright",
-    "blocks",
-    "citizenship",
-    "curtailing",
-    "judge",
-    "orders",
-    "second",
-    "trump's"
-   ],
-   "headline": "Second US judge blocks Trump's new birthright citizenship orders"
-  },
-  {
-   "at": "2026-11-26T16:00:11.982390+05:00",
-   "words": [
-    "bilateral",
-    "crown",
-    "discusses",
-    "dublin",
-    "fixes",
-    "flag",
-    "hussein",
-    "irish",
-    "jordanian",
-    "photo",
-    "president",
-    "prince",
-    "ties"
-   ],
-   "headline": "Jordanian crown prince discusses bilateral ties with Irish president in Dublin"
-  },
-  {
-   "at": "2026-11-26T16:00:13.732908+05:00",
-   "words": [
-    "assault",
-    "charges",
-    "cruelty",
-    "cult",
-    "found",
-    "guilty",
-    "kenya",
-    "leader"
-   ],
-   "headline": "Kenya cult leader found guilty of new assault and cruelty charges"
-  },
-  {
    "at": "2026-11-26T16:21:31.360935+05:00",
    "words": [
     "diplomat",
@@ -25675,7 +25526,6 @@
   }
  ],
  "published": [
-  "2026-11-26T16:00+05:00",
   "2026-11-26T17:05+05:00",
   "2026-11-26T17:16+05:00",
   "2026-11-26T18:17+05:00",
@@ -26449,7 +26299,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ivorian_Women_in_Mining_Industry%CB%90The_serious_safety_officer.jpg"
   }
  ],
- "drip_until": "2026-11-30T16:14:53.613379+05:00",
+ "drip_until": "2026-11-30T16:21:16.577511+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
