@@ -2,67 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T04:50:09.863538+05:00",
-   "words": [
-    "budget",
-    "cuts",
-    "france",
-    "further",
-    "germany",
-    "pushes",
-    "reductions",
-    "rejects",
-    "spending"
-   ],
-   "headline": "France rejects further EU budget cuts as Germany pushes for spending reductions"
-  },
-  {
-   "at": "2026-11-27T04:50:21.839419+05:00",
-   "words": [
-    "bbc",
-    "east",
-    "enough",
-    "focused",
-    "hard",
-    "middle",
-    "pushing",
-    "russia",
-    "tells",
-    "too",
-    "zelensky"
-   ],
-   "headline": "US too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC"
-  },
-  {
-   "at": "2026-11-27T04:50:23.806787+05:00",
-   "words": [
-    "argentina",
-    "bank",
-    "bans",
-    "central",
-    "government",
-    "money",
-    "printing"
-   ],
-   "headline": "Argentina bans its central bank from printing money for the government"
-  },
-  {
-   "at": "2026-11-27T04:50:28.331661+05:00",
-   "words": [
-    "belgian",
-    "court",
-    "evacuating",
-    "family",
-    "gaza",
-    "help",
-    "palestinian",
-    "rejects",
-    "request",
-    "surgeon"
-   ],
-   "headline": "Belgian court rejects Palestinian surgeon’s request for help evacuating his family from Gaza"
-  },
-  {
    "at": "2026-11-27T05:12:14.444109+05:00",
    "words": [
     "allegations",
@@ -26471,7 +26410,6 @@
   }
  ],
  "published": [
-  "2026-11-27T04:50+05:00",
   "2026-11-27T05:36+05:00",
   "2026-11-27T06:25+05:00",
   "2026-11-27T07:19+05:00",
@@ -27286,7 +27224,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Auto_2026,_Zurich_(20261104-P1109756).jpg"
   }
  ],
- "drip_until": "2026-12-01T05:08:03.751306+05:00",
+ "drip_until": "2026-12-01T05:13:14.306247+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
