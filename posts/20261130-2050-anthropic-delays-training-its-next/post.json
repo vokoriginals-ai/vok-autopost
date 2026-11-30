@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "at least 6 weeks",
   "caption": "Artificial intelligence firm Anthropic is pushing back the training schedule for its next major system. 🤖\n\nAccording to Anadolu Agency, Anthropic has delayed training its next artificial intelligence model by at least 6 weeks over safety concerns.\n\nThe decision comes as major tech companies face increasing scrutiny regarding the safety and rapid deployment of advanced language models.\n\nFurther details on the specific safety protocols holding up the training process have not yet been fully detailed by the company.\n\nWould you trust AI companies to self regulate safety protocols? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Anthropic #ArtificialIntelligence #TechNews\n\n📸 Institut national de l'information géographique et forestièr / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-11-30T20:51+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 213,
   "decided_at": "2026-11-30T21:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186104418988633",
+      "post_id": "790959357430859_122186104442988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186104418988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935413133_122186104424988633_5131968262901470661_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFpvX7a8pZWEskuM9VUx4sE4IRVjS_2f0nghFWNL_Z_STzTyiLy37opktt2OspIfIZctraeuZyqKnxwcYDRLP1M&_nc_ohc=G2YO6m19tzYQ7kNvwFmhXMZ&_nc_oc=AdoY8QFLn_bNoN-Aieqst2MTXmMKJiJkC6l_xpHpM0z9aUu3Y0jMSsM6_1Hu-BvlDe4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=opCnu6nwfAjHQwsrcKI6dA&_nc_tpa=Q5bMBQIrrvBp4eCn9qBn3Q3GPliSyuVhAY6x7SB_lafVWo7Qec-rjietGTTgm46b0Faa7qutP0_yH2E3ww&oh=00_AQUTAbbADZcR1vhPDj2o6KFsxeTc_eJOZB9uKYRTx2Mpag&oe=6B139053"
+    },
+    "instagram": {
+      "media_id": "18104259743388774",
+      "permalink": "https://www.instagram.com/p/DgX9cdEjkLw/"
+    },
+    "story": {
+      "media_id": "18344273371272632"
+    }
+  },
+  "published_at": "2026-11-30T22:38+05:00"
 }
