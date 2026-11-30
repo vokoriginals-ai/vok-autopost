@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "victory package",
   "caption": "Ukrainian President Volodymyr Zelenskyy revealed he proposed that US President Donald Trump provide Ukraine with a victory package of weapons. According to Anadolu, the move aims to push Russia to end the ongoing war.\n\nZelenskyy made the statement while discussing strategies with international partners to secure a lasting peace. The proposed package is intended to strengthen Ukraine military positions on the ground.\n\nDetails on how the US administration will respond to this specific proposal remain under discussion as diplomatic efforts continue. Officials have not yet announced any official agreement on the suggested weapons delivery.\n\nWhat do you think of this proposed strategy to end the conflict? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UkraineWar #Zelenskyy #Trump\n\n📸 Wadco2 / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T06:11+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 198,
   "decided_at": "2026-11-30T06:28+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185989356988633",
+      "post_id": "790959357430859_122185989380988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185989356988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/927288237_122185989362988633_6151725731118085058_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGqlGj4JzJ6aTbByg1DKnaAhv70-XHzdUyG_vT5cfN1TNs5kcLoGkgj8RAQFYuYtxWR_SleCoyI4BuL13LI1CbN&_nc_ohc=GuYoI7WX6LIQ7kNvwHxq6kW&_nc_oc=AdrXgzAJkrwL1vsuxb-uHg8fBIAE69ahhPYV9W30V3cufxRk8XrzZx4WEoA9wrdxMK0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8J6PD39HR7A0paMCB2QcXg&_nc_tpa=Q5bMBQIvHdKT4v_-_4oQO04ZrAUYL3Fjh5bnfVyO1xkVhoa-KZ_9b4hd9u_CrulawcQVYwNEbBJiqHY-Tw&oh=00_AQUzMnKQJiclKHnvZNI5nbErsuUII8PvVTA8ZPwjHCnViA&oe=6B12AAD3"
+    },
+    "instagram": {
+      "media_id": "17970682931983020",
+      "permalink": "https://www.instagram.com/p/DgWS_3SDRDP/"
+    },
+    "story": {
+      "media_id": "18069083072537014"
+    }
+  },
+  "published_at": "2026-11-30T07:08+05:00"
 }
