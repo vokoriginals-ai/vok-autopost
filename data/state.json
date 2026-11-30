@@ -23621,6 +23621,30 @@
     "village"
    ],
    "headline": "The lost village hidden beneath a coastal hillside near Seaford"
+  },
+  {
+   "at": "2026-11-30T05:50:16.534286+05:00",
+   "words": [
+    "factory",
+    "falls",
+    "japan",
+    "month",
+    "october",
+    "output"
+   ],
+   "headline": "Japan October factory output falls 1.6% month-on-month"
+  },
+  {
+   "at": "2026-11-30T05:50:18.608080+05:00",
+   "words": [
+    "argentina",
+    "congress",
+    "delay",
+    "gambling",
+    "passed",
+    "restrictions"
+   ],
+   "headline": "Why Argentina’s Congress passed gambling restrictions after years of delay"
   }
  ],
  "published": [
@@ -24355,6 +24379,10 @@
   {
    "at": "2026-11-30T02:59:39.889842+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Street_with_damaged_buildings_gaza_april_2009.jpg"
+  },
+  {
+   "at": "2026-11-30T05:50:38.473629+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Buenos_Aires_-_Palacio_del_Congreso_de_la_Naci%C3%B3n_Argentina.jpg"
   }
  ],
  "drip_until": "2026-11-30T06:04:59.282415+05:00",
