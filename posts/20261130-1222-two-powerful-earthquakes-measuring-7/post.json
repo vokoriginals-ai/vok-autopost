@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "7.4 and 6.0",
   "caption": "Two major earthquakes have shaken the region near Alaska according to reports by Anadolu.\n\nThe initial tremor registered a strong magnitude of 7.4 off the coast, followed closely by a second quake measuring 6.0.\n\nAuthorities are currently assessing the impact of the dual seismic events in the area.\n\nHave you ever experienced a major earthquake yourself? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Alaska #Earthquake #BreakingNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-30T12:22+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LaWZYeW5mazlLTUVXS2gzVFdRbm5aaFZ1YVVzVDZTSVhTMjhPelRQcjVFWEl5a25XTGNhTm5SUlNsWUNaVXd5ZTNrN3NjLWdqUzdWcEpfUjVHWlU?oc=5"
   ],
-  "issue": 200
+  "issue": 200,
+  "decided_at": "2026-11-30T12:32+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186023064988633",
+      "post_id": "790959357430859_122186023088988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186023064988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/922190805_122186023070988633_1245258751980132979_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFSjmYgXgoh2SCjIPLJSwbLo92BJ5_qf_6j3YEnn-p__tqrgwHFkk0_taDDYKYi2awQiA0ZWFV6BEnhdE-V8M6_&_nc_ohc=qmvnsuC9wn4Q7kNvwH3AjhV&_nc_oc=Adp8Y5nMvAhYqY52g2TSYT57DcHUoi5ihKdvr3GnbMemdpDX7hWQDX-5saNBNxwnzVQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=vI4ry6_wR9OldLRX9-9OeQ&_nc_tpa=Q5bMBQKiPvHnVflA47UBM0K7PvcbZzJNAu7TMULcdGWPNQiNNC1NXwen6yuUFhgyrt9z10Ucn2Fy96Secw&oh=00_AQWUULMRF4lKpqdweWZOsyf4oL1qD6spFDzv8T-YPeItfw&oe=6B1306DD"
+    },
+    "instagram": {
+      "media_id": "18084710171378284",
+      "permalink": "https://www.instagram.com/p/DgW4Hu9DVAl/"
+    },
+    "story": {
+      "media_id": "18128690399293006"
+    }
+  },
+  "published_at": "2026-11-30T12:32+05:00"
 }
