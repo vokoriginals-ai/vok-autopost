@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "used Starlink",
   "caption": "US President Donald Trump suggested Iran could have had access to Starlink services at the start of the conflict. 🛰️\n\nSpeaking to reporters outside the White House, Trump answered that it is possible Iran had access, according to reports. This followed a Washington Post report claiming Iranian forces used the satellite internet system to respond to US and Israeli attacks.\n\nSpaceX strongly denied the allegations on social media, calling the report patently false and stating they have no evidence internally or from the Pentagon that Starlink was used. \n\nChief Pentagon spokesperson Sean Parnell also rejected the claims, stating the department had no record of any such report sent to the defense secretary's office.\n\nDo you think satellite internet companies can fully control who uses their technology during conflicts? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Starlink #DonaldTrump #SpaceX\n\n📸 kaevi / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T13:02+05:00",
@@ -27,5 +27,21 @@
   ],
   "issue": 201,
   "decided_at": "2026-11-30T13:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186033960988633",
+      "post_id": "790959357430859_122186033984988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186033960988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/921895983_122186033966988633_4144144462507144676_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFo1ha3go6zOCnXvttNCACZ7LifZJzGcB7suJ9knMZwHp9Lx0G2qKKDyj-ceKwFBzdhfyspqDTffcp_BYt2G7sF&_nc_ohc=_RXtvCQKmxgQ7kNvwE1VBX4&_nc_oc=AdqQ6rtFbLqEd4-MHNA9ZIKgDjnh3wMxE8b3jK53WKxTdulRVe6xdxxCTWMmEfJ88a0&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=bkBScDF4Fl9BYpIrwCQc4A&_nc_tpa=Q5bMBQLXRcinvTz5_43J7Tc0kd9t4Du_BqqE4izFItYsxksywKieLjt0HRt2aNJmhBJBWFx7LQ3L0vXyfg&oh=00_AQU3pnoYHuexnHmCNtiveSBVIa2-0oZjkJ6lUwYb7gJ74Q&oe=6B131F38"
+    },
+    "instagram": {
+      "media_id": "18003944574028595",
+      "permalink": "https://www.instagram.com/p/DgW_NPADSSe/"
+    },
+    "story": {
+      "media_id": "18122910025985166"
+    }
+  },
+  "published_at": "2026-11-30T13:34+05:00"
 }
