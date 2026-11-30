@@ -2,52 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T02:36:51.787785+05:00",
-   "words": [
-    "activists",
-    "disrupt",
-    "event",
-    "iran",
-    "monarchist",
-    "paris",
-    "pro",
-    "videos"
-   ],
-   "headline": "Pro-monarchist Iran activists disrupt Paris event"
-  },
-  {
-   "at": "2026-11-27T02:37:13.686542+05:00",
-   "words": [
-    "blog",
-    "fall",
-    "global",
-    "market",
-    "markets",
-    "movers",
-    "plans",
-    "tariffs",
-    "trade",
-    "trump"
-   ],
-   "headline": "Tariffs and global trade"
-  },
-  {
-   "at": "2026-11-27T02:37:14.528040+05:00",
-   "words": [
-    "abdullah",
-    "andy",
-    "burnham",
-    "crowned",
-    "downing",
-    "influencers",
-    "jordan",
-    "king",
-    "meets",
-    "street"
-   ],
-   "headline": "Jordan’s King Abdullah meets UK PM Andy Burnham at Downing Street"
-  },
-  {
    "at": "2026-11-27T02:57:47.075911+05:00",
    "words": [
     "begins",
@@ -26051,7 +26005,8 @@
   "2026-11-30T22:38+05:00",
   "2026-11-30T23:32+05:00",
   "2026-12-01T00:35+05:00",
-  "2026-12-01T01:37+05:00"
+  "2026-12-01T01:37+05:00",
+  "2026-12-01T02:39+05:00"
  ],
  "photos": [
   {
@@ -26763,7 +26718,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
   }
  ],
- "drip_until": "2026-12-01T02:54:33.260705+05:00",
+ "drip_until": "2026-12-01T02:59:43.645547+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",

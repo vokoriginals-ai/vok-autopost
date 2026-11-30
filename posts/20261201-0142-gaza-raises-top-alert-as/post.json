@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "top alert",
   "caption": "Gaza authorities have raised their alert level to the highest point as a severe winter storm approaches the region.\n\nAccording to the Gaza Media Office reported by TRT World and Anadolu Agency, the heightened state of emergency comes amid an ongoing Israeli aid blockade.\n\nResidents face freezing conditions and a lack of essential supplies as shelters struggle to prepare for the harsh weather.\n\nHow can the international community allow this to continue during freezing winter weather? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #WinterStorm #HumanitarianCrisis\n\n📸 JeanetteAtherton / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T01:43+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 219,
   "decided_at": "2026-12-01T02:01+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186130182988633",
+      "post_id": "790959357430859_122186130206988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186130182988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933702822_122186130188988633_3435959683814388672_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF5WvmCehdEXHO8o2mqVLHrtjed5dEqcYq2N53l0SpxipiQtYd2hswHrMk7CYVw68RPHYA_7L4WJNATa7UFaKfA&_nc_ohc=QJy5LqIZ9J8Q7kNvwEdc-nC&_nc_oc=Adp3iuyHsWxm398kCYgMsnavYEJRuyNCJMtcwOLaoWRT_KkKikGhHlTbVUB2Tt2dSUQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=iyDkIFxegS47s7i5IolWJQ&_nc_tpa=Q5bMBQJee2HfI0ca_mLVbdCR9yA1K5LkcjWRVJv-JkvsU9tmeW0qgwOFgQMlKihuR-Z9ZaYqjHjrSl1pBw&oh=00_AQUT_MnbUpJ2bbO6F2NQe0wZg2MPt2RVYnBGMEv8emBZHw&oe=6B13A44C"
+    },
+    "instagram": {
+      "media_id": "18051856268830728",
+      "permalink": "https://www.instagram.com/p/DgYZDm1GCq2/"
+    },
+    "story": {
+      "media_id": "18041089172900498"
+    }
+  },
+  "published_at": "2026-12-01T02:39+05:00"
 }
