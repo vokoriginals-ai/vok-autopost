@@ -2,136 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T21:54:39.050943+05:00",
-   "words": [
-    "america",
-    "biggest",
-    "club",
-    "estudiantes",
-    "palmeiras",
-    "prize",
-    "rebel",
-    "rich",
-    "south",
-    "take"
-   ],
-   "headline": "Rebel Estudiantes take on rich Palmeiras for South America’s biggest club prize"
-  },
-  {
-   "at": "2026-11-26T21:54:40.943058+05:00",
-   "words": [
-    "chair",
-    "crest",
-    "lender",
-    "nicholson",
-    "step",
-    "talks",
-    "urgent"
-   ],
-   "headline": "Crest Nicholson chair to step down amid urgent lender talks"
-  },
-  {
-   "at": "2026-11-26T21:54:43.538236+05:00",
-   "words": [
-    "2026",
-    "election",
-    "faces",
-    "fight",
-    "nchez",
-    "pedro",
-    "right",
-    "spain",
-    "tough"
-   ],
-   "headline": "Spain election 2026: Why Pedro Sánchez faces a tough fight against the right"
-  },
-  {
-   "at": "2026-11-26T21:54:48.894433+05:00",
-   "words": [
-    "flooding",
-    "heavy",
-    "holiday",
-    "much",
-    "plague",
-    "rain",
-    "thanksgiving",
-    "wind"
-   ],
-   "headline": "Heavy rain, wind and flooding plague much of US on Thanksgiving holiday"
-  },
-  {
-   "at": "2026-11-26T21:54:52.422306+05:00",
-   "words": [
-    "bank",
-    "become",
-    "central",
-    "chief",
-    "economist",
-    "european",
-    "spanish"
-   ],
-   "headline": "Spanish economist to become new European Central Bank chief"
-  },
-  {
-   "at": "2026-11-26T21:54:55.194233+05:00",
-   "words": [
-    "canada's",
-    "deals",
-    "financial",
-    "firms",
-    "follow",
-    "trade",
-    "uae"
-   ],
-   "headline": "Canada's financial firms follow trade deals to the UAE"
-  },
-  {
-   "at": "2026-11-26T21:54:57.460224+05:00",
-   "words": [
-    "data",
-    "election",
-    "estimate",
-    "growth",
-    "pre",
-    "probe",
-    "questions",
-    "revises",
-    "seeks",
-    "trump"
-   ],
-   "headline": "Trump questions pre-election growth data, seeks probe after US revises estimate up to 4.3%"
-  },
-  {
-   "at": "2026-11-26T21:56:01.912023+05:00",
-   "words": [
-    "airline",
-    "conflict",
-    "east",
-    "erode",
-    "fuel",
-    "global",
-    "jet",
-    "middle",
-    "prices",
-    "profits",
-    "soaring"
-   ],
-   "headline": "Soaring jet fuel prices erode global airline profits amid Middle East conflict"
-  },
-  {
-   "at": "2026-11-26T21:56:07.636470+05:00",
-   "words": [
-    "arrange",
-    "eisenkot",
-    "forms",
-    "government",
-    "meeting",
-    "talks",
-    "trump"
-   ],
-   "headline": "Trump in talks with Eisenkot to arrange meeting if he forms government – report"
-  },
-  {
    "at": "2026-11-26T22:16:51.341497+05:00",
    "words": [
     "activist",
@@ -25684,6 +25554,134 @@
     "weaken"
    ],
    "headline": "UAE warns excessive AI use could weaken children’s memory, attention and creativity"
+  },
+  {
+   "at": "2026-11-30T21:55:40.755865+05:00",
+   "words": [
+    "arabia",
+    "attack",
+    "came",
+    "dreams",
+    "saudi"
+   ],
+   "headline": "How Saudi Arabia’s dreams came under attack"
+  },
+  {
+   "at": "2026-11-30T21:55:42.107403+05:00",
+   "words": [
+    "hormuz",
+    "struck",
+    "tankers",
+    "through",
+    "transiting",
+    "two",
+    "ukmto"
+   ],
+   "headline": "UKMTO reports two tankers struck transiting through Hormuz"
+  },
+  {
+   "at": "2026-11-30T21:56:04.676655+05:00",
+   "words": [
+    "back",
+    "boy",
+    "dead",
+    "name",
+    "pahlavi",
+    "reza",
+    "support",
+    "want"
+   ],
+   "headline": "I support Reza Pahlavi. I want the dead boy’s name back"
+  },
+  {
+   "at": "2026-11-30T21:56:05.604839+05:00",
+   "words": [
+    "access",
+    "american",
+    "concern",
+    "data",
+    "defend",
+    "diplomats",
+    "exclusive",
+    "grows",
+    "law",
+    "reach",
+    "rubio",
+    "tells"
+   ],
+   "headline": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows"
+  },
+  {
+   "at": "2026-11-30T21:56:06.406255+05:00",
+   "words": [
+    "available",
+    "bank",
+    "every",
+    "interfering",
+    "italy",
+    "mergers",
+    "stop",
+    "tool",
+    "use"
+   ],
+   "headline": "EU to use 'every tool available' to stop Italy interfering in bank mergers"
+  },
+  {
+   "at": "2026-11-30T21:56:07.330894+05:00",
+   "words": [
+    "alone",
+    "fix",
+    "pochettino",
+    "signings",
+    "transfer",
+    "united",
+    "wants",
+    "woes"
+   ],
+   "headline": "Pochettino wants transfer say but says signings alone will not fix United woes"
+  },
+  {
+   "at": "2026-11-30T21:56:08.405709+05:00",
+   "words": [
+    "cyber",
+    "daily",
+    "discounts",
+    "monday",
+    "online",
+    "record",
+    "set",
+    "shoppers",
+    "snag",
+    "spending",
+    "try"
+   ],
+   "headline": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts"
+  },
+  {
+   "at": "2026-11-30T21:56:09.277387+05:00",
+   "words": [
+    "evacuation",
+    "powerful",
+    "residents",
+    "storm",
+    "warning"
+   ],
+   "headline": "LA residents are under an evacuation warning ahead of a powerful storm"
+  },
+  {
+   "at": "2026-11-30T21:56:10.168921+05:00",
+   "words": [
+    "allowing",
+    "behaviour",
+    "child",
+    "condemns",
+    "jess",
+    "justify",
+    "offender",
+    "phillips",
+    "sex"
+   ],
+   "headline": "Jess Phillips condemns 'allowing child sex offender to justify his behaviour'"
   }
  ],
  "published": [
