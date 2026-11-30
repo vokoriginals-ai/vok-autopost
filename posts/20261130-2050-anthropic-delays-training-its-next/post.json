@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "at least 6 weeks",
   "caption": "Artificial intelligence firm Anthropic is pushing back the training schedule for its next major system. 🤖\n\nAccording to Anadolu Agency, Anthropic has delayed training its next artificial intelligence model by at least 6 weeks over safety concerns.\n\nThe decision comes as major tech companies face increasing scrutiny regarding the safety and rapid deployment of advanced language models.\n\nFurther details on the specific safety protocols holding up the training process have not yet been fully detailed by the company.\n\nWould you trust AI companies to self regulate safety protocols? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Anthropic #ArtificialIntelligence #TechNews\n\n📸 Institut national de l'information géographique et forestièr / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-11-30T20:51+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ3d1aXJfTFFFV0p1ZEVzSnd5d3BiSmZSMF9WMkx2T1Q1S2Jfbi1kVTVXRkpjTl83eUI1YU1fWnBHRkdxSWh1UUYzYWNIbXNZdXY2TWZsbExCUXhiU09DQmtzbDcxRnpLQkFKT3lUSko0bUM2Y0h2TkZYZXU1ZVFOTHpneHNyS2V6clNUUl9jYU9OR242WHJvZ0J6a3NTcTlVdkxOTlJUcUhTX2RsTE5BNW9CVmVsNlZZRTZF?oc=5"
   ],
-  "issue": 213
+  "issue": 213,
+  "decided_at": "2026-11-30T21:06+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
