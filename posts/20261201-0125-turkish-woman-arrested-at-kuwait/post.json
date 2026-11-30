@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "100000 dollars",
   "caption": "A Turkish traveller was detained at Kuwait International Airport after authorities discovered dr*gs concealed in her clothing.\n\nAccording to Gulf News, customs officials found cocaine valued at 100000 dollars hidden inside the underwear of the female passenger.\n\nThe suspect was intercepted upon arrival and referred to the relevant legal authorities for further investigation and prosecution.\n\nWould you security measures at airports be tightened further worldwide? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #KuwaitAirport #DrugArrest #TurkeyNews\n\n📸 Aarti Surana / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-01T01:26+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 218,
   "decided_at": "2026-12-01T01:45+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186137862988633",
+      "post_id": "790959357430859_122186137886988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186137862988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/934330010_122186137868988633_966209988032986970_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHuWQqRxbkdIH6tthgHutnaINcHuO_tbLAg1we47-1ssM7j1nEm5JGD_NzIxWRHZGmkkmUM8f6s66KtUKdxoF30&_nc_ohc=nLEFtim-UFwQ7kNvwF7786_&_nc_oc=AdoIcNrBq2w_vluZQrkfAuG5lSHtt7C1wKMWsV4d-wht458PguReAlcOawnjHPVbIRQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8RuyYWwQSEPfOnT332Mi8A&_nc_tpa=Q5bMBQLUkjnO_HLkYjFU9hpzqnUxGoQnGwIvDbqJTGbGyxs1x-KjNSFnUBiHi6x2L5wAPocapG5Gfk2fBQ&oh=00_AQXHw07SU6LPYisrUGGPI7E6JFoPCv3tibgZpcm7k3uAZg&oe=6B13C791"
+    },
+    "instagram": {
+      "media_id": "17959882440296555",
+      "permalink": "https://www.instagram.com/p/DgYnF8OjX1F/"
+    },
+    "story": {
+      "media_id": "18215341633363590"
+    }
+  },
+  "published_at": "2026-12-01T04:42+05:00"
 }
