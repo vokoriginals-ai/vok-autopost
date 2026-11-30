@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "lowest level since 1982",
   "caption": "US oil reserves have dropped to levels not seen in decades 📉\n\nCrude oil stocks in the US Strategic Petroleum Reserve have dropped to their lowest level since August 1982, according to data from the US Department of Energy.\n\nThe stocks fell to 270.5 million barrels last week, compared with 276.4 million barrels recorded on 13 November.\n\nThe decline followed an agreement by the US to release 172 million barrels to mitigate surging oil prices resulting from the US Israel war on Iran.\n\nWhat do you think this means for global fuel prices in the coming months? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USEconomy #OilReserves #MiddleEastWar\n\n📸 kishjar? from Moscow, Russia / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T23:43+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 217,
   "decided_at": "2026-12-01T00:02+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186124416988633",
+      "post_id": "790959357430859_122186124440988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186124416988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933413852_122186124422988633_2073687097062619160_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFR_y0kxNb5_jqfZ0h55fRmZn2Fe3_xt6NmfYV7f_G3o-_XexkpDAJnL3uJgyvVdfc4FHsZiwi0C8wKeQ454Qib&_nc_ohc=i_uOsYrzG6MQ7kNvwHCy7It&_nc_oc=Adrnq1HIm4e0J6sXHJNk-kbwCnP0fKoPDBfI5GrkocO7VzqXCxsqIZVohkXUm9W_ZOk&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=DspTnqb6yT3fg4PPPLQ66A&_nc_tpa=Q5bMBQKQTdBmT_bKfy0cvZK90BVeknO9PxbFrvMApBxh94WOV5ZuaTglbWeZkoJdckmEj7DdM-Lj0SzHLQ&oh=00_AQU8c0HvSC5gXHNuBc8ihg8-fHdSUUp8fnZpjXWfxrxUFg&oe=6B13BABF"
+    },
+    "instagram": {
+      "media_id": "18127135835010488",
+      "permalink": "https://www.instagram.com/p/DgYR4RJDcMv/"
+    },
+    "story": {
+      "media_id": "18139620805656995"
+    }
+  },
+  "published_at": "2026-12-01T01:37+05:00"
 }

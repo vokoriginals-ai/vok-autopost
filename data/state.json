@@ -2,63 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T01:32:26.060615+05:00",
-   "words": [
-    "abu",
-    "ain",
-    "art",
-    "biennial",
-    "dhabi",
-    "public",
-    "what's"
-   ],
-   "headline": "Public Art Abu Dhabi Biennial: What's on in Al Ain"
-  },
-  {
-   "at": "2026-11-27T01:32:26.728370+05:00",
-   "words": [
-    "boss",
-    "crime",
-    "eran",
-    "extradited",
-    "hiya",
-    "israel",
-    "wanted"
-   ],
-   "headline": "Wanted crime boss Eran Hiya extradited to Israel from US"
-  },
-  {
-   "at": "2026-11-27T01:32:27.800885+05:00",
-   "words": [
-    "2026",
-    "2027",
-    "comeback",
-    "further",
-    "great",
-    "indian",
-    "morgan",
-    "rise",
-    "sees",
-    "stocks"
-   ],
-   "headline": "J.P. Morgan sees Indian stocks rise further in 2027 after 'great comeback' of 2026"
-  },
-  {
-   "at": "2026-11-27T01:32:28.814505+05:00",
-   "words": [
-    "budget",
-    "italy's",
-    "mediterranean",
-    "meloni",
-    "strike",
-    "talks",
-    "tough",
-    "ukraine",
-    "warns"
-   ],
-   "headline": "Italy's Meloni talks tough on EU budget, warns Ukraine on Mediterranean strike"
-  },
-  {
    "at": "2026-11-27T01:53:39.626862+05:00",
    "words": [
     "16bn",
@@ -25758,7 +25701,6 @@
   }
  ],
  "published": [
-  "2026-11-27T01:37+05:00",
   "2026-11-27T02:04+05:00",
   "2026-11-27T02:58+05:00",
   "2026-11-27T03:47+05:00",
@@ -25858,7 +25800,8 @@
   "2026-11-30T21:34+05:00",
   "2026-11-30T22:38+05:00",
   "2026-11-30T23:32+05:00",
-  "2026-12-01T00:35+05:00"
+  "2026-12-01T00:35+05:00",
+  "2026-12-01T01:37+05:00"
  ],
  "photos": [
   {
@@ -26562,7 +26505,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Kuwait_Airport.jpg"
   }
  ],
- "drip_until": "2026-12-01T01:51:50.979649+05:00",
+ "drip_until": "2026-12-01T01:57:02.591301+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
