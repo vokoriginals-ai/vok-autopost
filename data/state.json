@@ -2,21 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T04:25:31.509863+05:00",
-   "words": [
-    "ban",
-    "canada",
-    "court",
-    "faces",
-    "quebec",
-    "religious",
-    "supreme",
-    "symbols",
-    "test"
-   ],
-   "headline": "In Canada, Quebec’s religious symbols ban faces a Supreme Court test"
-  },
-  {
    "at": "2026-11-27T04:28:04.819023+05:00",
    "words": [
     "abha",
@@ -27176,7 +27161,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
   }
  ],
- "drip_until": "2026-12-01T04:39:21.087998+05:00",
+ "drip_until": "2026-12-01T04:45:23.610142+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
