@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "over 6,000 lives",
   "caption": "A deadly health crisis continues to devastate communities in the region 🦠\n\nAccording to TRT World, an ongoing Ebola outbreak has claimed over 6,000 lives in the eastern part of the Democratic Republic of Congo.\n\nThe devastating virus has caused widespread loss and severe humanitarian concern in the affected areas.\n\nAuthorities and health organizations continue to monitor the situation as the de@th toll rises.\n\nWhat measures can be taken to better contain such deadly outbreaks globally? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Ebola #DRC #HealthCrisis\n\n📸 Surprising_Media / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T13:47+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 203,
   "decided_at": "2026-11-30T14:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186047838988633",
+      "post_id": "790959357430859_122186047862988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186047838988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/925136327_122186047844988633_785667253991575063_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGNNFdmAKPFe1Bov-JG2eRQ6B1cGvAodOHoHVwa8Ch04bAzQcPxtqh7eyX8yf8w6FdTFZlhqcRc7AESHlpXdP7X&_nc_ohc=MR_Zh5as0h4Q7kNvwECaM0g&_nc_oc=Adp1BBLC2xgUrpYGDJS8mFPN7nYlnsT6aoPyqk4Qvb-yfTwGIqi6HXeHp43ZxzimQ6U&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=68rzQLLyaOto1KIqrVRuiQ&_nc_tpa=Q5bMBQJ9KsVlN58WCsASU0H49K9O6TGHxHhVfxDAVjUTcKvwV4M4rZWGj6RQ60ywWq2O21kKLpD6FgvbqQ&oh=00_AQV_JiXSSLWqy0URwShtdvee_816mpWdJcodoGdmDpqJNg&oe=6B132B1B"
+    },
+    "instagram": {
+      "media_id": "18009425786975502",
+      "permalink": "https://www.instagram.com/p/DgXNTvfDfZm/"
+    },
+    "story": {
+      "media_id": "18119983607023969"
+    }
+  },
+  "published_at": "2026-11-30T15:37+05:00"
 }
