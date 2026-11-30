@@ -2,136 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T18:58:19.940532+05:00",
-   "words": [
-    "attack",
-    "blockade",
-    "break",
-    "iran",
-    "offensive",
-    "siege"
-   ],
-   "headline": "Iran’s offensive to break the blockade"
-  },
-  {
-   "at": "2026-11-26T18:58:25.160659+05:00",
-   "words": [
-    "backed",
-    "blackmailing",
-    "gain",
-    "hand",
-    "houthis",
-    "iran",
-    "odds",
-    "upper",
-    "upset",
-    "war",
-    "world",
-    "yemen"
-   ],
-   "headline": "How the Houthis and Iran are blackmailing the world"
-  },
-  {
-   "at": "2026-11-26T18:58:30.117003+05:00",
-   "words": [
-    "announces",
-    "brazil",
-    "credit",
-    "curb",
-    "household",
-    "indebtedness",
-    "measures",
-    "regulatory",
-    "rules"
-   ],
-   "headline": "Brazil announces new regulatory measures to curb household indebtedness"
-  },
-  {
-   "at": "2026-11-26T18:58:34.757537+05:00",
-   "words": [
-    "abandoned",
-    "animals",
-    "finding",
-    "purpose",
-    "rescue",
-    "saudi",
-    "saving",
-    "women"
-   ],
-   "headline": "Finding purpose in rescue — the Saudi women saving abandoned animals"
-  },
-  {
-   "at": "2026-11-26T18:58:39.012162+05:00",
-   "words": [
-    "cairo",
-    "ceasefire",
-    "discuss",
-    "egyptian",
-    "gaza",
-    "leaders",
-    "qatari",
-    "regional",
-    "talks",
-    "tensions"
-   ],
-   "headline": "Egyptian, Qatari leaders discuss regional tensions, Gaza ceasefire in Cairo talks"
-  },
-  {
-   "at": "2026-11-26T18:58:45.392904+05:00",
-   "words": [
-    "alert",
-    "briefly",
-    "civil",
-    "danger",
-    "defense",
-    "issues",
-    "jazan",
-    "potential",
-    "saudi"
-   ],
-   "headline": "Saudi Civil Defense briefly issues potential danger alert in Jazan"
-  },
-  {
-   "at": "2026-11-26T18:58:46.339541+05:00",
-   "words": [
-    "closer",
-    "cooperation",
-    "defense",
-    "poland",
-    "seeks",
-    "turkiye"
-   ],
-   "headline": "Poland seeks closer defense cooperation with Turkiye"
-  },
-  {
-   "at": "2026-11-26T18:58:54.780009+05:00",
-   "words": [
-    "advances",
-    "arabia",
-    "calls",
-    "continued",
-    "human",
-    "oversight",
-    "saudi"
-   ],
-   "headline": "Saudi Arabia calls for continued human oversight over AI advances at UN"
-  },
-  {
-   "at": "2026-11-26T18:58:59.180175+05:00",
-   "words": [
-    "asian",
-    "brace",
-    "countries",
-    "fresh",
-    "hike",
-    "levies",
-    "round",
-    "tariff",
-    "threatens"
-   ],
-   "headline": "Asian countries brace for tariff hike as US threatens fresh round of levies"
-  },
-  {
    "at": "2026-11-26T19:19:44.715114+05:00",
    "words": [
     "chief",
@@ -25684,6 +25554,134 @@
     "uae"
    ],
    "headline": "UAE and Japan seek to strengthen bilateral ties"
+  },
+  {
+   "at": "2026-11-30T19:01:09.142123+05:00",
+   "words": [
+    "budget",
+    "dissolve",
+    "dissolving",
+    "open",
+    "parliament",
+    "president",
+    "senegal's",
+    "standoff",
+    "threatening"
+   ],
+   "headline": "Why Senegal's president is threatening to dissolve parliament"
+  },
+  {
+   "at": "2026-11-30T19:01:51.924383+05:00",
+   "words": [
+    "aids",
+    "apple",
+    "five",
+    "globa",
+    "mark",
+    "partnership",
+    "products",
+    "red",
+    "unveils",
+    "world"
+   ],
+   "headline": "Apple unveils five new (RED) products to mark World AIDS Day and 20 years of its partnership with the globa..."
+  },
+  {
+   "at": "2026-11-30T19:01:53.046771+05:00",
+   "words": [
+    "crimes",
+    "former",
+    "guilty",
+    "humanity",
+    "philippines",
+    "pleads",
+    "president"
+   ],
+   "headline": "Former Philippines president pleads not guilty to crimes against humanity"
+  },
+  {
+   "at": "2026-11-30T19:02:13.981773+05:00",
+   "words": [
+    "baghdad",
+    "beirut",
+    "iranian",
+    "line",
+    "red"
+   ],
+   "headline": "Baghdad, Beirut and the Iranian red line"
+  },
+  {
+   "at": "2026-11-30T19:02:15.306951+05:00",
+   "words": [
+    "cuts",
+    "daily",
+    "energy",
+    "faces",
+    "iran",
+    "plans",
+    "power",
+    "shortages",
+    "tehran"
+   ],
+   "headline": "Tehran plans daily power cuts as Iran faces energy shortages"
+  },
+  {
+   "at": "2026-11-30T19:02:35.578471+05:00",
+   "words": [
+    "arm",
+    "bank",
+    "closes",
+    "iran's",
+    "pressure",
+    "sanctions",
+    "sepah"
+   ],
+   "headline": "Iran's Bank Sepah closes UK arm after sanctions pressure"
+  },
+  {
+   "at": "2026-11-30T19:02:36.544925+05:00",
+   "words": [
+    "app",
+    "banking",
+    "customers",
+    "faces",
+    "hsbc",
+    "leaving",
+    "mobile",
+    "money",
+    "outage",
+    "payday",
+    "transfer",
+    "unable"
+   ],
+   "headline": "HSBC mobile banking app faces outage on payday, leaving UK customers unable to transfer money"
+  },
+  {
+   "at": "2026-11-30T19:02:37.442756+05:00",
+   "words": [
+    "again",
+    "far",
+    "power",
+    "relying",
+    "right",
+    "stays",
+    "sweden's"
+   ],
+   "headline": "Sweden's PM stays in power, relying again on far right"
+  },
+  {
+   "at": "2026-11-30T19:02:38.183405+05:00",
+   "words": [
+    "arafat",
+    "begin",
+    "david",
+    "hotel",
+    "king",
+    "pizza",
+    "sbarro",
+    "shop"
+   ],
+   "headline": "Begin is not Arafat and King David Hotel is not Sbarro Pizza shop"
   }
  ],
  "published": [
