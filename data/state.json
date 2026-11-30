@@ -2,66 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T19:44:10.211992+05:00",
-   "words": [
-    "arrests",
-    "attacks",
-    "despite",
-    "europe",
-    "finds",
-    "frequent",
-    "iiss",
-    "iran",
-    "operations",
-    "paper",
-    "sustained",
-    "sustaining"
-   ],
-   "headline": "Iran sustaining attacks in Europe 'despite arrests'"
-  },
-  {
-   "at": "2026-11-26T19:44:15.881444+05:00",
-   "words": [
-    "betrayed",
-    "continue",
-    "despite",
-    "funding",
-    "iran",
-    "restrictions",
-    "trump",
-    "war"
-   ],
-   "headline": "Can Trump continue with Iran war despite funding restrictions?"
-  },
-  {
-   "at": "2026-11-26T19:44:47.553102+05:00",
-   "words": [
-    "attack",
-    "body",
-    "eight",
-    "found",
-    "jordanian",
-    "missing",
-    "sailor",
-    "tanker",
-    "uae"
-   ],
-   "headline": "Body of missing Jordanian sailor found off UAE eight days after tanker attack"
-  },
-  {
-   "at": "2026-11-26T19:45:31.538113+05:00",
-   "words": [
-    "appointment",
-    "escapes",
-    "inmate",
-    "medical",
-    "pregnant",
-    "prison",
-    "vehicle"
-   ],
-   "headline": "Pregnant US inmate escapes in prison vehicle after medical appointment"
-  },
-  {
    "at": "2026-11-26T19:50:56.029003+05:00",
    "words": [
     "billing",
@@ -25700,6 +25640,25 @@
     "top"
    ],
    "headline": "'I have not killed people': Austria's ex-top diplomat fears being left stateless over Russia ties"
+  },
+  {
+   "at": "2026-11-30T19:45:27.081312+05:00",
+   "words": [
+    "africa",
+    "attack",
+    "back",
+    "hippo",
+    "husband",
+    "killed",
+    "kills",
+    "lodge",
+    "russian",
+    "she",
+    "south",
+    "tourist",
+    "walked"
+   ],
+   "headline": "Hippo kills tourist as she walked back to lodge with husband in South Africa"
   }
  ],
  "published": [
@@ -26474,6 +26433,10 @@
   {
    "at": "2026-11-30T15:56:04.433926+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Ivorian_Women_in_Mining_Industry%CB%90The_serious_safety_officer.jpg"
+  },
+  {
+   "at": "2026-11-30T19:45:52.106083+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Hippopotamus_surfacing_in_water_-_DPLA_-_41d4398780fea638425286cc5889db6d.jpg"
   }
  ],
  "drip_until": "2026-11-30T20:00:08.401188+05:00",
