@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!lled by hippopotamus",
   "caption": "A tragic hippo attack in South Africa claims the life of a tourist 🦛\n\nA 42 year old Russian tourist has d!ed after being attacked by a hippopotamus in the South African tourist town of St Lucia, according to officials. Conservation authorities confirmed the woman was walking back to her accommodation with her husband on Saturday night when the encounter happened.\n\nThe husband was unharmed during the incident, according to the KwaZulu Natal conservation authority. Officials stated the couple encountered the animal as it was roaming around the town with its calf.\n\nAuthorities noted that hippos are very dangerous at night and female hippos are known to be extremely aggressive when defending their young. Officials added that hippos k!ll about 500 people a year across Africa.\n\nHave you ever encountered wild animals while travelling abroad? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SouthAfrica #Wildlife #TravelNews\n\n📸 Garst, Warren, 1922-2016, photographer / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-11-30T19:45+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 211,
   "decided_at": "2026-11-30T20:02+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186087924988633",
+      "post_id": "790959357430859_122186087948988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186087924988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/927930192_122186087930988633_6679291101819020027_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHZsh6QLemwfRof6exb13setNNA95jQFD6000D3mNAUPpV1Ao5OQiMzk8hO1jZfINcl5LOMF7MhDTx2vj6KsrZW&_nc_ohc=zTWaEtb2LS8Q7kNvwHzIhGT&_nc_oc=AdrMamW1fymxjfFBl-aHjEojekwj--DMGsvmKX0Xl8jlj0gwZ9jBLsFL-sMDMhcJ-o0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=lNy6ARMVOyC_KEx2tkzZLg&_nc_tpa=Q5bMBQJ48gn1kJ04k7HsbLbO2BUpxnqHCxhymVxCTfjqVjEnacvA3xijPy-SBkOqShymcbsl2hZ4clANWQ&oh=00_AQW_ZM5IAEaV7uTX5O2us7aQ-6wV_ZHR5BjPmb8iZbuFdw&oe=6B1373D9"
+    },
+    "instagram": {
+      "media_id": "17961740517324850",
+      "permalink": "https://www.instagram.com/p/DgXuphdoRUz/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,918,8"
+    }
+  },
+  "published_at": "2026-11-30T20:29+05:00"
 }
