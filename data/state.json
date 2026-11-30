@@ -2,62 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T16:25:34.571644+05:00",
-   "words": [
-    "announces",
-    "armenia",
-    "border",
-    "full",
-    "guards",
-    "pashinyan",
-    "russian",
-    "withdrawal"
-   ],
-   "headline": "Pashinyan announces full withdrawal of Russian border guards from Armenia"
-  },
-  {
-   "at": "2026-11-26T16:25:36.100365+05:00",
-   "words": [
-    "elections",
-    "europe",
-    "high",
-    "stakes",
-    "upend"
-   ],
-   "headline": "How a year of high-stakes elections could upend Europe"
-  },
-  {
-   "at": "2026-11-26T16:25:58.030002+05:00",
-   "words": [
-    "blogs",
-    "georgia",
-    "lailashi",
-    "mountain",
-    "oasis",
-    "tolerance"
-   ],
-   "headline": "The Blogs: Lailashi: Georgia’s Mountain Oasis of Tolerance"
-  },
-  {
-   "at": "2026-11-26T16:25:58.863468+05:00",
-   "words": [
-    "agreements",
-    "boost",
-    "brokerage",
-    "channels",
-    "coast",
-    "development",
-    "estate",
-    "gulf",
-    "owned",
-    "pif",
-    "real",
-    "sales",
-    "signs"
-   ],
-   "headline": "PIF-owned Gulf Coast Development signs 18 real estate brokerage agreements to boost sales channels"
-  },
-  {
    "at": "2026-11-26T16:41:40.457007+05:00",
    "words": [
     "channel",
@@ -25673,7 +25617,8 @@
   "2026-11-30T13:34+05:00",
   "2026-11-30T14:37+05:00",
   "2026-11-30T15:37+05:00",
-  "2026-11-30T15:49+05:00"
+  "2026-11-30T15:49+05:00",
+  "2026-11-30T16:28+05:00"
  ],
  "photos": [
   {
@@ -26345,7 +26290,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ivorian_Women_in_Mining_Industry%CB%90The_serious_safety_officer.jpg"
   }
  ],
- "drip_until": "2026-11-30T16:43:01.818912+05:00",
+ "drip_until": "2026-11-30T16:48:09.353698+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
