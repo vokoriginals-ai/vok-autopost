@@ -2,124 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T14:34:57.260079+05:00",
-   "words": [
-    "age",
-    "aged",
-    "andy",
-    "battle",
-    "cancer",
-    "died",
-    "dies",
-    "duran",
-    "gave",
-    "guitarist",
-    "icons",
-    "never",
-    "prostate",
-    "songwriter",
-    "taylor",
-    "taylor's",
-    "up",
-    "wave",
-    "wife"
-   ],
-   "headline": "Andy Taylor's wife says Duran Duran guitarist 'never gave up' amid cancer battle"
-  },
-  {
-   "at": "2026-11-26T14:35:20.144979+05:00",
-   "words": [
-    "000",
-    "cases",
-    "congo",
-    "congo's",
-    "contain",
-    "cross",
-    "disrupts",
-    "east",
-    "eastern",
-    "ebola",
-    "evacuate",
-    "exceed",
-    "fighting",
-    "forces",
-    "outbreak",
-    "responders",
-    "response",
-    "struggle",
-    "surpass",
-    "threatening",
-    "workers"
-   ],
-   "headline": "Ebola cases cross 12,000 in DR Congo"
-  },
-  {
-   "at": "2026-11-26T14:37:28.475565+05:00",
-   "words": [
-    "accounts",
-    "american",
-    "billion",
-    "child",
-    "children",
-    "elon",
-    "every",
-    "gift",
-    "musk",
-    "one",
-    "pledges",
-    "share",
-    "shares",
-    "spacex",
-    "trump",
-    "two"
-   ],
-   "headline": "Elon Musk pledges two SpaceX shares for every American child"
-  },
-  {
-   "at": "2026-11-26T14:37:29.978435+05:00",
-   "words": [
-    "changed",
-    "claims",
-    "concerns",
-    "iran",
-    "linger",
-    "little",
-    "mine",
-    "oil",
-    "rises",
-    "ships",
-    "strikes",
-    "supply"
-   ],
-   "headline": "Oil rises on supply concerns as Iran claims mine strikes on ships"
-  },
-  {
-   "at": "2026-11-26T14:38:07.618821+05:00",
-   "words": [
-    "between",
-    "constructing",
-    "construction",
-    "facilities",
-    "facility",
-    "fast",
-    "imagery",
-    "images",
-    "iran",
-    "nuclear",
-    "purpose",
-    "rapid",
-    "rapidly",
-    "reveal",
-    "reveals",
-    "satellite",
-    "site",
-    "unclear",
-    "underground",
-    "zone"
-   ],
-   "headline": "Iran constructing new underground zone rapidly between 2 nuclear facilities, reveal satellite images"
-  },
-  {
    "at": "2026-11-26T14:38:50.313173+05:00",
    "words": [
     "abuse",
@@ -25916,7 +25798,8 @@
   "2026-11-30T08:37+05:00",
   "2026-11-30T09:19+05:00",
   "2026-11-30T12:32+05:00",
-  "2026-11-30T13:34+05:00"
+  "2026-11-30T13:34+05:00",
+  "2026-11-30T14:37+05:00"
  ],
  "photos": [
   {
@@ -26572,7 +26455,7 @@
    "page": "https://pixabay.com/photos/man-ambulance-protection-follows-6778538/"
   }
  ],
- "drip_until": "2026-11-30T14:52:45.520491+05:00",
+ "drip_until": "2026-11-30T14:57:52.686114+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
