@@ -2,21 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T06:51:08.523007+05:00",
-   "words": [
-    "blast",
-    "cause",
-    "coast",
-    "dubai",
-    "explosion",
-    "projectile",
-    "tanker",
-    "ukmto",
-    "west"
-   ],
-   "headline": "UKMTO reports blast near tanker off Dubai coast"
-  },
-  {
    "at": "2026-11-26T06:55:54.201339+05:00",
    "words": [
     "aerial",
@@ -23832,6 +23817,62 @@
     "town"
    ],
    "headline": "A Town in Portugal Is Home to Just One Full-Time Resident"
+  },
+  {
+   "at": "2026-11-30T06:54:17.476348+05:00",
+   "words": [
+    "biggest",
+    "closer",
+    "corporate",
+    "edge",
+    "merger",
+    "musk's",
+    "spacex",
+    "tesla",
+    "world's"
+   ],
+   "headline": "Musk's SpaceX and Tesla edge closer to world's biggest corporate merger — report"
+  },
+  {
+   "at": "2026-11-30T06:54:18.456507+05:00",
+   "words": [
+    "bets",
+    "dollar",
+    "fed",
+    "hawkish",
+    "high",
+    "hovers",
+    "month",
+    "rally"
+   ],
+   "headline": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets"
+  },
+  {
+   "at": "2026-11-30T06:54:19.706166+05:00",
+   "words": [
+    "activity",
+    "china's",
+    "contraction",
+    "factory",
+    "november",
+    "remains"
+   ],
+   "headline": "China's factory activity remains in contraction in November"
+  },
+  {
+   "at": "2026-11-30T06:54:20.893076+05:00",
+   "words": [
+    "appropriate",
+    "boj",
+    "decision",
+    "including",
+    "make",
+    "meeting",
+    "next",
+    "rate",
+    "ueda"
+   ],
+   "headline": "BOJ will make 'appropriate' rate decision including at next meeting, Ueda says"
   }
  ],
  "published": [
