@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T00:09:43.032041+05:00",
-   "words": [
-    "brink",
-    "collapse",
-    "humanitarian",
-    "poundland",
-    "yemen"
-   ],
-   "headline": "Yemen on the brink of humanitarian collapse"
-  },
-  {
-   "at": "2026-11-27T00:09:44.687616+05:00",
-   "words": [
-    "all",
-    "anthony",
-    "attack",
-    "attacker",
-    "attempted",
-    "attempting",
-    "counts",
-    "found",
-    "guilty",
-    "huntingdon",
-    "murder",
-    "people",
-    "seven",
-    "train",
-    "unfolded",
-    "williams"
-   ],
-   "headline": "Huntingdon train attacker found guilty of all 14 counts of attempted murder"
-  },
-  {
-   "at": "2026-11-27T00:09:46.834556+05:00",
-   "words": [
-    "aviv",
-    "december",
-    "dubai",
-    "flights",
-    "flydubai",
-    "next",
-    "restart",
-    "resumes",
-    "sales",
-    "security",
-    "tel",
-    "ticket"
-   ],
-   "headline": "Flydubai to restart Dubai-Tel Aviv flights next week under ‘new security’"
-  },
-  {
-   "at": "2026-11-27T00:10:09.573611+05:00",
-   "words": [
-    "defence",
-    "development",
-    "equipment",
-    "fast",
-    "gen",
-    "india",
-    "next",
-    "production",
-    "track",
-    "uae"
-   ],
-   "headline": "India, UAE to fast-track co-development and co-production of next-gen defence equipment"
-  },
-  {
-   "at": "2026-11-27T00:10:10.697177+05:00",
-   "words": [
-    "blogs",
-    "national",
-    "policy",
-    "responders",
-    "toward"
-   ],
-   "headline": "The Blogs: Toward a National Policy for First Responders"
-  },
-  {
-   "at": "2026-11-27T00:10:12.651096+05:00",
-   "words": [
-    "araghchi",
-    "attack",
-    "behind",
-    "drone",
-    "iran",
-    "killed",
-    "kuwait",
-    "two"
-   ],
-   "headline": "Araghchi says Iran not behind drone attack that killed two in Kuwait"
-  },
-  {
-   "at": "2026-11-27T00:10:52.803487+05:00",
-   "words": [
-    "finally",
-    "here's",
-    "lets",
-    "messages",
-    "schedule",
-    "whatsapp",
-    "works",
-    "you"
-   ],
-   "headline": "WhatsApp finally lets you schedule messages: Here's how it works"
-  },
-  {
-   "at": "2026-11-27T00:10:55.263621+05:00",
-   "words": [
-    "aftermath",
-    "asteroid",
-    "nasa",
-    "now",
-    "pictures",
-    "smashed",
-    "spacecraft",
-    "vantage"
-   ],
-   "headline": "NASA Smashed a Spacecraft into an Asteroid: We Now Have Pictures of the Aftermath | Vantage"
-  },
-  {
-   "at": "2026-11-27T00:10:56.687777+05:00",
-   "words": [
-    "call",
-    "educators",
-    "focus",
-    "greater",
-    "learning",
-    "lifelong",
-    "skills"
-   ],
-   "headline": "Educators call for greater focus on skills and lifelong learning"
-  },
-  {
    "at": "2026-11-27T00:31:43.171419+05:00",
    "words": [
     "across",
@@ -25626,6 +25493,145 @@
     "vietnam"
    ],
    "headline": "Vietnam jails author and publishers of a book about Ho Chi Minh"
+  },
+  {
+   "at": "2026-12-01T00:13:20.452771+05:00",
+   "words": [
+    "600",
+    "downtown",
+    "dubai",
+    "mark",
+    "month",
+    "national",
+    "parade",
+    "uae's",
+    "vehicle"
+   ],
+   "headline": "600-vehicle parade to mark UAE's National Month in Downtown Dubai"
+  },
+  {
+   "at": "2026-12-01T00:13:21.528509+05:00",
+   "words": [
+    "drop",
+    "gonzaga",
+    "holds",
+    "houston",
+    "jumps",
+    "louisville",
+    "memphis",
+    "top"
+   ],
+   "headline": "Louisville jumps to No. 7 in AP Top 25, Gonzaga and Memphis drop out; Houston holds down No. 1"
+  },
+  {
+   "at": "2026-12-01T00:13:22.696276+05:00",
+   "words": [
+    "firstpost",
+    "fly",
+    "goes",
+    "meet",
+    "moment",
+    "mosquito",
+    "museveni's",
+    "officer",
+    "president's",
+    "uganda",
+    "vantage",
+    "viral"
+   ],
+   "headline": "Meet Museveni's 'Fly Officer': Uganda President's Mosquito Moment Goes Viral | Vantage on Firstpost"
+  },
+  {
+   "at": "2026-12-01T00:13:23.920220+05:00",
+   "words": [
+    "33bn",
+    "authority",
+    "content",
+    "investments",
+    "local",
+    "localization",
+    "products",
+    "saudi",
+    "targets"
+   ],
+   "headline": "Saudi Local Content Authority targets localization of over 80 products, $5.33bn in investments"
+  },
+  {
+   "at": "2026-12-01T00:13:25.201243+05:00",
+   "words": [
+    "cuts",
+    "diesel",
+    "exports",
+    "fuel",
+    "india",
+    "jet",
+    "tax",
+    "windfall"
+   ],
+   "headline": "India cuts windfall tax on diesel and jet fuel exports"
+  },
+  {
+   "at": "2026-12-01T00:13:26.270532+05:00",
+   "words": [
+    "center",
+    "hands",
+    "kristersson",
+    "parliament",
+    "party",
+    "sides",
+    "sweden",
+    "switches",
+    "term"
+   ],
+   "headline": "Sweden’s parliament hands Kristersson a new term after the Center Party switches sides"
+  },
+  {
+   "at": "2026-12-01T00:13:27.232321+05:00",
+   "words": [
+    "advances",
+    "attorney",
+    "curbing",
+    "general",
+    "knesset",
+    "law",
+    "panel",
+    "powers",
+    "repeal"
+   ],
+   "headline": "Knesset panel advances repeal of law curbing attorney general’s powers"
+  },
+  {
+   "at": "2026-12-01T00:13:28.493017+05:00",
+   "words": [
+    "2025",
+    "425",
+    "antisemitic",
+    "changing",
+    "count",
+    "czech",
+    "incidents",
+    "jews",
+    "method",
+    "tracking"
+   ],
+   "headline": "Czech Jews report 425 antisemitic incidents in 2025 with a new tracking method changing the count"
+  },
+  {
+   "at": "2026-12-01T00:14:03.987671+05:00",
+   "words": [
+    "assets",
+    "bid",
+    "court",
+    "government",
+    "hears",
+    "hong",
+    "jimmy",
+    "kong",
+    "lai",
+    "millions",
+    "seize"
+   ],
+   "headline": "Hong Kong court hears government’s bid to seize millions in assets from Jimmy Lai"
   }
  ],
  "published": [
