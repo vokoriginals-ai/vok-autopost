@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!ll at least 70 civilians",
   "caption": "Devastating air strikes by the military in Myanmar have left dozens of civilians de@d. 💔\n\nAccording to Al Jazeera, air raids over a three day period have k!lled more than 70 people across several parts of the country. Attacks targeted a wedding venue, residential areas, schools and a Buddhist monastery.\n\nSenior rescue official Wai Hun Aung warned that the de@th toll could increase because some b0dies were torn to pieces. The shadow National Unity Government stated that teachers and children were among 20 civilians k!lled in central Myanmar.\n\nMyanmar military backed government officials did not immediately comment on the reported attacks. The military has previously accused resistance forces of being terrorists and stated it only attacks legitimate targets.\n\nWhat can be done to protect innocent civilians in active conflict zones? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Myanmar #AirRaids #GlobalNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-11-30T05:07+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
   ],
-  "issue": 196
+  "issue": 196,
+  "decided_at": "2026-11-30T05:18+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185978796988633",
+      "post_id": "790959357430859_122185978820988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185978796988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/932398482_122185978802988633_3297206916939617419_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF9dGMGAU9QA2soXiuQXqgQYKAx2Wq4PaZgoDHZarg9pj6ut-GvvhpKqpAn2agwYBizx3XzYPV_mXBPMsunSdIE&_nc_ohc=6jcYCLAgAlgQ7kNvwEqWJnv&_nc_oc=Adr6ohaKzRtmttLsNXu43f6z2WfaQiDVgu2hwLamPtZFhAKqZnBrGSM1Y65uLXTXlcI&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AMAeTUEEAAAA&_nc_gid=zMcUPKtzx6zQKnsDWFD1aw&_nc_tpa=Q5bMBQJBEK_IjeHFThTWDln4bD9f6uhc77CypWv2WDiPWNBNshfQaupITUNsGc72ffo030ubLykJDiVt7A&oh=00_AQUDz_gL0RwI_TfGdmeeEN8t7S8wd1U9UVHUnrRKQbOndg&oe=6B12ABE1"
+    },
+    "instagram": {
+      "media_id": "18110472421979869",
+      "permalink": "https://www.instagram.com/p/DgWGYa2ElDv/"
+    },
+    "story": {
+      "media_id": "18139941628631247"
+    }
+  },
+  "published_at": "2026-11-30T05:18+05:00"
 }
