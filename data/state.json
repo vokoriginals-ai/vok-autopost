@@ -2,67 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T14:38:50.313173+05:00",
-   "words": [
-    "abuse",
-    "allegations",
-    "angelina",
-    "battle",
-    "brad",
-    "decade",
-    "dispute",
-    "fight",
-    "french",
-    "jolie",
-    "lawsuit",
-    "legal",
-    "long",
-    "pitt",
-    "settle",
-    "surfaced",
-    "winery"
-   ],
-   "headline": "Angelina Jolie, Brad Pitt settle years-long legal dispute over French winery"
-  },
-  {
-   "at": "2026-11-26T14:39:12.964997+05:00",
-   "words": [
-    "asia",
-    "asian",
-    "chain",
-    "china",
-    "chip",
-    "countries",
-    "crackdown",
-    "east",
-    "exploit",
-    "four",
-    "halts",
-    "loopholes",
-    "nvidia",
-    "plugs",
-    "server",
-    "shipments",
-    "south",
-    "southeast",
-    "supply"
-   ],
-   "headline": "Nvidia halts chip shipments to South-East Asia amid US crackdown"
-  },
-  {
-   "at": "2026-11-26T14:39:19.902722+05:00",
-   "words": [
-    "army",
-    "downed",
-    "drone",
-    "kordofan",
-    "shoots",
-    "south",
-    "sudanese"
-   ],
-   "headline": "Sudanese army says it downed a drone in South Kordofan"
-  },
-  {
    "at": "2026-11-26T14:54:18.707077+05:00",
    "words": [
     "2026",
@@ -25697,7 +25636,6 @@
   }
  ],
  "published": [
-  "2026-11-26T14:39+05:00",
   "2026-11-26T14:55+05:00",
   "2026-11-26T16:00+05:00",
   "2026-11-26T17:05+05:00",
@@ -26455,7 +26393,7 @@
    "page": "https://pixabay.com/photos/man-ambulance-protection-follows-6778538/"
   }
  ],
- "drip_until": "2026-11-30T14:57:52.686114+05:00",
+ "drip_until": "2026-11-30T15:03:33.030375+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
