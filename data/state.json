@@ -2,24 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T03:40:12.145743+05:00",
-   "words": [
-    "aggression",
-    "asked",
-    "back",
-    "end",
-    "europe",
-    "friend",
-    "military",
-    "pull",
-    "putin",
-    "throughout",
-    "trump",
-    "urges"
-   ],
-   "headline": "Trump urges 'friend' Putin to end 'military aggression' against Europe"
-  },
-  {
    "at": "2026-11-27T03:44:16.300338+05:00",
    "words": [
     "charges",
@@ -26311,7 +26293,8 @@
   "2026-11-30T23:32+05:00",
   "2026-12-01T00:35+05:00",
   "2026-12-01T01:37+05:00",
-  "2026-12-01T02:39+05:00"
+  "2026-12-01T02:39+05:00",
+  "2026-12-01T03:41+05:00"
  ],
  "photos": [
   {
@@ -27023,7 +27006,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
   }
  ],
- "drip_until": "2026-12-01T03:54:47.493837+05:00",
+ "drip_until": "2026-12-01T04:01:48.800674+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",

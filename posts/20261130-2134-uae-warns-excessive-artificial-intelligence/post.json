@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "weaken children memory",
   "caption": "The UAE has issued a warning that too much artificial intelligence use could harm kids 📱\n\nAccording to Gulf News, authorities in the UAE stated that excessive artificial intelligence use could weaken childrens memory, attention and creativity.\n\nThe warning highlights growing concerns over how digital tools and artificial intelligence impact the cognitive development of young people.\n\nExperts have increasingly debated the balance between educational technology and natural learning skills for children.\n\nDo you think artificial intelligence tools do more harm than good for kids today? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ArtificialIntelligence #UAE #Parenting\n\n📸 Jupilu / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-11-30T21:34+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 214,
   "decided_at": "2026-11-30T21:50+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186133866988633",
+      "post_id": "790959357430859_122186133890988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186133866988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/929521943_122186133872988633_5991905929294181712_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGTTnOTyNM9Yy-eCkLhWx2N-KNom3qjnzT4o2ibeqOfNJJYQ4QKhQtRIOFhgHLjV8FR5pfrPcqDo-LgPkYNXxRA&_nc_ohc=chWoC52RnOwQ7kNvwHjbF8c&_nc_oc=AdoCsxc52BE1ZH-0W8NoU7M2gwMtS9aUbKnWh6Thfy3nL1KJTe-4wNF4gREl9fvIIDc&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=F8F6DGE9fvjHn9E1lJJQNw&_nc_tpa=Q5bMBQKjYfFu2yrYpjtuRYCMYWq0hU_1ywVouKlPRMw9hvz070FMUToo0JrN3hii81LjnDnRULnuxOm0sA&oh=00_AQXWwcmSaXGGbCc74RmG_FzdmuSQw5BDsGHyo1s614J93Q&oe=6B13CCDF"
+    },
+    "instagram": {
+      "media_id": "18135945610763092",
+      "permalink": "https://www.instagram.com/p/DgYgKVQAD5D/"
+    },
+    "story": {
+      "media_id": "17972872424963253"
+    }
+  },
+  "published_at": "2026-12-01T03:41+05:00"
 }
