@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "record low",
   "caption": "Economic pressure intensifies in Iran as the national currency crashes to a grim new milestone 📉\n\nAccording to Bloomberg and AP News, Iran currency has weakened to a fresh record low of 3 million rials to the US dollar.\n\nReports indicate that the collapse is driven by tightening US sanctions and blockade measures alongside mounting domestic inflation.\n\nThe currency depreciation severely impacts everyday life and purchasing power across the country as economic isolation deepens.\n\nHow should regional powers respond to escalating economic pressures in the Middle East? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Iran #Economy #MiddleEast\n\n📸 RoamingPro / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T14:49+05:00",
@@ -26,5 +26,21 @@
   ],
   "issue": 204,
   "decided_at": "2026-11-30T15:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186064668988633",
+      "post_id": "790959357430859_122186064692988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186064668988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/928306833_122186064674988633_5100793881062342196_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF59mTF7ZpQm5U_lcS55xEqaACRlZ7C40FoAJGVnsLjQa0UVp7JFoWu0qI2LXverqPVGNgDF7ekFMpUHQPycAUC&_nc_ohc=PCe-BMFd3_UQ7kNvwGkqAwA&_nc_oc=AdorXZkhevCHKVzpAaloEhb9Kh2eGzE_oEeDjmPM6PKth5PjMkX7AkN0mH7jblEUoa4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=s0CLVEF5Xmf1ncBoiwo7AA&_nc_tpa=Q5bMBQL2fJ5dC1MhNkcqFkiwvlVnzrBJ0q8IpLBE4zVh9P0HHuzTvjSN1QTija0Pi258hkU4L0G2wTstaA&oh=00_AQVt-BdgUUymoS8Joacx4lPMUpteozBqxm150QzYviQL_Q&oe=6B134F53"
+    },
+    "instagram": {
+      "media_id": "18137962606736917",
+      "permalink": "https://www.instagram.com/p/DgXZ_CkjVuf/"
+    },
+    "story": {
+      "media_id": "18197223355406109"
+    }
+  },
+  "published_at": "2026-11-30T17:28+05:00"
 }
