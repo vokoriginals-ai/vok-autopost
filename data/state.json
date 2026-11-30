@@ -2,147 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T21:10:13.419200+05:00",
-   "words": [
-    "2028",
-    "appointed",
-    "arab",
-    "becomes",
-    "biennale",
-    "curator",
-    "hoor",
-    "qasimi",
-    "sheikha",
-    "uae",
-    "venice"
-   ],
-   "headline": "Sheikha Hoor Al Qasimi becomes first Arab curator of Venice Biennale"
-  },
-  {
-   "at": "2026-11-26T21:10:56.912216+05:00",
-   "words": [
-    "british",
-    "comedian",
-    "debut",
-    "dubai",
-    "january",
-    "make",
-    "mcintyre",
-    "michael",
-    "opera"
-   ],
-   "headline": "British comedian Michael McIntyre to make Dubai Opera debut in January"
-  },
-  {
-   "at": "2026-11-26T21:10:59.364021+05:00",
-   "words": [
-    "bae",
-    "buy",
-    "combat",
-    "european",
-    "finland",
-    "five",
-    "nations",
-    "systems",
-    "vehicles"
-   ],
-   "headline": "Five European nations buy combat vehicles from BAE Systems, Finland says"
-  },
-  {
-   "at": "2026-11-26T21:11:00.710605+05:00",
-   "words": [
-    "arabia",
-    "companies",
-    "offices",
-    "open",
-    "planning",
-    "regional",
-    "romanian",
-    "saudi",
-    "specialized"
-   ],
-   "headline": "Specialized Romanian companies planning to open regional offices in Saudi Arabia"
-  },
-  {
-   "at": "2026-11-26T21:11:03.449091+05:00",
-   "words": [
-    "bonuses",
-    "cash",
-    "expanded",
-    "germany",
-    "higher",
-    "plan",
-    "prepares",
-    "return",
-    "syrians"
-   ],
-   "headline": "Germany prepares expanded return plan for Syrians with higher cash bonuses: Report"
-  },
-  {
-   "at": "2026-11-26T21:11:06.027422+05:00",
-   "words": [
-    "america",
-    "fashion",
-    "firstpost",
-    "fury",
-    "jenner",
-    "kendall",
-    "my",
-    "om",
-    "religion",
-    "sarong",
-    "sparks"
-   ],
-   "headline": "'My Religion Is Not Your Fashion': Kendall Jenner Sparks Fury Over 'Om' Sarong | Firstpost America"
-  },
-  {
-   "at": "2026-11-26T21:11:10.203855+05:00",
-   "words": [
-    "azzawi",
-    "blinks",
-    "brink",
-    "col",
-    "jasim",
-    "lawrence",
-    "podcast",
-    "tehran",
-    "washington",
-    "wilkerson"
-   ],
-   "headline": "Podcast by Jasim Al-Azzawi with Col. Lawrence Wilkerson: Who Blinks First? Washington vs. Tehran on the Brink"
-  },
-  {
-   "at": "2026-11-26T21:11:11.915741+05:00",
-   "words": [
-    "ask",
-    "concerns",
-    "court",
-    "dutch",
-    "glasses",
-    "groups",
-    "halt",
-    "meta",
-    "privacy",
-    "sales",
-    "smart"
-   ],
-   "headline": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns"
-  },
-  {
-   "at": "2026-11-26T21:11:15.221999+05:00",
-   "words": [
-    "celebration",
-    "endure",
-    "faith",
-    "glamorous",
-    "greece's",
-    "island",
-    "tradition",
-    "women"
-   ],
-   "headline": "On Greece's most glamorous island, faith and tradition endure with a celebration of its women"
-  },
-  {
    "at": "2026-11-26T21:32:03.010468+05:00",
    "words": [
     "consumer",
@@ -25706,6 +25565,143 @@
     "training"
    ],
    "headline": "Anthropic delays training next AI model by at least 6 weeks over safety"
+  },
+  {
+   "at": "2026-11-30T21:11:55.850384+05:00",
+   "words": [
+    "burnham",
+    "guardrails",
+    "needs",
+    "point",
+    "technology",
+    "tipping",
+    "warns",
+    "world"
+   ],
+   "headline": "UK’s Burnham warns the world is at an AI tipping point and the technology needs guardrails"
+  },
+  {
+   "at": "2026-11-30T21:12:17.321093+05:00",
+   "words": [
+    "100",
+    "bist",
+    "closes",
+    "index",
+    "lower",
+    "monday",
+    "rkiye"
+   ],
+   "headline": "Türkiye’s BIST 100 index closes lower Monday"
+  },
+  {
+   "at": "2026-11-30T21:12:18.224405+05:00",
+   "words": [
+    "arrest",
+    "authorities",
+    "blackmail",
+    "case",
+    "idlib",
+    "men",
+    "syrian",
+    "woman"
+   ],
+   "headline": "Syrian authorities arrest 2 men and a woman in Idlib blackmail case"
+  },
+  {
+   "at": "2026-11-30T21:12:18.910036+05:00",
+   "words": [
+    "apple",
+    "bring",
+    "date",
+    "information",
+    "leading",
+    "partners",
+    "publishers",
+    "siri"
+   ],
+   "headline": "Apple partners with leading news publishers to bring more up-to-date information to Siri AI"
+  },
+  {
+   "at": "2026-11-30T21:12:19.611935+05:00",
+   "words": [
+    "compliance",
+    "implications",
+    "launch",
+    "meta",
+    "muse",
+    "talks"
+   ],
+   "headline": "EU in talks with Meta over compliance implications of Muse AI launch"
+  },
+  {
+   "at": "2026-11-30T21:12:20.670541+05:00",
+   "words": [
+    "easyjet",
+    "flights",
+    "front",
+    "missing",
+    "plane",
+    "resume",
+    "runway",
+    "stuck",
+    "tyre"
+   ],
+   "headline": "Flights resume after easyJet plane stuck on runway with 'missing front tyre'"
+  },
+  {
+   "at": "2026-11-30T21:12:21.482491+05:00",
+   "words": [
+    "africa",
+    "brits",
+    "crackdown",
+    "face",
+    "firstpost",
+    "jobs",
+    "migrants",
+    "n18g",
+    "nigerians",
+    "taking",
+    "threat",
+    "visa"
+   ],
+   "headline": "'Migrants Taking Jobs from Brits': Nigerians Face UK Visa Crackdown Threat | Firstpost Africa | N18G"
+  },
+  {
+   "at": "2026-11-30T21:12:22.218445+05:00",
+   "words": [
+    "africa",
+    "burkina",
+    "expertise",
+    "faso's",
+    "firstpost",
+    "ibrahim",
+    "mine",
+    "owned",
+    "reopens",
+    "state",
+    "traore",
+    "we",
+    "zinc"
+   ],
+   "headline": "'We Have Expertise': Ibrahim Traore Reopens Burkina Faso's State-Owned Zinc Mine | Firstpost Africa"
+  },
+  {
+   "at": "2026-11-30T21:12:22.975274+05:00",
+   "words": [
+    "africa",
+    "did",
+    "egypt",
+    "ethiopia",
+    "firstpost",
+    "gerd",
+    "line",
+    "nile",
+    "red",
+    "snub",
+    "somalia",
+    "talks"
+   ],
+   "headline": "'Nile is a Red Line': Did Ethiopia Snub Somalia & Egypt over GERD Talks? | Firstpost Africa"
   }
  ],
  "published": [
