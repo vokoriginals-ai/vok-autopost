@@ -2,147 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-26T21:32:03.010468+05:00",
-   "words": [
-    "consumer",
-    "cyber",
-    "december",
-    "edges",
-    "german",
-    "holiday",
-    "lows",
-    "remains",
-    "scams",
-    "season",
-    "sentiment"
-   ],
-   "headline": "Holiday season: 7 cyber scams to watch out for"
-  },
-  {
-   "at": "2026-11-26T21:32:06.132265+05:00",
-   "words": [
-    "aaron",
-    "all",
-    "bench",
-    "benching",
-    "broncos",
-    "coach",
-    "cut",
-    "following",
-    "mccarthy",
-    "mike",
-    "pivot",
-    "rant",
-    "release",
-    "rips",
-    "rodgers",
-    "steelers",
-    "support",
-    "true"
-   ],
-   "headline": "Reports support Aaron Rodgers’ rant on Mike McCarthy: ‘It’s all true’"
-  },
-  {
-   "at": "2026-11-26T21:32:07.703634+05:00",
-   "words": [
-    "launches",
-    "mexico",
-    "seeks",
-    "spacex",
-    "talks"
-   ],
-   "headline": "Mexico seeks talks with US over SpaceX launches"
-  },
-  {
-   "at": "2026-11-26T21:32:11.036553+05:00",
-   "words": [
-    "academy",
-    "africa",
-    "burkina",
-    "faso",
-    "firstpost",
-    "humans",
-    "ibrahim",
-    "launches",
-    "lesser",
-    "tech",
-    "traore",
-    "we"
-   ],
-   "headline": "'We Are Not Lesser Humans': Ibrahim Traore Launches Tech Academy in Burkina Faso | Firstpost Africa"
-  },
-  {
-   "at": "2026-11-26T21:32:12.141854+05:00",
-   "words": [
-    "altria",
-    "big",
-    "brands",
-    "deal",
-    "explores",
-    "imperial",
-    "maker",
-    "marlboro",
-    "mega",
-    "takeover",
-    "tobacco"
-   ],
-   "headline": "US Marlboro maker Altria explores Imperial Brands takeover in Big Tobacco mega deal"
-  },
-  {
-   "at": "2026-11-26T21:32:13.214563+05:00",
-   "words": [
-    "aaron",
-    "bizarre",
-    "career",
-    "distinguished",
-    "end",
-    "reached",
-    "rodgers",
-    "unceremonious"
-   ],
-   "headline": "Aaron Rodgers’ distinguished career may have reached a bizarre, unceremonious end"
-  },
-  {
-   "at": "2026-11-26T21:32:14.194313+05:00",
-   "words": [
-    "cos",
-    "countries",
-    "ecb",
-    "head",
-    "next",
-    "nominated",
-    "set",
-    "spain's"
-   ],
-   "headline": "Spain's De Cos set to be nominated by EU countries as next head of ECB"
-  },
-  {
-   "at": "2026-11-26T21:32:15.151090+05:00",
-   "words": [
-    "children",
-    "education",
-    "employment",
-    "homeless",
-    "likely",
-    "twice"
-   ],
-   "headline": "Homeless children 'twice as likely' to be out of employment or education by 23"
-  },
-  {
-   "at": "2026-11-26T21:32:16.412100+05:00",
-   "words": [
-    "beirut",
-    "drones",
-    "fly",
-    "israel",
-    "lebanon",
-    "southern",
-    "strikes",
-    "tyre"
-   ],
-   "headline": "Israel strikes southern Lebanon as drones fly over Beirut, Tyre"
-  },
-  {
    "at": "2026-11-26T21:54:39.050943+05:00",
    "words": [
     "america",
@@ -25702,6 +25561,129 @@
     "talks"
    ],
    "headline": "'Nile is a Red Line': Did Ethiopia Snub Somalia & Egypt over GERD Talks? | Firstpost Africa"
+  },
+  {
+   "at": "2026-11-30T21:33:20.884543+05:00",
+   "words": [
+    "arrests",
+    "attack",
+    "checkpoint",
+    "deadly",
+    "hasakeh",
+    "linked",
+    "suspects",
+    "syria"
+   ],
+   "headline": "Syria arrests suspects linked to deadly Hasakeh checkpoint attack"
+  },
+  {
+   "at": "2026-11-30T21:33:21.621470+05:00",
+   "words": [
+    "abbas",
+    "blogs",
+    "bluff",
+    "call",
+    "elections",
+    "israel",
+    "should"
+   ],
+   "headline": "The Blogs: Israel Should Call Abbas’s Bluff on Elections"
+  },
+  {
+   "at": "2026-11-30T21:33:22.560210+05:00",
+   "words": [
+    "abbas",
+    "attend",
+    "bethlehem",
+    "christmas",
+    "invited",
+    "mass",
+    "palestine"
+   ],
+   "headline": "Palestine’s Abbas invited to attend Christmas Mass in Bethlehem"
+  },
+  {
+   "at": "2026-11-30T21:33:23.267858+05:00",
+   "words": [
+    "adnoc's",
+    "argentina",
+    "billion",
+    "lng",
+    "moves",
+    "project",
+    "xrg"
+   ],
+   "headline": "Adnoc's XRG moves ahead with $51 billion Argentina LNG project"
+  },
+  {
+   "at": "2026-11-30T21:33:25.157996+05:00",
+   "words": [
+    "compliance",
+    "congressional",
+    "control",
+    "export",
+    "meetings",
+    "nvidia",
+    "tightens"
+   ],
+   "headline": "Nvidia tightens export control compliance ahead of congressional meetings"
+  },
+  {
+   "at": "2026-11-30T21:33:26.061948+05:00",
+   "words": [
+    "bilateral",
+    "call",
+    "discuss",
+    "egyptian",
+    "phone",
+    "presidents",
+    "russian",
+    "ties"
+   ],
+   "headline": "Russian, Egyptian presidents discuss bilateral ties in phone call"
+  },
+  {
+   "at": "2026-11-30T21:33:27.180371+05:00",
+   "words": [
+    "airport",
+    "convicted",
+    "french",
+    "hailing",
+    "lod",
+    "member",
+    "parliament",
+    "post",
+    "terrorist"
+   ],
+   "headline": "French parliament member convicted over post hailing Lod Airport terrorist"
+  },
+  {
+   "at": "2026-11-30T21:34:06.083190+05:00",
+   "words": [
+    "business",
+    "council",
+    "dubai",
+    "marks",
+    "national",
+    "pakistan",
+    "uae"
+   ],
+   "headline": "Pakistan Business Council Dubai marks UAE National Day"
+  },
+  {
+   "at": "2026-11-30T21:34:07.389013+05:00",
+   "words": [
+    "attention",
+    "children",
+    "creativity",
+    "excessive",
+    "memory",
+    "uae",
+    "use",
+    "warns",
+    "weaken"
+   ],
+   "headline": "UAE warns excessive AI use could weaken children’s memory, attention and creativity"
   }
  ],
  "published": [
@@ -26488,6 +26470,10 @@
   {
    "at": "2026-11-30T20:51:06.557098+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Centre_de_donn%C3%A9es_%22Paris_Digital_Park%22_de_Digital_Realty_%C3%A0_La_Courneuve_(93),_France.png"
+  },
+  {
+   "at": "2026-11-30T21:34:21.312672+05:00",
+   "page": "https://pixabay.com/photos/family-nature-forest-walk-10531385/"
   }
  ],
  "drip_until": "2026-11-30T21:48:00.060347+05:00",
