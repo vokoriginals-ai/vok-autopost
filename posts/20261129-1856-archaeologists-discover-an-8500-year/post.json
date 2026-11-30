@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "8500 year old",
   "caption": "Researchers in Egypt have uncovered a remarkable piece of history from thousands of years ago 🏺\n\nAccording to Gulf News, experts have discovered an 8,500 year old settlement located in Egypts Western Desert.\n\nThis major find sheds new light on ancient human history and early lifestyles in the region.\n\nFurther analysis is expected to reveal more details about the people who once lived in the area.\n\nWhat do you think archaeologists will find next in the desert? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #EgyptHistory #Archaeology #WesternDesert\n\n📸 Explore White Desert / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-11-29T18:56+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 186,
   "decided_at": "2026-11-29T19:11+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122185999640988633",
+      "post_id": "790959357430859_122185999664988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122185999640988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/923493897_122185999646988633_6382938641871485317_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHXtqzB5mx6PVfcCZD2GxTeavuBlBeqhW5q-4GUF6qFbiZT6oFW-Y26zSIeljCfXkv3RLfJTvKvHjZYmFUxtHoz&_nc_ohc=ZMWWMCERKv8Q7kNvwH1oAHE&_nc_oc=AdqcBbmcQU2fCmtjoz-55F6buRH1-pvOxpcXeV8iXDD-TzSYiDfHP3ILdsl1vSEskxw&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=GA4xVnZRpr0z2nQ4u2GgPw&_nc_tpa=Q5bMBQITQ2JZcoruMj5eH0SbPfDKc1EB1Umlka9kfJ4G3x21l4E1a_ITWB3hwBQqvRxpG47p_sMtQG7MFg&oh=00_AQWaTVgiuqlTGct6KZOW_fAom-urL_PaBQfxFFRNegOjpQ&oe=6B12B26D"
+    },
+    "instagram": {
+      "media_id": "18345399562272099",
+      "permalink": "https://www.instagram.com/p/DgWdKXhjToE/"
+    },
+    "story": {
+      "media_id": "18106384421034789"
+    }
+  },
+  "published_at": "2026-11-30T08:37+05:00"
 }
