@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "used Starlink",
   "caption": "US President Donald Trump suggested Iran could have had access to Starlink services at the start of the conflict. 🛰️\n\nSpeaking to reporters outside the White House, Trump answered that it is possible Iran had access, according to reports. This followed a Washington Post report claiming Iranian forces used the satellite internet system to respond to US and Israeli attacks.\n\nSpaceX strongly denied the allegations on social media, calling the report patently false and stating they have no evidence internally or from the Pentagon that Starlink was used. \n\nChief Pentagon spokesperson Sean Parnell also rejected the claims, stating the department had no record of any such report sent to the defense secretary's office.\n\nDo you think satellite internet companies can fully control who uses their technology during conflicts? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Starlink #DonaldTrump #SpaceX\n\n📸 kaevi / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-11-30T13:02+05:00",
@@ -25,5 +25,7 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlBoV1NrazlmM3BaQlZWM2pVR2NpTXlqTmYyVHpkUEhFXzVJUS1CSWVxT282RGZ6bC1ZLXRwUTJCOVRVaktDelRRdjFPbm05cUJSdDdRSWVqLWNfNWdtdHpUWnNYLVp5QktYN0VlYWZsaTlGejl4b0thSTFlZGFVYTl1N2x0NllKNWRyY2p1MmgxUWVQZ2NQcGV4N3R4RVdaMzQ0cS05eTJXakdWYlpDMU1WOE9uTUJwOGZoTg?oc=5",
     "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false"
   ],
-  "issue": 201
+  "issue": 201,
+  "decided_at": "2026-11-30T13:19+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
