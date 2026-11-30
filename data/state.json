@@ -2,33 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T04:09:41.727284+05:00",
-   "words": [
-    "bbc",
-    "friendship",
-    "interview",
-    "putin",
-    "questions",
-    "strange",
-    "trump",
-    "zelensky"
-   ],
-   "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview"
-  },
-  {
-   "at": "2026-11-27T04:10:04.437784+05:00",
-   "words": [
-    "airport",
-    "due",
-    "flights",
-    "grounds",
-    "national",
-    "thunderstorms",
-    "washington"
-   ],
-   "headline": "US grounds flights to Washington National Airport due to thunderstorms"
-  },
-  {
    "at": "2026-11-27T04:25:31.509863+05:00",
    "words": [
     "ban",
@@ -27078,7 +27051,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg"
   }
  ],
- "drip_until": "2026-12-01T04:29:00.316952+05:00",
+ "drip_until": "2026-12-01T04:34:10.488897+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
