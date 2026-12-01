@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "clear miscalculation",
   "caption": "UN chief Antonio Guterres has condemned military actions against Iran. 🌍\n\nAccording to Reuters, UN Secretary General Antonio Guterres said that the US Israeli attack on Iran was a clear miscalculation and should not have taken place during an interview in New York City.\n\nHe added that an agreement to end the war is achievable if diplomatic steps are taken.\n\nGuterres suggested that the US should consider a solution where Iran keeps a limited capacity to enrich uranium for its nuclear programme in exchange for freedom of navigation.\n\nDo you think a diplomatic deal is still possible between the US and Iran? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #UN #Iran #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-02T00:46+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 250,
   "decided_at": "2026-12-02T00:57+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186256212988633",
+      "post_id": "790959357430859_122186256236988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186256212988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932564407_122186256218988633_4836729148345429122_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeECYR9IyxJhKArIqf90Z6RjLxi8TpCcbnAvGLxOkJxucFFSOEgFDrdle2ywz1rEqYIZ7G0yd4lE_D2o7mjcGN3_&_nc_ohc=PO0FWNdhfyUQ7kNvwEZDbwT&_nc_oc=AdpEZZ3hUZqYFHpuGRS7jKQaUMPz_PjheUdg_lLl03HFTAS3cTiasBK2Nw3ajcEING0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=uvTPfyDQ58talQ9E-2toBg&_nc_tpa=Q5bMBQJNm_4tP6GeDkk5-ronlwK0p5Ds8EQuTn7vVrwqQFKOXqyK6dLUIuo6Pyyw8wFHuxlC7IdATlx5rQ&oh=00_AQUqZUHHELzpCsicS1_-KpVexkA4mjkjwvecm4GPMLCc1A&oe=6B150302"
+    },
+    "instagram": {
+      "media_id": "17901646869405575",
+      "permalink": "https://www.instagram.com/p/DgazeLhjPTy/"
+    },
+    "story": {
+      "media_id": "17967144396233245"
+    }
+  },
+  "published_at": "2026-12-02T01:09+05:00"
 }
