@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!ll civil officials",
   "caption": "New Israeli attacks in Gaza have k!lled senior civil officials and their families, pushing the de@th toll higher according to health authorities. 🇮🇱\n\nAccording to Al Jazeera, the number of people k!lled in Gaza has reached 1,727 since the October 2025 ceasefire and 74,795 since October 2023. Israeli demolitions also destroyed multiple buildings across Gaza, while the United Nations warned that winter shelter stocks remain severely underfunded.\n\nMeanwhile, violent settler attacks continue in the occupied West Bank. Israeli Army Chief of Staff Eyal Zamir described recent settler actions as a breakdown in state governance, following incidents where homes were destroyed and Palestinians were k!lled.\n\nHow can international intervention stop the deepening humanitarian crisis in Gaza? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Israel #WestBank\n\n📸 Boris Niehaus (www.1just.de) / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T16:36+05:00",
@@ -21,5 +21,7 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2p6YVdpa2tRWGxBaXFuQkd2RTUxZ3ZhSnNISThnblpyWlAtSkdJT0tVeklfOENJVG1SeVZXOGdSaFdDclQwZ2Zpb0cwbFB3Y2VvV3lKZWJOcVJpN3lYNVVPVTFDX0N4dGJDamRWMG5NX1N4TXdBOFdicTkwUnZHYmJZTWpVYjVDWDJMTXctVzdCSzdEMjZ6bkdmeTRsYlpJZUdsbURB0gGrAUFVX3lxTE96TGhFZlBLMVlQcHZlVkZ2emxZdENDQy00U0s4R1VhYVdqOG1Rd2RnRXdCaE9TQ0JCdGNRbjJ4emRpSFQ2bjFHZjd1dzNZYWtqb2x4ekVRUW1SaHJhTDluWjVyaUpQdGNPVjM1UlFPVGhmeFhFWkEySnNKVnVHZzU5SXpsTmNNQ24xUXdtdUt1VWVLMjBtY0p3WFdzTmJlczBjTFhRZU1pNVZMYw?oc=5",
     "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss"
   ],
-  "issue": 233
+  "issue": 233,
+  "decided_at": "2026-12-01T16:51+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
