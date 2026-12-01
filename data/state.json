@@ -2,97 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T04:07:12.618458+05:00",
-   "words": [
-    "agents",
-    "approach",
-    "black",
-    "broker",
-    "brooklyn",
-    "company",
-    "compete",
-    "diy",
-    "estate",
-    "friday",
-    "going",
-    "holds",
-    "israeli",
-    "land",
-    "real",
-    "sale"
-   ],
-   "headline": "Israeli real estate company holds 'Black Friday' land sale in Brooklyn"
-  },
-  {
-   "at": "2026-11-28T04:07:37.710364+05:00",
-   "words": [
-    "agrees",
-    "deal",
-    "diego",
-    "jojo",
-    "lefty",
-    "padres",
-    "reliever",
-    "romero",
-    "san"
-   ],
-   "headline": "Lefty reliever JoJo Romero agrees to 3-year deal with San Diego Padres"
-  },
-  {
-   "at": "2026-11-28T04:09:05.456448+05:00",
-   "words": [
-    "downs",
-    "drone",
-    "laser",
-    "russian",
-    "time",
-    "ukraine"
-   ],
-   "headline": "Ukraine says laser downs Russian drone for first time"
-  },
-  {
-   "at": "2026-11-28T04:09:41.340434+05:00",
-   "words": [
-    "andrea",
-    "cousins",
-    "dies",
-    "leader",
-    "role",
-    "senate",
-    "stewart",
-    "woman"
-   ],
-   "headline": "NY Senate leader Andrea Stewart-Cousins, first woman in the role, dies at 76"
-  },
-  {
-   "at": "2026-11-28T04:10:19.799770+05:00",
-   "words": [
-    "court",
-    "italian",
-    "landmark",
-    "orders",
-    "reinstate",
-    "richemont",
-    "ruling",
-    "workers"
-   ],
-   "headline": "Italian court orders Richemont to reinstate workers, in landmark ruling"
-  },
-  {
-   "at": "2026-11-28T04:11:50.955631+05:00",
-   "words": [
-    "collects",
-    "deepest",
-    "earth",
-    "eruption",
-    "evidence",
-    "known",
-    "robot",
-    "volcanic"
-   ],
-   "headline": "Robot collects evidence of deepest known volcanic eruption on Earth"
-  },
-  {
    "at": "2026-11-28T04:28:22.014714+05:00",
    "words": [
     "back",
@@ -28148,7 +28057,7 @@
    "page": "https://pixabay.com/photos/stuttgart-stammheim-jail-4208323/"
   }
  ],
- "drip_until": "2026-12-02T04:26:40.936111+05:00",
+ "drip_until": "2026-12-02T04:32:06.227379+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
