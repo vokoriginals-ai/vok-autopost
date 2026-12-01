@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "mostly restored",
   "caption": "Emirates Global Aluminium says operations are mostly back up after an Iranian attack. 🏗️\n\nThe Middle East biggest aluminium producer announced on Tuesday that it has restored 75 percent of operations at its Al Taweelah alumina refinery, according to the Emirati state news agency. The site previously had to shut down after an Iranian strike caused a total halt in late March.\n\nThe company stated that it expects to restore full operational capacity at the facility in the first quarter of 2027.\n\nWhat are your thoughts on this situation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Aluminium #Emirates #Iran\n\n📸 Robert Ashworth from Bellingham, WA., USA / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T02:12+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/emirates-global-aluminum-says-operations-mostly-restored-after-iranian"
   ],
-  "issue": 253
+  "issue": 253,
+  "decided_at": "2026-12-02T02:28+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
