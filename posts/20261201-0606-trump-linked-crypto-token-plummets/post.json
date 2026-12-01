@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "1.8 billion dollars",
   "caption": "A Trump linked crypto token has plummeted in value, leading to massive financial losses for investors 📉\n\nAccording to Reuters, investor losses have hit 1.8 billion dollars as the value of the digital token drops significantly.\n\nFinancial analysts and market observers are closely monitoring the sharp decline in the token.\n\nWhat are your thoughts on investing in celebrity linked cryptocurrencies? Let us know below? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Crypto #Trump #BusinessNews\n\n📸 Ashley_Jackson / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T06:07+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 224,
   "decided_at": "2026-12-01T06:22+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186152370988633",
+      "post_id": "790959357430859_122186152394988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186152370988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/929984581_122186152376988633_8193011811220477779_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGkcDNQqi3GJW0Mw-BW6_O4vzel1XCCfK6_N6XVcIJ8rhMTrxYVqm_qyX9Ql4vMzRv07EsRYC9cst9XDrpLI2gh&_nc_ohc=-zRfQAp0vsEQ7kNvwG7QBzD&_nc_oc=AdqzUYMeWszMbdWfb_z1sooHd5rQ4iNAU3ejhgNdaihtJd1zMT49rmyjEtPGMqj_PZg&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=ZdJsq1McuvshNJ5EjApL5w&_nc_tpa=Q5bMBQIz-MYUhe2XliPQqaFsjmM8UQ1etH2DIjVQv6w2YdAuBHcuu9TgyMOO2hdWORA17G06pCKOxsOF9g&oh=00_AQWI3r2wz8F6kqkAyOFqWOw3SdN-85HvyWguyph8Wxr4KQ&oe=6B14017D"
+    },
+    "instagram": {
+      "media_id": "18114663338619438",
+      "permalink": "https://www.instagram.com/p/DgY6VaxjOwS/"
+    },
+    "story": {
+      "media_id": "17896120155686398"
+    }
+  },
+  "published_at": "2026-12-01T07:30+05:00"
 }
