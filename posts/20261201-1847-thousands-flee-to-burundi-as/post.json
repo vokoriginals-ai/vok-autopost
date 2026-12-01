@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Thousands flee",
   "caption": "Thousands of civilians are fleeing their homes as rebels led by former President Joseph Kabila capture key towns in DR Congo. 🌍\n\nAccording to the BBC, rebels under the command of the Front for the Refoundation of the Nation seized the towns of Luvungi and Lubarika on Monday morning.\n\nA local civil society coordinator stated that the falls sparked widespread panic and pushed waves of people to cross the border into Burundi.\n\nThe Congolese government recently condemned a directive by Kabila to set up a presidency and regional administrations in areas held by the group.\n\nMeanwhile, the rebel group accused government and allied forces of abandoning civilians and exposing them to violence.\n\nAre peace efforts in the region completely collapsing now? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #DRCongo #AfricaNews #Conflict\n\n📸 DFID - UK Department for International Development / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T18:47+05:00",
@@ -21,5 +21,7 @@
     "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qOUZIN1ZVVkVySDZrMXhhMWpMdEthNnNFR2lJNGxJM0gxRXRsTzlVdGNXakJXSUFzRV9wVWZKS2E2clRYbmJaRFBXYzJRZDdnQ2dlMjBJazB3QUU?oc=5"
   ],
-  "issue": 238
+  "issue": 238,
+  "decided_at": "2026-12-01T19:03+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
