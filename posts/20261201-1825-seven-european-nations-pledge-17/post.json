@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "17 million dollars",
   "caption": "Seven European nations have stepped up to help young patients in Gaza. 🌍\n\nAccording to reports from TRT World and Anadolu, seven European countries have pledged 17 million dollars to evacuate 700 Gaza children for urgent medical care.\n\nThe funds will support the safe transfer of these children out of the conflict zone to receive necessary treatments that are currently unavailable locally.\n\nMedical evacuation efforts have faced severe constraints due to ongoing conflict and border closures in the region.\n\nWhat are your thoughts on this international response to the humanitarian crisis in Gaza? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Europe #MedicalEvacuation\n\n📸 Staff Sgt. Christian Sullivan / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T18:25+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 237,
   "decided_at": "2026-12-01T18:41+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186225942988633",
+      "post_id": "790959357430859_122186225966988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186225942988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934771530_122186225948988633_6497120748861216763_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHby2lv9T-jBPK0hcseOTtveKC4coYZqpR4oLhyhhmqlJjs9n6dYfDg72trmvvwomPmNc9603LPsLurVKW0U8uL&_nc_ohc=rlW3n0UWu_kQ7kNvwFPL3UH&_nc_oc=AdruKg1I0mNxxsdIP3ulaTSi3zBcJRixbehDOy1L_HnglU9tsEXMy3X6tt5S0uz8Xus&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=NUXZ_y5oDnwQzKMLQG8Tvg&_nc_tpa=Q5bMBQLeeEJ-fKpz9JqG4hflpCvD_oq4K20DTOQjeTxVLNJvvpvfXwOIIQUzy7S_-OBgYAZCCce5CgxmWQ&oh=00_AQUpGzIq548d5rujtEJlnwsMq8c7Lz8N1Kn6V5dYg8uy3w&oe=6B14A77D"
+    },
+    "instagram": {
+      "media_id": "18392732359232063",
+      "permalink": "https://www.instagram.com/p/DgaN6CvFFmf/"
+    },
+    "story": {
+      "media_id": "17894262561686733"
+    }
+  },
+  "published_at": "2026-12-01T19:40+05:00"
 }

@@ -2,156 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T19:39:10.994503+05:00",
-   "words": [
-    "blockade",
-    "crisis",
-    "cuts",
-    "deepens",
-    "depth",
-    "economic",
-    "exposes",
-    "iran",
-    "nationwide",
-    "regime",
-    "strike",
-    "subsidies",
-    "truckers"
-   ],
-   "headline": "Iran’s nationwide truckers’ strike exposes the depth of the regime’s economic crisis |"
-  },
-  {
-   "at": "2026-11-27T19:39:11.939553+05:00",
-   "words": [
-    "above",
-    "arrest",
-    "arrests",
-    "case",
-    "declares",
-    "drug",
-    "drugs",
-    "family",
-    "kuwait",
-    "law",
-    "member",
-    "no",
-    "one",
-    "royal",
-    "ruling"
-   ],
-   "headline": "Kuwait says 'no one above the law' after arrest of royal family member in drugs case"
-  },
-  {
-   "at": "2026-11-27T19:39:13.724092+05:00",
-   "words": [
-    "congo",
-    "diplomatic",
-    "row",
-    "spat",
-    "town",
-    "troops",
-    "uganda",
-    "withdraw"
-   ],
-   "headline": "Uganda to withdraw troops from DR Congo amid diplomatic spat"
-  },
-  {
-   "at": "2026-11-27T19:39:35.690538+05:00",
-   "words": [
-    "assassination",
-    "attempt",
-    "chief",
-    "hamas",
-    "head's",
-    "israeli",
-    "life",
-    "son",
-    "survive",
-    "survives"
-   ],
-   "headline": "Hamas head's son said to survive attempt on his life"
-  },
-  {
-   "at": "2026-11-27T19:39:36.881675+05:00",
-   "words": [
-    "academic",
-    "alone",
-    "bench",
-    "chemistry",
-    "children's",
-    "ckaufpark",
-    "cry",
-    "dealing",
-    "financial",
-    "fined",
-    "germany",
-    "gone",
-    "old",
-    "playground",
-    "she",
-    "sitting",
-    "stress",
-    "student",
-    "woman"
-   ],
-   "headline": "Woman fined €25 for sitting alone on playground bench in Germany"
-  },
-  {
-   "at": "2026-11-27T19:39:37.658922+05:00",
-   "words": [
-    "activists",
-    "amazon",
-    "deals",
-    "german",
-    "israel",
-    "sit",
-    "stage",
-    "technology",
-    "warehouse"
-   ],
-   "headline": "German activists stage sit-in at Amazon warehouse over Israel technology deals"
-  },
-  {
-   "at": "2026-11-27T19:39:38.623781+05:00",
-   "words": [
-    "between",
-    "blair",
-    "deleted",
-    "government",
-    "mahmood",
-    "meeting",
-    "record",
-    "shabana"
-   ],
-   "headline": "UK government deleted record of meeting between Blair and Shabana Mahmood"
-  },
-  {
-   "at": "2026-11-27T19:39:39.661951+05:00",
-   "words": [
-    "abusive",
-    "backs",
-    "government",
-    "lawsuits",
-    "measures",
-    "tackle"
-   ],
-   "headline": "Government backs measures to tackle abusive lawsuits"
-  },
-  {
-   "at": "2026-11-27T19:39:40.806078+05:00",
-   "words": [
-    "deal",
-    "firm",
-    "military",
-    "palantir",
-    "poland",
-    "signs",
-    "system",
-    "tech"
-   ],
-   "headline": "Poland signs deal with US tech firm Palantir for military AI system"
-  },
-  {
    "at": "2026-11-27T20:00:51.554691+05:00",
    "words": [
     "adventure",
@@ -27291,7 +27141,8 @@
   "2026-12-01T16:28+05:00",
   "2026-12-01T17:09+05:00",
   "2026-12-01T17:21+05:00",
-  "2026-12-01T18:25+05:00"
+  "2026-12-01T18:25+05:00",
+  "2026-12-01T19:40+05:00"
  ],
  "photos": [
   {
@@ -28051,7 +27902,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DFID_-_UK_Department_for_International_Development_-_Displaced_people_crossing_the_border_from_Ivory_Coast_to_Liberia.jpg"
   }
  ],
- "drip_until": "2026-12-01T19:55:14.850316+05:00",
+ "drip_until": "2026-12-01T20:00:27.118570+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
