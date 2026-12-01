@@ -27047,10 +27047,53 @@
     "weekend"
    ],
    "headline": "UAE weather: Rain expected from Wednesday to Friday, temperatures to drop over weekend"
+  },
+  {
+   "at": "2026-12-02T02:12:13.900213+05:00",
+   "words": [
+    "1st",
+    "2026",
+    "bulletin",
+    "december",
+    "evening",
+    "midday"
+   ],
+   "headline": "Video. Latest news bulletin | December 1st, 2026 – Evening"
+  },
+  {
+   "at": "2026-12-02T02:12:14.787209+05:00",
+   "words": [
+    "back",
+    "fireworks",
+    "giants",
+    "gulf",
+    "power",
+    "run",
+    "top",
+    "warriorz",
+    "wiese",
+    "win"
+   ],
+   "headline": "Wiese fireworks power Gulf Giants back to top with 50-run win over Warriorz"
+  },
+  {
+   "at": "2026-12-02T02:12:16.292327+05:00",
+   "words": [
+    "africa",
+    "approved",
+    "army",
+    "bankrolls",
+    "charity",
+    "deal",
+    "firm",
+    "israeli",
+    "oil",
+    "south"
+   ],
+   "headline": "South Africa approved deal with Israeli oil firm that bankrolls army charity"
   }
  ],
  "published": [
-  "2026-11-28T02:10+05:00",
   "2026-11-28T03:02+05:00",
   "2026-11-28T03:34+05:00",
   "2026-11-28T04:22+05:00",
@@ -27943,6 +27986,10 @@
   {
    "at": "2026-12-02T01:09:04.134453+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:RET_-_View_of_Rethymno_from_the_Fortezza,_Crete,_Greece,_2015.jpg"
+  },
+  {
+   "at": "2026-12-02T02:12:30.123144+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_Ranger_in_Cook_Inlet.jpg"
   }
  ],
  "drip_until": "2026-12-02T02:26:58.246315+05:00",
