@@ -2,145 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T00:53:42.011548+05:00",
-   "words": [
-    "cargo",
-    "cuba",
-    "dead",
-    "egyptian",
-    "halima",
-    "injured",
-    "killed",
-    "leaving",
-    "missing",
-    "ship",
-    "sinks"
-   ],
-   "headline": "Egyptian killed, 2 missing, 10 injured after cargo ship sinks off Cuba"
-  },
-  {
-   "at": "2026-11-28T00:53:43.054445+05:00",
-   "words": [
-    "affecting",
-    "families",
-    "flood",
-    "heavy",
-    "homes",
-    "hundreds",
-    "peru's",
-    "piura",
-    "rains"
-   ],
-   "headline": "Heavy rains flood homes in Peru's Piura, affecting hundreds of families"
-  },
-  {
-   "at": "2026-11-28T00:53:43.893880+05:00",
-   "words": [
-    "arabia",
-    "future",
-    "justice",
-    "past",
-    "question",
-    "south",
-    "yemen"
-   ],
-   "headline": "South Arabia is not a question about Yemen’s future: it is a question of justice for the past"
-  },
-  {
-   "at": "2026-11-28T00:53:45.295436+05:00",
-   "words": [
-    "ambassador",
-    "cnn",
-    "iran",
-    "iranian",
-    "negotiate",
-    "tells",
-    "willing"
-   ],
-   "headline": "Iranian ambassador tells CNN Iran is willing to negotiate with US"
-  },
-  {
-   "at": "2026-11-28T00:53:52.817987+05:00",
-   "words": [
-    "com",
-    "growing",
-    "linked",
-    "number",
-    "prosecutions",
-    "seeing",
-    "the"
-   ],
-   "headline": "UK seeing growing number of prosecutions linked to 'The Com'"
-  },
-  {
-   "at": "2026-11-28T00:53:53.935021+05:00",
-   "words": [
-    "backyard",
-    "beneath",
-    "bunker",
-    "find",
-    "marijuana",
-    "playground",
-    "police",
-    "spanish",
-    "vast"
-   ],
-   "headline": "Spanish Police Find a Vast Marijuana Bunker Beneath a Backyard Playground"
-  },
-  {
-   "at": "2026-11-28T00:53:54.908370+05:00",
-   "words": [
-    "brent",
-    "fall",
-    "gains",
-    "gas",
-    "meeting",
-    "oil",
-    "opec",
-    "prices",
-    "trims",
-    "weekly"
-   ],
-   "headline": "Oil, gas prices fall as Brent trims weekly gains ahead of OPEC+ meeting"
-  },
-  {
-   "at": "2026-11-28T00:53:55.840507+05:00",
-   "words": [
-    "around",
-    "country",
-    "photographs",
-    "pictures",
-    "scotland"
-   ],
-   "headline": "Your pictures of Scotland: Photographs from around the country"
-  },
-  {
-   "at": "2026-11-28T00:53:56.761949+05:00",
-   "words": [
-    "border",
-    "bta",
-    "china",
-    "close",
-    "culmination",
-    "deal",
-    "goyal",
-    "india",
-    "nathula",
-    "nov",
-    "now",
-    "pass",
-    "piyush",
-    "season",
-    "shape",
-    "sikkim",
-    "taking",
-    "talks",
-    "through",
-    "trade"
-   ],
-   "headline": "India-China border trade through Sikkim’s Nathula Pass to close for season on Nov 30"
-  },
-  {
    "at": "2026-11-28T01:14:38.871059+05:00",
    "words": [
     "abu",
@@ -27252,7 +27113,8 @@
   "2026-12-01T21:31+05:00",
   "2026-12-01T22:35+05:00",
   "2026-12-01T23:30+05:00",
-  "2026-12-02T00:34+05:00"
+  "2026-12-02T00:34+05:00",
+  "2026-12-02T00:57+05:00"
  ],
  "photos": [
   {
@@ -28044,7 +27906,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_Cityscape.jpg"
   }
  ],
- "drip_until": "2026-12-02T01:12:34.212660+05:00",
+ "drip_until": "2026-12-02T01:17:41.844859+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
