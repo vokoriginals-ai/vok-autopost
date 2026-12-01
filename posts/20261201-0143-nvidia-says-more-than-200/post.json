@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "200,000 GPUs",
   "caption": "Tech giants are scaling up artificial intelligence infrastructure in the Middle East. 🚀\n\nAccording to Reuters, Nvidia announced that more than 200,000 graphics processing units are planned to be deployed at artificial intelligence sites in Israel by the year 2030.\n\nThe announcement highlights the growing scale of computational investments and technology deployments in the region over the coming years.\n\nWhat do you think about the rapid expansion of artificial intelligence infrastructure globally? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Nvidia #ArtificialIntelligence #Israel\n\n📸 Indrajit Das / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-01T01:43+05:00",
@@ -23,5 +23,21 @@
   ],
   "issue": 220,
   "decided_at": "2026-12-01T02:01+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186161064988633",
+      "post_id": "790959357430859_122186161088988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186161064988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/927920770_122186161070988633_6983152863235113225_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGp6A5jrDBxYTgONxYX0fZOQj1MzsUT3IRCPUzOxRPchDM7xWN0vQa9BIh7Yz-nuYMkM74uWM6P0CsAwpKTMu61&_nc_ohc=tTsHcZjoaugQ7kNvwE9B-6o&_nc_oc=AdqBfJDjSOu4OxlLknZhPTWvoaMWkjLHF2UABMcKP_F-W2rI0t7I8rLv9e65AVWJE0c&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=1NyHoCQOc1WOWiiZhVR3Ow&_nc_tpa=Q5bMBQLd02Ui1tEuXWHbWmoA8ykqIyGg8S1v-e8w3oxQTZyLRZ12eUzpNYbV_VurmXDygEL9R7Rz4ZFbog&oh=00_AQXSfjbkfZotMvwkVz9OSjkhUh4tZdBVqxFFMnu7SevuOA&oe=6B1408A4"
+    },
+    "instagram": {
+      "media_id": "18327275920303042",
+      "permalink": "https://www.instagram.com/p/DgY_xWUjijB/"
+    },
+    "story": {
+      "media_id": "18125006857942104"
+    }
+  },
+  "published_at": "2026-12-01T08:18+05:00"
 }
