@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "soared by over 1000 percent",
   "caption": "UK military equipment sales to the UAE jumped dramatically after the conflict in Sudan began.\n\nAccording to UK Department of Business and Trade figures analysed by Middle East Eye, authorised value of military exports categorised as ML10 increased from 4.6m pounds in 2023 to at least 84.5m pounds.\n\nCampaign Against Arms Trade researchers stated that the British government failed to hold the United Arab Emirates to account regarding arms supplies.\n\nA British government spokesperson said there is no evidence of UK weapons being used in Sudan and that all export licences are assessed for the risk of diversion.\n\nShould governments halt arms sales to countries involved in regional conflicts? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #SudanWar #UKArmsSales #UAE\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T20:35+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 240,
   "decided_at": "2026-12-01T20:52+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186242664988633",
+      "post_id": "790959357430859_122186242688988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186242664988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/928522064_122186242670988633_5508642478056934464_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFXJKIjrXkczpkatTWsaOGI7cLDz8UVl6_twsPPxRWXr3il6NG-P9AjmRkWh7xp4m8zIsgo4Teb743LRn_DzETs&_nc_ohc=TespgcxIWRYQ7kNvwERctuK&_nc_oc=AdqnYvg_Le_LAEADrBZ1fbOo_-C6cY6PmR08MtJoHS0_jvIQbEXI-j498bWJoMYILiY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=HiiXc8zbLWTkY0EJVgMc5g&_nc_tpa=Q5bMBQIII91KvC9dQCPHssUoHeGaYbXVfwU_qx8KTUZE3xLJRHxF1_-EbVgEMMmPt8g88hOtT8OkqeOpMg&oh=00_AQUDFjkZRNCHyVaZcT3SYHUhRv5ZBUdGauE-tVRVvbYVdA&oe=6B14CF24"
+    },
+    "instagram": {
+      "media_id": "17945287395380500",
+      "permalink": "https://www.instagram.com/p/Dgah20UDLdk/"
+    },
+    "story": {
+      "media_id": "18035186534919317"
+    }
+  },
+  "published_at": "2026-12-01T22:35+05:00"
 }
