@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "risk de@th",
   "caption": "Former Bangladeshi Prime Minister Sheikh Hasina said she is ready to risk de@th and cross the land border from India to return home on December 16, according to Dawn and Reuters. 🇦🇹\n\nDhaka declined to issue her a new passport or arrange a flight home from exile, and she has been sentenced to de@th in her absence for ordering a crackdown on a student led uprising, which the United Nations said k!lled up to 1,400 people, though Hasina has denied ordering the crackdown.\n\nAccording to Reuters, Hasina stated that the decision is hers and she will act according to the circumstances, while Bangladesh has demanded that India extradite her as a convict rather than let her return voluntarily.\n\nThe planned return adds pressure to the government of Prime Minister Tarique Rahman, and Border Guard Bangladesh remains on alert to prevent illegal entry via the land border according to officials.\n\nWould her return spark a major political crisis in Bangladesh? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SheikhHasina #Bangladesh #Dhaka",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-01T16:57+05:00",
@@ -28,5 +28,21 @@
   ],
   "issue": 234,
   "decided_at": "2026-12-01T17:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186213522988633",
+      "post_id": "790959357430859_122186213546988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186213522988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935412748_122186213528988633_7285022746361123799_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHJaep-0Ry2pJ1tqUfRxcXxkfteUROsOn6R-15RE6w6fj8scO8DlRwyj-ZfxUb-MThIhK9X39e6TEL9G_i-5gxj&_nc_ohc=iWUWuybzgt0Q7kNvwEmnQDj&_nc_oc=AdrTfoYRJJS7LCUTOvSDfMSQnIq5NVc-eylRcoenBOlOagp0sIMHg2gsFsQGR3S6Hds&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=DX4auyWqint4GTKEqIt_rQ&_nc_tpa=Q5bMBQKfLaLV5Yfj5A1tbvEJEk5uGKDen_g_GhyTNMt4VSHNiWDfKube1HUYPGiOJkK0BVZlv89sXdU2Uw&oh=00_AQXzBDY19Mzz_D7LCy-VxCXT5tlGWyJiXPPMWN7-xvzeqQ&oe=6B148726"
+    },
+    "instagram": {
+      "media_id": "18008678361007955",
+      "permalink": "https://www.instagram.com/p/DgZ97haFYWR/"
+    },
+    "story": {
+      "media_id": "18136123999894401"
+    }
+  },
+  "published_at": "2026-12-01T17:21+05:00"
 }

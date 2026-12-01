@@ -2,152 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T17:21:27.244313+05:00",
-   "words": [
-    "arrest",
-    "arrested",
-    "attack",
-    "bank",
-    "family's",
-    "foundations",
-    "hasharon",
-    "homes",
-    "idf",
-    "imminent",
-    "palestinian",
-    "palestinians",
-    "planning",
-    "police",
-    "ramat",
-    "settlers",
-    "smash",
-    "terror",
-    "west"
-   ],
-   "headline": "3 Palestinians arrested in West Bank for planning imminent terror attack — IDF"
-  },
-  {
-   "at": "2026-11-27T17:21:28.464532+05:00",
-   "words": [
-    "accuses",
-    "acting",
-    "already",
-    "arrogance",
-    "arrogant",
-    "charge",
-    "macron",
-    "pen",
-    "she",
-    "slams",
-    "speaking",
-    "won"
-   ],
-   "headline": "Macron accuses ‘arrogant’ Le Pen of speaking as if she already won"
-  },
-  {
-   "at": "2026-11-27T17:21:29.434602+05:00",
-   "words": [
-    "bankrupt",
-    "family",
-    "home",
-    "indian",
-    "london",
-    "sale",
-    "save",
-    "steel",
-    "struggle",
-    "tycoon"
-   ],
-   "headline": "Bankrupt Indian steel tycoon’s family struggle to save London home from sale"
-  },
-  {
-   "at": "2026-11-27T17:21:30.581926+05:00",
-   "words": [
-    "among",
-    "four",
-    "gaza",
-    "idf",
-    "killed",
-    "oct",
-    "operatives",
-    "perpetrators",
-    "strikes",
-    "terror"
-   ],
-   "headline": "IDF: Four Oct. 7 perpetrators among 10 terror operatives killed in Gaza strikes"
-  },
-  {
-   "at": "2026-11-27T17:21:31.816777+05:00",
-   "words": [
-    "checks",
-    "dog",
-    "drone",
-    "endangered",
-    "health",
-    "orcas",
-    "perform",
-    "poop",
-    "scientists",
-    "sniffing",
-    "using"
-   ],
-   "headline": "Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas"
-  },
-  {
-   "at": "2026-11-27T17:21:32.734300+05:00",
-   "words": [
-    "cancer",
-    "clip",
-    "diagnosis",
-    "documentary",
-    "princess",
-    "wales"
-   ],
-   "headline": "Princess of Wales on her cancer diagnosis in new documentary clip"
-  },
-  {
-   "at": "2026-11-27T17:21:33.951668+05:00",
-   "words": [
-    "carers",
-    "investigation",
-    "politicians",
-    "react",
-    "sky",
-    "young"
-   ],
-   "headline": "Politicians react to Sky News investigation into young carers"
-  },
-  {
-   "at": "2026-11-27T17:21:34.702418+05:00",
-   "words": [
-    "along",
-    "border",
-    "conducts",
-    "inspection",
-    "iran",
-    "iraq",
-    "operation",
-    "reconnaissance"
-   ],
-   "headline": "Iraq conducts reconnaissance, inspection operation along border with Iran"
-  },
-  {
-   "at": "2026-11-27T17:21:35.659598+05:00",
-   "words": [
-    "abdulaziz",
-    "crown",
-    "cup",
-    "international",
-    "jockeys",
-    "king",
-    "lures",
-    "prince",
-    "racecourse",
-    "star"
-   ],
-   "headline": "Crown Prince Cup lures star international jockeys to King Abdulaziz Racecourse"
-  },
-  {
    "at": "2026-11-27T17:28:40.578007+05:00",
    "words": [
     "across",
@@ -27473,7 +27327,8 @@
   "2026-12-01T12:15+05:00",
   "2026-12-01T15:27+05:00",
   "2026-12-01T16:28+05:00",
-  "2026-12-01T17:09+05:00"
+  "2026-12-01T17:09+05:00",
+  "2026-12-01T17:21+05:00"
  ],
  "photos": [
   {
@@ -28225,7 +28080,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Statue_women_marble_rhodes.jpg"
   }
  ],
- "drip_until": "2026-12-01T17:35:23.201202+05:00",
+ "drip_until": "2026-12-01T17:40:34.343077+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
