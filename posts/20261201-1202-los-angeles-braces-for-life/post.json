@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "life threatening",
   "caption": "Southern California residents are facing severe weather alerts as a powerful winter storm brings life threatening flash floods and mandatory evacuations.\n\nAccording to the BBC, Los Angeles Mayor Karen Bass declared a state of emergency on Monday and urged residents to take the storm very seriously. Evacuation orders are currently in effect for vulnerable burn scar areas that face high risks of dangerous mud and debris flows.\n\nThe US National Weather Service projects a high risk of excessive rainfall, with coastal areas expecting up to 4 inches of rain in a 24 hour period. Meteorologists warn that the storm could bring damaging winds, thunderstorms, and potential tornadoes.\n\nThis weather emergency follows a 5.0 magnitude earthquake that struck the region over the weekend, along with record high tides that recently battered coastal areas.\n\nHave you or anyone you know been impacted by these extreme weather events in California? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #LosAngeles #CaliforniaStorm #BreakingNews\n\n📸 Bart Everson / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-01T12:02+05:00",
@@ -22,5 +22,23 @@
     "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEllcVFOWnc2TWZfcGFuaHNEMzBqTFNocU1JQmg1d0JMY1E1S19kYWozSDB2Y0xPamRXZ0FpN24zSkp3d3h5eGJhdTZnSm1LNXBEZUdzTnJQYXA0UDVmWXo5bWhlT2VvM3Bxc1pqQWdnTnlvM21qT2w0MEpGLWFCdnFnOElUUlRicmw1a3l4NUpzNWEwZ3NqOG1jOWdheGM0VDRkX00yMHNsM0l3QkhOYTBacURPN3BJWFBz?oc=5"
   ],
-  "issue": 227
+  "issue": 227,
+  "decided_at": "2026-12-01T12:15+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186181188988633",
+      "post_id": "790959357430859_122186181212988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186181188988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930668122_122186181194988633_3523155418299028893_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFO8gc5mNOtRb3MPi8kBaquJOYXsbN4AcEk5hexs3gBwbS1vRWOLFFkBztyJMgN89F22vZx_KCm71tvq3vggAED&_nc_ohc=tZlvNDJP1JkQ7kNvwFgDgR9&_nc_oc=AdoCXt_9quPn9ANHft-v5jjAMsOTO7B_wXIOV6vosFJg_JFGre1VsA5XXlOYBBGVxzE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=6YHqGqK3YgVAOS8i3tVy-Q&_nc_tpa=Q5bMBQImpjDN7srKbRG5MFwjHy4yk4qEtEiM-Lo77UlN7GK3CSWgsovFLD1K1SR7tqV4XJNUp5jvsTsP4w&oh=00_AQUCDzGHp1rQ1LL9y52ZGQiOqhlg3YbO8g2wEi5DgH-DVQ&oe=6B142F39"
+    },
+    "instagram": {
+      "media_id": "17963332041016716",
+      "permalink": "https://www.instagram.com/p/DgZa5LFDhg5/"
+    },
+    "story": {
+      "media_id": "18124405942975637"
+    }
+  },
+  "published_at": "2026-12-01T12:15+05:00"
 }
