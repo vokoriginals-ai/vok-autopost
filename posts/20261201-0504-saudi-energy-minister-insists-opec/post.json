@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "not breaking up",
   "caption": "Saudi Energy Minister Prince Abdulaziz bin Salman has firmly dismissed claims that the oil producing bloc is falling apart. 🛢️\n\nAccording to Middle East Eye, the minister stated in an interview with CNBC on Monday that cooperation among members of the Organization of the Petroleum Exporting Countries remains essential to stabilising global oil markets.\n\nPrince Abdulaziz bin Salman added that there is still clear merit in working together and that the group's cohesion is vital for ensuring overall market stability.\n\nHow will these developments impact global fuel prices going forward?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #SaudiArabia #OPEC #OilMarket\n\n📸 MrsBrown / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-01T05:04+05:00",
@@ -23,5 +23,21 @@
   ],
   "issue": 222,
   "decided_at": "2026-12-01T05:24+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186165696988633",
+      "post_id": "790959357430859_122186165720988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186165696988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/930222832_122186165702988633_5959296331026199419_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE4mFhShTCwBguquSrIZ0jrBee4blqCCb0F57huWoIJvRtSd6rv36O0mWD8n-3RFgVAQc_jCWF6t5sHvHD91W2b&_nc_ohc=BVoSP69FsYoQ7kNvwHIAcdO&_nc_oc=AdqSI02sh3vLllYNv9oc0LfvXkxgpuLaBQ4IOiRin6t6s_xyrAcI1eWoH4Q6lPb0EpI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=SBdXIqx2htRkQDUvGc1QRw&_nc_tpa=Q5bMBQJyCL3UcqhX3RrItL5-6xVIw9TWIHVv4-V-Jm2qhDJWu5dRgozQVYjkfMyUx7pir0kurQaNJDHxzw&oh=00_AQXIw9V-IeDyF-x-S8vQDKq5M4j1JwKwwsqaojHtnDSFvQ&oe=6B142FE2"
+    },
+    "instagram": {
+      "media_id": "18146977000609329",
+      "permalink": "https://www.instagram.com/p/DgZGf6MjD_0/"
+    },
+    "story": {
+      "media_id": "17882444271651348"
+    }
+  },
+  "published_at": "2026-12-01T09:17+05:00"
 }
