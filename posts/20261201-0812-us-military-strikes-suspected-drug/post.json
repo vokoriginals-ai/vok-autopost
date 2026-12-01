@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "six people de@d",
   "caption": "Six people have d!ed after a US military strike hit a suspected dr*g smuggling vessel in the Caribbean region. According to Reuters and Republic World, the operation targeted the boat over narcotics trafficking suspicions.\n\nAuthorities confirmed that six individuals lost their lives during the military action at sea. Further details regarding the identity of the vessel and the exact location have not yet been fully detailed by officials.\n\nWhat are your thoughts on this military operation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #USMilitary #Caribbean #BreakingNews",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-01T08:12+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 225,
   "decided_at": "2026-12-01T08:23+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186162270988633",
+      "post_id": "790959357430859_122186162294988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186162270988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931884268_122186162276988633_703511544696484992_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGKDpYlmpFWrITmcGmJziN14F1pLN_uYNLgXWks3-5g0vgrpXdwbDi-l_cKdcdNhvDg41gxYRNSfAazIU9t7GAV&_nc_ohc=kbUVyx6QdIcQ7kNvwFd7dZh&_nc_oc=AdqLgoNsPz0iYw-X-PNyhgCK6hLaDCZkENCxNkKVu5MYKFJ0mbX9EKXI8LWt1g1j_DQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=reMMvV5assFCOzpkExO6fg&_nc_tpa=Q5bMBQJpcR54To4moNkwdgLCI6DxkOrEiz4lsz1ysduSUI8m9pzz2056FGFrxkwht4WoUPORkQYMLuZ6Dg&oh=00_AQWkM9-Y9NCES8YltNoniZSjZ2ha2ouLpc-IjCedeWU_Cw&oe=6B141459"
+    },
+    "instagram": {
+      "media_id": "18113944844237845",
+      "permalink": "https://www.instagram.com/p/DgZBD-oFyvb/"
+    },
+    "story": {
+      "media_id": "18142582843729327"
+    }
+  },
+  "published_at": "2026-12-01T08:29+05:00"
 }
