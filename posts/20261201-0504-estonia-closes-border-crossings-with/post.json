@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "closes border crossings",
   "caption": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.\n\nAccording to the BBC, Interior Minister Igor Taro said the frontier would reopen if Russia ended its war in Ukraine and its actions against European countries. Russian government spokesperson Maria Zakharova accused Estonia of trying to erect a new Iron Curtain and stated that Russia would retaliate with political and diplomatic measures.\n\nEstonian Prime Minister Kristen Michal said the decision was linked to a series of hostile activities by Russia, following an attempted arson attack in Viimsi that authorities blamed on Russian intelligence. Families living near the border in Narva now face difficult choices as loved ones are separated by the sudden closure.\n\nHow would you handle being separated from family by a sudden border closure? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Estonia #Russia #BorderClosure\n\n📸 LHOON / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T05:05+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 223,
   "decided_at": "2026-12-01T05:24+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186147462988633",
+      "post_id": "790959357430859_122186147486988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186147462988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/929017835_122186147468988633_8583462376278003427_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG4ugVvG_yNwaROWn_jHvEaE0MAMIQTwAQTQwAwhBPABJrjbCcpqqqUrU9_2TXTPsv5V9Kcj_Gv3vQpOzQ-hDPD&_nc_ohc=_5lFqanvkUcQ7kNvwERuD91&_nc_oc=AdoQbQ6EL0srv7O4jXsubCTMCLkz5Tdv9Y35AdYQ-J0QxJbTI3o5B4Dnoua0n5KZwHM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=YK03a_2qh87py0cxi_uP2g&_nc_tpa=Q5bMBQJQQaSkpBe8IdqpzRl7LojiMcxHY6hW9Mi55sD_thnlVjEeyxMUDqc4FP6JpYInDkPKPst_7vUzTA&oh=00_AQUb6YcM11XgZBK6UBa5f_70MQZMDYfmNGILH0mk6m8ODw&oe=6B13FEBD"
+    },
+    "instagram": {
+      "media_id": "17892930441527446",
+      "permalink": "https://www.instagram.com/p/DgY0V16jinl/"
+    },
+    "story": {
+      "media_id": "18117090563621874"
+    }
+  },
+  "published_at": "2026-12-01T06:38+05:00"
 }
