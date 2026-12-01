@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T20:44:20.507442+05:00",
-   "words": [
-    "challenge",
-    "deal",
-    "democrats",
-    "faces",
-    "giving",
-    "nuclear",
-    "opening",
-    "republicans",
-    "rethink",
-    "safeguards",
-    "saudi",
-    "senate",
-    "tariffs",
-    "test",
-    "trump"
-   ],
-   "headline": "Trump’s Saudi nuclear deal faces Senate test as Democrats challenge safeguards"
-  },
-  {
-   "at": "2026-11-27T20:44:21.915139+05:00",
-   "words": [
-    "ahli",
-    "center",
-    "claim",
-    "hamas",
-    "hospital",
-    "interrogation",
-    "israeli",
-    "ridiculous",
-    "used"
-   ],
-   "headline": "Hamas says Israeli claim that it used Al-Ahli hospital as interrogation center is 'ridiculous'"
-  },
-  {
-   "at": "2026-11-27T20:44:39.580075+05:00",
-   "words": [
-    "army",
-    "defects",
-    "intelligence",
-    "officer",
-    "pledges",
-    "rsf",
-    "senior",
-    "sudanese",
-    "support"
-   ],
-   "headline": "Senior RSF intelligence officer defects, pledges support for Sudanese army"
-  },
-  {
-   "at": "2026-11-27T20:44:40.954139+05:00",
-   "words": [
-    "attacks",
-    "bahraini",
-    "broadcaster",
-    "houthi",
-    "leader's",
-    "licence",
-    "october",
-    "praising",
-    "speech",
-    "stripped"
-   ],
-   "headline": "Bahraini broadcaster stripped of UK licence over Houthi leader's speech praising October 7 attacks"
-  },
-  {
-   "at": "2026-11-27T20:45:11.964734+05:00",
-   "words": [
-    "bahrain",
-    "base",
-    "faces",
-    "future",
-    "heavy",
-    "iran",
-    "naval",
-    "strikes",
-    "uncertain"
-   ],
-   "headline": "After heavy strikes by Iran, U.S. naval base in Bahrain faces uncertain future"
-  },
-  {
-   "at": "2026-11-27T20:45:13.533257+05:00",
-   "words": [
-    "bowed",
-    "freezing",
-    "john",
-    "sets",
-    "simpson",
-    "ukraine",
-    "unbroken",
-    "weather"
-   ],
-   "headline": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in"
-  },
-  {
-   "at": "2026-11-27T20:45:14.990333+05:00",
-   "words": [
-    "crash",
-    "egypt",
-    "funeral",
-    "held",
-    "prayers",
-    "tanker",
-    "victims"
-   ],
-   "headline": "Funeral prayers held for 31 victims of Egypt tanker crash"
-  },
-  {
-   "at": "2026-11-27T20:45:37.593660+05:00",
-   "words": [
-    "edwards",
-    "hearing",
-    "huw",
-    "interest",
-    "we"
-   ],
-   "headline": "'We have no interest' in hearing from Huw Edwards, says No 10"
-  },
-  {
-   "at": "2026-11-27T20:45:38.375549+05:00",
-   "words": [
-    "carve",
-    "itself",
-    "libya",
-    "niche",
-    "role",
-    "seeking",
-    "turkiye"
-   ],
-   "headline": "Turkiye seeking to carve out a niche role for itself in Libya"
-  },
-  {
    "at": "2026-11-27T21:06:55.098977+05:00",
    "words": [
     "bleeding",
@@ -28080,7 +27947,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:2024_Frumin_House_01.jpg"
   }
  ],
- "drip_until": "2026-12-01T21:01:56.219039+05:00",
+ "drip_until": "2026-12-01T21:07:36.162326+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
