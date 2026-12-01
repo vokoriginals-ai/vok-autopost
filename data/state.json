@@ -2,86 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T03:45:47.989473+05:00",
-   "words": [
-    "bosnia",
-    "camps",
-    "compensate",
-    "croatia",
-    "montenegro",
-    "victims",
-    "wartime"
-   ],
-   "headline": "Montenegro to compensate victims of wartime camps in Croatia, Bosnia"
-  },
-  {
-   "at": "2026-11-28T03:45:48.814395+05:00",
-   "words": [
-    "channel",
-    "english",
-    "free",
-    "ndtv",
-    "online",
-    "streaming"
-   ],
-   "headline": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News"
-  },
-  {
-   "at": "2026-11-28T03:45:50.155757+05:00",
-   "words": [
-    "ask",
-    "canadian",
-    "kill",
-    "man",
-    "people",
-    "products",
-    "prosecutors",
-    "sold",
-    "themselves",
-    "used"
-   ],
-   "headline": "Prosecutors ask for 25 years for Canadian man who sold products used by 93 people to kill themselves"
-  },
-  {
-   "at": "2026-11-28T03:45:51.031052+05:00",
-   "words": [
-    "band",
-    "benched",
-    "game",
-    "marching",
-    "officials",
-    "prank",
-    "ucla",
-    "usc",
-    "vandalism"
-   ],
-   "headline": "USC marching band benched for UCLA game after vandalism prank, officials say"
-  },
-  {
-   "at": "2026-11-28T03:45:51.927898+05:00",
-   "words": [
-    "billion",
-    "deal",
-    "fidium",
-    "talks",
-    "verizon"
-   ],
-   "headline": "Verizon in talks over $6 billion deal for Fidium, FT reports"
-  },
-  {
-   "at": "2026-11-28T03:45:57.711815+05:00",
-   "words": [
-    "bet",
-    "don",
-    "fix",
-    "israel",
-    "right",
-    "spain",
-    "ties"
-   ],
-   "headline": "Don’t Bet on Spain’s Right to Fix Ties With Israel"
-  },
-  {
    "at": "2026-11-28T04:07:12.618458+05:00",
    "words": [
     "agents",
@@ -27325,7 +27245,8 @@
   "2026-12-02T00:57+05:00",
   "2026-12-02T01:09+05:00",
   "2026-12-02T02:13+05:00",
-  "2026-12-02T03:00+05:00"
+  "2026-12-02T03:00+05:00",
+  "2026-12-02T03:45+05:00"
  ],
  "photos": [
   {
@@ -28133,7 +28054,7 @@
    "page": "https://pixabay.com/photos/stuttgart-stammheim-jail-4208323/"
   }
  ],
- "drip_until": "2026-12-02T04:03:15.497101+05:00",
+ "drip_until": "2026-12-02T04:03:15.511530+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",

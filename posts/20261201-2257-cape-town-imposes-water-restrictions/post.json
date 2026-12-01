@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "water restrictions",
   "caption": "Cape Town has introduced strict water restrictions as El Nino weather patterns threaten parts of South Africa 💧\n\nAccording to AP News and Arab News, the local authorities are taking preventive measures to manage water consumption.\n\nEl Nino conditions are expected to bring lower rainfall and warmer temperatures to the region.\n\nOfficials are urging residents to conserve water immediately to avoid severe shortages.\n\nHow does your city manage water during severe droughts? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #CapeTown #WaterCrisis #ElNino\n\n📸 Hila12398 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T22:57+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 247,
   "decided_at": "2026-12-01T23:13+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186266994988633",
+      "post_id": "790959357430859_122186267018988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186266994988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931421954_122186267000988633_8735945091437084307_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE8h43cQ6CWJ-j-oJTLAEkpitOEqOCMLr-K04So4Iwuv2mxrrTuvKb7HWUWaBApG33jHfyVpzxp7wojik7TW7-z&_nc_ohc=Pk1dPheMFKgQ7kNvwEgro7n&_nc_oc=Adpc2Z_xzSNimVuMGEl4cLcUsSC3WSna74WVDGJtyDICqYTOHt6hy3v6MgUQ1G5vUg0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=L219XisLoAXuo1rVEAv28A&_nc_tpa=Q5bMBQLcAntFZuo_BGmYR_db3l2Tvbu9i1SJ6UV-V1nmnUnxPJf048D5s2nlY9M1C3j6Pgz8iUz3inISPg&oh=00_AQWOPlsllDAbtpb5aX4i4xbQYH6ArY8xIgMmaUwlGxIVUQ&oe=6B152FB2"
+    },
+    "instagram": {
+      "media_id": "17979089849938606",
+      "permalink": "https://www.instagram.com/p/DgbFY7gDQld/"
+    },
+    "story": {
+      "media_id": "18366665587221116"
+    }
+  },
+  "published_at": "2026-12-02T03:45+05:00"
 }
