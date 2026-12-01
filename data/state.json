@@ -2,158 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T22:54:17.286598+05:00",
-   "words": [
-    "advance",
-    "atlantic",
-    "big",
-    "both",
-    "chipmakers",
-    "close",
-    "erratic",
-    "european",
-    "extend",
-    "eyes",
-    "fed",
-    "gains",
-    "gold",
-    "hike",
-    "keep",
-    "linger",
-    "miners",
-    "pares",
-    "rebound",
-    "recover",
-    "recovery",
-    "rise",
-    "risks",
-    "selloff",
-    "shares",
-    "sharp",
-    "sides",
-    "stocks",
-    "street",
-    "tech",
-    "three",
-    "track",
-    "wall",
-    "weekly"
-   ],
-   "headline": "European stocks rise at weekly close as tech shares rebound on both sides of Atlantic"
-  },
-  {
-   "at": "2026-11-27T22:54:18.273315+05:00",
-   "words": [
-    "art",
-    "arts",
-    "cambridge",
-    "conquering",
-    "festival",
-    "hosts",
-    "islamic",
-    "prejudice"
-   ],
-   "headline": "How the Cambridge Festival of Islamic Art is conquering prejudice"
-  },
-  {
-   "at": "2026-11-27T22:54:19.408650+05:00",
-   "words": [
-    "buyers",
-    "congestion",
-    "is",
-    "property",
-    "traffic",
-    "turn",
-    "uae"
-   ],
-   "headline": "UAE Property: 'Is traffic congestion a turn-off for buyers?'"
-  },
-  {
-   "at": "2026-11-27T22:54:20.212943+05:00",
-   "words": [
-    "glamping",
-    "milky",
-    "quaa",
-    "review",
-    "spot",
-    "star",
-    "studded",
-    "uae's",
-    "way"
-   ],
-   "headline": "Review: Star-studded glamping at Al Quaa, the UAE's Milky Way spot"
-  },
-  {
-   "at": "2026-11-27T22:54:20.980148+05:00",
-   "words": [
-    "arabic",
-    "belonging",
-    "evokes",
-    "ideas",
-    "khayma",
-    "shelter",
-    "word"
-   ],
-   "headline": "Arabic word of the week: 'Khayma' evokes ideas of shelter and belonging"
-  },
-  {
-   "at": "2026-11-27T22:54:21.808971+05:00",
-   "words": [
-    "birthplace",
-    "craft",
-    "demise",
-    "glassblower",
-    "laments",
-    "master",
-    "syrian"
-   ],
-   "headline": "Syrian master glassblower laments demise of craft in its birthplace"
-  },
-  {
-   "at": "2026-11-27T22:54:22.796172+05:00",
-   "words": [
-    "change",
-    "delayed",
-    "ground",
-    "justice",
-    "little",
-    "rohingya",
-    "verdict"
-   ],
-   "headline": "Justice delayed: why the Rohingya verdict may change little on the ground"
-  },
-  {
-   "at": "2026-11-27T22:54:23.528473+05:00",
-   "words": [
-    "arrive",
-    "canary",
-    "hundreds",
-    "islands",
-    "migrants",
-    "rescuers",
-    "spanish",
-    "treat"
-   ],
-   "headline": "Spanish rescuers treat migrants as hundreds arrive in Canary Islands"
-  },
-  {
-   "at": "2026-11-27T22:54:24.364487+05:00",
-   "words": [
-    "13000",
-    "air",
-    "airshow",
-    "attended",
-    "force",
-    "holds",
-    "indian",
-    "pune",
-    "special",
-    "students",
-    "vantage"
-   ],
-   "headline": "'13000 Students Attended': Indian Air Force Holds Special Airshow in Pune | Vantage"
-  },
-  {
    "at": "2026-11-27T23:01:36.266633+05:00",
    "words": [
     "building",
@@ -27182,6 +27030,51 @@
     "tracks"
    ],
    "headline": "Government fast-tracks law to ban ticket touting"
+  },
+  {
+   "at": "2026-12-01T22:56:30.461051+05:00",
+   "words": [
+    "according",
+    "actor",
+    "age",
+    "aged",
+    "away",
+    "british",
+    "caine",
+    "career",
+    "decades",
+    "died",
+    "dies",
+    "end",
+    "extraordinary",
+    "family",
+    "legendary",
+    "marking",
+    "michael",
+    "oscar",
+    "passed",
+    "peacefully",
+    "seven",
+    "sir",
+    "spanning",
+    "winning"
+   ],
+   "headline": "Oscar-winning actor Sir Michael Caine dies"
+  },
+  {
+   "at": "2026-12-01T22:57:13.888602+05:00",
+   "words": [
+    "africa",
+    "cape",
+    "imposes",
+    "looms",
+    "parts",
+    "restrictions",
+    "south",
+    "town",
+    "water"
+   ],
+   "headline": "Cape Town imposes water restrictions as El Niño looms over parts of South Africa"
   }
  ],
  "published": [
@@ -28070,6 +27963,10 @@
   {
    "at": "2026-12-01T22:34:34.344038+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Federal_Supreme_Court_of_Switzerland,_2020_(cropped).jpg"
+  },
+  {
+   "at": "2026-12-01T22:57:29.741097+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_Cityscape.jpg"
   }
  ],
  "drip_until": "2026-12-01T23:11:10.729412+05:00",
