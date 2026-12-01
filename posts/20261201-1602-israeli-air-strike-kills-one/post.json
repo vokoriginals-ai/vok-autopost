@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!lls one person",
   "caption": "An Israeli air strike has k!lled at least one person and wounded many others near Gaza. 🇮🇱\n\nAccording to Al Jazeera, a source at Al Awda Hospital stated that the strike hit an area west of Nuseirat camp in central Gaza.\n\nDetails regarding the full extent of the injuries and the exact circumstances of the strike are still emerging from local medical sources.\n\nHow many more civilian areas must suffer before a lasting ceasefire is reached in the region?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Israel #MiddleEast\n\n📸 Mujaddara / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T16:02+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 231,
   "decided_at": "2026-12-01T16:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186218808988633",
+      "post_id": "790959357430859_122186218832988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186218808988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930286110_122186218814988633_3762606626844153613_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGJfrwvwjoQrlJb_xBnbNvrfZdw8zmwXyl9l3DzObBfKe1kSDjMQQH9jlhuajwsLamsmIc7S3mh3aRhPdzd7fkX&_nc_ohc=vXetdjRppdQQ7kNvwGmdp7_&_nc_oc=AdoDfV3WhbbuId2i5ehcuQKG10QIo4xuFAN6_HBpZXNxL6ejaOoNbAK7omrwzZ3xgso&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=HBHA4aPjREzHMrWwjo2flg&_nc_tpa=Q5bMBQJ9kaHlPMN1PA6dZRPYzDmC2BBAYvflr4GAVdCFwaNuzUoWUg_WGGJxIhopL6Z8ONO7p6dDo0Nn5w&oh=00_AQUz-XbpHamn8MVMRDmMw-JTYlOWUjmLjOTVZmrLypeZWw&oe=6B14B534"
+    },
+    "instagram": {
+      "media_id": "18112599518189268",
+      "permalink": "https://www.instagram.com/p/DgaFThtj6cV/"
+    },
+    "story": {
+      "media_id": "17895185418457683"
+    }
+  },
+  "published_at": "2026-12-01T18:25+05:00"
 }
