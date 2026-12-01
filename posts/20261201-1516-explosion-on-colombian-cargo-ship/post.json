@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "injures 15 people",
   "caption": "An explosion on a cargo ship near Colombia has left people injured and missing. 🚨\n\nAccording to AP News, an explosion on a Colombian cargo ship has injured 15 people and left 6 people unaccounted for.\n\nAuthorities and rescue teams are responding to the incident at sea, though further details about the cause of the blast are not yet confirmed.\n\nWhat do you think caused this sudden maritime accident? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Colombia #CargoShip #Explosion",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-01T15:17+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZnNaVG5DZ09oVUdTemdLMWVZc2dXVm1qXzdSOEpDVWg1YW9jYlptZkppV2hubGZLZXJyakNUajhna3doc3N5YjFCU0trRGlQZUwwemw0TlVleUlDLVIxckZkanNFUTg5bUR4NEpZa3JSZW9kYXhLcWVNX2dSaDVySEhOU1NTdUhEd1VQUTRVcFh0SXVkQURqUW93NEJRcGRLV0pKcThFRVBhNkU0NmZVNGVBZ2ZOcU84Q2ZDVlhaZl95Wmhacldfeg?oc=5"
   ],
-  "issue": 229
+  "issue": 229,
+  "decided_at": "2026-12-01T15:27+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186201918988633",
+      "post_id": "790959357430859_122186201942988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186201918988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/929684071_122186201924988633_5619002599898455855_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeET87oP-0YPknXbu1yHwCQXzXf_v_7DFynNd_-__sMXKY-DBVi5b7bI3n_4tNWg_yCDLKN39-9w5QZW7RAVLSP8&_nc_ohc=i2BFor8qF3QQ7kNvwGE1j0i&_nc_oc=AdpFC8ag-GBp1odXelDD6SWZu0vAyC00NIzhCOBM9MMrrJjO0fDTvpVvLKO7iREYuBM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8qSbWlbwT8y9lgKGKE9JVQ&_nc_tpa=Q5bMBQJyUC1Nd-el9spD7QT-mMErHg8VtsWpNIOoh7uBX6JvgVvSCfHpVQkHFyfDFejngcL_rctcVEyAag&oh=00_AQXwqP0P5kKse6FCt8yi8NyXPSSSsN35ez2NY54bRL8TqA&oe=6B1468B7"
+    },
+    "instagram": {
+      "media_id": "17987387030901521",
+      "permalink": "https://www.instagram.com/p/DgZw7aDIbFN/"
+    },
+    "story": {
+      "media_id": "18654613336005804"
+    }
+  },
+  "published_at": "2026-12-01T15:27+05:00"
 }
