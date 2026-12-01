@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "full scale persecution",
   "caption": "Italian foreign minister calls violence against Palestinians full scale persecution. 🇮🇹\n\nAccording to reports from Anadolu and Yeni Safak English, the Italian foreign minister has labeled the violence against Palestinians as full scale persecution.\n\nThe official remarks highlight growing international concern over the ongoing situation in the region.\n\nWhat message does this diplomatic shift send to global leaders?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Italy #Palestine #MiddleEast\n\n📸 Kaga tau / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T15:39+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 230,
   "decided_at": "2026-12-01T15:56+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186207462988633",
+      "post_id": "790959357430859_122186207486988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186207462988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933316653_122186207468988633_5880131968217164972_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHvNUrgjAMPDt0MmpPvXc4Qt_FrLkQjEqa38WsuRCMSpqROTHYNdCN6ouwkFoh_09jkSaslEmPeozMf1rPPeXUv&_nc_ohc=S2ywD8xtvq4Q7kNvwGXlpyX&_nc_oc=AdrnTSL2ZuzIoTQ9blrqRyLcMrx6wgDCGIVfgBdJSVAKgbH7fgfL99-ssgzynhRLdxM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=_rTCCdrhaJDKbRLLrWTZ6Q&_nc_tpa=Q5bMBQJqur0BZvn8Tp2KhXayOLjpGcOqOnXKl5CWywEu6VLTWpXsD32P-myOhpBlSjnynkHoiwQW0IjDnQ&oh=00_AQW-UeQBBGV8aCz6BAw6yGKljznwsiDwF7_KbEH5dnCsCA&oe=6B14869E"
+    },
+    "instagram": {
+      "media_id": "18663775282047733",
+      "permalink": "https://www.instagram.com/p/DgZ34pdj8F7/"
+    },
+    "story": {
+      "media_id": "17960450226276947"
+    }
+  },
+  "published_at": "2026-12-01T16:28+05:00"
 }
