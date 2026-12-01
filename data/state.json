@@ -2,94 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T04:36:58.660048+05:00",
-   "words": [
-    "canada",
-    "palestinian",
-    "qatar",
-    "reaffirm",
-    "recovery",
-    "rights",
-    "support",
-    "syria"
-   ],
-   "headline": "Qatar, Canada reaffirm support for Syria’s recovery, Palestinian rights"
-  },
-  {
-   "at": "2026-11-28T04:36:59.539468+05:00",
-   "words": [
-    "airstrikes",
-    "dies",
-    "explosion",
-    "hit",
-    "official",
-    "provinces",
-    "security",
-    "sustained",
-    "wounds",
-    "yemeni"
-   ],
-   "headline": "Airstrikes hit 4 Yemeni provinces as security official dies from wounds sustained in explosion"
-  },
-  {
-   "at": "2026-11-28T04:37:09.035083+05:00",
-   "words": [
-    "limits",
-    "mexico",
-    "politically",
-    "popular",
-    "strategy",
-    "wage",
-    "weighs"
-   ],
-   "headline": "Mexico weighs the limits of politically popular wage strategy"
-  },
-  {
-   "at": "2026-11-28T04:38:36.856267+05:00",
-   "words": [
-    "backing",
-    "centre",
-    "far",
-    "give",
-    "government",
-    "party",
-    "right",
-    "stores",
-    "sweden",
-    "trouble"
-   ],
-   "headline": "Centre Party could give Sweden a government, but far-right backing stores up trouble"
-  },
-  {
-   "at": "2026-11-28T04:38:37.685313+05:00",
-   "words": [
-    "backs",
-    "iraq's",
-    "kurds",
-    "rise",
-    "tensions",
-    "trump",
-    "zaidi"
-   ],
-   "headline": "Trump backs Iraq's Al Zaidi as tensions rise with Kurds"
-  },
-  {
-   "at": "2026-11-28T04:39:37.964686+05:00",
-   "words": [
-    "acknowledged",
-    "cia",
-    "did",
-    "documents",
-    "newly",
-    "post",
-    "previously",
-    "released",
-    "suggest",
-    "waterboarding"
-   ],
-   "headline": "Newly released documents suggest CIA did more post-9/11 waterboarding than previously acknowledged"
-  },
-  {
    "at": "2026-11-28T05:00:53.722494+05:00",
    "words": [
     "200th",
@@ -27138,7 +27050,6 @@
   }
  ],
  "published": [
-  "2026-11-28T04:39+05:00",
   "2026-11-28T05:20+05:00",
   "2026-11-28T06:00+05:00",
   "2026-11-28T06:40+05:00",
@@ -27237,7 +27148,8 @@
   "2026-12-02T02:13+05:00",
   "2026-12-02T03:00+05:00",
   "2026-12-02T03:45+05:00",
-  "2026-12-02T04:28+05:00"
+  "2026-12-02T04:28+05:00",
+  "2026-12-02T04:39+05:00"
  ],
  "photos": [
   {
@@ -28049,7 +27961,7 @@
    "page": "https://pixabay.com/photos/coins-economy-economy-exchange-rate-8450635/"
   }
  ],
- "drip_until": "2026-12-02T04:54:12.588326+05:00",
+ "drip_until": "2026-12-02T04:59:20.853660+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
