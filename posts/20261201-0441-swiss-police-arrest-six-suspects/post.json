@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "arrest six suspects",
   "caption": "Swiss authorities have arrested six individuals in connection with an investigation into suspected Islamic State and Al Qaeda activity 🚨\n\nAccording to Reuters, the operation involved coordinated raids across Switzerland as part of an ongoing security probe.\n\nOfficials stated that the suspects are linked to radical networks and terr0r related activities.\n\nFurther details regarding specific plots or targets have not yet been released by investigators.\n\nWhat measures do you think European nations should take to counter underground terr0r networks? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Switzerland #Security #CounterTerrorism\n\n📸 Matti Blume / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T04:41+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 221,
   "decided_at": "2026-12-01T04:58+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186143004988633",
+      "post_id": "790959357430859_122186143034988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186143004988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/927257325_122186143010988633_4096409327135243772_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEF2CZ7BXyhpK8z02Q1x4B5GIl_3HykckwYiX_cfKRyTALYCjbL_HyWzvwHacu7bqqmJl7AlaNwCZ0cCcs8VGoL&_nc_ohc=pb6rzH1k9rwQ7kNvwG1Y-Yy&_nc_oc=AdrilWGXyG-1ZtGYCkNF3fwLdjp7lnQ7ZU_rYqz8eLFZJLGCnFwuiuUy1SjccwdLbkM&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=r0szzvTTqsxzWOvr5_187w&_nc_tpa=Q5bMBQKJjd4twKVbQ7l0mQAXOENpPfsfe_rAf4udztTlmHM_JABdI28s6utHWVSChmGLLbLLo5eS0-hbsg&oh=00_AQVT-QGE_nC7aP5uB-RBmL63t0ma9yt21_mF33PjW1zJQg&oe=6B140215"
+    },
+    "instagram": {
+      "media_id": "18063813578554970",
+      "permalink": "https://www.instagram.com/p/DgYuRIOFIS8/"
+    },
+    "story": {
+      "media_id": "17876648385637372"
+    }
+  },
+  "published_at": "2026-12-01T05:45+05:00"
 }
