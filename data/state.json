@@ -2,56 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T04:28:41.766385+05:00",
-   "words": [
-    "behind",
-    "china's",
-    "defied",
-    "drowned",
-    "rise",
-    "spectacular",
-    "they",
-    "voices"
-   ],
-   "headline": "Behind China's spectacular rise, voices who defied it say they are being drowned out"
-  },
-  {
-   "at": "2026-11-28T04:28:44.915183+05:00",
-   "words": [
-    "2020",
-    "board",
-    "copy",
-    "county",
-    "election",
-    "fbi",
-    "fulton",
-    "georgia's",
-    "give",
-    "ordered",
-    "records",
-    "seized",
-    "state"
-   ],
-   "headline": "Georgia's Fulton County ordered to give copy of 2020 election records seized by FBI to state board"
-  },
-  {
-   "at": "2026-11-28T04:28:53.799098+05:00",
-   "words": [
-    "borders",
-    "clinic",
-    "direct",
-    "doctors",
-    "gaza",
-    "hit",
-    "israeli",
-    "killed",
-    "staff",
-    "two",
-    "without"
-   ],
-   "headline": "Doctors Without Borders says two staff killed in Israeli 'direct hit' on Gaza clinic"
-  },
-  {
    "at": "2026-11-28T04:30:22.216035+05:00",
    "words": [
     "eisenkot",
@@ -27319,7 +27269,8 @@
   "2026-12-02T01:09+05:00",
   "2026-12-02T02:13+05:00",
   "2026-12-02T03:00+05:00",
-  "2026-12-02T03:45+05:00"
+  "2026-12-02T03:45+05:00",
+  "2026-12-02T04:28+05:00"
  ],
  "photos": [
   {
@@ -28131,7 +28082,7 @@
    "page": "https://pixabay.com/photos/coins-economy-economy-exchange-rate-8450635/"
   }
  ],
- "drip_until": "2026-12-02T04:42:39.247516+05:00",
+ "drip_until": "2026-12-02T04:47:47.604852+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",

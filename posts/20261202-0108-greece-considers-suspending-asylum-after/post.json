@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "suspending asylum",
   "caption": "More than 3000 migrants have arrived on the Greek island of Crete by boat in just four days. 🌊\n\nAccording to Firstpost, Greek authorities are now considering suspending asylum applications following this massive influx of arrivals.\n\nLocal officials and the government are facing mounting pressure to manage the surge in sea crossings. The debate highlights ongoing migration challenges along Mediterranean borders.\n\nShould European nations suspend asylum rights during sudden migration surges? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Greece #Migrants #Crete\n\n📸 Josep M. Gracia / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T01:09+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 251,
   "decided_at": "2026-12-02T01:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186269382988633",
+      "post_id": "790959357430859_122186269412988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186269382988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/931979451_122186269388988633_4330433439454140808_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHSSQ3FLzHHWVFwK1qqLcuq9MAIvvpzPBb0wAi--nM8Fn10-b9aHrc0F7M4SrGrcEPOyyAQjPHrCYJJxgr0HB-c&_nc_ohc=TJ1cW55lAO8Q7kNvwFjN8Pb&_nc_oc=Adqhg2TphQU53xKjnwoMSyCrI2JG7aikkF1T5hMd7yx_gKzoABXizVQmNbsBsdFnDOc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=P_xTU7cKReGsVTHoZsTzxQ&_nc_tpa=Q5bMBQJpxiKJIN2z78lSeuUz7X1TGlKgjGYgwSwCGyQtHTrn057sPzCgTBzJtT39l4aGz4k9pPaQX-Ktwg&oh=00_AQVT9mHZGxz5f6P0qBYVt_6WZLRMgsWOMtQmsx90Zltcmg&oe=6B153228"
+    },
+    "instagram": {
+      "media_id": "18046389026842030",
+      "permalink": "https://www.instagram.com/p/DgbKShYDZ74/"
+    },
+    "story": {
+      "media_id": "18095655875199896"
+    }
+  },
+  "published_at": "2026-12-02T04:28+05:00"
 }
