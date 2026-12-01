@@ -2,138 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T18:56:42.292355+05:00",
-   "words": [
-    "ai",
-    "belgian",
-    "books",
-    "call",
-    "certify",
-    "free",
-    "human",
-    "label",
-    "made",
-    "publishers"
-   ],
-   "headline": "Belgian publishers call for 'AI-free' label to certify human-made books"
-  },
-  {
-   "at": "2026-11-27T18:56:43.359942+05:00",
-   "words": [
-    "backed",
-    "candidate",
-    "chemistry",
-    "movement",
-    "names",
-    "presidential",
-    "professor",
-    "saicic",
-    "serbia",
-    "student"
-   ],
-   "headline": "Serbia’s student-backed movement names chemistry professor Saicic as presidential candidate"
-  },
-  {
-   "at": "2026-11-27T18:56:44.266410+05:00",
-   "words": [
-    "backup",
-    "bleeding",
-    "brain",
-    "catheter",
-    "doctors",
-    "gaza",
-    "one",
-    "stopped"
-   ],
-   "headline": "One catheter, no backup: how Gaza doctors stopped a bleeding brain"
-  },
-  {
-   "at": "2026-11-27T18:56:45.015120+05:00",
-   "words": [
-    "anthony",
-    "cleared",
-    "concerns",
-    "fight",
-    "fury",
-    "health",
-    "joshua",
-    "mental",
-    "tyson"
-   ],
-   "headline": "Tyson Fury cleared to fight Anthony Joshua in UK after mental health concerns"
-  },
-  {
-   "at": "2026-11-27T18:56:45.957970+05:00",
-   "words": [
-    "authorities",
-    "belgian",
-    "center",
-    "construction",
-    "data",
-    "force",
-    "google",
-    "halt"
-   ],
-   "headline": "Belgian authorities force Google to halt data center construction"
-  },
-  {
-   "at": "2026-11-27T18:56:46.919637+05:00",
-   "words": [
-    "boss",
-    "efforts",
-    "feel",
-    "poundland",
-    "pride",
-    "staff",
-    "turnaround",
-    "urges"
-   ],
-   "headline": "Poundland boss urges staff to feel pride in turnaround efforts"
-  },
-  {
-   "at": "2026-11-27T18:56:47.812929+05:00",
-   "words": [
-    "barak",
-    "brahmos",
-    "equipped",
-    "final",
-    "frigate",
-    "gets",
-    "indian",
-    "missiles",
-    "navy",
-    "p17a",
-    "vindhyagiri"
-   ],
-   "headline": "Indian Navy gets final P17A frigate Vindhyagiri, equipped with BrahMos and Barak-8 missiles"
-  },
-  {
-   "at": "2026-11-27T18:56:49.415426+05:00",
-   "words": [
-    "airport",
-    "amsterdam",
-    "baggage",
-    "found",
-    "inside",
-    "rare",
-    "turtles"
-   ],
-   "headline": "Rare turtles found inside baggage at Amsterdam airport"
-  },
-  {
-   "at": "2026-11-27T18:57:06.616894+05:00",
-   "words": [
-    "austria",
-    "european",
-    "germany",
-    "ownership",
-    "push",
-    "renew",
-    "tiktok"
-   ],
-   "headline": "Germany, Austria renew push for European ownership of TikTok"
-  },
-  {
    "at": "2026-11-27T19:17:55.671277+05:00",
    "words": [
     "closer",
@@ -28087,7 +27955,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DFID_-_UK_Department_for_International_Development_-_Displaced_people_crossing_the_border_from_Ivory_Coast_to_Liberia.jpg"
   }
  ],
- "drip_until": "2026-12-01T19:12:50.113659+05:00",
+ "drip_until": "2026-12-01T19:17:59.555734+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
