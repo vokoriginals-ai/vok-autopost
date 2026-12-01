@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T04:28:22.014714+05:00",
-   "words": [
-    "back",
-    "cancer",
-    "catherine",
-    "children",
-    "fights",
-    "princess",
-    "support",
-    "tears"
-   ],
-   "headline": "UK’s Princess Catherine fights back tears over children’s cancer support"
-  },
-  {
    "at": "2026-11-28T04:28:41.766385+05:00",
    "words": [
     "behind",
@@ -27147,6 +27133,18 @@
     "value"
    ],
    "headline": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices"
+  },
+  {
+   "at": "2026-12-02T04:27:57.760261+05:00",
+   "words": [
+    "away",
+    "berkshire",
+    "buffett",
+    "hathaway",
+    "passed",
+    "warren"
+   ],
+   "headline": "Berkshire Hathaway says Warren Buffett has passed away at 96"
   }
  ],
  "published": [
@@ -28054,6 +28052,10 @@
   {
    "at": "2026-12-02T03:37:20.954811+05:00",
    "page": "https://pixabay.com/photos/stuttgart-stammheim-jail-4208323/"
+  },
+  {
+   "at": "2026-12-02T04:28:22.781837+05:00",
+   "page": "https://pixabay.com/photos/coins-economy-economy-exchange-rate-8450635/"
   }
  ],
  "drip_until": "2026-12-02T04:42:39.247516+05:00",
