@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "563 suspected gang members",
   "caption": "El Salvador has launched a mass trial targeting hundreds of alleged gang leaders as part of an ongoing crackdown ⚖️\n\nAccording to Al Jazeera, 563 suspected members of the Barrio 18 gang were put on trial over allegations of 15,000 crimes dating back to 2012.\n\nHuman rights groups have criticized the proceedings, stating that mass trials and extreme prison isolation deprive individual defendants of a fair hearing.\n\nPresident Nayib Bukele has defended the approach, comparing the mass trials to the Nuremberg proceedings and citing command responsibility to hold leaders accountable for organizational crimes.\n\nWhat are your thoughts on mass trials for gang violence? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ElSalvador #GangCrackdown #HumanRights\n\n📸 UteFriesen / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T03:37+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss"
   ],
-  "issue": 254
+  "issue": 254,
+  "decided_at": "2026-12-02T03:56+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
