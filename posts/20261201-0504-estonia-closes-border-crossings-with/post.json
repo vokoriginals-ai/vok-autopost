@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "closes border crossings",
   "caption": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.\n\nAccording to the BBC, Interior Minister Igor Taro said the frontier would reopen if Russia ended its war in Ukraine and its actions against European countries. Russian government spokesperson Maria Zakharova accused Estonia of trying to erect a new Iron Curtain and stated that Russia would retaliate with political and diplomatic measures.\n\nEstonian Prime Minister Kristen Michal said the decision was linked to a series of hostile activities by Russia, following an attempted arson attack in Viimsi that authorities blamed on Russian intelligence. Families living near the border in Narva now face difficult choices as loved ones are separated by the sudden closure.\n\nHow would you handle being separated from family by a sudden border closure? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Estonia #Russia #BorderClosure\n\n📸 LHOON / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T05:05+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 223
+  "issue": 223,
+  "decided_at": "2026-12-01T05:24+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
