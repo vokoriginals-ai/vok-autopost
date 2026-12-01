@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!ll two Palestinians",
   "caption": "Medical sources report a deadly escalation in Gaza.\n\nIsraeli forces opened fire in the southern Gaza city of Khan Younis, k!lling at least two Palestinians according to medical sources.\n\nThe incident adds to the mounting casualties in the region as military operations continue.\n\nWhat are your thoughts on this situation? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Palestine #KhanYounis",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-01T16:57+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-palestinians-khan-younis"
   ],
-  "issue": 235
+  "issue": 235,
+  "decided_at": "2026-12-01T17:09+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186211884988633",
+      "post_id": "790959357430859_122186211908988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186211884988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935605694_122186211890988633_5072135780129377445_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHtRUJOhp7TQN-rc5s36-OGZdTFH-TQPXhl1MUf5NA9eHjZckjFD0n4V9oseWg46-idh2DzASBgdcnodKsdQ2sW&_nc_ohc=PEFekn4xjfgQ7kNvwFsmASu&_nc_oc=AdpgLf_2P4H9kFov_YLyhfxwA7TBO-I9O_n3dD_uLHryFdr2rjwZj75kmwkP7ajxqP4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=O84pmGZYQeH1XWiKU06o1A&_nc_tpa=Q5bMBQLHHRxRy4hQx4Y9cf8iuxy1XD6p_4c2zR4iKkwY_8JuPxmL_ejnwowEMqefaIEseb6YxtBhV42q3A&oh=00_AQVjjCd8zdSmBoTb8K7dADtOKP5m4tsYNFihyTEw5xKRfA&oe=6B147D74"
+    },
+    "instagram": {
+      "media_id": "18118168214153398",
+      "permalink": "https://www.instagram.com/p/DgZ8nepDewx/"
+    },
+    "story": {
+      "media_id": "18120027326102979"
+    }
+  },
+  "published_at": "2026-12-01T17:09+05:00"
 }
