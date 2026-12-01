@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "divide cabinet posts",
   "caption": "Israeli opposition leaders have taken a major step toward forming a new government after reaching an agreement to divide cabinet posts. 🇮🇱\n\nAccording to Middle East Eye, Gadi Eisenkot's Yashar party signed a deal with the Together alliance led by former prime ministers Naftali Bennett and Yair Lapid. Eisenkot stated that his bloc is ready and coordinated for the next stage of forming Israel's 38th government and bringing it before the Knesset for approval.\n\nUnder the proposed agreements, Bennett is in line to become finance minister while Lapid would take charge of foreign affairs and regional cooperation. Sources familiar with the talks noted that negotiations are ongoing for other appointments and discussions continue regarding benefits for military service members.\n\nEisenkot emphasized the need for unity and stated that the bloc aims to establish a state commission of inquiry for the 7 October attack, strengthen the army and restore public responsibility. Meanwhile, Palestinian parties that won 19 seats have not been included in the coalition deals signed so far.\n\nWill this new coalition successfully oust the current leadership? Let us know your thoughts below? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Israel #GadiEisenkot #MiddleEastEastNews\n\n📸 Talmoryair / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T20:36+05:00",
@@ -23,5 +23,21 @@
   ],
   "issue": 241,
   "decided_at": "2026-12-01T20:52+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186253386988633",
+      "post_id": "790959357430859_122186253410988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186253386988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936231004_122186253392988633_5237868044178775510_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGcbmVcSc1OnUDByhIaJ47HhFPYTLCZDD-EU9hMsJkMPzGgpJF69m_STI4M9bp7eWnRekTniPKbQwK1QMDUVSHB&_nc_ohc=TYnTkqesZ-wQ7kNvwFR5L0J&_nc_oc=AdoPihNIDqmC2Dc6ICg9Usa7qRTgnWj7XHWdwbn1-SMCGx8vaylW9LGlusF8wHhTvaU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=lEIqu2QiJOprfVZzueZy5A&_nc_tpa=Q5bMBQJlL5MvJndQ6LII3evr-BybE_E1jzm3OGv2COYQ6cYEhoR2DJo8arDOqnrRaLVoJMsXPLX8S7aGrA&oh=00_AQW-PG1QGnBUb-Jg1vFUKjf1YHQGtnyzhjabAELCKWbsog&oe=6B14FD53"
+    },
+    "instagram": {
+      "media_id": "18190223053420133",
+      "permalink": "https://www.instagram.com/p/DgaviyMDL8R/"
+    },
+    "story": {
+      "media_id": "18227216284344519"
+    }
+  },
+  "published_at": "2026-12-02T00:34+05:00"
 }

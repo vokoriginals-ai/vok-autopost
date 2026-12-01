@@ -2,130 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T00:31:41.213594+05:00",
-   "words": [
-    "amjad",
-    "asharq",
-    "awsat",
-    "cartoon",
-    "courtesy",
-    "rasmi"
-   ],
-   "headline": "Cartoon by Amjad Rasmi. (Courtesy of Asharq Al-Awsat)"
-  },
-  {
-   "at": "2026-11-28T00:31:42.242930+05:00",
-   "words": [
-    "advancing",
-    "cabinet",
-    "disarms",
-    "discuss",
-    "gaza",
-    "hamas",
-    "plan",
-    "security",
-    "set",
-    "trump"
-   ],
-   "headline": "Security cabinet said set to discuss advancing Trump’s Gaza plan before Hamas disarms"
-  },
-  {
-   "at": "2026-11-28T00:31:44.169037+05:00",
-   "words": [
-    "action",
-    "air",
-    "commander",
-    "enemy",
-    "expect",
-    "iranian",
-    "sea",
-    "should"
-   ],
-   "headline": "Enemy should expect action in air and at sea, Iranian commander says"
-  },
-  {
-   "at": "2026-11-28T00:32:17.148718+05:00",
-   "words": [
-    "2026",
-    "27th",
-    "bulletin",
-    "evening",
-    "midday",
-    "november"
-   ],
-   "headline": "Video. Latest news bulletin | November 27th, 2026 – Evening"
-  },
-  {
-   "at": "2026-11-28T00:32:17.933226+05:00",
-   "words": [
-    "1971",
-    "denying",
-    "dhaka",
-    "fantasy",
-    "india",
-    "role",
-    "seductive",
-    "suicidal"
-   ],
-   "headline": "Denying India’s role in 1971 is Dhaka’s seductive but suicidal fantasy"
-  },
-  {
-   "at": "2026-11-28T00:32:19.136445+05:00",
-   "words": [
-    "bloc",
-    "budget",
-    "leaders",
-    "pen",
-    "proof",
-    "struggling",
-    "trillion"
-   ],
-   "headline": "Why EU leaders are struggling to Le Pen-proof the bloc’s €1.6 trillion budget"
-  },
-  {
-   "at": "2026-11-28T00:32:19.957742+05:00",
-   "words": [
-    "alliance",
-    "games",
-    "geopolitics",
-    "guarantees",
-    "hunger",
-    "survival"
-   ],
-   "headline": "In the hunger games of geopolitics, no alliance guarantees survival"
-  },
-  {
-   "at": "2026-11-28T00:32:20.752461+05:00",
-   "words": [
-    "announces",
-    "area",
-    "army",
-    "blue",
-    "escalating",
-    "fighting",
-    "nile",
-    "recapture",
-    "state",
-    "sudanese"
-   ],
-   "headline": "Sudanese army announces recapture of area in Blue Nile state amid escalating fighting"
-  },
-  {
-   "at": "2026-11-28T00:32:21.623674+05:00",
-   "words": [
-    "analyst",
-    "china",
-    "complicate",
-    "domestic",
-    "gas",
-    "natural",
-    "price",
-    "russian",
-    "talks"
-   ],
-   "headline": "Russian domestic natural gas price may complicate talks with China, analyst says"
-  },
-  {
    "at": "2026-11-28T00:53:42.011548+05:00",
    "words": [
     "cargo",
@@ -27240,7 +27116,8 @@
   "2026-12-01T20:42+05:00",
   "2026-12-01T21:31+05:00",
   "2026-12-01T22:35+05:00",
-  "2026-12-01T23:30+05:00"
+  "2026-12-01T23:30+05:00",
+  "2026-12-02T00:34+05:00"
  ],
  "photos": [
   {
@@ -28032,7 +27909,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_Cityscape.jpg"
   }
  ],
- "drip_until": "2026-12-02T00:49:39.284186+05:00",
+ "drip_until": "2026-12-02T00:54:47.579558+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
