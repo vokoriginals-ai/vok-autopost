@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!lls one person",
   "caption": "An Israeli air strike has k!lled at least one person and wounded many others near Gaza. 🇮🇱\n\nAccording to Al Jazeera, a source at Al Awda Hospital stated that the strike hit an area west of Nuseirat camp in central Gaza.\n\nDetails regarding the full extent of the injuries and the exact circumstances of the strike are still emerging from local medical sources.\n\nHow many more civilian areas must suffer before a lasting ceasefire is reached in the region?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Israel #MiddleEast\n\n📸 Mujaddara / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T16:02+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strike-kills-one-near-gazas-nuseirat-camp"
   ],
-  "issue": 231
+  "issue": 231,
+  "decided_at": "2026-12-01T16:18+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
