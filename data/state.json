@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T07:06:33.182228+05:00",
-   "words": [
-    "again",
-    "be",
-    "deal",
-    "hand",
-    "iran",
-    "members",
-    "mountain",
-    "names",
-    "pickaxe",
-    "raw",
-    "reach",
-    "service",
-    "strikes",
-    "target",
-    "tehran",
-    "tells",
-    "trump",
-    "urges",
-    "victory",
-    "want",
-    "whenever"
-   ],
-   "headline": "Trump says ‘victory at hand’ in Iran, urges Tehran to reach deal"
-  },
-  {
-   "at": "2026-11-27T07:07:20.395098+05:00",
-   "words": [
-    "bans",
-    "check",
-    "claims",
-    "dubai",
-    "online",
-    "police",
-    "settle",
-    "travel"
-   ],
-   "headline": "Dubai Police: Check travel bans and settle claims online"
-  },
-  {
    "at": "2026-11-27T07:30:03.255221+05:00",
    "words": [
     "agreement",
@@ -26576,6 +26535,48 @@
     "visiting"
    ],
    "headline": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso"
+  },
+  {
+   "at": "2026-12-01T07:09:49.464901+05:00",
+   "words": [
+    "challenge",
+    "democrats",
+    "faces",
+    "future",
+    "leadership",
+    "rare",
+    "schumer",
+    "weigh"
+   ],
+   "headline": "Schumer faces rare leadership challenge as US Democrats weigh future"
+  },
+  {
+   "at": "2026-12-01T07:09:50.663020+05:00",
+   "words": [
+    "allegedly",
+    "arrested",
+    "assisting",
+    "eight",
+    "fugitive",
+    "gunned",
+    "people",
+    "police"
+   ],
+   "headline": "Eight people arrested for allegedly assisting fugitive who gunned down police"
+  },
+  {
+   "at": "2026-12-01T07:09:51.581305+05:00",
+   "words": [
+    "anthropic",
+    "crack",
+    "encryption",
+    "found",
+    "internet",
+    "protects",
+    "theoretical",
+    "way"
+   ],
+   "headline": "Anthropic says it found a theoretical way to crack encryption that protects the internet"
   }
  ],
  "published": [
