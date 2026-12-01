@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Thousands flee",
   "caption": "Thousands of civilians are fleeing their homes as rebels led by former President Joseph Kabila capture key towns in DR Congo. 🌍\n\nAccording to the BBC, rebels under the command of the Front for the Refoundation of the Nation seized the towns of Luvungi and Lubarika on Monday morning.\n\nA local civil society coordinator stated that the falls sparked widespread panic and pushed waves of people to cross the border into Burundi.\n\nThe Congolese government recently condemned a directive by Kabila to set up a presidency and regional administrations in areas held by the group.\n\nMeanwhile, the rebel group accused government and allied forces of abandoning civilians and exposing them to violence.\n\nAre peace efforts in the region completely collapsing now? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #DRCongo #AfricaNews #Conflict\n\n📸 DFID - UK Department for International Development / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T18:47+05:00",
@@ -23,5 +23,21 @@
   ],
   "issue": 238,
   "decided_at": "2026-12-01T19:03+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186233226988633",
+      "post_id": "790959357430859_122186233250988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186233226988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/932369443_122186233232988633_2225603886609227747_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFUTYabT8MTriKLj7SVKvyTBiTsdwquZK4GJOx3Cq5krjrXbMBdN0QXVX-2V39XkH7357-dDD0Y_xjujgEfZmR3&_nc_ohc=j1XT9aKLZbsQ7kNvwFdFwFe&_nc_oc=AdoGv8D_dgJk3bidbn545dINIYm65UqUVNwjdJOcuH3_sVA3stjLha3INkT8B-KefBQ&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AMAeTUEEAAAA&_nc_gid=giAidnMI_lyr9a8iZSDf5Q&_nc_tpa=Q5bMBQJ2gZSXINPjfhZadmu-vDr5GQvQBWxXt5b2q86D2lqEHO499yf7GV_D9ThRpk8bopV_bOBTrmWBhQ&oh=00_AQXtgBlZmzXQRcsTKCEnqn4QyoZBD6fdzgaIuiU8XjGf6Q&oe=6B14D904"
+    },
+    "instagram": {
+      "media_id": "17987260142897270",
+      "permalink": "https://www.instagram.com/p/DgaU5_nEsWb/"
+    },
+    "story": {
+      "media_id": "18360122161170027"
+    }
+  },
+  "published_at": "2026-12-01T20:42+05:00"
 }
