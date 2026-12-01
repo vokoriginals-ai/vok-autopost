@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "life in prison",
   "caption": "A Swiss appeals court has increased the prison term of former Gambian interior minister Ousman Sonko to life imprisonment for crimes against humanity.\n\nAccording to Al Jazeera, the ruling on Tuesday came after Sonko appealed a 2024 decision that handed him a 20 year prison sentence under the principle of universal jurisdiction.\n\nSonko had sought a full acquittal, but prosecutors and private plaintiffs pursued additional charges including s*xual offences leading to the maximum penalty under Swiss law.\n\nStephanie Motz, a lawyer for one of the plaintiffs, told the AFP news agency that the judgement delivers justice to the Gambian victims.\n\nSonko has been in Swiss custody since January 2017 and can still file a further appeal to Switzerland highest court within 30 days.\n\nWhat are your thoughts on universal jurisdiction for international crimes?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Switzerland #Gambia #Justice\n\n📸 Gzzz / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-01T22:34+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/1/swiss-court-increases-jail-term-for-former-gambian-interior-minister?traffic_source=rss"
   ],
-  "issue": 246
+  "issue": 246,
+  "decided_at": "2026-12-01T22:51+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
