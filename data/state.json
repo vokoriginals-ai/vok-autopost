@@ -2,135 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-27T22:12:34.507117+05:00",
-   "words": [
-    "chinese",
-    "complaint",
-    "dea",
-    "easing",
-    "files",
-    "goods",
-    "line",
-    "mexico",
-    "rules",
-    "tariffs",
-    "tip"
-   ],
-   "headline": "Mexico files complaint with US over DEA tip line, rules out easing tariffs on Chinese goods"
-  },
-  {
-   "at": "2026-11-27T22:12:35.304092+05:00",
-   "words": [
-    "break",
-    "fayha",
-    "late",
-    "league",
-    "pro",
-    "qadsiah",
-    "resistance",
-    "saudi",
-    "top"
-   ],
-   "headline": "Al-Qadsiah break Al-Fayha resistance late to go top of Saudi Pro League"
-  },
-  {
-   "at": "2026-11-27T22:12:36.152958+05:00",
-   "words": [
-    "canadian",
-    "court",
-    "door",
-    "leader",
-    "muslim",
-    "opens",
-    "rights",
-    "ruling",
-    "supreme",
-    "violations",
-    "warns",
-    "wider"
-   ],
-   "headline": "Canadian Muslim leader warns Supreme Court ruling opens door to wider rights violations"
-  },
-  {
-   "at": "2026-11-27T22:12:37.478128+05:00",
-   "words": [
-    "bulk",
-    "carrier",
-    "central",
-    "command",
-    "disables",
-    "gulf",
-    "oman"
-   ],
-   "headline": "US 'disables' bulk carrier in Gulf of Oman, says Central Command"
-  },
-  {
-   "at": "2026-11-27T22:12:53.823981+05:00",
-   "words": [
-    "blogs",
-    "dina",
-    "everybody",
-    "except",
-    "something"
-   ],
-   "headline": "The Blogs: Dina: Everybody had something to say. Except Dina"
-  },
-  {
-   "at": "2026-11-27T22:12:54.840956+05:00",
-   "words": [
-    "blackmailing",
-    "children",
-    "com",
-    "images",
-    "indecent",
-    "jailed",
-    "man",
-    "network",
-    "sharing",
-    "sinister"
-   ],
-   "headline": "Man jailed for blackmailing children and sharing indecent images on sinister Com network"
-  },
-  {
-   "at": "2026-11-27T22:12:55.680909+05:00",
-   "words": [
-    "counterpart",
-    "foreign",
-    "islamabad",
-    "meets",
-    "minister",
-    "pakistani",
-    "turkish"
-   ],
-   "headline": "Turkish foreign minister meets Pakistani counterpart in Islamabad"
-  },
-  {
-   "at": "2026-11-27T22:12:56.556884+05:00",
-   "words": [
-    "children",
-    "citizenship",
-    "debates",
-    "fighters",
-    "foreign",
-    "rights",
-    "syria"
-   ],
-   "headline": "Syria debates citizenship rights for children of foreign fighters"
-  },
-  {
-   "at": "2026-11-27T22:12:57.307537+05:00",
-   "words": [
-    "know",
-    "much",
-    "partition",
-    "resolution",
-    "there",
-    "treasure",
-    "trove"
-   ],
-   "headline": "Treasure Trove: There is Much More in the UN Partition Resolution Than We Know"
-  },
-  {
    "at": "2026-11-27T22:34:24.934415+05:00",
    "words": [
     "agrees",
@@ -27236,6 +27107,133 @@
     "smuggling"
    ],
    "headline": "Lebanese government refers explosives smuggling case to judicial council"
+  },
+  {
+   "at": "2026-12-01T22:12:45.125836+05:00",
+   "words": [
+    "burnham's",
+    "normal",
+    "point",
+    "signals",
+    "tipping"
+   ],
+   "headline": "Why Burnham's AI 'tipping point' signals a new normal"
+  },
+  {
+   "at": "2026-12-01T22:12:45.968816+05:00",
+   "words": [
+    "5bn",
+    "africa",
+    "china's",
+    "firms",
+    "firstpost",
+    "macron",
+    "niger",
+    "now",
+    "oil",
+    "revenue",
+    "row",
+    "sanctions"
+   ],
+   "headline": "First Macron, Now Xi?: Niger Sanctions China's Oil Firms in $5Bn Revenue Row | Firstpost Africa"
+  },
+  {
+   "at": "2026-12-01T22:12:47.339245+05:00",
+   "words": [
+    "1st",
+    "century",
+    "migration",
+    "negative",
+    "population",
+    "shrink",
+    "time",
+    "turns"
+   ],
+   "headline": "US population could shrink for 1st time in more than a century as migration turns negative"
+  },
+  {
+   "at": "2026-12-01T22:13:09.148548+05:00",
+   "words": [
+    "amman",
+    "emirates",
+    "expanding",
+    "jordan",
+    "opens",
+    "presence",
+    "retail",
+    "store"
+   ],
+   "headline": "Emirates opens new retail store in Amman, expanding its presence in Jordan"
+  },
+  {
+   "at": "2026-12-01T22:13:10.182800+05:00",
+   "words": [
+    "celebrates",
+    "countless",
+    "dreams",
+    "glorious",
+    "gulf",
+    "home",
+    "one",
+    "uae"
+   ],
+   "headline": "One home, countless dreams: Gulf News celebrates 55 glorious years of the UAE"
+  },
+  {
+   "at": "2026-12-01T22:13:11.112745+05:00",
+   "words": [
+    "banks",
+    "cryptography",
+    "driven",
+    "prepare",
+    "risks",
+    "urges",
+    "watchdog"
+   ],
+   "headline": "UK watchdog urges banks to prepare for AI-driven cryptography risks"
+  },
+  {
+   "at": "2026-12-01T22:13:12.506156+05:00",
+   "words": [
+    "building",
+    "chip",
+    "denies",
+    "hynix",
+    "ohio",
+    "plans",
+    "plant",
+    "start"
+   ],
+   "headline": "SK Hynix denies report it plans to start building Ohio chip plant this year"
+  },
+  {
+   "at": "2026-12-01T22:13:13.767705+05:00",
+   "words": [
+    "arabia",
+    "bell",
+    "climbs",
+    "closing",
+    "highest",
+    "level",
+    "saudi",
+    "sessions",
+    "tasi"
+   ],
+   "headline": "Closing Bell: Saudi Arabia’s TASI climbs to highest level in 8 sessions"
+  },
+  {
+   "at": "2026-12-01T22:13:15.424392+05:00",
+   "words": [
+    "advent",
+    "calendar",
+    "connect",
+    "garden",
+    "nature",
+    "suggests",
+    "ways",
+    "wonders"
+   ],
+   "headline": "Our Advent calendar of garden wonders suggests 24 ways to connect with nature"
   }
  ],
  "published": [
@@ -28122,7 +28120,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Aeroplane_interior.jpg"
   }
  ],
- "drip_until": "2026-12-01T22:23:49.740880+05:00",
+ "drip_until": "2026-12-01T22:31:25.822482+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
