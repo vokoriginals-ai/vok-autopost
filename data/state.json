@@ -2,104 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T02:39:51.723157+05:00",
-   "words": [
-    "moyne",
-    "niagara",
-    "roe",
-    "scores",
-    "takes"
-   ],
-   "headline": "Roe scores 24, Le Moyne takes down Niagara 83-75"
-  },
-  {
-   "at": "2026-11-29T02:39:52.642966+05:00",
-   "words": [
-    "erichsen",
-    "hampton",
-    "lead",
-    "radford"
-   ],
-   "headline": "Erichsen’s 19 lead Radford over Hampton 74-54"
-  },
-  {
-   "at": "2026-11-29T02:39:54.005798+05:00",
-   "words": [
-    "knocks",
-    "lehigh",
-    "pepperdine",
-    "robinson",
-    "scores"
-   ],
-   "headline": "Robinson scores 24, Pepperdine knocks off Lehigh 88-82"
-  },
-  {
-   "at": "2026-11-29T02:39:54.815777+05:00",
-   "words": [
-    "downs",
-    "fordham",
-    "harvard",
-    "patrick",
-    "scores"
-   ],
-   "headline": "Patrick scores 33 as Fordham downs Harvard 63-60"
-  },
-  {
-   "at": "2026-11-29T02:39:55.615116+05:00",
-   "words": [
-    "lester",
-    "marshall",
-    "monroe",
-    "past",
-    "powers"
-   ],
-   "headline": "TJ Lester powers Marshall past UL Monroe 27-17"
-  },
-  {
-   "at": "2026-11-29T02:39:56.469471+05:00",
-   "words": [
-    "184",
-    "arkansas",
-    "career",
-    "dilin",
-    "high",
-    "jones",
-    "lift",
-    "lsu",
-    "past",
-    "scores",
-    "two",
-    "yards"
-   ],
-   "headline": "Dilin Jones’ career-high 184 yards, two scores lift LSU past Arkansas 25-10"
-  },
-  {
-   "at": "2026-11-29T02:39:57.587873+05:00",
-   "words": [
-    "demonstrate",
-    "march",
-    "rome",
-    "thousands",
-    "violence",
-    "women"
-   ],
-   "headline": "Thousands march in Rome to demonstrate against violence against women"
-  },
-  {
-   "at": "2026-11-29T02:39:58.718875+05:00",
-   "words": [
-    "beats",
-    "fog",
-    "giant",
-    "killington",
-    "robinson",
-    "shiffrin",
-    "slalom",
-    "win"
-   ],
-   "headline": "Robinson beats fog and Shiffrin to win Killington giant slalom"
-  },
-  {
    "at": "2026-11-29T02:41:09.795766+05:00",
    "words": [
     "american",
@@ -27610,6 +27512,33 @@
     "violent"
    ],
    "headline": "Haiti opens new public hospital in major triumph over violent gangs"
+  },
+  {
+   "at": "2026-12-03T02:39:53.844863+05:00",
+   "words": [
+    "african",
+    "hakimi",
+    "morocco",
+    "named",
+    "player",
+    "second",
+    "time"
+   ],
+   "headline": "Morocco’s Hakimi named African Player of the Year for second time"
+  },
+  {
+   "at": "2026-12-03T02:39:55.828189+05:00",
+   "words": [
+    "another",
+    "building",
+    "damages",
+    "diplomatic",
+    "european",
+    "kills",
+    "kyiv",
+    "strike"
+   ],
+   "headline": "Strike in Kyiv kills 9, damages another European diplomatic building"
   }
  ],
  "published": [
