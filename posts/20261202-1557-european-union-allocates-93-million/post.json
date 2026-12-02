@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "93 million euros",
   "caption": "The European Union is stepping up support for vulnerable populations in the region. 🌍\n\nAccording to the European Civil Protection and Humanitarian Aid Operations, the EU has allocated 93 million euros in humanitarian aid for Yemen in 2027.\n\nIn a related appeal, UN agencies and aid groups have called for increased humanitarian funding to address ongoing needs in the country.\n\nMillions of people continue to rely on international assistance as the crisis persists.\n\nHow can the international community better support humanitarian efforts in Yemen? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Yemen #HumanitarianAid #EuropeanUnion\n\n📸 Foreign, Commonwealth & Development Office / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T15:57+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 265,
   "decided_at": "2026-12-02T16:14+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186358440988633",
+      "post_id": "790959357430859_122186358464988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186358440988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937583741_122186358446988633_2273747376234536154_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE-jGam6lXFme7j25OaDSheSEyHxzAIJSlITIfHMAglKZ5PMd5GbhRm5alXZoNvnZCOBKIBA6FkTcsxTQrg2FvD&_nc_ohc=uaNXMtJHA5gQ7kNvwHbln_F&_nc_oc=AdoO3S2yQHAX9heVTQJtDyTRZEHqVvM-2c9ClnUgxuyVsuDRVRaQ1ueg4zVLFuG9C_Q&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=mhXqyV8krydwvpp6_UoCwA&_nc_tpa=Q5bMBQKbntjkyZMzCXISgJKDF97NWhdZ4K6fqbxX26GSBu0eKhO3yhwVGwRAfdttwkDRGIvWUBXr1puFNw&oh=00_AQXQdlLKPLQHU6tZ_PNifwxUJkeLGUQlJIdDK8Rg7rA5HQ&oe=6B161AAC"
+    },
+    "instagram": {
+      "media_id": "17990694615089186",
+      "permalink": "https://www.instagram.com/p/Dgcx74cm_gX/"
+    },
+    "story": {
+      "media_id": "18124831123986822"
+    }
+  },
+  "published_at": "2026-12-02T19:34+05:00"
 }
