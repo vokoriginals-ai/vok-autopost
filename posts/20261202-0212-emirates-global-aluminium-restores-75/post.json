@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "mostly restored",
   "caption": "Emirates Global Aluminium says operations are mostly back up after an Iranian attack. 🏗️\n\nThe Middle East biggest aluminium producer announced on Tuesday that it has restored 75 percent of operations at its Al Taweelah alumina refinery, according to the Emirati state news agency. The site previously had to shut down after an Iranian strike caused a total halt in late March.\n\nThe company stated that it expects to restore full operational capacity at the facility in the first quarter of 2027.\n\nWhat are your thoughts on this situation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Aluminium #Emirates #Iran\n\n📸 Robert Ashworth from Bellingham, WA., USA / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T02:12+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 253,
   "decided_at": "2026-12-02T02:28+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186273492988633",
+      "post_id": "790959357430859_122186273516988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186273492988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932800098_122186273498988633_6127175043672905754_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHdZjMV7bSuUkF0znuAzT7lstYey6794fWy1h7Lrv3h9Z6trradB5OI5lry6Q6E7wXvoiIppu1N0dPhRIdAKDp8&_nc_ohc=2ZR2c4-vAdQQ7kNvwGVVGI2&_nc_oc=Adqok4eY67t-o5Mka-3DVZXnIeOdMa1-zPk018NXpaN1fZTkdKAApzyoDbSNgKPyEpI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=-XC5ykYgjjRAQmNZk1PilQ&_nc_tpa=Q5bMBQIGiL5a-bO9gILA79CeVWYoryJKlfM2ROLuYksXT5Y6ABDlhDP3BsUfWWgtxMli4F1IwC8RoE6Ggw&oh=00_AQWdhgd2C6gYFNqAUsHFQVthTJlZqCxI4m8KI0002wAMxQ&oe=6B154B7B"
+    },
+    "instagram": {
+      "media_id": "17944477401388202",
+      "permalink": "https://www.instagram.com/p/DgbQWfojvSS/"
+    },
+    "story": {
+      "media_id": "17960205900293860"
+    }
+  },
+  "published_at": "2026-12-02T05:21+05:00"
 }
