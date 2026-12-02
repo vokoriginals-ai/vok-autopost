@@ -2,142 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T14:45:38.262384+05:00",
-   "words": [
-    "chief",
-    "defense",
-    "focused",
-    "industries",
-    "investment",
-    "military",
-    "saudi",
-    "tech",
-    "transfer",
-    "visit",
-    "wraps"
-   ],
-   "headline": "Military and defense"
-  },
-  {
-   "at": "2026-11-28T14:46:42.016970+05:00",
-   "words": [
-    "accused",
-    "africa",
-    "hypocrisy",
-    "israeli",
-    "offshore",
-    "oil",
-    "project",
-    "south"
-   ],
-   "headline": "South Africa accused of hypocrisy over Israeli offshore oil project"
-  },
-  {
-   "at": "2026-11-28T14:47:13.996223+05:00",
-   "words": [
-    "above",
-    "ajman",
-    "appears",
-    "based",
-    "behind",
-    "cargo",
-    "dubai",
-    "float",
-    "floating",
-    "kerala",
-    "man",
-    "meet",
-    "mirage",
-    "photographer",
-    "sea",
-    "ship",
-    "uae",
-    "viral"
-   ],
-   "headline": "Who is the man behind Ajman’s viral floating ship video? Meet the Dubai-based photographer from Kerala"
-  },
-  {
-   "at": "2026-11-28T14:47:35.503459+05:00",
-   "words": [
-    "harness",
-    "india",
-    "kinship",
-    "nepal",
-    "reset",
-    "ties",
-    "waters"
-   ],
-   "headline": "India and Nepal can harness the waters of kinship to reset ties"
-  },
-  {
-   "at": "2026-11-28T14:47:36.786474+05:00",
-   "words": [
-    "banned",
-    "burqas",
-    "europe",
-    "italian",
-    "law",
-    "niqabs",
-    "schools",
-    "stands"
-   ],
-   "headline": "Burqas and niqabs banned in Italian schools: What the new law says, and where Europe stands"
-  },
-  {
-   "at": "2026-11-28T14:47:38.403343+05:00",
-   "words": [
-    "deals",
-    "episode",
-    "learn",
-    "peace",
-    "successful"
-   ],
-   "headline": "What can we learn from successful peace deals? | Episode 2"
-  },
-  {
-   "at": "2026-11-28T14:47:39.340904+05:00",
-   "words": [
-    "air",
-    "displays",
-    "drone",
-    "fireworks",
-    "guide",
-    "shows",
-    "uae",
-    "weekend"
-   ],
-   "headline": "UAE weekend guide: Where to watch fireworks, drone shows and air displays"
-  },
-  {
-   "at": "2026-11-28T14:47:44.138652+05:00",
-   "words": [
-    "arrest",
-    "employee",
-    "japanese",
-    "military",
-    "okinawa",
-    "police",
-    "suspicion",
-    "trespassing"
-   ],
-   "headline": "Japanese police arrest US military employee on suspicion of trespassing in Okinawa"
-  },
-  {
-   "at": "2026-11-28T14:47:45.863186+05:00",
-   "words": [
-    "attacked",
-    "aug",
-    "five",
-    "lost",
-    "percent",
-    "ships",
-    "since",
-    "sunk",
-    "ukmto"
-   ],
-   "headline": "UKMTO says five percent of ships attacked since 17 Aug sunk or lost"
-  },
-  {
    "at": "2026-11-28T15:08:47.307370+05:00",
    "words": [
     "ancient",
@@ -28385,6 +28249,24 @@
     "tumbles"
    ],
    "headline": "Alabama tumbles out of playoff position in the CFP rankings, while Iowa nudges into the top 10"
+  },
+  {
+   "at": "2026-12-02T14:50:20.195416+05:00",
+   "words": [
+    "california",
+    "flooding",
+    "massive",
+    "mudslides",
+    "rivers",
+    "roads",
+    "sees",
+    "southern",
+    "storm",
+    "turn",
+    "unleashes",
+    "widespread"
+   ],
+   "headline": "California flooding sees mudslides roads turn to rivers"
   }
  ],
  "published": [
@@ -29316,9 +29198,13 @@
   {
    "at": "2026-12-02T13:53:52.184739+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:St_Davids_NHS_Hospital,_Cardiff_(3).jpg"
+  },
+  {
+   "at": "2026-12-02T14:50:52.361505+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_walnut_orchard_in_Butte_County,_California-L1001234.jpg"
   }
  ],
- "drip_until": "2026-12-02T15:02:50.721410+05:00",
+ "drip_until": "2026-12-02T15:09:02.212544+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
