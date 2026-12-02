@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "UNESCO Palestinian heritage",
   "caption": "Jerusalem bread has officially won UNESCO Palestinian heritage recognition, according to Arab News.\n\nThis prestigious status highlights the cultural significance and deep roots of traditional baking in the region.\n\nUNESCO recognizes various global traditions to protect and preserve their unique historical value for future generations.\n\nWhat is your favourite traditional food from your hometown? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UNESCO #Jerusalem #FoodHistory\n\n📸 Xavier Gillet, Bordeaux, France (xavier33300 on flickr) / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-02T16:43+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 267,
   "decided_at": "2026-12-02T17:01+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186401856988633",
+      "post_id": "790959357430859_122186401898988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186401856988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933501275_122186401862988633_6549603334258124425_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGVXfyxzsvlBOBs5U5UBDK7Kt09r9_sDawq3T2v3-wNrKKpDIQ0WhMhUnnA2xwiLQQSWEJTTxcC1bRKnc1eLZOV&_nc_ohc=RiSYEh4_b_IQ7kNvwGFhC9S&_nc_oc=AdqLsyZxxpntmIHh8F1TWaRPt6BMtP-MLIFv1BoldNhsUpDqvUq7ziq9jjrBmILqIzc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=IoOJ33-C4KawKEhC_ki81Q&_nc_tpa=Q5bMBQLHA2t7GpghOmY6waUof3U-M5YR-RL62EyslBStqGYNwn8SQiWXF1sL7asuwJDIL3rV2ZXgzgHQDw&oh=00_AQXU6RCDxZ_C-8fhiBibqkbXi6S9ZGtXX1V_D7QBrtylMg&oe=6B16901D"
+    },
+    "instagram": {
+      "media_id": "18036430751857725",
+      "permalink": "https://www.instagram.com/p/DgdxG4UjgjX/"
+    },
+    "story": {
+      "media_id": "18080281325743251"
+    }
+  },
+  "published_at": "2026-12-03T04:46+05:00"
 }
