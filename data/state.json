@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T03:03:32.814271+05:00",
-   "words": [
-    "bowl",
-    "eligible",
-    "gary's",
-    "kennesaw",
-    "kentucky",
-    "makes",
-    "state",
-    "western",
-    "win",
-    "yard"
-   ],
-   "headline": "Gary's 11-yard TD makes Kennesaw State bowl-eligible with 35-31 win over Western Kentucky"
-  },
-  {
-   "at": "2026-11-29T03:03:33.799647+05:00",
-   "words": [
-    "big",
-    "boost",
-    "defense",
-    "dolphins",
-    "game",
-    "get",
-    "jets",
-    "returns",
-    "run",
-    "sweat",
-    "vondre"
-   ],
-   "headline": "Jets get a big run-defense boost as T’Vondre Sweat returns for Dolphins game"
-  },
-  {
-   "at": "2026-11-29T03:03:34.649561+05:00",
-   "words": [
-    "atlantic",
-    "beats",
-    "carolina",
-    "east",
-    "ervin",
-    "florida",
-    "rushes",
-    "score",
-    "special",
-    "tds",
-    "teams"
-   ],
-   "headline": "Ervin rushes for 3 TDs, special teams score 2 and Florida Atlantic beats East Carolina 42-16"
-  },
-  {
-   "at": "2026-11-29T03:03:35.507288+05:00",
-   "words": [
-    "dominion",
-    "game",
-    "miss",
-    "old",
-    "opening",
-    "peavy",
-    "pick",
-    "sends",
-    "southern"
-   ],
-   "headline": "Peavy’s game-opening pick-6 sends Southern Miss over Old Dominion 27-10"
-  },
-  {
-   "at": "2026-11-29T03:03:36.419906+05:00",
-   "words": [
-    "administration",
-    "agency",
-    "critics",
-    "group",
-    "immigration",
-    "rights",
-    "sues",
-    "targeting",
-    "trump"
-   ],
-   "headline": "US rights group sues Trump administration for targeting critics of immigration agency"
-  },
-  {
-   "at": "2026-11-29T03:03:37.337052+05:00",
-   "words": [
-    "contract",
-    "luis",
-    "million",
-    "orioles",
-    "returns",
-    "robert"
-   ],
-   "headline": "Luis Robert Jr. returns to Orioles with $12 million, 1-year contract"
-  },
-  {
-   "at": "2026-11-29T03:03:38.667842+05:00",
-   "words": [
-    "alongside",
-    "attempting",
-    "chief",
-    "commit",
-    "communications",
-    "genocide",
-    "israel",
-    "palestine",
-    "rkiye's",
-    "truth"
-   ],
-   "headline": "Israel attempting to commit 'genocide of truth' alongside genocide in Palestine: Türkiye's communications chief"
-  },
-  {
-   "at": "2026-11-29T03:04:00.589953+05:00",
-   "words": [
-    "chanukah",
-    "divisions",
-    "future",
-    "jewish",
-    "lesson",
-    "other",
-    "put",
-    "risk"
-   ],
-   "headline": "Chanukah’s Other Lesson: When Jewish Divisions Put Our Future at Risk"
-  },
-  {
-   "at": "2026-11-29T03:04:14.717101+05:00",
-   "words": [
-    "iowa",
-    "knocks",
-    "morris",
-    "northern",
-    "robert"
-   ],
-   "headline": "Northern Iowa knocks off Robert Morris 71-60"
-  },
-  {
    "at": "2026-11-29T03:25:17.047947+05:00",
    "words": [
     "army",
@@ -28775,7 +28642,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-03T03:21:39.965928+05:00",
+ "drip_until": "2026-12-03T03:27:04.672120+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
