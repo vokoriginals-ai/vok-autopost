@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "large explosion",
   "caption": "Journalists on the ground report major strikes hitting the Ukrainian capital as fresh attacks unfold 💥\n\nAccording to Sky News, reporters witnessed a large explosion in Kyiv as Russia launched new attacks targeting Ukraine.\n\nThe incident comes amid an ongoing escalation in the conflict between Russia and Ukraine.\n\nFurther details regarding casualties and damage are expected as the situation develops.\n\nWhat does this escalation mean for the region moving forward? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ukraine #Kyiv #RussiaUkraineWar",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-03T00:04+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzE1LV83bmN2QnRjeDJEVXFUV05PUWl0WVh4TUl3emt6blVZSFhHdWt5ZDBjcUp1d0N2Ymd5V1dFejcyZnJQNndyTnNkWEg1dnJRNzhiS1lVUW41cmkyaEljXzQtYTR3Y1hURko0XzZrQ2VaYUN0UDY0SjBzVFhTNmJSUk1XcUFTLUNnREx4TUVval9nYmRfX2ZKZWVOeFA2QUZweGtmWQ?oc=5"
   ],
-  "issue": 282
+  "issue": 282,
+  "decided_at": "2026-12-03T00:15+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186384408988633",
+      "post_id": "790959357430859_122186384432988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186384408988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933880975_122186384414988633_4862828325631111333_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGj7v-lnku4UG5kXwH8uK3MGnXz6zVzfY0adfPrNXN9jWNjTyo7NSLb19BhIDQIf5Wx5ONhhLBYxLrP5hCprGOL&_nc_ohc=YYzF9VX0Mp0Q7kNvwEGN6pn&_nc_oc=Adp41-wP6Pje-TK3Hf32J9-bjDDSVdYs6HW_lckdQUWdhS8d5OhPE4UbiAn1XOABfMM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=THDWmjW1sisZOE5Q4WCQ5A&_nc_tpa=Q5bMBQIdi-BMife-mJHCGF4WQIkNJmXsQCBeOpm5Qreg2Er15HstpYSst8HhH6U1oTQunGyNN-hLdO9vFA&oh=00_AQX7fRAs5aE2fVZdSblGLeZBMhHw1eqN_rdsCGMcfvYIdA&oe=6B16427F"
+    },
+    "instagram": {
+      "media_id": "17930687883450742",
+      "permalink": "https://www.instagram.com/p/DgdSG36jkPu/"
+    },
+    "story": {
+      "media_id": "18110991185340657"
+    }
+  },
+  "published_at": "2026-12-03T00:15+05:00"
 }
