@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "ramping up security spending",
   "caption": "The US Department of Defense is considering a new Arctic strategy that would pressure Canada, the UK and other Nato allies to increase security spending in the region, according to a draft of the plan obtained by the BBC.\n\nThe draft calls for a more adversarial approach to counter Russia and China, accusing Canada of failing to meet commitments and calling on the country to rebuild its military.\n\nThe proposal would also push the UK to provide key capabilities to share the burden in securing the Greenland, Iceland and United Kingdom gap, according to the document.\n\nExperts noted that the plan reflects the Trump administration's broader goal of pressuring allies on defence, though it remains unclear how the US would force countries to increase spending.\n\nDo you think US allies will increase their defense spending in response to this pressure?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Arctic #Pentagon #Nato\n\n📸 Arctic Warrior / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T15:34+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 264
+  "issue": 264,
+  "decided_at": "2026-12-02T15:52+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
