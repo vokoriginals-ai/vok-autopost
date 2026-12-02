@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Russian military satellite system",
   "caption": "UK set to become the first Nato country to sanction Russia's answer to the Starlink satellite system. 🌐\n\nAccording to the Foreign Office, Foreign Secretary Ed Miliband will announce 17 new sanctions targeting companies that enable Russia's war in Ukraine during a Nato meeting in Brussels. The sanctions target five companies developing Rassvet, a satellite system intended to enhance Russian military communications, long range strikes and drone operations.\n\nThe Foreign Office stated that the system serves as the Kremlin equivalent to Elon Musk Starlink service, which is utilised by Ukraine. While Rassvet is not yet fully operational, the government believes it could increase the effectiveness of Kremlin strikes and make them harder to jam.\n\nMiliband stated upon his arrival that Britain support for Ukraine remains unshakeable and hailed the courage of the Ukrainian people. The sanctions package also targets Maksim Vladimirovich Filchenkov, an alleged military intelligence officer accused of running an illicit network to procure specialist equipment for the Russian military.\n\nHow effective will these new sanctions be against Russia operations? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #UK #Russia #Ukraine\n\n📸 NASA/NOAA / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T15:58+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 266,
   "decided_at": "2026-12-02T16:14+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186367386988633",
+      "post_id": "790959357430859_122186367410988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186367386988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933500242_122186367392988633_6866602138744956080_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHvSdQuJ98L7xGrOYR7YOraH3RCon3xO8IfdEKiffE7wrLqeZb1AbJnpwf1W8xzJ3EJXVf_J1Uv6IF2G2WJNqlt&_nc_ohc=kSJWt9xXuqcQ7kNvwG1qmbf&_nc_oc=Adqgf7yuZ_eezr1uO6lYndFQOs3kb2kwiOPrWf56Pgu245tNdoSoZwdYyjb4FQWyHfA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=UtRrSs9qN2moudP5q9DyBA&_nc_tpa=Q5bMBQL0KtyVhZYJTmAsRm_CjfUQObTwfvuOeZ8z7C6T4Ig5kL6NrdFV_MIvdNAaMzqZ5_LXc47qU8_KSA&oh=00_AQXRzZ_wnXB8vYJeT_3ctzYAICuRPrn2LdN6JG1TGa2ALA&oe=6B1627FF"
+    },
+    "instagram": {
+      "media_id": "18020007422749655",
+      "permalink": "https://www.instagram.com/p/Dgc7D2OmwsL/"
+    },
+    "story": {
+      "media_id": "17900278548418706"
+    }
+  },
+  "published_at": "2026-12-02T20:53+05:00"
 }
