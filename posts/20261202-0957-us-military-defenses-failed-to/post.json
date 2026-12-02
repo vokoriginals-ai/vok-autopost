@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lled 6 troops",
   "caption": "A deadly drone attack caught US forces completely off guard 🚨\n\nAccording to The Washington Post, US military defenses failed to detect an Iranian drone that successfully struck and k!lled 6 troops.\n\nThe findings come directly from a military review of the incident.\n\nInvestigations into how the radar and defense systems missed the incoming threat are ongoing.\n\nHow did defense systems miss this incoming threat? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #DroneAttack #USMilitary #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-02T09:57+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHh2UlhvbXo4QXI4aGhqX0xTaTREQi1SeDJLeDNOTE8yN0MyWHRyNE00b1pJcWZlQlh1b1BYZEVoLTFLOVdfYV96S1BiUzZXMjJVcHYtem9xOWlxTFVSMTQxZE1YbFN2MHpJUkdRaFp5T0FFeFo3TmxDU3FHZTAtWWRHaVdHV3lXYXRuNnhkNkZiOEVFSHpZYWRJRk5TekNQbDJuaDEyQ1FpLVlpZ1BHNHZ2aElqZHpyTDJIR2xNWElDYjl1MlF5MjRwRUZKbGV4ZXc?oc=5"
   ],
-  "issue": 256
+  "issue": 256,
+  "decided_at": "2026-12-02T12:04+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186309138988633",
+      "post_id": "790959357430859_122186309162988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186309138988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/932193022_122186309144988633_4481857405086018795_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE-lNbCnKTMsBd_1-twlrG2Z4s0neHYNTxnizSd4dg1PMtx2v9cO0cJLPm9oyJNgAnjw3_W3kG6yF2zMJoWEVko&_nc_ohc=LVmg2ANiBaIQ7kNvwG4bHNo&_nc_oc=Adp9VW-_xAQmrPKG4uIEhVafjy8GE8ZVwZ4o2KFbIC8q6KOx4psf8_5k5cQuiAm0MqA&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8AIb-d0Dq7TUbP2ymZUrpQ&_nc_tpa=Q5bMBQKjVd4akCtI-pae1ZS5LKd7BBPYEUzn_32mM5Vxsygzi7-vff_8CQyM0dhG26LdzJwESAOHFhx_aA&oh=00_AQX6bLLy5CAUyGM1bGHGoysbW6lkH9Mq7hO9pNT8844zPw&oe=6B159585"
+    },
+    "instagram": {
+      "media_id": "17994389381901217",
+      "permalink": "https://www.instagram.com/p/Dgb-ahpmhgV/"
+    },
+    "story": {
+      "media_id": "18094905497221101"
+    }
+  },
+  "published_at": "2026-12-02T12:04+05:00"
 }
