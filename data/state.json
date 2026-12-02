@@ -2,140 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T23:38:45.809832+05:00",
-   "words": [
-    "beach",
-    "california",
-    "damage",
-    "earthquake",
-    "magnitude",
-    "manhattan",
-    "rattles",
-    "reported",
-    "shaken",
-    "southern"
-   ],
-   "headline": "Magnitude 5 earthquake rattles California’s Manhattan Beach, no damage reported"
-  },
-  {
-   "at": "2026-11-28T23:38:46.656342+05:00",
-   "words": [
-    "buffer",
-    "campaign",
-    "fears",
-    "fueled",
-    "impose",
-    "intensifying",
-    "israel",
-    "lebanon",
-    "maritime",
-    "outrage",
-    "school",
-    "southern",
-    "visit",
-    "waters",
-    "zone"
-   ],
-   "headline": "How a school visit fueled outrage over Israel’s intensifying campaign in southern Lebanon"
-  },
-  {
-   "at": "2026-11-28T23:38:47.352951+05:00",
-   "words": [
-    "announcement",
-    "answer",
-    "claims",
-    "didn't",
-    "eisenkot",
-    "likud",
-    "netanyahu",
-    "phoned",
-    "receive"
-   ],
-   "headline": "Reports: Likud claims Netanyahu phoned Eisenkot before his announcement but didn't receive answer"
-  },
-  {
-   "at": "2026-11-28T23:38:49.401660+05:00",
-   "words": [
-    "attack",
-    "challenges",
-    "civil",
-    "group",
-    "ice",
-    "rights",
-    "speech",
-    "subpoenas"
-   ],
-   "headline": "US civil rights group challenges ICE subpoenas as attack on speech"
-  },
-  {
-   "at": "2026-11-28T23:39:13.009409+05:00",
-   "words": [
-    "costs",
-    "high",
-    "highlight",
-    "living",
-    "paris",
-    "protests",
-    "violence",
-    "women"
-   ],
-   "headline": "Protests highlight violence against women, high living costs in Paris"
-  },
-  {
-   "at": "2026-11-28T23:39:14.055574+05:00",
-   "words": [
-    "bangladesh",
-    "batsman",
-    "board",
-    "february",
-    "mushfiqur",
-    "retire"
-   ],
-   "headline": "Bangladesh batsman Mushfiqur to retire in February: board"
-  },
-  {
-   "at": "2026-11-28T23:39:14.836359+05:00",
-   "words": [
-    "barca",
-    "coruna",
-    "deportivo",
-    "fit",
-    "rodri",
-    "trip",
-    "yamal"
-   ],
-   "headline": "Rodri, Yamal fit for Barca trip to Deportivo La Coruna"
-  },
-  {
-   "at": "2026-11-28T23:39:15.634120+05:00",
-   "words": [
-    "africa",
-    "customs",
-    "dubai",
-    "foil",
-    "helps",
-    "million",
-    "narcotic",
-    "pills",
-    "smuggling"
-   ],
-   "headline": "Dubai Customs helps foil smuggling of 2.24 million narcotic pills in Africa"
-  },
-  {
-   "at": "2026-11-28T23:39:16.433957+05:00",
-   "words": [
-    "era",
-    "faces",
-    "landmark",
-    "major",
-    "poll",
-    "socialist",
-    "spain",
-    "test"
-   ],
-   "headline": "Spain’s Socialist era faces major test in landmark poll"
-  },
-  {
    "at": "2026-11-28T23:59:53.574003+05:00",
    "words": [
     "aging",
@@ -27766,6 +27632,81 @@
     "shock"
    ],
    "headline": "Measured ECB Response to Iran Shock Is Appropriate, De Cos Says"
+  },
+  {
+   "at": "2026-12-02T23:43:03.845299+05:00",
+   "words": [
+    "huntley",
+    "ian",
+    "know",
+    "meyiwa",
+    "murder",
+    "senzo",
+    "trial"
+   ],
+   "headline": "What we know from day 1 of the Ian Huntley murder trial"
+  },
+  {
+   "at": "2026-12-02T23:43:04.580709+05:00",
+   "words": [
+    "behaviour",
+    "changing",
+    "it's",
+    "recognising",
+    "tested"
+   ],
+   "headline": "AI is recognising it's being tested - and its behaviour is changing"
+  },
+  {
+   "at": "2026-12-02T23:43:05.450193+05:00",
+   "words": [
+    "because",
+    "fought",
+    "great",
+    "happened",
+    "here",
+    "miracle"
+   ],
+   "headline": "A Great Miracle Happened Here, Because We Fought For It"
+  },
+  {
+   "at": "2026-12-02T23:43:06.284076+05:00",
+   "words": [
+    "brothers",
+    "called",
+    "gordon",
+    "hearing",
+    "owners",
+    "poundland",
+    "public"
+   ],
+   "headline": "Poundland owners Gordon Brothers called in for public hearing"
+  },
+  {
+   "at": "2026-12-02T23:43:06.964867+05:00",
+   "words": [
+    "axe",
+    "chief",
+    "committee",
+    "nobel",
+    "norway",
+    "party",
+    "peace",
+    "prize",
+    "ruling"
+   ],
+   "headline": "Norway ruling party to axe Nobel Peace Prize committee chief"
+  },
+  {
+   "at": "2026-12-02T23:43:07.865916+05:00",
+   "words": [
+    "blogs",
+    "peace",
+    "speaking",
+    "vayeshev",
+    "way"
+   ],
+   "headline": "The Blogs: Speaking Our Way to Peace (Vayeshev)"
   }
  ],
  "published": [
