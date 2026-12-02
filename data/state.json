@@ -28332,6 +28332,20 @@
     "soup"
    ],
    "headline": "A silver soup dish smashes records and sells for almost $16 million at auction"
+  },
+  {
+   "at": "2026-12-02T17:30:40.119836+05:00",
+   "words": [
+    "agencies",
+    "aid",
+    "calls",
+    "entry",
+    "gaza",
+    "hamas",
+    "push",
+    "shelter"
+   ],
+   "headline": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza"
   }
  ],
  "published": [
@@ -29297,6 +29311,10 @@
   {
    "at": "2026-12-02T17:08:02.416391+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Former_mosque_gaza_strip_april_2009.jpg"
+  },
+  {
+   "at": "2026-12-02T17:30:56.689027+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Tent_camp_2_gaza_strip_april_2009.jpg"
   }
  ],
  "drip_until": "2026-12-02T17:45:16.000558+05:00",
