@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "break silence",
   "caption": "Thousands of displaced Palestinians are facing severe weather without adequate shelter as a fresh storm hits Gaza 🌧️\n\nHamas has called on the United Nations and relief agencies to lift Israeli restrictions on shelter materials entering the enclave. According to a statement from the movement, aid groups must break their cycle of silence and inaction to save displaced families.\n\nThe group stated that denying the right to warm shelter is a war crime and a coercive tactic aimed at breaking public will. Palestinian aid workers reported that some 20,000 tents have already been swamped by torrential rains in the enclave.\n\nWorkers warned that the latest storm is likely to damage twice the number of tents compared to an earlier storm this month. The group urged immediate international intervention to deliver urgent aid to those affected.\n\nHow can international agencies better protect displaced families during winter storms? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #HumanitarianCrisis #Palestine\n\n📸 Marius Arnesen from Oslo, Norway / Wikimedia Commons (CC BY-SA 3.0 no)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T17:30+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 271,
   "decided_at": "2026-12-02T17:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186372366988633",
+      "post_id": "790959357430859_122186372390988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186372366988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/931557503_122186372372988633_6901911360182997370_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGdNA5BMh-OxcegvkYDx7Gsx0jnarWnjFfHSOdqtaeMV7_mmuyLSclfGWKguu7LZ1HkiYcSlPZV5M-V24Nh_TjM&_nc_ohc=kczfY856AOYQ7kNvwFITZik&_nc_oc=AdpvPH9qQnfCQ-1Gqdx5GJMbc0FBDgcXvhaL0WJgT_vLwjvCSEzsypxSzlztgSpn45g&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=jREOq26f12Acr40mq-TMzQ&_nc_tpa=Q5bMBQIzK3Y-G0pg4YijCxk-SefExLwiricKQZe8EZlaAeKr5zf1rieidseQQwClnTv-1pliK0F6n3Iexg&oh=00_AQUomqIIpUM54kISO7U_J6bCYXOph2ZLYUOBjxIOtC1P4w&oe=6B16136E"
+    },
+    "instagram": {
+      "media_id": "18001025832119131",
+      "permalink": "https://www.instagram.com/p/DgdC7AVjBsI/"
+    },
+    "story": {
+      "media_id": "18113787413293202"
+    }
+  },
+  "published_at": "2026-12-02T22:02+05:00"
 }
