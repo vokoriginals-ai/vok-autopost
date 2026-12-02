@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Israeli drones",
   "caption": "Albanian police used Israeli drones to teargas people during massive anti government demonstrations over the weekend according to Al Jazeera.\n\nThe protests drew large crowds expressing deep anger against the government.\n\nLaw enforcement deployed the specialized equipment to manage the crowds as tensions escalated in the streets.\n\nAuthorities have not yet released full details regarding injuries or arrests stemming from the weekend clashes.\n\nHow should governments handle large scale public protests? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Albania #Protests #MiddleEast\n\n📸 Vauia Rex / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-02T19:43+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss"
   ],
-  "issue": 277
+  "issue": 277,
+  "decided_at": "2026-12-02T19:59+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
