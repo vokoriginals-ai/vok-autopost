@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "heart attack",
   "caption": "A new medical artificial intelligence tool has been approved for use across the NHS in the United Kingdom. According to Sky News, the technology can detect the risk of a heart attack up to a decade in advance.\n\nThe system aims to help doctors identify high risk patients much earlier than traditional methods allow. Health officials hope this early detection will significantly improve patient outcomes and save lives.\n\nWould this technology make you feel more secure about your health care. 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #HealthTech #ArtificialIntelligence #NHS\n\n📸 Seth Whales / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "rejected",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T13:53+05:00",
@@ -22,5 +22,5 @@
   ],
   "issue": 261,
   "decided_at": "2026-12-02T14:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "VOK already posted this story"
 }
