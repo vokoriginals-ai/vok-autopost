@@ -2,137 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T00:43:43.044403+05:00",
-   "words": [
-    "above",
-    "all",
-    "chair",
-    "conscription",
-    "else",
-    "haredi",
-    "law",
-    "party",
-    "prioritizing",
-    "supports",
-    "unity",
-    "utj"
-   ],
-   "headline": "UTJ chair says party supports unity but is prioritizing Haredi conscription law above all else"
-  },
-  {
-   "at": "2026-11-29T00:43:43.944573+05:00",
-   "words": [
-    "dream",
-    "gains",
-    "lazio",
-    "momentum",
-    "title",
-    "torino",
-    "win"
-   ],
-   "headline": "Lazio title dream gains momentum with 2-1 win at Torino"
-  },
-  {
-   "at": "2026-11-29T00:43:44.543394+05:00",
-   "words": [
-    "cancellation",
-    "copper",
-    "force",
-    "men",
-    "mountain",
-    "race",
-    "ski",
-    "snowfall",
-    "super",
-    "wind"
-   ],
-   "headline": "Wind and snowfall force cancellation of men’s super-G ski race at Copper Mountain"
-  },
-  {
-   "at": "2026-11-29T00:43:45.442839+05:00",
-   "words": [
-    "aviation",
-    "despite",
-    "disruptions",
-    "flight",
-    "praises",
-    "secretary",
-    "thanksgiving",
-    "transportation",
-    "workers"
-   ],
-   "headline": "US transportation secretary praises aviation workers despite Thanksgiving flight disruptions"
-  },
-  {
-   "at": "2026-11-29T00:43:46.245544+05:00",
-   "words": [
-    "home",
-    "mohammed",
-    "najeeb",
-    "president",
-    "uae",
-    "visits"
-   ],
-   "headline": "UAE President visits Mohammed Najeeb at his home"
-  },
-  {
-   "at": "2026-11-29T00:43:47.088907+05:00",
-   "words": [
-    "baghdad",
-    "borders",
-    "enemies",
-    "guard",
-    "iran",
-    "islam",
-    "security",
-    "talks",
-    "warns"
-   ],
-   "headline": "Iran warns Baghdad to guard borders against 'enemies of Islam' amid security talks"
-  },
-  {
-   "at": "2026-11-29T00:43:48.086944+05:00",
-   "words": [
-    "cancer",
-    "consciousness",
-    "documentary",
-    "kate",
-    "learn",
-    "she",
-    "slipped"
-   ],
-   "headline": "'She slipped in and out of consciousness': What we learn about Kate in cancer documentary"
-  },
-  {
-   "at": "2026-11-29T00:43:49.158776+05:00",
-   "words": [
-    "abuse",
-    "claims",
-    "croatia",
-    "death",
-    "fresh",
-    "patient",
-    "psychiatric",
-    "rocked"
-   ],
-   "headline": "Croatia rocked by fresh abuse claims after psychiatric patient’s death"
-  },
-  {
-   "at": "2026-11-29T00:43:50.126181+05:00",
-   "words": [
-    "aid",
-    "conflict",
-    "cuts",
-    "due",
-    "east",
-    "hunger",
-    "middle",
-    "warns",
-    "worsening"
-   ],
-   "headline": "UN warns of worsening hunger in Middle East due to conflict and aid cuts"
-  },
-  {
    "at": "2026-11-29T01:04:24.613448+05:00",
    "words": [
     "airport",
@@ -27641,6 +27510,100 @@
     "reforms"
    ],
    "headline": "Badenoch attacks 'evil' education reforms: We fact checked it"
+  },
+  {
+   "at": "2026-12-03T00:47:06.242940+05:00",
+   "words": [
+    "1996",
+    "france",
+    "highest",
+    "hits",
+    "level",
+    "metropolitan",
+    "poverty",
+    "rate",
+    "since"
+   ],
+   "headline": "Poverty rate in metropolitan France hits highest level since 1996: Report"
+  },
+  {
+   "at": "2026-12-03T00:47:07.084581+05:00",
+   "words": [
+    "aipac",
+    "attacked",
+    "churches",
+    "condemnations",
+    "issue",
+    "orthodox",
+    "rare",
+    "settler",
+    "union",
+    "violence"
+   ],
+   "headline": "AIPAC, Orthodox Union issue rare condemnations of settler violence after churches attacked"
+  },
+  {
+   "at": "2026-12-03T00:47:08.036977+05:00",
+   "words": [
+    "bennett",
+    "bloc",
+    "government",
+    "him",
+    "minority",
+    "odds",
+    "opposes",
+    "other",
+    "partners",
+    "putting",
+    "stall",
+    "talks",
+    "utj"
+   ],
+   "headline": "Report: Bennett opposes minority government as UTJ talks stall, putting him at odds with other bloc partners"
+  },
+  {
+   "at": "2026-12-03T00:47:08.909920+05:00",
+   "words": [
+    "better",
+    "future",
+    "israel",
+    "president",
+    "street",
+    "verge"
+   ],
+   "headline": "We’re on the verge of a better future for Israel, J Street President says"
+  },
+  {
+   "at": "2026-12-03T00:47:09.833971+05:00",
+   "words": [
+    "digwa",
+    "failure",
+    "gunshots",
+    "hampshire",
+    "investigate",
+    "itself",
+    "police",
+    "refers",
+    "watchdog"
+   ],
+   "headline": "Hampshire Police refers itself to watchdog over failure to investigate Digwa gunshots"
+  },
+  {
+   "at": "2026-12-03T00:47:10.771534+05:00",
+   "words": [
+    "angeles",
+    "animals",
+    "crossing",
+    "freeway",
+    "largest",
+    "los",
+    "roam",
+    "safely",
+    "thanks",
+    "wildlife",
+    "world's"
+   ],
+   "headline": "Over a freeway near Los Angeles, animals can roam safely thanks to world's largest wildlife crossing"
   }
  ],
  "published": [
