@@ -2,130 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T15:08:47.307370+05:00",
-   "words": [
-    "ancient",
-    "children",
-    "city",
-    "honoring",
-    "museum",
-    "roles",
-    "take",
-    "troy",
-    "turkish"
-   ],
-   "headline": "Children take over roles at Turkish museum honoring ancient city of Troy"
-  },
-  {
-   "at": "2026-11-28T15:08:48.289476+05:00",
-   "words": [
-    "6th",
-    "abu",
-    "attiyah",
-    "challenge",
-    "champion",
-    "claims",
-    "crowned",
-    "desert",
-    "quintero",
-    "season"
-   ],
-   "headline": "Al-Attiyah claims 6th Abu Desert Challenge, Quintero crowned season champion"
-  },
-  {
-   "at": "2026-11-28T15:08:49.745429+05:00",
-   "words": [
-    "arabian",
-    "closing",
-    "cup",
-    "egypt",
-    "horses",
-    "host",
-    "leg",
-    "president",
-    "purebred",
-    "uae"
-   ],
-   "headline": "Egypt to host closing leg of UAE President’s Cup for Purebred Arabian Horses"
-  },
-  {
-   "at": "2026-11-28T15:08:50.722084+05:00",
-   "words": [
-    "curriculum",
-    "part",
-    "pleasure",
-    "reading",
-    "school"
-   ],
-   "headline": "Reading for pleasure to be part of school day under new curriculum"
-  },
-  {
-   "at": "2026-11-28T15:08:53.328590+05:00",
-   "words": [
-    "chess",
-    "community",
-    "gaza",
-    "genocide",
-    "players",
-    "rebuild",
-    "survive"
-   ],
-   "headline": "Gaza’s chess players survive a genocide and rebuild a community"
-  },
-  {
-   "at": "2026-11-28T15:09:13.568464+05:00",
-   "words": [
-    "carolina",
-    "chanticleers",
-    "coastal",
-    "face",
-    "game",
-    "illinois",
-    "leathernecks",
-    "skid",
-    "western"
-   ],
-   "headline": "Coastal Carolina Chanticleers face the Western Illinois Leathernecks on 3-game skid"
-  },
-  {
-   "at": "2026-11-28T15:09:17.606054+05:00",
-   "words": [
-    "princeton",
-    "saint",
-    "take",
-    "thomas",
-    "tigers",
-    "tommies"
-   ],
-   "headline": "Saint Thomas Tommies take on the Princeton Tigers"
-  },
-  {
-   "at": "2026-11-28T15:09:18.689448+05:00",
-   "words": [
-    "drexel",
-    "following",
-    "game",
-    "mary",
-    "mount",
-    "plays",
-    "point",
-    "simonovic"
-   ],
-   "headline": "Drexel plays Mount St. Mary’s following Simonovic’s 20-point game"
-  },
-  {
-   "at": "2026-11-28T15:09:20.203526+05:00",
-   "words": [
-    "cross",
-    "hampshire",
-    "holy",
-    "home",
-    "plays",
-    "skid"
-   ],
-   "headline": "Holy Cross plays New Hampshire on home skid"
-  },
-  {
    "at": "2026-11-28T15:22:03.323543+05:00",
    "words": [
     "commitment",
@@ -28377,6 +28253,41 @@
     "unity"
    ],
    "headline": "UAE at 55: A testament to unity, innovation, and friendship"
+  },
+  {
+   "at": "2026-12-02T15:11:52.310942+05:00",
+   "words": [
+    "date",
+    "december",
+    "documentary",
+    "free",
+    "gaza",
+    "guardian",
+    "naza",
+    "release",
+    "sets",
+    "stream"
+   ],
+   "headline": "Gaza documentary NAZA to stream on the Guardian for free on 7 December"
+  },
+  {
+   "at": "2026-12-02T15:11:53.603651+05:00",
+   "words": [
+    "000",
+    "across",
+    "displaced",
+    "flooded",
+    "floods",
+    "gaza",
+    "government",
+    "heavy",
+    "palestinians",
+    "rains",
+    "sheltering",
+    "storm",
+    "tents"
+   ],
+   "headline": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza"
   }
  ],
  "published": [
