@@ -2,144 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T21:06:22.403220+05:00",
-   "words": [
-    "all",
-    "areas",
-    "cooperation",
-    "greece",
-    "potential",
-    "prsident",
-    "rkiye",
-    "significant",
-    "turkish"
-   ],
-   "headline": "Türkiye, Greece have significant potential for cooperation in all areas: Turkish prsident"
-  },
-  {
-   "at": "2026-11-28T21:06:23.981955+05:00",
-   "words": [
-    "army",
-    "capability",
-    "desire",
-    "enemy",
-    "ground",
-    "iranian",
-    "launch",
-    "neither",
-    "nor",
-    "official",
-    "war"
-   ],
-   "headline": "Iranian army official: 'Enemy has neither the capability nor the desire to launch a ground war'"
-  },
-  {
-   "at": "2026-11-28T21:06:52.947112+05:00",
-   "words": [
-    "bilateral",
-    "counterpart",
-    "discuss",
-    "erdogan",
-    "greek",
-    "istanbul",
-    "president",
-    "ties"
-   ],
-   "headline": "President Erdogan, Greek counterpart discuss bilateral ties in Istanbul"
-  },
-  {
-   "at": "2026-11-28T21:06:54.013555+05:00",
-   "words": [
-    "ball",
-    "desert",
-    "emirates",
-    "last",
-    "pooran's",
-    "seals",
-    "six",
-    "super",
-    "vipers",
-    "win"
-   ],
-   "headline": "Pooran's last-ball six seals MI Emirates' Super Over win over Desert Vipers"
-  },
-  {
-   "at": "2026-11-28T21:06:55.022943+05:00",
-   "words": [
-    "earthquake",
-    "kamchatka",
-    "magnitude",
-    "peninsula",
-    "russia",
-    "strikes"
-   ],
-   "headline": "Magnitude 6.2 earthquake strikes Russia’s Kamchatka Peninsula"
-  },
-  {
-   "at": "2026-11-28T21:07:22.912174+05:00",
-   "words": [
-    "dutch",
-    "germany",
-    "glorifying",
-    "hitler",
-    "leader",
-    "lookalike",
-    "nazi",
-    "sentenced"
-   ],
-   "headline": "Dutch Hitler lookalike sentenced in Germany for glorifying Nazi leader"
-  },
-  {
-   "at": "2026-11-28T21:07:55.212597+05:00",
-   "words": [
-    "adviser",
-    "arrives",
-    "iranian",
-    "iraqi",
-    "national",
-    "officials",
-    "security",
-    "talks",
-    "tehran"
-   ],
-   "headline": "Iraqi national security adviser arrives in Tehran for talks with Iranian officials"
-  },
-  {
-   "at": "2026-11-28T21:07:56.485844+05:00",
-   "words": [
-    "airstrikes",
-    "city",
-    "houthis",
-    "mokha",
-    "port",
-    "red",
-    "sanaa",
-    "sea",
-    "yemen"
-   ],
-   "headline": "Houthis report airstrikes in Yemen’s Sanaa, Red Sea port city Mokha"
-  },
-  {
-   "at": "2026-11-28T21:07:57.230098+05:00",
-   "words": [
-    "already",
-    "big",
-    "end",
-    "four",
-    "games",
-    "nears",
-    "other",
-    "power",
-    "race",
-    "set",
-    "shot",
-    "teams",
-    "ten",
-    "title"
-   ],
-   "headline": "4 teams have a shot as Big Ten race nears an end. The other Power Four title games are already set"
-  },
-  {
    "at": "2026-11-28T21:18:35.882660+05:00",
    "words": [
     "democrats",
@@ -28369,6 +28231,70 @@
     "spree"
    ],
    "headline": "Albanian crime gang behind £1m burglary spree jailed"
+  },
+  {
+   "at": "2026-12-02T21:09:59.056499+05:00",
+   "words": [
+    "anti",
+    "candidates",
+    "green",
+    "group",
+    "party",
+    "process",
+    "run",
+    "selection",
+    "zionist"
+   ],
+   "headline": "Green Party group to run 'anti-Zionist' candidates for MP selection process"
+  },
+  {
+   "at": "2026-12-02T21:10:27.408175+05:00",
+   "words": [
+    "854",
+    "accuses",
+    "army",
+    "civilian",
+    "claims",
+    "homes",
+    "houthis",
+    "militia",
+    "shelling",
+    "strikes",
+    "taiz",
+    "yemeni"
+   ],
+   "headline": "Yemeni army claims 854 strikes on Houthis, accuses militia of shelling civilian homes in Taiz"
+  },
+  {
+   "at": "2026-12-02T21:10:30.904881+05:00",
+   "words": [
+    "afp",
+    "custody",
+    "delegation",
+    "extradition",
+    "french",
+    "general",
+    "security",
+    "source",
+    "syria",
+    "takes"
+   ],
+   "headline": "French delegation takes custody of Syria ex-general ahead of extradition: security source to AFP"
+  },
+  {
+   "at": "2026-12-02T21:11:01.548282+05:00",
+   "words": [
+    "11b",
+    "attacks",
+    "cost",
+    "finance",
+    "israeli",
+    "lebanon",
+    "minister",
+    "rebuilding",
+    "tops"
+   ],
+   "headline": "Cost of rebuilding Lebanon after Israeli attacks tops $11B, finance minister says"
   }
  ],
  "published": [
@@ -29366,6 +29292,10 @@
   {
    "at": "2026-12-02T20:53:51.749289+05:00",
    "page": "library:netanyahu-3.png"
+  },
+  {
+   "at": "2026-12-02T21:11:16.137219+05:00",
+   "page": "https://pixabay.com/photos/building-hotel-tower-dome-balcony-3720329/"
   }
  ],
  "drip_until": "2026-12-02T21:24:38.913884+05:00",
