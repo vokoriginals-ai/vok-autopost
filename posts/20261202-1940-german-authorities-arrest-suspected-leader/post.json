@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "arrest suspected leader",
   "caption": "German authorities have made a major arrest in an ongoing investigation.\n\nAccording to Arab News, German police arrested the suspected leader of an online network targeting minors.\n\nAuthorities have not yet released further details regarding the extent of the network or the identities of those involved.\n\nInvestigations into the online operation remain active as law enforcement looks into the scope of the criminal activities.\n\nWhat measures should tech platforms take to protect minors online? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Germany #CyberSecurity #LawEnforcement\n\n📸 Tony Webster from Minneapolis, Minnesota tony@tonywebster.co / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-02T19:41+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0hrQlA4M2VtOU1kcFpXWjMtdExWQWhDbVFEUlNXS1YxVHFmcFhDeHZ5WUxJVGNwU3NjVTNlQVhtV0IzbmVQTUYzNzZrV3lZc0VpQ0ZlRi0zU09QUjdkbWRPRWdldFMwTWF0YnNMYW92LUlFTHpuRlpXZTdTeHlibHhGa21RQ1h1bzFtSnFyTS03NjNiNXRzNHlWRmU1c292RmdOYnJqOWNIUQ?oc=5"
   ],
-  "issue": 276
+  "issue": 276,
+  "decided_at": "2026-12-02T19:53+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186361020988633",
+      "post_id": "790959357430859_122186361044988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186361020988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937520129_122186361026988633_3868948457617646230_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHgQzg-Mo1v7HUqBhvI06KSdOd0rWEkcL9053StYSRwv4QevNC_pd0uXRhwxbqEotXegn17_FcXmil0tfqmduuo&_nc_ohc=NJmk8Fafqx8Q7kNvwHd0bWq&_nc_oc=Adp7o1AqMLbO1MASP1NWRhnqxwelZ_FoA_tr3FKSjj44cc4B0TR9Ejm3jFzY0kzpw_s&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=WSeCjMeqGmHaekIWMFayJw&_nc_tpa=Q5bMBQIP7deiEVweQngLGPBZDWQtxqUWOkXbZZzMbtZmzx7Y9iO0wRhcTR66bYZVJ9s19D8UGzG87RcvRg&oh=00_AQUHW8r9i0AUKkLRL8ueQwN0C2b0XWnXE1K71mDshp_WsQ&oe=6B161EF8"
+    },
+    "instagram": {
+      "media_id": "17979828755937977",
+      "permalink": "https://www.instagram.com/p/Dgc0JltGzUp/"
+    },
+    "story": {
+      "media_id": "18134098663809814"
+    }
+  },
+  "published_at": "2026-12-02T19:53+05:00"
 }
