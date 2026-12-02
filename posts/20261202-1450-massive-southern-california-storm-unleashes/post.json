@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "dangerous mudslides",
   "caption": "Heavy rains hit California hard and turn roads into rivers with severe mudslides 🌊\n\nAccording to AP News and Sky News, a massive Southern California storm has unleashed widespread flooding and dangerous mudslides across the region.\n\nAuthorities report that the severe weather has severely impacted local infrastructure and roads.\n\nEmergency crews are responding to the ongoing situation as conditions remain hazardous.\n\nWhat preparations should cities take to handle extreme weather events like this? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #CaliforniaStorm #Flooding #Mudslides\n\n📸 Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T14:50+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 262,
   "decided_at": "2026-12-02T15:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186338952988633",
+      "post_id": "790959357430859_122186338982988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186338952988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932625627_122186338958988633_1223459873015920678_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEE4vZpz2ZuKTCozQzIzldP3jXAOZr4W33eNcA5mvhbfdl27eQoSO1ZmSWCwHWhp4Ld6EjiBS2JnF6CrHF4LxFD&_nc_ohc=P6WqkhMMCbIQ7kNvwGvCeAi&_nc_oc=AdqsKdNTRaHE_oIvUiyjtDk6-Gg_c36cum7KFm7VJSLugmVcZjONKaWgmkFWGeYjSCY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=PLlxTMvyWPSu5IO75JgtzA&_nc_tpa=Q5bMBQLIdR4ixDio-Pz-GvXlKvrHCo1SBvwNa9FhSM63j7S_3UpzFxcq-qKbHr35mR8oFKBXUxQTp_GNNQ&oh=00_AQXrjlUF3hrAvAPznTglM_NCypeAeTcCbN3RuvZStA7gbg&oe=6B15C9C1"
+    },
+    "instagram": {
+      "media_id": "17989392180127115",
+      "permalink": "https://www.instagram.com/p/DgcdDU9kb4q/"
+    },
+    "story": {
+      "media_id": "17916460995561409"
+    }
+  },
+  "published_at": "2026-12-02T16:31+05:00"
 }

@@ -2,134 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T16:27:29.954537+05:00",
-   "words": [
-    "capacity",
-    "computing",
-    "elon",
-    "google",
-    "interested",
-    "musk",
-    "power",
-    "renting",
-    "spacex"
-   ],
-   "headline": "Google interested in renting more computing power from SpaceX, Elon Musk says"
-  },
-  {
-   "at": "2026-11-28T16:27:55.428323+05:00",
-   "words": [
-    "argentina",
-    "between",
-    "dispute",
-    "drilling",
-    "falkland",
-    "islands",
-    "legal",
-    "oil",
-    "ruling"
-   ],
-   "headline": "Watch ruling in legal dispute between UK and Argentina over Falkland Islands oil drilling"
-  },
-  {
-   "at": "2026-11-28T16:27:56.110331+05:00",
-   "words": [
-    "african",
-    "bloc",
-    "central",
-    "endorses",
-    "rwanda",
-    "states",
-    "withdrawal"
-   ],
-   "headline": "Central African States bloc endorses Rwanda’s withdrawal"
-  },
-  {
-   "at": "2026-11-28T16:27:56.886166+05:00",
-   "words": [
-    "curbing",
-    "idf",
-    "katz",
-    "officers",
-    "proposed",
-    "resisting",
-    "senior",
-    "settler",
-    "steps",
-    "violence"
-   ],
-   "headline": "Katz, senior IDF officers said resisting proposed steps for curbing settler violence"
-  },
-  {
-   "at": "2026-11-28T16:27:57.759221+05:00",
-   "words": [
-    "burjeel",
-    "city",
-    "four",
-    "hours",
-    "medical",
-    "organ",
-    "performs",
-    "transplants"
-   ],
-   "headline": "Burjeel Medical City performs four organ transplants in 24 hours"
-  },
-  {
-   "at": "2026-11-28T16:27:58.663196+05:00",
-   "words": [
-    "appalachian",
-    "conference",
-    "contest",
-    "dartmouth",
-    "meet",
-    "state"
-   ],
-   "headline": "Appalachian State and Dartmouth meet for out-of-conference contest"
-  },
-  {
-   "at": "2026-11-28T16:27:59.908165+05:00",
-   "words": [
-    "attack",
-    "coordinated",
-    "libya",
-    "partners",
-    "russian",
-    "ship",
-    "ukraine's",
-    "zelenskiy"
-   ],
-   "headline": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says"
-  },
-  {
-   "at": "2026-11-28T16:28:23.168569+05:00",
-   "words": [
-    "attached",
-    "balloons",
-    "border",
-    "drugs",
-    "egypt",
-    "idf",
-    "large",
-    "seized",
-    "shipment",
-    "weapons"
-   ],
-   "headline": "Large shipment of weapons, drugs attached to balloons seized on Egypt border — IDF"
-  },
-  {
-   "at": "2026-11-28T16:28:23.985822+05:00",
-   "words": [
-    "closer",
-    "edging",
-    "eisenkot",
-    "israel",
-    "leading",
-    "progressing",
-    "talks"
-   ],
-   "headline": "Eisenkot Edging Closer to Leading Israel With Talks Progressing"
-  },
-  {
    "at": "2026-11-28T16:49:37.028407+05:00",
    "words": [
     "attacks",
@@ -28549,7 +28421,8 @@
   "2026-12-02T13:09+05:00",
   "2026-12-02T14:09+05:00",
   "2026-12-02T15:15+05:00",
-  "2026-12-02T15:26+05:00"
+  "2026-12-02T15:26+05:00",
+  "2026-12-02T16:31+05:00"
  ],
  "photos": [
   {
@@ -29401,7 +29274,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Africa_from_low_orbiting_satellite_Suomi_NPP.jpg"
   }
  ],
- "drip_until": "2026-12-02T16:46:28.497013+05:00",
+ "drip_until": "2026-12-02T16:51:38.274220+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
