@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "tops 11 billion dollars",
   "caption": "Rebuilding Lebanon after recent Israeli attacks comes with a massive financial price tag 🇱🇧\n\nAccording to Anadolu, the total cost of rebuilding Lebanon after Israeli attacks has topped 11 billion dollars, the finance minister says.\n\nThe massive figure highlights the deep economic toll of the conflict on the country's infrastructure and public services.\n\nAuthorities are now facing immense pressure to secure funds for reconstruction efforts as communities try to recover from the destruction.\n\nHow should international donors handle the reconstruction of Lebanon? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Lebanon #MiddleEast #Economy\n\n📸 djedj / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T21:11+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 279,
   "decided_at": "2026-12-02T21:27+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186381588988633",
+      "post_id": "790959357430859_122186381612988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186381588988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934224866_122186381594988633_1871033070871922046_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFrnDu8MujatBfSh-V9bNFgp25oWwskflanbmhbCyR-VqrSIKxNQYr2aDwckTPBPoOjhNAPNKWbpQTdD93ZPi8F&_nc_ohc=ywu1D9j5k7YQ7kNvwH7VVu3&_nc_oc=AdpCgEd0kDegXdLtFo7uB0UlDOxmVkfAFHdS9R2p1-9WMsHh53YvOpe9ZGewl6ZKxGk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=_gdD14c-N5BqNpMYPP4zYw&_nc_tpa=Q5bMBQIMIGQhuxkFu1y5m2Ge1SMCi4SjNbNgPDnloA-QWfQ-VfXzRFJ2MO7-7rt-aC6wszvqOIoHTamqDw&oh=00_AQVjGMyj_A_YnTGzEkazuqK5RjNG2x4Q0iXDOlBUfz0rmQ&oe=6B163960"
+    },
+    "instagram": {
+      "media_id": "18082625234418852",
+      "permalink": "https://www.instagram.com/p/DgdQMHKmzCE/"
+    },
+    "story": {
+      "media_id": "18136428862689932"
+    }
+  },
+  "published_at": "2026-12-02T23:58+05:00"
 }
