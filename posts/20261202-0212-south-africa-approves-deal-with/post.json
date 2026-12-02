@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "funds army charity",
   "caption": "South Africa cleared an Israeli oil and gas company for offshore exploration despite its ties to an army charity 🌍\n\nAccording to Middle East Eye, Navitas Petroleum donated over 145,000 dollars in 2024 to the nonprofit arm of the Givati Brigade Association. The Givati Brigade is an Israeli infantry unit accused by international human rights organisations of war crimes in Gaza.\n\nActivists and human rights lawyers are urging Pretoria to reconsider the decision. Critics warn that granting exploration rights to Navitas risks making South Africa complicit in violations of international law.\n\nSouth Africa has previously taken Israel to the International Court of Justice on charges of gen0cide. Neither Navitas nor the Givati Brigade Association responded to requests for comment regarding the donations.\n\nHow should governments handle business deals with firms linked to military operations? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SouthAfrica #Gaza #Israel\n\n📸 US Department of the Interior / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T02:12+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 252,
   "decided_at": "2026-12-02T02:28+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186276900988633",
+      "post_id": "790959357430859_122186276924988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186276900988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/921896057_122186276906988633_7864812540218135644_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHxASJQs0mJ45yzWaew_zLTTAUtJVn2N4FMBS0lWfY3gV9CR_JpDf9V6-5AP-htjv4mppSa2VXfBfB_wstLZjr9&_nc_ohc=INgZ3C1YwFAQ7kNvwFqasv_&_nc_oc=AdpbWlv-MLZTjcE_hr7rED6OtsQlupJcK67ALUJeQrUmi3h7xZSWfArryROu3e5mMUQ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=JFDugNBS4tT0tCJXfCppaQ&_nc_tpa=Q5bMBQIHxPZJElWwNrxVSAsxQoz_vi-0xlgUuA-KtHzvreKf2CVqWsMR2u0p5pfA7tXX0e7aAlCk-Eyeng&oh=00_AQW_sLkteElSRF4kSO5J4kWBKpCLhNLhH3xW84I149A4Mg&oe=6B15494A"
+    },
+    "instagram": {
+      "media_id": "18136390313506286",
+      "permalink": "https://www.instagram.com/p/DgbVQHJDe10/"
+    },
+    "story": {
+      "media_id": "17958102147322576"
+    }
+  },
+  "published_at": "2026-12-02T06:04+05:00"
 }
