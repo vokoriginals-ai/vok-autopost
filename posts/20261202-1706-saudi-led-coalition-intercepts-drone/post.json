@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "intercepts drone",
   "caption": "A fresh escalation in regional security as air defenses take action in the kingdom. 🇸🇦\n\nAccording to Anadolu and Breakingthenews.net, the Saudi led coalition announced that air defenses intercepted a drone over western Saudi Arabia.\n\nThe coalition also stated that it destroyed two ballistic missile launchers in Yemen during the operation.\n\nNo further details regarding casualties or damage have been officially released at this time.\n\nWhat does this mean for regional stability moving forward? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #SaudiArabia #Yemen #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-02T17:07+05:00",
@@ -23,5 +23,23 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXJsNVRaWXRsOUUzaEhQN0E5UmU2aWY0UVdrM0VDQlgyMWcxSVZDVGxPMVVTWGRCeDdIbG5NbGpOZDhfaGhHT0hoem8zQTcwU2hndklpV092YTJCU085VGVaOHU1WDNjSnFaMFdvOGE4Y3JwTEJ5cjVRZzFLZkhLVk1TOEgya1N1dVNTTUJ5OEQ4MHd0VDdVZ21YTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2hLRktnNnJ4VDM0Q244UzVKbnR2QTl2Z0FuMTY4X1l3R09pemxzWm1kUS1fRklYVk5WY1piUUxEUzFKVENYcjAtNTJPRGVGS05pODFyeVJyeUFNMkYxSEJnckJSTDhjdG9Ua1hUSDAwWEMyVnR5MFNvZVZncDZSWFlkelhMakJaQ1pwYlVpZUc2WXVBWXN0cmdPbldQcjFHZ3VnMEFBNVlscFF0YzdHYlExN3BYd2pG?oc=5"
   ],
-  "issue": 269
+  "issue": 269,
+  "decided_at": "2026-12-02T17:19+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186344340988633",
+      "post_id": "790959357430859_122186344364988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186344340988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931512052_122186344346988633_8901891126218080411_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEFCgtMYONOJ8nQuLstAV9IhtNQ7XeryiKG01Dtd6vKIrFUc0k-2P2AEIdztnXKyxuBnS6BAtRnBBQfvW-a687f&_nc_ohc=nxMNlxKsl-kQ7kNvwGTROdA&_nc_oc=AdpxxPaQPVo1zQHuT08IZG3_1iKTdZsJF_gtd2WI6h0bizClFQHdqKDQUl8j0pAXCVY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=o0xekZCTTY1Fzfv0tgqq0Q&_nc_tpa=Q5bMBQLDNChZrWGOlwxFIQbWYBkMhjwy7cjHd2kYTuL9KRYHK2HxjZvsrPZeTWXNKiWzgl_RcOtOCkqxHQ&oh=00_AQVfohC5B0TYHRb2nDGelX7idUQbRqR5vLPCIbbNsZEgsw&oe=6B15EC2C"
+    },
+    "instagram": {
+      "media_id": "18113462150462349",
+      "permalink": "https://www.instagram.com/p/Dgciiv_lRv6/"
+    },
+    "story": {
+      "media_id": "18119048180600574"
+    }
+  },
+  "published_at": "2026-12-02T17:19+05:00"
 }
