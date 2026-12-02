@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "dangerous mudslides",
   "caption": "Heavy rains hit California hard and turn roads into rivers with severe mudslides 🌊\n\nAccording to AP News and Sky News, a massive Southern California storm has unleashed widespread flooding and dangerous mudslides across the region.\n\nAuthorities report that the severe weather has severely impacted local infrastructure and roads.\n\nEmergency crews are responding to the ongoing situation as conditions remain hazardous.\n\nWhat preparations should cities take to handle extreme weather events like this? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #CaliforniaStorm #Flooding #Mudslides\n\n📸 Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T14:50+05:00",
@@ -22,5 +22,7 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVBNbFlrVEdXM1gzY2poUVJGTURWb19IcGs2UWVSeUJLVk95MFV5Ym04eFhfaVl6UERSNjlLOThrc2JoRXYteDh3dzdDS09fM3Rja0d2a2JqSnAyejd0bExYV05oaHVFOHo2SVZ3REVEUDFKbVN0R2F1TENKdzMzUmpFYkJnd0hmMlp6TEZYbW9QR2s1Wnc?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5"
   ],
-  "issue": 262
+  "issue": 262,
+  "decided_at": "2026-12-02T15:06+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
