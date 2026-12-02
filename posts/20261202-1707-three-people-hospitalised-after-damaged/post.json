@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "building collapses",
   "caption": "Heavy rain in Gaza caused a damaged building to collapse and injure three people.\n\nAccording to Al Jazeera and Wafa news agency, the incident took place in the Sheikh Ajlin neighborhood southwest of Gaza City on Wednesday.\n\nThe structure had suffered damage from previous Israeli bombardment before collapsing during the storm.\n\nAround 20,000 tents have been flooded or damaged across the enclave in the second major storm in less than a month.\n\nNGOs have warned that the number of flooded tents could double, while rainwater has also forced Nasser Hospital to halt emergency and radiology services.\n\nHow can families in Gaza cope with these harsh storms and damaged infrastructure? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #GazaWeather #MiddleEastNews\n\n📸 Marius Arnesen from Oslo, Norway / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "rejected",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T17:07+05:00",
@@ -22,5 +22,5 @@
   ],
   "issue": 270,
   "decided_at": "2026-12-02T17:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "VOK already posted this story"
 }
