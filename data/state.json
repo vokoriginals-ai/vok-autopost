@@ -2,130 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T20:44:33.509754+05:00",
-   "words": [
-    "849",
-    "allocated",
-    "committed",
-    "detained",
-    "guantanamo",
-    "held",
-    "migrant",
-    "million",
-    "mission",
-    "operation",
-    "pentagon",
-    "people"
-   ],
-   "headline": "US allocated $81 million to Guantanamo migrant operation that detained just 849 people"
-  },
-  {
-   "at": "2026-11-28T20:45:02.648329+05:00",
-   "words": [
-    "access",
-    "block",
-    "farmland",
-    "forces",
-    "israeli",
-    "quneitra",
-    "syria"
-   ],
-   "headline": "Israeli forces block access to farmland in Syria’s Quneitra"
-  },
-  {
-   "at": "2026-11-28T20:45:03.609050+05:00",
-   "words": [
-    "berbera",
-    "debunking",
-    "narrative",
-    "somaliland",
-    "threat"
-   ],
-   "headline": "Berbera Is Not the Threat: Debunking the Narrative Against Somaliland"
-  },
-  {
-   "at": "2026-11-28T20:45:04.621932+05:00",
-   "words": [
-    "idea",
-    "one",
-    "positive",
-    "power",
-    "tafsir",
-    "thought"
-   ],
-   "headline": "One Idea Tafsir No. 21 – Power of Positive Thought"
-  },
-  {
-   "at": "2026-11-28T20:45:05.515962+05:00",
-   "words": [
-    "concludes",
-    "greek",
-    "istanbul",
-    "meeting",
-    "presidents",
-    "turkish"
-   ],
-   "headline": "Turkish, Greek presidents' meeting concludes in Istanbul"
-  },
-  {
-   "at": "2026-11-28T20:45:06.106936+05:00",
-   "words": [
-    "alaska",
-    "beer",
-    "cloud",
-    "court",
-    "deaths",
-    "hits",
-    "migrant",
-    "podcast",
-    "row",
-    "savvy",
-    "shoppers",
-    "spain's",
-    "supreme",
-    "vote"
-   ],
-   "headline": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court"
-  },
-  {
-   "at": "2026-11-28T20:45:06.952900+05:00",
-   "words": [
-    "answers",
-    "azide",
-    "blast",
-    "iowa",
-    "lead",
-    "nervous",
-    "residents",
-    "want"
-   ],
-   "headline": "After Iowa lead azide blast, nervous residents still want answers"
-  },
-  {
-   "at": "2026-11-28T20:45:07.748190+05:00",
-   "words": [
-    "finances",
-    "help",
-    "manage",
-    "moneymaxxing",
-    "you"
-   ],
-   "headline": "How moneymaxxing can help you manage your finances"
-  },
-  {
-   "at": "2026-11-28T20:45:08.964552+05:00",
-   "words": [
-    "assets",
-    "bank",
-    "control",
-    "failing",
-    "indiana",
-    "regulator",
-    "takes"
-   ],
-   "headline": "US regulator takes control of failing Indiana bank with $5.9B in assets"
-  },
-  {
    "at": "2026-11-28T21:06:22.403220+05:00",
    "words": [
     "all",
@@ -28360,6 +28236,139 @@
     "web"
    ],
    "headline": "Business Insider to cut 25% of staff as AI reshapes web traffic"
+  },
+  {
+   "at": "2026-12-02T20:44:57.948435+05:00",
+   "words": [
+    "alliance",
+    "burned",
+    "christian",
+    "holy",
+    "israel",
+    "land",
+    "nativity",
+    "religious",
+    "scene",
+    "survival",
+    "threatens",
+    "war"
+   ],
+   "headline": "A Burned Nativity Scene Threatens Israel’s Christian Alliance"
+  },
+  {
+   "at": "2026-12-02T20:45:01.628668+05:00",
+   "words": [
+    "arrests",
+    "bahai",
+    "iran",
+    "launches",
+    "media",
+    "minority",
+    "wave"
+   ],
+   "headline": "Iran launches new wave of arrests against Bahai minority: media"
+  },
+  {
+   "at": "2026-12-02T20:45:24.192700+05:00",
+   "words": [
+    "activists",
+    "aid",
+    "damaged",
+    "dropped",
+    "falsely",
+    "gaza",
+    "palestine",
+    "planes",
+    "streeting",
+    "wes"
+   ],
+   "headline": "UK: Wes Streeting falsely says planes damaged by Palestine activists dropped aid into Gaza"
+  },
+  {
+   "at": "2026-12-02T20:45:45.394910+05:00",
+   "words": [
+    "firms",
+    "israel",
+    "lebanon",
+    "monitor",
+    "private",
+    "security",
+    "seeks",
+    "southern",
+    "unifil"
+   ],
+   "headline": "Israel seeks private security firms to monitor southern Lebanon after UNIFIL: Report"
+  },
+  {
+   "at": "2026-12-02T20:45:47.926574+05:00",
+   "words": [
+    "dominoes",
+    "falling",
+    "iranian",
+    "regime",
+    "treasury"
+   ],
+   "headline": "US Treasury says 'dominoes are falling for Iranian regime'"
+  },
+  {
+   "at": "2026-12-02T20:46:25.189148+05:00",
+   "words": [
+    "case",
+    "chicago",
+    "failed",
+    "ice",
+    "prosecutor",
+    "protesters",
+    "puts",
+    "scrutiny",
+    "top",
+    "trump"
+   ],
+   "headline": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny"
+  },
+  {
+   "at": "2026-12-02T20:46:26.870243+05:00",
+   "words": [
+    "detained",
+    "japanese",
+    "journalist",
+    "operating",
+    "reporter",
+    "russia"
+   ],
+   "headline": "Russia says detained Japanese reporter was not operating as a journalist"
+  },
+  {
+   "at": "2026-12-02T20:48:28.174768+05:00",
+   "words": [
+    "000",
+    "again",
+    "amazon",
+    "america",
+    "among",
+    "cuts",
+    "firstpost",
+    "hit",
+    "impacted",
+    "jobs",
+    "kindle",
+    "teams",
+    "workers"
+   ],
+   "headline": "Amazon Cuts Jobs Again! Up to 1,000 Workers Impacted, Kindle Among Teams Hit | Firstpost America"
+  },
+  {
+   "at": "2026-12-02T20:48:29.465340+05:00",
+   "words": [
+    "albanian",
+    "behind",
+    "burglary",
+    "crime",
+    "gang",
+    "jailed",
+    "spree"
+   ],
+   "headline": "Albanian crime gang behind £1m burglary spree jailed"
   }
  ],
  "published": [
