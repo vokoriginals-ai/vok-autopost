@@ -28218,6 +28218,37 @@
     "vulnerable"
    ],
    "headline": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation"
+  },
+  {
+   "at": "2026-12-02T13:53:04.960311+05:00",
+   "words": [
+    "aged",
+    "chameleone",
+    "concert",
+    "dies",
+    "farewell",
+    "icon",
+    "jose",
+    "legend",
+    "music",
+    "ugandan"
+   ],
+   "headline": "Ugandan music legend Jose Chameleone dies aged 47"
+  },
+  {
+   "at": "2026-12-02T13:53:33.189812+05:00",
+   "words": [
+    "advance",
+    "approved",
+    "attack",
+    "decade",
+    "detect",
+    "heart",
+    "nhs",
+    "tool",
+    "use"
+   ],
+   "headline": "AI tool that can detect heart attack a decade in advance approved for NHS use"
   }
  ],
  "published": [
@@ -29145,6 +29176,10 @@
   {
    "at": "2026-12-02T13:09:42.505405+05:00",
    "page": "https://pixabay.com/photos/network-connection-pc-web-address-197303/"
+  },
+  {
+   "at": "2026-12-02T13:53:52.184739+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Davids_NHS_Hospital,_Cardiff_(3).jpg"
   }
  ],
  "drip_until": "2026-12-02T14:07:41.540992+05:00",
