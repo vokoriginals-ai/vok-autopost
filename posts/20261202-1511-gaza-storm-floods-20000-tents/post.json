@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "20000 tents",
   "caption": "Heavy rains and storms have left thousands in severe distress. 🌧️\n\nAccording to Wafa news agency and Middle East Eye, an estimated 20,000 tents sheltering displaced Palestinians have been flooded or damaged across Gaza following a major storm on Wednesday.\n\nEmergency teams reported receiving around 25 distress calls and warned that over 2,000 buildings damaged by Israeli bombardment are at risk of collapse as the weather worsens.\n\nAid groups say their response efforts are heavily hampered by limited resources, while Israeli authorities continue to bar the entry of life saving shelter aid into the strip.\n\nHow can the humanitarian situation be allowed to worsen like this? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Palestine #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-02T15:15+05:00",
@@ -23,5 +23,23 @@
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0tzc3RMdVU4RVF1TEFnZDFURVk1Q3pOcmxUY2ZkVkpERXNQcURMeV9mVzFLeWRpRFhlWTJOaUROcXZCVEZ6ZGRPV2U2Z0VnYzNoaEJGalRXNXRPdGFzWmdpSzhjaURGcU9tX0FOUTlPci0tUkNibVdhVDlvUVgzQWNSMTIxZ01GSzY4SHJjdVdIbENONno1YkdObnV4YUh1UXBxSnpnaXNua2tKRjlRV2doNUROUk5tR3dydjhfN0FCdDltcUV0QQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMUVqaDQxb1JIV1JBZzhyQmxudm91MnRwMmNDN1RwZ2twbWpGaHk1WllKMGM5cnc5UTJLRER6aVN1QWV4VVZpT1BWN0tPX3Q0WTBHeWFyX0F3Q21CSkZCeVBZTnNRdDFiOS1hVmh4a2R6V0w1NTI3a21sOENDZ3lpN1VfMGYxRlZIcUZySkxuOEhxSk5hUUxKV05KY2VwanB1U19sZC1QNFoyM1oxWGFjY3VtN3ZKVkd3c0VZOVBSTXJGYUU?oc=5"
   ],
-  "issue": 263
+  "issue": 263,
+  "decided_at": "2026-12-02T15:26+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186332712988633",
+      "post_id": "790959357430859_122186332736988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186332712988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/931025423_122186332718988633_7714371198612482252_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHbaUb9zEIzXl2iWja_L6xuQF8PuE5WF-NAXw-4TlYX4zHaB398qJJiZ00uNcrLUMYho6WIhcXpFn5XkXuhk-dL&_nc_ohc=aBzw0gak0a8Q7kNvwHwb6dd&_nc_oc=AdpoS3IkUyhbe6oy_Qz58vuzJTnE557PZDTZGX9JSo5rvcXG9l1c5p7AQMwncMy91Kg&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=9ZxuOR2x_I-Vx0lf5mYWUg&_nc_tpa=Q5bMBQIRhyNaV227tns1y8Jo5FQxb5rvjLCfY-Bdf2H7tcBdDX3LKwLuyveIHfDclhMpzUEOMXqgytEmUg&oh=00_AQXeYFiobzqQqzH-3uk--p72-g9jbv5wOnCazQ-YyxdPIQ&oe=6B15B257"
+    },
+    "instagram": {
+      "media_id": "17909340141353622",
+      "permalink": "https://www.instagram.com/p/DgcVolkEWzr/"
+    },
+    "story": {
+      "media_id": "18152943334559962"
+    }
+  },
+  "published_at": "2026-12-02T15:26+05:00"
 }

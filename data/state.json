@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T15:22:03.323543+05:00",
-   "words": [
-    "commitment",
-    "made",
-    "modi",
-    "nari",
-    "promise",
-    "reiterates",
-    "reservation",
-    "shakti",
-    "women"
-   ],
-   "headline": "'Promise made to women': PM Modi reiterates commitment to Nari Shakti reservation"
-  },
-  {
-   "at": "2026-11-28T15:22:04.077940+05:00",
-   "words": [
-    "bison",
-    "bulldogs",
-    "dakota",
-    "drake",
-    "face",
-    "north",
-    "state"
-   ],
-   "headline": "Drake Bulldogs face the North Dakota State Bison"
-  },
-  {
-   "at": "2026-11-28T15:22:05.021890+05:00",
-   "words": [
-    "eastern",
-    "hosts",
-    "kentucky",
-    "mosquera",
-    "tech",
-    "tennessee"
-   ],
-   "headline": "Eastern Kentucky hosts Mosquera and Tennessee Tech"
-  },
-  {
-   "at": "2026-11-28T15:22:05.924718+05:00",
-   "words": [
-    "boston",
-    "chattanooga",
-    "game",
-    "irvine",
-    "leads",
-    "oday",
-    "point",
-    "seattle",
-    "troy"
-   ],
-   "headline": "Boston leads Seattle U against UC Irvine after 21-point game"
-  },
-  {
-   "at": "2026-11-28T15:22:07.495666+05:00",
-   "words": [
-    "crisis",
-    "forces",
-    "government",
-    "hit",
-    "houthi",
-    "hunger",
-    "positions",
-    "warns",
-    "yemen"
-   ],
-   "headline": "Yemen government forces hit Houthi positions as UN warns of hunger crisis"
-  },
-  {
-   "at": "2026-11-28T15:22:39.001733+05:00",
-   "words": [
-    "afford",
-    "amnesia",
-    "elon",
-    "little",
-    "maga",
-    "musk"
-   ],
-   "headline": "Elon Musk can afford a little MAGA amnesia"
-  },
-  {
-   "at": "2026-11-28T15:22:40.170598+05:00",
-   "words": [
-    "another",
-    "bronson",
-    "cena",
-    "community",
-    "flair",
-    "honors",
-    "john",
-    "late",
-    "left",
-    "pay",
-    "reed",
-    "respects",
-    "ric",
-    "soldier",
-    "wrestling"
-   ],
-   "headline": "Wrestling community honors late Bronson Reed as John Cena, Ric Flair pay respects: 'Another soldier left us..."
-  },
-  {
-   "at": "2026-11-28T15:22:42.144612+05:00",
-   "words": [
-    "commander",
-    "country's",
-    "fully",
-    "iran's",
-    "maritime",
-    "navy",
-    "operational",
-    "ports"
-   ],
-   "headline": "Iran's navy commander says country's maritime ports 'fully operational'"
-  },
-  {
-   "at": "2026-11-28T15:23:12.884634+05:00",
-   "words": [
-    "arch",
-    "game",
-    "grind",
-    "manning",
-    "past",
-    "sec",
-    "secure",
-    "spot",
-    "texas",
-    "title"
-   ],
-   "headline": "Arch Manning and No. 5 Texas grind past Texas A&M 16-6 to secure SEC title game spot"
-  },
-  {
    "at": "2026-11-28T15:44:27.575762+05:00",
    "words": [
     "asia",
@@ -28485,7 +28352,8 @@
   "2026-12-02T12:04+05:00",
   "2026-12-02T13:09+05:00",
   "2026-12-02T14:09+05:00",
-  "2026-12-02T15:15+05:00"
+  "2026-12-02T15:15+05:00",
+  "2026-12-02T15:26+05:00"
  ],
  "photos": [
   {
@@ -29325,7 +29193,7 @@
    "page": "library:trump-podium.png"
   }
  ],
- "drip_until": "2026-12-02T15:41:20.481091+05:00",
+ "drip_until": "2026-12-02T15:46:48.373074+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
