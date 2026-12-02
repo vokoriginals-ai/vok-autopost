@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "prevent misuse",
   "caption": "New artificial intelligence regulations are here. 🇦🇪\n\nAccording to Gulf News, the UAE has tightened rules on the use of artificial intelligence to prevent the misuse of national symbols and deepfakes.\n\nThe updated measures aim to protect official imagery and curb deceptive digital content.\n\nWhat are your thoughts on stricter regulations for digital media and artificial intelligence? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UAE #ArtificialIntelligence #TechNews\n\n📸 The National Archives (UK) / Wikimedia Commons (CC BY 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-01T20:14+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 239,
   "decided_at": "2026-12-01T20:30+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186287808988633",
+      "post_id": "790959357430859_122186287832988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186287808988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/931425077_122186287814988633_7483406969885317608_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEtQviUMPSTenUn4r0He8HKvUBsyd3kzem9QGzJ3eTN6Y2QDgqYx00JMoWePTzorGhyIloTch-JLdmirurp6WJ4&_nc_ohc=x86M73HEsa0Q7kNvwFpZu54&_nc_oc=Adr8J_QD9UrRO0Gu5QaziVFmRcvjSARUYEFiNMB-eGcunRDYihnVDEpv6SE31QiU8yo&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=F4X-REFbtrC2SQShblv5tw&_nc_tpa=Q5bMBQKlUvpzYey6uPgtmwNt0IGpCuwPi-38vbqBIuoLHIkc6TzsVLHDGGsjyH5RfeLkRJMwrHF9d3zXxg&oh=00_AQUvbCkKnYg7c5HxlDWRazuCObFnaTQrfZms-S3_5ai47g&oe=6B1559D8"
+    },
+    "instagram": {
+      "media_id": "17987007665905517",
+      "permalink": "https://www.instagram.com/p/DgbjLuilie4/"
+    },
+    "story": {
+      "media_id": "18421304728080914"
+    }
+  },
+  "published_at": "2026-12-02T08:06+05:00"
 }
