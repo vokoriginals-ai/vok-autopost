@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "d!es on flight",
   "caption": "A young pilgrim tragically lost her life midair while travelling with her family.\n\nAccording to Gulf News, a 14 year old Egyptian girl d!ed on a flight to Saudi Arabia while she was travelling with her family to perform Umrah.\n\nFurther details regarding the exact cause of de@th on the aircraft have not been widely detailed in initial reports.\n\nWhat are your thoughts on this heartbreaking loss for the family. Drop a comment below.\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Umrah #Egypt #SaudiArabia\n\n📸 Microrao / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-01T21:21+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 245,
   "decided_at": "2026-12-01T21:37+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186291546988633",
+      "post_id": "790959357430859_122186291570988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186291546988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/926077440_122186291552988633_2915575643029500092_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE-9wNIlQElt7_Bf6l_deTHbcBHuVC2EedtwEe5ULYR5xjjHpXfslh1hPWFyQX5sJqBMKA9K-dr2Y3DvDCGo4RO&_nc_ohc=bFBX5M8Zsq4Q7kNvwHs4ESh&_nc_oc=AdrmVP1Tngv3X7Z8LqX5dqMSq2dAQLk6TjjSwLRgpwnnfHHNvX2x9VH-dkPBgwTcFmw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=VZq1zViLrCccbIUqfGO8sw&_nc_tpa=Q5bMBQI1bdRE4xpKK9b_XWaV_1NaCRy8pfJAsw1RgTj93Ep4anpGHh9vTcvPOVlt9P59I7DDgJF-CPhcIg&oh=00_AQWpGpF88UzL8fnD6ycAMtnkwhGVkU-5MLJ9Fk5ifdKstw&oe=6B155BC6"
+    },
+    "instagram": {
+      "media_id": "17990843627886650",
+      "permalink": "https://www.instagram.com/p/Dgbn_98jayF/"
+    },
+    "story": {
+      "media_id": "18172727929417135"
+    }
+  },
+  "published_at": "2026-12-02T08:48+05:00"
 }
