@@ -2,135 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T00:21:30.906658+05:00",
-   "words": [
-    "275",
-    "europe",
-    "iran",
-    "italians",
-    "killed",
-    "kills",
-    "kuwait",
-    "points",
-    "role",
-    "strike",
-    "war"
-   ],
-   "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike"
-  },
-  {
-   "at": "2026-11-29T00:21:53.742112+05:00",
-   "words": [
-    "bloc",
-    "change",
-    "developments",
-    "eisenkot",
-    "leaders",
-    "meet",
-    "morning",
-    "netanyahu",
-    "tomorrow",
-    "updated"
-   ],
-   "headline": "Eisenkot will meet with Netanyahu tomorrow morning, has updated 'change bloc' leaders about developments"
-  },
-  {
-   "at": "2026-11-29T00:21:54.653086+05:00",
-   "words": [
-    "bargaining",
-    "behind",
-    "condemnation",
-    "france",
-    "public",
-    "scenes"
-   ],
-   "headline": "France: Condemnation in Public, Bargaining Behind the Scenes"
-  },
-  {
-   "at": "2026-11-29T00:21:55.275879+05:00",
-   "words": [
-    "abdullah",
-    "bin",
-    "call",
-    "foreign",
-    "holds",
-    "kuwaiti",
-    "minister",
-    "phone",
-    "zayed"
-   ],
-   "headline": "Abdullah bin Zayed holds phone call with Kuwaiti Foreign Minister"
-  },
-  {
-   "at": "2026-11-29T00:21:56.205707+05:00",
-   "words": [
-    "companies",
-    "haven",
-    "run",
-    "stress",
-    "test",
-    "thanksgiving"
-   ],
-   "headline": "Thanksgiving: A Stress Test Companies Haven’t Run"
-  },
-  {
-   "at": "2026-11-29T00:21:57.208301+05:00",
-   "words": [
-    "beat",
-    "deep",
-    "dig",
-    "england",
-    "place",
-    "playoff",
-    "third",
-    "zealand"
-   ],
-   "headline": "New Zealand dig deep to beat England 26-8 in third-place playoff"
-  },
-  {
-   "at": "2026-11-29T00:21:58.123099+05:00",
-   "words": [
-    "ajman",
-    "department",
-    "economic",
-    "finance",
-    "integrates",
-    "national",
-    "procurement",
-    "registry",
-    "system"
-   ],
-   "headline": "Ajman Finance Department integrates procurement system with National Economic Registry"
-  },
-  {
-   "at": "2026-11-29T00:21:59.891516+05:00",
-   "words": [
-    "air",
-    "attacks",
-    "dozens",
-    "killed",
-    "myanmar",
-    "reported",
-    "series"
-   ],
-   "headline": "Dozens reported killed in series of Myanmar air attacks"
-  },
-  {
-   "at": "2026-11-29T00:22:33.469378+05:00",
-   "words": [
-    "abu",
-    "artemis",
-    "berth",
-    "book",
-    "dhabi",
-    "end",
-    "final",
-    "grand",
-    "hopes"
-   ],
-   "headline": "Artemis book Grand Final berth as US hopes end in Abu Dhabi"
-  },
-  {
    "at": "2026-11-29T00:43:43.044403+05:00",
    "words": [
     "above",
@@ -27681,6 +27552,95 @@
     "teenager"
    ],
    "headline": "Accidental Diplomat: The Double Life of a Jewish Teenager"
+  },
+  {
+   "at": "2026-12-03T00:26:18.529472+05:00",
+   "words": [
+    "1982",
+    "emergency",
+    "fall",
+    "level",
+    "lowest",
+    "lows",
+    "oil",
+    "plunges",
+    "reserves",
+    "seen",
+    "since",
+    "stockpile"
+   ],
+   "headline": "US emergency oil stockpile plunges to lows not seen since 1982"
+  },
+  {
+   "at": "2026-12-03T00:26:19.408832+05:00",
+   "words": [
+    "borders",
+    "business",
+    "carry",
+    "choose",
+    "emirati",
+    "entrepreneurs",
+    "growth",
+    "long",
+    "residents",
+    "term",
+    "them",
+    "uae",
+    "values"
+   ],
+   "headline": "Why entrepreneurs choose the UAE for long-term business growth"
+  },
+  {
+   "at": "2026-12-03T00:26:20.139286+05:00",
+   "words": [
+    "chinese",
+    "kim",
+    "kim's",
+    "know",
+    "korean",
+    "leader",
+    "north",
+    "president",
+    "summit"
+   ],
+   "headline": "What to know about North Korean leader Kim’s summit with Chinese President Xi"
+  },
+  {
+   "at": "2026-12-03T00:26:21.405102+05:00",
+   "words": [
+    "free",
+    "iran",
+    "nato",
+    "protects",
+    "world"
+   ],
+   "headline": "Nato says US protects 'free world' from Iran"
+  },
+  {
+   "at": "2026-12-03T00:26:22.128085+05:00",
+   "words": [
+    "bbc",
+    "conflict",
+    "coverage",
+    "israel",
+    "launch",
+    "palestine",
+    "review"
+   ],
+   "headline": "BBC to launch review of its coverage of Israel-Palestine conflict"
+  },
+  {
+   "at": "2026-12-03T00:26:23.255653+05:00",
+   "words": [
+    "attacks",
+    "badenoch",
+    "checked",
+    "education",
+    "evil",
+    "fact",
+    "reforms"
+   ],
+   "headline": "Badenoch attacks 'evil' education reforms: We fact checked it"
   }
  ],
  "published": [
