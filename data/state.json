@@ -2,108 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T03:48:19.824155+05:00",
-   "words": [
-    "120",
-    "arkansas",
-    "central",
-    "christian",
-    "scores",
-    "southwestern",
-    "takes",
-    "young"
-   ],
-   "headline": "Young scores 20 as Central Arkansas takes down Southwestern Christian 120-68"
-  },
-  {
-   "at": "2026-11-29T03:48:20.825533+05:00",
-   "words": [
-    "ball",
-    "indiana",
-    "lead",
-    "parker",
-    "southern",
-    "state"
-   ],
-   "headline": "Parker’s 15 lead Ball State over Southern Indiana 62-60"
-  },
-  {
-   "at": "2026-11-29T03:48:21.804135+05:00",
-   "words": [
-    "parrish",
-    "presbyterian",
-    "sacramento",
-    "scores",
-    "state",
-    "takes"
-   ],
-   "headline": "Parrish scores 18, Presbyterian takes down Sacramento State 74-72"
-  },
-  {
-   "at": "2026-11-29T03:48:22.710251+05:00",
-   "words": [
-    "columbia",
-    "florida",
-    "north",
-    "plummer",
-    "scores",
-    "takes"
-   ],
-   "headline": "Plummer scores 20 as North Florida takes down Columbia 93-89"
-  },
-  {
-   "at": "2026-11-29T03:48:23.737626+05:00",
-   "words": [
-    "beats",
-    "delaware",
-    "james",
-    "scores",
-    "state"
-   ],
-   "headline": "James scores 19, N.C. A&T beats Delaware State 72-61"
-  },
-  {
-   "at": "2026-11-29T03:48:24.746244+05:00",
-   "words": [
-    "beats",
-    "championship",
-    "clinch",
-    "conference",
-    "liberty",
-    "missouri",
-    "outright",
-    "second",
-    "state",
-    "usa"
-   ],
-   "headline": "No. 21 Liberty beats Missouri State 52-29 to clinch its second outright Conference USA championship"
-  },
-  {
-   "at": "2026-11-29T03:48:25.825206+05:00",
-   "words": [
-    "blanco",
-    "edge",
-    "georgia",
-    "help",
-    "louisiana",
-    "state",
-    "tds"
-   ],
-   "headline": "Blanco’s 2 TDs help Louisiana edge Georgia State 40-38"
-  },
-  {
-   "at": "2026-11-29T03:48:26.792995+05:00",
-   "words": [
-    "bradley",
-    "chicago",
-    "robinson",
-    "scores",
-    "state",
-    "victory"
-   ],
-   "headline": "Robinson scores 14 in Chicago State’s 57-49 victory against Bradley"
-  },
-  {
    "at": "2026-11-29T04:10:25.728062+05:00",
    "words": [
     "benched",
@@ -28611,7 +28509,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-03T04:03:11.578465+05:00",
+ "drip_until": "2026-12-03T04:08:34.308761+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
