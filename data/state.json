@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T06:10:49.819147+05:00",
-   "words": [
-    "africa",
-    "bee",
-    "city",
-    "hidden",
-    "hotels",
-    "open",
-    "pollinators",
-    "south",
-    "tiny",
-    "world"
-   ],
-   "headline": "Tiny bee hotels open a hidden world of city pollinators in South Africa"
-  },
-  {
-   "at": "2026-11-28T06:12:03.684256+05:00",
-   "words": [
-    "capital",
-    "deteriorates",
-    "living",
-    "protesters",
-    "puerto",
-    "rico",
-    "standard",
-    "streets",
-    "take"
-   ],
-   "headline": "Protesters take to the streets in Puerto Rico’s capital as standard of living deteriorates"
-  },
-  {
-   "at": "2026-11-28T06:12:26.439922+05:00",
-   "words": [
-    "kept",
-    "rose",
-    "sun",
-    "walking"
-   ],
-   "headline": "The Sun Rose, and He Kept Walking"
-  },
-  {
    "at": "2026-11-28T06:31:07.627629+05:00",
    "words": [
     "closures",
@@ -27216,6 +27175,93 @@
     "national"
    ],
    "headline": "Bring In The Cavalry: National Guard Deployed in Oʻahu Frog Fight"
+  },
+  {
+   "at": "2026-12-02T06:15:18.419343+05:00",
+   "words": [
+    "photojournalists",
+    "photos",
+    "see",
+    "top",
+    "vertical",
+    "world"
+   ],
+   "headline": "See the world in vertical: Top photos by AP photojournalists"
+  },
+  {
+   "at": "2026-12-02T06:15:19.446635+05:00",
+   "words": [
+    "bills",
+    "buffett's",
+    "death",
+    "delimitation",
+    "glance",
+    "globe",
+    "historic",
+    "lok",
+    "passage",
+    "sabha's",
+    "warren"
+   ],
+   "headline": "Globe at a glance: From Warren Buffett's death at 96 to Lok Sabha's historic passage of delimitation bills"
+  },
+  {
+   "at": "2026-12-02T06:15:20.380971+05:00",
+   "words": [
+    "agreement",
+    "disputes",
+    "ease",
+    "iraq",
+    "issues",
+    "key",
+    "kurdistan",
+    "longstanding",
+    "reach"
+   ],
+   "headline": "Iraq, Kurdistan reach agreement on 3 key issues to ease longstanding disputes"
+  },
+  {
+   "at": "2026-12-02T06:15:22.099562+05:00",
+   "words": [
+    "announces",
+    "interim",
+    "jailed",
+    "pardons",
+    "president",
+    "protesters",
+    "venezuela"
+   ],
+   "headline": "Venezuela’s interim president announces pardons for jailed protesters"
+  },
+  {
+   "at": "2026-12-02T06:15:22.997397+05:00",
+   "words": [
+    "blockages",
+    "despite",
+    "hardens",
+    "hezbollah",
+    "lebanon",
+    "road",
+    "stance",
+    "threats"
+   ],
+   "headline": "Lebanon hardens stance on Hezbollah despite threats, road blockages"
+  },
+  {
+   "at": "2026-12-02T06:15:24.228498+05:00",
+   "words": [
+    "2027",
+    "calls",
+    "dollar",
+    "forecasters",
+    "further",
+    "poll",
+    "pushes",
+    "resurgent",
+    "reuters",
+    "weakness"
+   ],
+   "headline": "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027: Reuters poll"
   }
  ],
  "published": [
