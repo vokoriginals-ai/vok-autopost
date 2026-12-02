@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "worsened the severe Ebola outbreak",
   "caption": "International aid cuts and neglected infrastructure have significantly worsened the Ebola outbreak in the Democratic Republic of Congo according to Oxfam.\n\nAccording to Oxfam, reduced financial support and failing local infrastructure left health systems struggling to contain the dangerous virus.\n\nHumanitarian organizations are warning that further delays in funding could lead to a wider regional crisis if immediate action is not taken.\n\nHow can international organizations better prevent health crises in vulnerable regions like Congo?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Ebola #Congo #GlobalHealth\n\n📸 President's Malaria Initiative / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-02T21:57+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 280,
   "decided_at": "2026-12-02T22:13+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186388380988633",
+      "post_id": "790959357430859_122186388404988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186388380988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935030639_122186388386988633_4776130704667148558_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFK8YYlirhnJI0swDNLf3j_vqb-QOknFDu-pv5A6ScUO96Rfm_mbfbPu3IYXdmSvJWoef_QdRgSOiLGCzHSGUwc&_nc_ohc=PG9zSwie2vEQ7kNvwGz3D7Q&_nc_oc=Adr-qCe3LlpVDFjEwTcIT2Q-X2d1YArfXjCR2qAc5z5Uq_QBUmsinKoUOcnAOoPLq1o&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=GgU3VpZp86bpmYuwsMg8gw&_nc_tpa=Q5bMBQL3syCp3S0tRgSxdrkLqslxvI231s-6qWT6fFINU_jVVexmeHgX6-pLzDE2j2Xd0NR3sdSG3A9Cug&oh=00_AQXwdpJONtv-OXFO3n8yptpuXlq7Htj2HDawbokOcQhHRg&oe=6B1652AE"
+    },
+    "instagram": {
+      "media_id": "18126105229819776",
+      "permalink": "https://www.instagram.com/p/DgdYJOQG2rS/"
+    },
+    "story": {
+      "media_id": "18101174054449638"
+    }
+  },
+  "published_at": "2026-12-03T01:08+05:00"
 }
