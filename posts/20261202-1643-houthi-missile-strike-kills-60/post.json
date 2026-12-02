@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lls 60 Yemeni soldiers",
   "caption": "A deadly missile attack leaves dozens de@d amid escalating regional tensions. 🚀\n\nAccording to three Yemeni military sources, a Houthi missile strike k!lled 60 Yemeni soldiers and wounded more than 150 troops across the Saudi border.\n\nThe attack targeted a military unit close to the border in southern Saudi Arabia, marking one of the deadliest incidents in weeks as renewed conflict intensifies.\n\nYemeni forces stationed along the border are under the direct command of Saudi Arabia and are trained inside Saudi territory, according to officials.\n\nWhat does this escalation mean for the future of the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Yemen #SaudiArabia #Houthis\n\n📸 Marines from Arlington, VA, United States / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-02T16:44+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://www.dawn.com/news/2048447/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"
   ],
-  "issue": 268
+  "issue": 268,
+  "decided_at": "2026-12-02T16:55+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186341148988633",
+      "post_id": "790959357430859_122186341172988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186341148988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930548979_122186341154988633_4194858610768530130_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGsSxWJHubObBUkWYuj9GgYPrDFlyO_wq8-sMWXI7_Crz-IDP72yyoifDPAMu21N3oJQfZHuXsdTJ3s2-TUU-Sf&_nc_ohc=8DLCDt13qAgQ7kNvwFPygN9&_nc_oc=AdoCFqUtUUi3BGS0XnR0GvPc5PFxF4ZknHDcKn-IVZ4LEt66YSzT52zKYaSqutgMvVo&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=uEgXytVEYHeGk0h4FiRtyg&_nc_tpa=Q5bMBQKkDjNwNE_yGGeOJF-dtB0SE0rOj560SWtPLuhCUVOEqEUL0M5lmeP8BjFKzEj2mNavLlt1WSxM2g&oh=00_AQUb3JnixJOkZAAMixvDqAFw9z03jKq8z87jSsh7YKr3Tg&oe=6B15D25A"
+    },
+    "instagram": {
+      "media_id": "17942835081402134",
+      "permalink": "https://www.instagram.com/p/DgcfwCekboV/"
+    },
+    "story": {
+      "media_id": "18217009795315317"
+    }
+  },
+  "published_at": "2026-12-02T16:55+05:00"
 }

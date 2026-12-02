@@ -2,52 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-28T16:50:35.927764+05:00",
-   "words": [
-    "attempt",
-    "diyala",
-    "industrial",
-    "iraq",
-    "materials",
-    "petroleum",
-    "products",
-    "smuggle",
-    "thwarts"
-   ],
-   "headline": "Iraq thwarts attempt to smuggle petroleum products, industrial materials in Diyala"
-  },
-  {
-   "at": "2026-11-28T16:50:36.851582+05:00",
-   "words": [
-    "asheville",
-    "bulldogs",
-    "eagles",
-    "game",
-    "georgia",
-    "slide",
-    "southern",
-    "take",
-    "unc"
-   ],
-   "headline": "UNC Asheville Bulldogs take on the Georgia Southern Eagles on 4-game slide"
-  },
-  {
-   "at": "2026-11-28T16:50:37.574358+05:00",
-   "words": [
-    "120",
-    "bottles",
-    "edrington",
-    "enough",
-    "india",
-    "lakh",
-    "macallan",
-    "paul",
-    "ross",
-    "won"
-   ],
-   "headline": "120 bottles of a Rs 1.5-lakh Macallan won’t be enough for India: Edrington India’s Paul Ross"
-  },
-  {
    "at": "2026-11-28T17:11:48.978009+05:00",
    "words": [
     "among",
@@ -28475,7 +28429,8 @@
   "2026-12-02T14:09+05:00",
   "2026-12-02T15:15+05:00",
   "2026-12-02T15:26+05:00",
-  "2026-12-02T16:31+05:00"
+  "2026-12-02T16:31+05:00",
+  "2026-12-02T16:55+05:00"
  ],
  "photos": [
   {
@@ -29335,7 +29290,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Silhouette_of_a_Warrior_(9801282315).jpg"
   }
  ],
- "drip_until": "2026-12-02T17:10:03.285153+05:00",
+ "drip_until": "2026-12-02T17:15:12.027561+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
