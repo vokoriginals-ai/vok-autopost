@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "six times more likely",
   "caption": "A new scientific study shows that global warming has drastically increased the chances of extreme weather. 🌍\n\nAccording to Anadolu, researchers have found that global warming makes extreme El Nino events six times more likely to happen.\n\nEl Nino is a climate pattern that causes unusual warmth in the surface waters of the eastern tropical Pacific Ocean. These extreme weather shifts can lead to severe droughts and floods around the world.\n\nScientists warn that rising global temperatures continue to push our climate systems into dangerous new territory.\n\nHow has extreme weather affected your city recently? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ElNino #ClimateChange #GlobalWarming\n\n📸 Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-02T17:31+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 272,
   "decided_at": "2026-12-02T17:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186405204988633",
+      "post_id": "790959357430859_122186405228988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186405204988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932398165_122186405210988633_1820942209448482021_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEoPLJeN736-e5S3HF53iDsd-nlRzun39p36eVHO6ff2k-HjX5q7KW56j2bwGtlCbhpDUD2QuJUvXoZIsm4Ly1f&_nc_ohc=hwIp5PfPhP8Q7kNvwHvLje-&_nc_oc=Adq8R_E1-SunDJqj0u01_VmoRaWEKmW2qE5Leg481DUJ61t6UPx48JUfDhr4SDKxSUg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=R-05TjHuHDTf4aCA9m-G3w&_nc_tpa=Q5bMBQLbAXDBfWuLLbPk1_v-NxyD7Yh8kf3ZqXiKGt48UKzhSXslxtQ5_Y0OIXd7aDyX1OyFx4wRwRtkrg&oh=00_AQWt64Xpt7EKXDX06rhmHf4tuKlOix7G_8XFM9T8f5yAnQ&oe=6B169064"
+    },
+    "instagram": {
+      "media_id": "18140022820656187",
+      "permalink": "https://www.instagram.com/p/Dgd3GgyDmLo/"
+    },
+    "story": {
+      "media_id": "18081184829446635"
+    }
+  },
+  "published_at": "2026-12-03T05:38+05:00"
 }
