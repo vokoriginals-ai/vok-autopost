@@ -28650,6 +28650,17 @@
     "weather"
    ],
    "headline": "Extreme weather to rack up $122B in losses across Europe this year"
+  },
+  {
+   "at": "2026-12-03T23:19:25.774225+05:00",
+   "words": [
+    "ankara",
+    "embassy",
+    "nearly",
+    "reopens",
+    "syria"
+   ],
+   "headline": "Syria reopens Ankara embassy after nearly 15 years"
   }
  ],
  "published": [
@@ -29759,6 +29770,10 @@
   {
    "at": "2026-12-03T23:19:19.716589+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Flooded_street_in_Clausen_(51313737196).jpg"
+  },
+  {
+   "at": "2026-12-03T23:19:46.697120+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Ankara_Castle_Panorama_Alaeddin_Mosque_City_View_2026.jpg"
   }
  ],
  "drip_until": "2026-12-03T23:32:46.209301+05:00",
