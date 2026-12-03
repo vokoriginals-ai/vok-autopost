@@ -15,7 +15,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from vok.render import LOGO, NAVY, RED, VIRAL_TEAL, WHITE, _subject, font
+from vok.render import _balanced_lines, LOGO, NAVY, RED, VIRAL_TEAL, WHITE, _subject, font
 
 ROOT = Path(__file__).resolve().parent.parent
 W, H, FPS = 1080, 1920, 30
@@ -50,10 +50,22 @@ def _wrap(text, f, max_w):
 
 
 def _fit(text, max_w, sizes, max_lines, weight=800):
+    """Biggest size whose lines are balanced (even widths, no lonely last word)."""
+    words = text.split()
+    best = None
     for s in sizes:
-        f = font(weight, s); ls = _wrap(text, f, max_w)
-        if len(ls) <= max_lines: return f, ls
-    return f, ls
+        f = font(weight, s)
+        for n in range(1, max_lines + 1):
+            r = _balanced_lines(words, f, max_w, n)
+            if r:
+                lines, sc = r
+                if len(lines) == 1 or sc < 0.35:
+                    return f, lines
+                if best is None or sc < best[2]:
+                    best = (f, lines, sc)
+                break
+    if best: return best[0], best[1]
+    f = font(weight, sizes[-1]); return f, _wrap(text, f, max_w)
 
 
 def _grad(alpha_top: int, alpha_bottom: int, start: float) -> Image.Image:
@@ -96,9 +108,9 @@ def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
 
     logo = Image.open(LOGO).convert("RGBA") if LOGO.exists() else None
     if logo: logo.thumbnail((190, 84), Image.LANCZOS)
-    grad_head = _grad(0, 245, 0.45)
-    dark = Image.new("RGBA", (W, H), (*NAVY, 175))
-    hf, hl = _fit(headline.upper(), W - 120, range(86, 50, -4), 5)
+    grad_head = _grad(0, 250, 0.30)
+    dark = Image.new("RGBA", (W, H), (*NAVY, 205))
+    hf, hl = _fit(headline.upper(), W - 120, list(range(86, 50, -4)), 5)
     tf = font(700, 34)
     ff = font(700, 30)
 
@@ -110,6 +122,7 @@ def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
                              "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(out) + ".v.mp4"],
                             stdin=subprocess.PIPE)
     per_fact = T_FACTS / max(len(facts), 1)
+    fact_fits = [_fit(x, W - 160, list(range(64, 40, -4)), 7, 700) for x in facts]
     for i in range(n):
         t = i / FPS
         if t < T_HEAD + T_FACTS:
@@ -131,6 +144,7 @@ def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
                 la = _ease((t - 0.35 - 0.12 * k) / 0.5)
                 if la <= 0: continue
                 c = tuple(int(v * la + n_ * (1 - la)) for v, n_ in zip(WHITE, NAVY))
+                d.text((63, y0 + k * lh + 3), line, font=hf, fill=(0, 0, 0))
                 d.text((60, y0 + k * lh), line, font=hf, fill=c)
         elif t < T_HEAD + T_FACTS:
             frame.alpha_composite(dark)
@@ -139,7 +153,7 @@ def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
             lt = (t - T_HEAD) - j * per_fact
             a = _ease(lt / 0.4) * (1 - _ease((lt - per_fact + 0.3) / 0.3))
             if facts:
-                f, ls = _fit(facts[j], W - 160, range(64, 40, -4), 7, 700)
+                f, ls = fact_fits[j]
                 lh = int(f.size * 1.25)
                 y0 = (H - lh * len(ls)) // 2 + int((1 - a) * 40)
                 col = tuple(int(255 * a + NAVY[q] * (1 - a)) for q in range(3))
@@ -172,7 +186,7 @@ def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
     if music:
         track = random.choice(music)
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", v, "-i", str(track), "-filter_complex",
-               f"[1:a]volume=0.35,afade=t=out:st={total-1.5}:d=1.5[a]", "-map", "0:v", "-map", "[a]",
+               f"[1:a]volume=0.9,afade=t=out:st={total-1.5}:d=1.5[a]", "-map", "0:v", "-map", "[a]",
                "-shortest", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", str(out)]
     else:
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", v, "-f", "lavfi", "-i",
