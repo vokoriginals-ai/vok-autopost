@@ -1,5 +1,6 @@
 import sys, json, shutil
 import os; os.makedirs('samples/carousel_photos', exist_ok=True)
+sys.path.insert(0, os.getcwd())
 from vok import images
 Q = {"rial":["Iranian rial banknotes","Tehran Grand Bazaar"],
      "majlis":["Islamic Consultative Assembly building Tehran","Baharestan Tehran parliament"],
