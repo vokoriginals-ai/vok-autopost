@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "ironclad blockade",
   "caption": "US naval forces have redirected 163 commercial ships away from Iranian ports during an ongoing ironclad blockade according to US Central Command.\n\nCentcom stated in a post on X that its forces continue to enforce the blockade against all commercial vessels attempting to enter or depart Iranian ports and coastal areas.\n\nPatrol ships including the USS Donald Cook and the USS Wayne E Meyer are currently operating in regional waters in the Middle East.\n\nUS forces turned around the commercial vessels as of Dec 3 to ensure full compliance with the naval measures.\n\nHow will this naval blockade impact regional trade and stability in the Middle East? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Centcom #IranBlockade #MiddleEast\n\n📸 U.S. Navy photo by Seaman Apprentice Christopher Carson / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T00:17+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 312,
   "decided_at": "2026-12-04T00:35+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186518106988633",
+      "post_id": "790959357430859_122186518136988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186518106988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932879008_122186518118988633_774234856992442390_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHwPrb5kjT4WfEXDpHOnTFQlkcDOzaf1deWRwM7Np_V1yiQeyC2Drwi2o7uB6ojW8WACHEjrUK9wwAXYlXE_TAS&_nc_ohc=frI4davcXtQQ7kNvwFoK96Z&_nc_oc=AdquOpNOaeHkt978VpK09t7afFwfvxHehBeB27HV7kO05yRrJKwb8dgUtGSvhcZ6UYk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=__yhP9DSyxaal_BzU4onfg&_nc_tpa=Q5bMBQL6HWK83sbfalqkbc0d1YlVssOPhAUDoDjcuUJkQBRHmzkV1qkU5kZnXovlQ0CgBs2q-90o1U4dDQ&oh=00_AQXP0fqaToAyiSfZptWH-XXzq67p1Y-ZeL3X7g8SkPo3OA&oe=6B17CC0C"
+    },
+    "instagram": {
+      "media_id": "18456254899120440",
+      "permalink": "https://www.instagram.com/p/DggOxyODNos/"
+    },
+    "story": {
+      "media_id": "18104918597188822"
+    }
+  },
+  "published_at": "2026-12-04T03:44+05:00"
 }
