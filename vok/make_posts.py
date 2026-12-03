@@ -103,6 +103,16 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
         folder = POSTS / post_id
         headline = clean(w["headline"])
         highlight = clean(w.get("highlight") or "")
+        # The person photo must be of someone the story actually names (blunder 3 Dec: a story
+        # about Iran's parliament speaker got President Pezeshkian's photo)
+        _pp = (w.get("photo_person") or "").strip()
+        if _pp:
+            import re as _re
+            _sur = _re.sub(r"[^a-z]", "", _pp.lower().split()[-1])
+            _txt = _re.sub(r"[^a-z ]", " ", (w["headline"] + " " + w["caption"]).lower())
+            if len(_sur) < 3 or _sur[:5] not in _txt:
+                print(f"  photo person {_pp!r} is not named in the story: not using a person photo")
+                w["photo_person"] = ""
         # Photo search in rounds: 1) the person / the event itself, 2) safe generic pictures
         # (Pexels, Pixabay, Openverse). Every pick must pass the Gemini photo check.
         rounds = [([w.get("photo_person", ""), w.get("image_query", ""),
@@ -193,6 +203,9 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
             "photo_credit": photo["credit"],
             "photo_page": photo["page"],
             "photo_sharpness": photo["sharpness"],
+            "photo_queries": {"person": w.get("photo_person", ""),
+                              "event": [q for q in (w.get("image_query"), w.get("image_query_backup")) if q],
+                              "ideas": [q for q in (w.get("photo_ideas") or [])[:3] if isinstance(q, str)]},
             "sources_named": story["sources"],
             "source_links": [i["link"] for i in story["items"][:8]],
         }

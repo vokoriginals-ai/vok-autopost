@@ -44,7 +44,9 @@ jobs:
           cache: pip
 
       - name: Install (only for posts where you attached a photo)
-        run: pip install -q -r requirements.txt
+        run: |
+          pip install -q -r requirements.txt
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
 
       - name: Approvals + publish
         env:
@@ -73,6 +75,10 @@ jobs:
             python3 -m vok.run rephoto "${SPECS[@]}"
           elif [ "${POST_ID#phototest:}" != "$POST_ID" ]; then
             python3 -c "import sys; from vok import images; r=images.pixabay(sys.argv[1]); print('pixabay results:', len(r)); [print(' ', c['credit'], c['page']) for c in r[:5]]" "${POST_ID#phototest:}"
+          elif [ "${POST_ID#reeltest:}" != "$POST_ID" ]; then
+            python3 -m vok.make_reels test ${POST_ID#reeltest:}
+          elif [ "${POST_ID#reel:}" != "$POST_ID" ]; then
+            python3 -m vok.make_reels ${POST_ID#reel:}
           elif [ "$POST_ID" = "probe" ]; then
             python3 tools/probe.py
           elif [ "$POST_ID" = "report" ]; then

@@ -162,6 +162,12 @@ def drip(max_hours: float = 5.5) -> None:
             tick.publish_next(cfg, st)
             save_state(st)
             _sync()
+            try:                                  # reels: up to 4 a cycle, 3 h apart
+                from vok import make_reels
+                make_reels.maybe()
+                _sync()
+            except Exception as e:
+                print(f"reel failed (posts are fine): {type(e).__name__}: {str(e)[:200]}")
         else:
             print("outside posting hours: waiting")        # public repo: running is free
         # daily report at 10am PKT, once per day

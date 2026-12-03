@@ -93,15 +93,21 @@ def facts_from(caption: str, headline: str, n: int = 3) -> list[str]:
     return out
 
 
-def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
+def make_reel(folder: str | Path, out: str | Path | None = None, photos: list | None = None) -> Path:
+    """photos: extra scene photos (paths); the post's own photo always opens the reel."""
     folder = Path(folder)
     m = json.loads((folder / "post.json").read_text())
     out = Path(out or folder / "reel.mp4")
     label = (m.get("label") or "NEWS").upper()
     headline = m["headline"]
     facts = facts_from(m.get("caption", ""), headline)
-    photo = Image.open(folder / "photo.jpg").convert("RGB")
-    focus = _subject(photo)
+    paths = [folder / "photo.jpg"] if (folder / "photo.jpg").exists() else []
+    paths += [Path(x) for x in (photos or []) if Path(x).exists()]
+    if not paths:
+        raise ValueError("no photo for the reel")
+    pics = [Image.open(x).convert("RGB") for x in paths]
+    focs = [_subject(x) for x in pics]
+    photo, focus = pics[0], focs[0]
     tag_bg = RED if label == "BREAKING" else (VIRAL_TEAL if label == "VIRAL" else WHITE)
     tag_fg = WHITE if label == "BREAKING" else NAVY
     tag_txt = "•  B R E A K I N G" if label == "BREAKING" else " ".join(label)
@@ -125,9 +131,15 @@ def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
     fact_fits = [_fit(x, W - 160, list(range(64, 40, -4)), 7, 700) for x in facts]
     for i in range(n):
         t = i / FPS
-        if t < T_HEAD + T_FACTS:
-            zoom = 1.0 + 0.10 * (t / (T_HEAD + T_FACTS))
+        if t < T_HEAD:
+            zoom = 1.0 + 0.06 * (t / T_HEAD)
             frame = _cover(photo, focus, zoom).convert("RGBA")
+        elif t < T_HEAD + T_FACTS:
+            j0 = min(int((t - T_HEAD) / per_fact), max(len(facts) - 1, 0))
+            k = (j0 + 1) % len(pics) if len(pics) > 1 else 0
+            lt0 = (t - T_HEAD) - j0 * per_fact
+            zoom = 1.04 + 0.06 * (lt0 / per_fact) if len(pics) > 1 else 1.06 + 0.05 * ((t - T_HEAD) / T_FACTS)
+            frame = _cover(pics[k], focs[k], zoom).convert("RGBA")
         else:
             frame = _cover(blurred, focus, 1.12).convert("RGBA")
         d = ImageDraw.Draw(frame)

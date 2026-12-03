@@ -185,3 +185,86 @@ def recent_vok_posts(hours: int = 24) -> list[list[str]]:
             out.append(sorted(_words(first)))
     print(f"VOK posted {len(out)} items in the last {hours}h (skipping those stories)")
     return out
+
+
+# ------------------------------------------------------------------ reels
+
+def _post_bytes(url: str, body: bytes, headers: dict, timeout: int = 300) -> dict:
+    import json, urllib.request
+    req = urllib.request.Request(url, data=body, headers={"User-Agent": "vok-autopost", **headers})
+    return json.loads(net._open(req, timeout))
+
+
+def post_facebook_reel(video_path: str, caption: str) -> dict:
+    """Facebook Reel: start upload -> send the file -> finish and publish."""
+    tok = _token()
+    start = _call(net.post_form, f"{GRAPH}/{PAGE_ID}/video_reels",
+                  {"upload_phase": "start", "access_token": tok})
+    vid = start["video_id"]
+    data = open(video_path, "rb").read()
+    up = _post_bytes(f"https://rupload.facebook.com/video-upload/v27.0/{vid}", data,
+                     {"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
+    if not up.get("success"):
+        raise PublishError(f"Facebook reel upload failed: {up}")
+    _call(net.post_form, f"{GRAPH}/{PAGE_ID}/video_reels",
+          {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+           "description": caption, "access_token": tok})
+    info = {}
+    for _ in range(36):                       # wait up to ~6 min for processing
+        info = _call(net.get_json, f"{GRAPH}/{vid}",
+                     {"fields": "status,permalink_url,source", "access_token": tok})
+        st = (info.get("status") or {}).get("video_status")
+        if st == "ready" and info.get("source"):
+            break
+        if st == "error":
+            raise PublishError(f"Facebook could not process the reel: {info.get('status')}")
+        time.sleep(10)
+    link = info.get("permalink_url") or ""
+    if link.startswith("/"):
+        link = "https://www.facebook.com" + link
+    return {"video_id": vid, "permalink": link, "source": info.get("source")}
+
+
+def post_instagram_reel(video_url: str, caption: str) -> dict:
+    tok = _token()
+    container = _call(net.post_form, f"{GRAPH}/{IG_ID}/media",
+                      {"media_type": "REELS", "video_url": video_url, "caption": caption,
+                       "share_to_feed": "true", "access_token": tok})["id"]
+    for _ in range(60):                       # video takes longer: up to ~10 min
+        status = _call(net.get_json, f"{GRAPH}/{container}",
+                       {"fields": "status_code,status", "access_token": tok})
+        if status.get("status_code") == "FINISHED":
+            break
+        if status.get("status_code") in {"ERROR", "EXPIRED"}:
+            raise PublishError(f"Instagram could not process the reel: {status.get('status')}")
+        time.sleep(10)
+    else:
+        raise PublishError("Instagram took too long to process the reel.")
+    media_id = _call(net.post_form, f"{GRAPH}/{IG_ID}/media_publish",
+                     {"creation_id": container, "access_token": tok})["id"]
+    link = _call(net.get_json, f"{GRAPH}/{media_id}",
+                 {"fields": "permalink", "access_token": tok}).get("permalink")
+    return {"media_id": media_id, "permalink": link}
+
+
+def publish_reel(video_path: str, caption: str, public_url: str | None = None,
+                 done: dict | None = None, on_step=None) -> dict:
+    """Facebook Reel first (direct upload), then Instagram Reel from a public link of the
+    same video (our GitHub copy, else Facebook's own copy)."""
+    result = dict(done or {})
+    if "facebook" not in result:
+        result["facebook"] = post_facebook_reel(video_path, caption)
+        if on_step: on_step(result)
+    if "instagram" not in result:
+        urls = [u for u in (public_url, (result.get("facebook") or {}).get("source")) if u]
+        last = None
+        for u in urls:
+            try:
+                result["instagram"] = post_instagram_reel(u, caption)
+                break
+            except PublishError as e:
+                last = e; print(f"instagram reel from {u[:60]}... failed: {str(e)[:200]}")
+        else:
+            raise last or PublishError("no public video link for Instagram")
+        if on_step: on_step(result)
+    return result
