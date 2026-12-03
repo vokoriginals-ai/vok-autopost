@@ -2,140 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T19:17:05.569167+05:00",
-   "words": [
-    "derby",
-    "everton",
-    "liverpool",
-    "merseyside",
-    "share",
-    "spoils",
-    "thrilling"
-   ],
-   "headline": "Liverpool, Everton share spoils in thrilling Merseyside derby"
-  },
-  {
-   "at": "2026-11-29T19:17:06.513210+05:00",
-   "words": [
-    "blockade",
-    "break",
-    "commander",
-    "consideration",
-    "iranian",
-    "military",
-    "naval",
-    "plans"
-   ],
-   "headline": "Iranian commander says military plans under consideration to break US naval blockade"
-  },
-  {
-   "at": "2026-11-29T19:17:07.757855+05:00",
-   "words": [
-    "fernandez",
-    "final",
-    "finishes",
-    "marquez",
-    "motogp",
-    "race",
-    "second",
-    "valencia",
-    "wins"
-   ],
-   "headline": "Fernandez wins in Valencia as Marquez finishes second in his final MotoGP race"
-  },
-  {
-   "at": "2026-11-29T19:17:08.713219+05:00",
-   "words": [
-    "elections",
-    "exceeds",
-    "general",
-    "snap",
-    "spain's",
-    "turnout",
-    "voter"
-   ],
-   "headline": "Voter turnout exceeds 45% in Spain's snap general elections"
-  },
-  {
-   "at": "2026-11-29T19:17:10.114008+05:00",
-   "words": [
-    "appeal",
-    "concerns",
-    "country",
-    "cross",
-    "norway",
-    "opener",
-    "season",
-    "skiing",
-    "sport's",
-    "sweden",
-    "sweep"
-   ],
-   "headline": "Cross-country skiing-Norway and Sweden sweep season opener amid concerns over sport's appeal"
-  },
-  {
-   "at": "2026-11-29T19:17:10.988402+05:00",
-   "words": [
-    "ankara",
-    "future",
-    "iraqi",
-    "kurdistan",
-    "rethinking",
-    "strategic",
-    "washington"
-   ],
-   "headline": "From Washington to Ankara: Rethinking Iraqi Kurdistan’s strategic future"
-  },
-  {
-   "at": "2026-11-29T19:17:11.992477+05:00",
-   "words": [
-    "challenge",
-    "champion",
-    "consider",
-    "creators",
-    "democrats",
-    "helping",
-    "left",
-    "them",
-    "win",
-    "wing"
-   ],
-   "headline": "After helping Democrats win, left-wing creators consider how to champion and challenge them"
-  },
-  {
-   "at": "2026-11-29T19:17:12.931978+05:00",
-   "words": [
-    "alabama",
-    "change",
-    "hold",
-    "losses",
-    "poll",
-    "rest",
-    "set",
-    "should",
-    "steady",
-    "top",
-    "ucla"
-   ],
-   "headline": "Top 5 should hold steady in AP poll but rest of top 10 set to change after losses by Alabama, UCLA"
-  },
-  {
-   "at": "2026-11-29T19:17:13.929606+05:00",
-   "words": [
-    "content",
-    "cuts",
-    "face",
-    "financial",
-    "geography",
-    "lessons",
-    "scams",
-    "schoolchildren",
-    "science",
-    "set"
-   ],
-   "headline": "Schoolchildren set for lessons on AI and financial scams - as science and geography face content cuts"
-  },
-  {
    "at": "2026-11-29T19:37:55.962211+05:00",
    "words": [
     "attack",
@@ -28875,6 +28741,132 @@
     "water"
    ],
    "headline": "Sheikh Khaled to serve as President of UN Water Conference in Abu Dhabi"
+  },
+  {
+   "at": "2026-12-03T19:22:04.326500+05:00",
+   "words": [
+    "africa",
+    "dark",
+    "historical",
+    "legacy",
+    "slave",
+    "trade",
+    "west's"
+   ],
+   "headline": "The West's dark historical legacy: Slave trade in Africa"
+  },
+  {
+   "at": "2026-12-03T19:22:14.422755+05:00",
+   "words": [
+    "focus",
+    "increasingly",
+    "iran",
+    "iraq's",
+    "threat",
+    "trade"
+   ],
+   "headline": "Focus - Iraq's trade with Iran increasingly under threat"
+  },
+  {
+   "at": "2026-12-03T19:22:15.945820+05:00",
+   "words": [
+    "acquire",
+    "germany",
+    "offensive",
+    "plans",
+    "space",
+    "weapons"
+   ],
+   "headline": "Germany plans to acquire offensive weapons for space"
+  },
+  {
+   "at": "2026-12-03T19:22:18.334558+05:00",
+   "words": [
+    "central",
+    "discussions",
+    "food",
+    "issue",
+    "must",
+    "risk",
+    "security",
+    "treat",
+    "water"
+   ],
+   "headline": "Discussions on food security must treat water risk as a central issue"
+  },
+  {
+   "at": "2026-12-03T19:22:22.906117+05:00",
+   "words": [
+    "believe",
+    "committed",
+    "crimes",
+    "grounds",
+    "israel",
+    "lebanon",
+    "reasonable",
+    "there",
+    "war"
+   ],
+   "headline": "UN says there are reasonable grounds to believe Israel committed war crimes in Lebanon"
+  },
+  {
+   "at": "2026-12-03T19:23:11.648496+05:00",
+   "words": [
+    "acquitted",
+    "attacks",
+    "edinburgh",
+    "grounds",
+    "health",
+    "knife",
+    "man",
+    "mental"
+   ],
+   "headline": "Man acquitted of Edinburgh knife attacks on mental health grounds"
+  },
+  {
+   "at": "2026-12-03T19:23:13.589762+05:00",
+   "words": [
+    "attack",
+    "commanders",
+    "hamas",
+    "idf",
+    "kill",
+    "october",
+    "part",
+    "strikes",
+    "took",
+    "two"
+   ],
+   "headline": "Strikes kill two Hamas commanders who took part in October 7 attack — IDF"
+  },
+  {
+   "at": "2026-12-03T19:24:07.916686+05:00",
+   "words": [
+    "ballroom",
+    "built",
+    "happened",
+    "never",
+    "shooting",
+    "trump"
+   ],
+   "headline": "Trump says shooting would 'never have happened' if ballroom was built"
+  },
+  {
+   "at": "2026-12-03T19:24:11.369379+05:00",
+   "words": [
+    "000",
+    "dopamine",
+    "inside",
+    "minutes",
+    "paying",
+    "penny",
+    "she",
+    "shopping",
+    "spent",
+    "trend",
+    "without"
+   ],
+   "headline": "She spent $2,000 in 30 minutes without paying a penny: Inside the 'dopamine shopping' trend"
   }
  ],
  "published": [
