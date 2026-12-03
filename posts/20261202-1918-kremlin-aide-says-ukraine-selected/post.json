@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "only 117 prisoners",
   "caption": "Moscow has claimed that Kyiv chose to take only a fraction of the offered detainees.\n\nAccording to Anadolu, a Kremlin aide stated that Ukraine selected only 117 prisoners of war out of a total list of 1,175 individuals during exchange discussions.\n\nThe official made the claim while detailing the status of prisoner swap lists between the two countries.\n\nFurther details on the rejected names or the timeline of the proposed exchange have not yet been fully disclosed.\n\nWhat do you think is delaying these large prisoner exchanges? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n#Vok #VokOriginals #Ukraine #Russia #PrisonerOfWar\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-02T19:18+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 275,
   "decided_at": "2026-12-02T19:34+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186409512988633",
+      "post_id": "790959357430859_122186409536988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186409512988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928242683_122186409518988633_5680687048352255361_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFXmszv073DtBLK7bAGldkOm1ddPFpingObV108WmKeA_lliRtNfLxW4RhdWMBCJ2ra0sbWH5QAvoisTkqIOcFx&_nc_ohc=RVECqWJcB9QQ7kNvwHmqZLI&_nc_oc=AdpQusn-PctTr8RDrbKZ6gYhJu15cflw88zzvhaojKlDberfff8VHXptrjzVb2isbuw&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=k6UyW_XfdQpJFZMdPxVLgg&_nc_tpa=Q5bMBQL4C2wGFaGHUYC9mqfSTYGMtMMsXN-ZsEHKWqyEANAsBky-p_r0xBu6_RC8HbVq3JLC3uZN1Xq8AQ&oh=00_AQUZhIgNDHVIgrGuJVH3yMO5qhv0xplLVMX-pQecLzn1-g&oe=6B1697C3"
+    },
+    "instagram": {
+      "media_id": "17924293029243645",
+      "permalink": "https://www.instagram.com/p/Dgd9KUjkSnb/"
+    },
+    "story": {
+      "media_id": "18127509511931179"
+    }
+  },
+  "published_at": "2026-12-03T06:31+05:00"
 }
