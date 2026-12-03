@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "122 billion dollars",
   "caption": "Europe faces massive financial damage from severe climate events this year. 🌍\n\nAccording to TRT World, extreme weather is expected to rack up 122 billion dollars in losses across Europe this year.\n\nThe massive figure highlights the growing economic toll of climate change and severe meteorological disasters on the continent.\n\nHow should governments tackle the rising cost of extreme weather disasters? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ClimateChange #EuropeWeather #ExtremeWeather\n\n📸 Tristan Schmurr from Luxembourg, Luxembourg / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-03T23:19+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52cEVIZ3lfT3NDTHhlVXhKV3hMWE5RWkE4cUNTTjVvRHRqSEI4RmZCcmJvZUJYc3dLb3RkaWkzYWhRTmFTN1NVSWw3ZGYxRmpLRnZVa28zLXo?oc=5"
   ],
-  "issue": 310
+  "issue": 310,
+  "decided_at": "2026-12-03T23:38+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
