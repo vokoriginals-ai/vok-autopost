@@ -2,168 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T17:08:12.596838+05:00",
-   "words": [
-    "700",
-    "arrive",
-    "crete",
-    "difficult",
-    "faces",
-    "greece",
-    "influx",
-    "migrant",
-    "most",
-    "rescued"
-   ],
-   "headline": "Greece faces 'most difficult' migrant influx as 1,700 rescued or arrive near Crete"
-  },
-  {
-   "at": "2026-11-29T17:08:31.091646+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-11-29T17:08:32.010544+05:00",
-   "words": [
-    "000",
-    "congo",
-    "data",
-    "deaths",
-    "ebola",
-    "exceed",
-    "government",
-    "shows"
-   ],
-   "headline": "Ebola deaths in Congo exceed 6,000, government data shows"
-  },
-  {
-   "at": "2026-11-29T17:08:33.003364+05:00",
-   "words": [
-    "casts",
-    "front",
-    "goes",
-    "madrid",
-    "polls",
-    "runner",
-    "spain",
-    "vote"
-   ],
-   "headline": "Front-runner casts his vote in Madrid as Spain goes to the polls"
-  },
-  {
-   "at": "2026-11-29T17:08:34.396299+05:00",
-   "words": [
-    "drone",
-    "eight",
-    "kills",
-    "market",
-    "strike",
-    "sudan",
-    "villagers",
-    "way"
-   ],
-   "headline": "Drone strike kills eight villagers on their way to market in Sudan"
-  },
-  {
-   "at": "2026-11-29T17:08:56.955200+05:00",
-   "words": [
-    "000",
-    "fighting",
-    "forces",
-    "official",
-    "sudanese",
-    "yemen"
-   ],
-   "headline": "30,000 Sudanese forces fighting in Yemen: Official"
-  },
-  {
-   "at": "2026-11-29T17:08:57.898399+05:00",
-   "words": [
-    "fares",
-    "health",
-    "janahi",
-    "makes",
-    "padel",
-    "player",
-    "priority",
-    "top",
-    "uae's"
-   ],
-   "headline": "UAE's top padel player Fares Al Janahi makes health his No. 1 priority"
-  },
-  {
-   "at": "2026-11-29T17:08:58.838750+05:00",
-   "words": [
-    "coca",
-    "cola",
-    "gold",
-    "making",
-    "orange",
-    "return",
-    "spot",
-    "word"
-   ],
-   "headline": "Gold Spot is the Word of the Week. Why Coca-Cola is making its return to orange"
-  },
-  {
-   "at": "2026-11-29T17:08:59.951539+05:00",
-   "words": [
-    "emirati",
-    "engineers",
-    "mbzuai",
-    "oil",
-    "production",
-    "satellite",
-    "technology",
-    "trains",
-    "use"
-   ],
-   "headline": "MBZUAI trains Emirati engineers to use AI in satellite technology and oil production"
-  },
-  {
-   "at": "2026-11-29T17:09:01.067252+05:00",
-   "words": [
-    "becomes",
-    "china's",
-    "diversity",
-    "ethnic",
-    "law",
-    "security",
-    "threat",
-    "unity"
-   ],
-   "headline": "China's Ethnic Unity Law: When diversity becomes a security threat"
-  },
-  {
-   "at": "2026-11-29T17:09:01.822234+05:00",
-   "words": [
-    "baby",
-    "disease",
-    "ebola",
-    "lost",
-    "mum",
-    "newborn",
-    "survives"
-   ],
-   "headline": "Newborn baby who lost mum to Ebola survives disease"
-  },
-  {
-   "at": "2026-11-29T17:09:02.735754+05:00",
-   "words": [
-    "bethlehem",
-    "christian",
-    "custodian",
-    "holy",
-    "land",
-    "pilgrims",
-    "return",
-    "urges"
-   ],
-   "headline": "Holy Land custodian urges return of Christian pilgrims to Bethlehem"
-  },
-  {
    "at": "2026-11-29T17:27:10.962128+05:00",
    "words": [
     "buying",
@@ -28836,6 +28674,144 @@
     "vietnam"
    ],
    "headline": "India's IREL plans to soon source rare earth samples from Vietnam, source says"
+  },
+  {
+   "at": "2026-12-03T17:11:16.622538+05:00",
+   "words": [
+    "accident",
+    "accidental",
+    "arabia",
+    "error",
+    "exercise",
+    "injured",
+    "killed",
+    "military",
+    "officers",
+    "others",
+    "saudi",
+    "several",
+    "syrian",
+    "training"
+   ],
+   "headline": "Several Syrian military officers killed, others injured in 'accidental error’ during training in Saudi Arabia"
+  },
+  {
+   "at": "2026-12-03T17:11:18.577190+05:00",
+   "words": [
+    "agency",
+    "drought",
+    "effects",
+    "floods",
+    "forecasts",
+    "last",
+    "march",
+    "spur",
+    "through",
+    "weather"
+   ],
+   "headline": "UN weather agency forecasts El Niño to last through March as effects spur drought and floods"
+  },
+  {
+   "at": "2026-12-03T17:11:22.628473+05:00",
+   "words": [
+    "america",
+    "art",
+    "collaboration",
+    "great",
+    "inside",
+    "loro",
+    "museums",
+    "one",
+    "piana",
+    "unexpected"
+   ],
+   "headline": "Inside Loro Piana’s unexpected collaboration with one of America’s great art museums"
+  },
+  {
+   "at": "2026-12-03T17:11:28.478204+05:00",
+   "words": [
+    "europe's",
+    "further",
+    "mainstream",
+    "politics",
+    "right",
+    "shifting"
+   ],
+   "headline": "Why Europe's mainstream politics is shifting further to the right"
+  },
+  {
+   "at": "2026-12-03T17:11:32.667182+05:00",
+   "words": [
+    "arrested",
+    "child",
+    "diplomat",
+    "iraqi",
+    "solicitation",
+    "sting",
+    "texas"
+   ],
+   "headline": "Iraqi diplomat arrested in child solicitation sting in Texas"
+  },
+  {
+   "at": "2026-12-03T17:11:33.628011+05:00",
+   "words": [
+    "bitcoin",
+    "call",
+    "encryption",
+    "hits",
+    "low",
+    "month"
+   ],
+   "headline": "Bitcoin hits 34-month low after AI encryption call"
+  },
+  {
+   "at": "2026-12-03T17:11:38.285346+05:00",
+   "words": [
+    "7bn",
+    "announcing",
+    "bought",
+    "chief",
+    "cyber",
+    "deal",
+    "oracle",
+    "pick",
+    "shares",
+    "trump"
+   ],
+   "headline": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal"
+  },
+  {
+   "at": "2026-12-03T17:12:11.259045+05:00",
+   "words": [
+    "500",
+    "chief",
+    "demilitarization",
+    "deploy",
+    "eventually",
+    "facilitate",
+    "force",
+    "gaza",
+    "rafah",
+    "troops"
+   ],
+   "headline": "Gaza force chief says 500 troops to deploy to Rafah, will eventually 'facilitate demilitarization'"
+  },
+  {
+   "at": "2026-12-03T17:12:15.040286+05:00",
+   "words": [
+    "300",
+    "arabia",
+    "banknote",
+    "coin",
+    "commemorative",
+    "gold",
+    "issue",
+    "purple",
+    "riyal",
+    "saudi",
+    "world"
+   ],
+   "headline": "Saudi Arabia to issue world’s first purple gold coin, commemorative 300-riyal banknote"
   }
  ],
  "published": [
