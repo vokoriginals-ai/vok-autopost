@@ -2,119 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T18:31:38.314962+05:00",
-   "words": [
-    "border",
-    "cross",
-    "curb",
-    "fortifies",
-    "interference",
-    "iran",
-    "iraq",
-    "reject",
-    "smuggling",
-    "trade",
-    "urges"
-   ],
-   "headline": "Iraq fortifies border with Iran to curb smuggling"
-  },
-  {
-   "at": "2026-11-29T18:31:39.324766+05:00",
-   "words": [
-    "ankara",
-    "ending",
-    "israeli",
-    "lasting",
-    "occupation",
-    "palestine",
-    "peace",
-    "requires"
-   ],
-   "headline": "Lasting Palestine peace requires ending Israeli occupation: Ankara"
-  },
-  {
-   "at": "2026-11-29T18:31:40.522945+05:00",
-   "words": [
-    "ads",
-    "budget",
-    "businesses",
-    "chatgpt",
-    "give",
-    "israeli",
-    "separate",
-    "should"
-   ],
-   "headline": "Israeli Businesses Should Give ChatGPT Ads a Separate Budget"
-  },
-  {
-   "at": "2026-11-29T18:31:42.573338+05:00",
-   "words": [
-    "apart",
-    "detentions",
-    "disappeared",
-    "displacement",
-    "families",
-    "sudan",
-    "tear"
-   ],
-   "headline": "Sudan’s disappeared: Displacement and detentions tear families apart"
-  },
-  {
-   "at": "2026-11-29T18:32:18.792522+05:00",
-   "words": [
-    "all",
-    "between",
-    "bridges",
-    "building",
-    "nations",
-    "people",
-    "religions",
-    "understanding"
-   ],
-   "headline": "“Building Bridges” of Understanding Between People of All Nations and Religions"
-  },
-  {
-   "at": "2026-11-29T18:32:19.958124+05:00",
-   "words": [
-    "amnesty",
-    "broken",
-    "compass",
-    "exposes",
-    "hypocrisy",
-    "iranian",
-    "moral",
-    "refugee"
-   ],
-   "headline": "Amnesty’s Moral Compass Is Broken: An Iranian Refugee Exposes Its Hypocrisy"
-  },
-  {
-   "at": "2026-11-29T18:32:21.757671+05:00",
-   "words": [
-    "aden",
-    "advance",
-    "aid",
-    "another",
-    "houthis",
-    "lifeline",
-    "risk",
-    "yemen"
-   ],
-   "headline": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk"
-  },
-  {
-   "at": "2026-11-29T18:33:00.537712+05:00",
-   "words": [
-    "317",
-    "bangladesh",
-    "boat",
-    "bound",
-    "malaysia",
-    "people",
-    "rescues"
-   ],
-   "headline": "Bangladesh rescues 317 people from Malaysia-bound boat"
-  },
-  {
    "at": "2026-11-29T18:55:26.921203+05:00",
    "words": [
     "000",
@@ -28871,10 +28758,81 @@
     "supply"
    ],
    "headline": "Global aviation supply chain crisis expected to cost $104B by 2030"
+  },
+  {
+   "at": "2026-12-03T18:36:35.009990+05:00",
+   "words": [
+    "automatic",
+    "determination",
+    "easier",
+    "exemption",
+    "exemptions",
+    "fee",
+    "makes",
+    "people",
+    "salik",
+    "services",
+    "toll"
+   ],
+   "headline": "Salik makes toll exemptions automatic for People of Determination"
+  },
+  {
+   "at": "2026-12-03T18:36:36.384720+05:00",
+   "words": [
+    "caatsa",
+    "issues",
+    "ministry",
+    "pursue",
+    "rkiye",
+    "sanctions",
+    "talks"
+   ],
+   "headline": "Türkiye to pursue US talks on CAATSA sanctions, F-35 and F-16 issues: ministry"
+  },
+  {
+   "at": "2026-12-03T18:36:37.870083+05:00",
+   "words": [
+    "brazilian",
+    "calls",
+    "cooperation",
+    "end",
+    "israel",
+    "military",
+    "parliamentary",
+    "session",
+    "trade"
+   ],
+   "headline": "Brazilian parliamentary session calls for an end to military and trade cooperation with Israel"
+  },
+  {
+   "at": "2026-12-03T18:36:39.522997+05:00",
+   "words": [
+    "asylum",
+    "family",
+    "forced",
+    "given",
+    "lebanon",
+    "marriage",
+    "palestinian",
+    "threat"
+   ],
+   "headline": "Palestinian family given UK asylum over threat of forced marriage in Lebanon"
+  },
+  {
+   "at": "2026-12-03T18:36:58.525064+05:00",
+   "words": [
+    "corum",
+    "earthquake",
+    "magnitude",
+    "northern",
+    "province",
+    "rkiye's",
+    "strikes"
+   ],
+   "headline": "Magnitude 5.5 earthquake strikes Türkiye's northern Corum province"
   }
  ],
  "published": [
-  "2026-11-29T18:33+05:00",
   "2026-11-29T18:44+05:00",
   "2026-11-29T19:48+05:00",
   "2026-11-29T20:12+05:00",
@@ -29960,9 +29918,13 @@
   {
    "at": "2026-12-03T18:18:11.722482+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Waste_block_turbine_and_generator_in_Iru_Thermal_Power_Plant.jpg"
+  },
+  {
+   "at": "2026-12-03T18:37:28.567324+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Cleared_street_between_damaged_houses,_Antakya,_Turkey,_2024.jpg"
   }
  ],
- "drip_until": "2026-12-03T18:48:33.432616+05:00",
+ "drip_until": "2026-12-03T18:55:14.635008+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
