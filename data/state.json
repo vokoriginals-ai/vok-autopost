@@ -2,82 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T04:45:41.034806+05:00",
-   "words": [
-    "awaits",
-    "broader",
-    "considering",
-    "europe's",
-    "negotiations",
-    "russia",
-    "stance",
-    "ukraine"
-   ],
-   "headline": "Russia awaits Europe's stance before considering broader Ukraine negotiations"
-  },
-  {
-   "at": "2026-11-30T04:45:42.444609+05:00",
-   "words": [
-    "beach",
-    "brazilian",
-    "jews",
-    "town",
-    "turned"
-   ],
-   "headline": "Why a Brazilian Beach Town Turned on Jews"
-  },
-  {
-   "at": "2026-11-30T04:45:43.296007+05:00",
-   "words": [],
-   "headline": "القوات العراقية تتفقد خطوط أنابيب بالقرب من حقل الزبير النفطي في محافظة البصرة"
-  },
-  {
-   "at": "2026-11-30T04:45:44.384155+05:00",
-   "words": [
-    "cannot",
-    "condemning",
-    "demand",
-    "inspections",
-    "iran",
-    "nuclear",
-    "sites",
-    "strikes",
-    "watchdog",
-    "without"
-   ],
-   "headline": "Iran says UN watchdog cannot demand inspections without condemning strikes on nuclear sites"
-  },
-  {
-   "at": "2026-11-30T04:45:45.469284+05:00",
-   "words": [
-    "darwin",
-    "earthworms",
-    "helped",
-    "hidden",
-    "hill's",
-    "leith",
-    "stone",
-    "study"
-   ],
-   "headline": "Leith Hill's hidden stone that helped Darwin study earthworms"
-  },
-  {
-   "at": "2026-11-30T04:45:46.967107+05:00",
-   "words": [
-    "alleged",
-    "borders",
-    "chief",
-    "doctors",
-    "idf",
-    "killing",
-    "pans",
-    "terrorists",
-    "without",
-    "worked"
-   ],
-   "headline": "UN chief pans IDF killing of 2 alleged terrorists who worked for Doctors Without Borders"
-  },
-  {
    "at": "2026-11-30T05:07:13.281482+05:00",
    "words": [
     "arabia",
@@ -28342,7 +28266,6 @@
   }
  ],
  "published": [
-  "2026-11-30T04:46+05:00",
   "2026-11-30T05:18+05:00",
   "2026-11-30T06:17+05:00",
   "2026-11-30T07:08+05:00",
@@ -29467,7 +29390,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p2.jpg"
   }
  ],
- "drip_until": "2026-12-04T05:02:56.745490+05:00",
+ "drip_until": "2026-12-04T05:08:04.585713+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
