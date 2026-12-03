@@ -2,41 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T06:08:57.220439+05:00",
-   "words": [
-    "abroad",
-    "assembly",
-    "attend",
-    "ben",
-    "chief",
-    "conference",
-    "danny",
-    "defying",
-    "despite",
-    "gvir",
-    "heads",
-    "interpol",
-    "israel",
-    "levy",
-    "objections",
-    "police"
-   ],
-   "headline": "Israel Police chief Danny Levy to attend Interpol assembly despite Ben-Gvir’s objections"
-  },
-  {
-   "at": "2026-11-29T06:10:09.798435+05:00",
-   "words": [
-    "cal",
-    "humboldt",
-    "majok",
-    "nevada",
-    "poly",
-    "scores",
-    "victory"
-   ],
-   "headline": "Majok scores 15 in Nevada’s 87-51 victory against Cal Poly Humboldt"
-  },
-  {
    "at": "2026-11-29T07:00:40.081442+05:00",
    "words": [
     "men",
@@ -27696,6 +27661,110 @@
     "there"
    ],
    "headline": "'There needs to be justice' for maternity failings, say bereaved parents"
+  },
+  {
+   "at": "2026-12-03T06:10:16.409494+05:00",
+   "words": [
+    "access",
+    "antitrust",
+    "audits",
+    "darrell",
+    "equipment",
+    "faces",
+    "lawsuit",
+    "pga",
+    "rights",
+    "survey",
+    "tour"
+   ],
+   "headline": "PGA Tour faces antitrust lawsuit by Darrell Survey over access and rights to equipment audits"
+  },
+  {
+   "at": "2026-12-03T06:10:17.162115+05:00",
+   "words": [
+    "awards",
+    "britain",
+    "capture",
+    "carbon",
+    "five",
+    "licences",
+    "storage"
+   ],
+   "headline": "Britain awards five carbon capture and storage licences"
+  },
+  {
+   "at": "2026-12-03T06:10:17.850064+05:00",
+   "words": [
+    "died",
+    "flu",
+    "gripping",
+    "hospitals",
+    "nearly",
+    "nowhere",
+    "peak",
+    "sight",
+    "surge"
+   ],
+   "headline": "'I nearly died': How flu surge is gripping hospitals with peak nowhere in sight"
+  },
+  {
+   "at": "2026-12-03T06:10:18.789050+05:00",
+   "words": [
+    "jailed",
+    "man",
+    "misogyny",
+    "motivated",
+    "murdering",
+    "partner"
+   ],
+   "headline": "'Motivated by misogyny': Man jailed for murdering ex-partner"
+  },
+  {
+   "at": "2026-12-03T06:10:19.661976+05:00",
+   "words": [
+    "124",
+    "alert",
+    "bangladesh",
+    "bgb",
+    "border",
+    "deployed",
+    "hasina's",
+    "high",
+    "hold",
+    "india",
+    "planned",
+    "platoons",
+    "return",
+    "sheikh",
+    "strained",
+    "talks",
+    "tensions",
+    "ties"
+   ],
+   "headline": "India, Bangladesh hold border talks amid strained ties ahead of Hasina's planned return"
+  },
+  {
+   "at": "2026-12-03T06:10:20.421608+05:00",
+   "words": [
+    "all",
+    "any",
+    "arab",
+    "backed",
+    "eisenkot",
+    "either",
+    "government",
+    "knesset",
+    "mks",
+    "must",
+    "party",
+    "resign",
+    "support",
+    "tell",
+    "unwilling",
+    "vote",
+    "yashar"
+   ],
+   "headline": "Yashar said to tell party MKs to either support Arab-backed government or resign"
   }
  ],
  "published": [
