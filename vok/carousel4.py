@@ -119,30 +119,51 @@ def s_cover(spec, out, n):
     grain(bg).convert("RGB").save(out, quality=94)
 
 
+def veil(c, a0, a1, start=0.0, color=NAVY):
+    col = Image.new("L", (1, H), 0)
+    for y in range(H):
+        t = max(0.0, (y / H - start) / (1 - start)) if y / H >= start else 0.0
+        col.putpixel((0, y), int(a0 + (a1 - a0) * t ** 1.2))
+    g = Image.new("RGBA", (W, H), (*color, 0)); g.putalpha(col.resize((W, H))); c.alpha_composite(g)
+
+
+def tile(path, w, h, dark=NAVY, light=PAPER, r=0):
+    im = duotone(cover_crop(Image.open(path).convert("RGB"), w, h), dark, light)
+    if r:
+        m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w, h), r, fill=255)
+        im.putalpha(m)
+    return im
+
+
 def s_number(spec, out, i, n):
-    c = Image.new("RGBA", (W, H), (*PAPER, 255))
-    d = chrome(c, i, n, dark=False)
+    c = tile(spec["photo"], W, H)
+    veil(c, 150, 245, 0.0)
+    d = chrome(c, i, n)
     v = spec["value"]
     f = serif(700, 720)
     bb = f.getbbox(v)
-    d.text((30 - bb[0], 150 - bb[1]), v, font=f, fill=TEAL_DK)      # bleeds off the edge on purpose
+    d.text((30 - bb[0], 150 - bb[1]), v, font=f, fill=TEAL)      # bleeds off the edge on purpose
     y = 150 + (bb[3] - bb[1]) + 70
-    d.rectangle((60, y, 200, y + 10), fill=INK); y += 52
-    d.text((60, y), spec["unit"].upper(), font=font(800, 34), fill=INK); y += 70
+    d.rectangle((60, y, 200, y + 10), fill=PAPER); y += 52
+    d.text((60, y), spec["unit"].upper(), font=font(800, 34), fill=PAPER); y += 70
     bf = serif(400, 60)
     for l in even(spec["text"], bf, W - 140, 4):
-        d.text((60, y), l, font=bf, fill=INK); y += 74
-    src(d, "Source: " + spec["source"], dark=False)
-    grain(c, 12).convert("RGB").save(out, quality=94)
+        d.text((60, y), l, font=bf, fill=PAPER); y += 74
+    src(d, "Source: " + spec["source"] + "   |   Photo: " + spec["credit"])
+    grain(c, 14).convert("RGB").save(out, quality=94)
 
 
 def s_split(spec, out, i, n):
-    """Two sides on a diagonal: navy (Iran says) / paper (US says)."""
-    c = Image.new("RGBA", (W, H), (*PAPER, 255))
-    d = ImageDraw.Draw(c, "RGBA")
-    d.polygon([(0, 0), (W, 0), (W, 560), (0, 760)], fill=NAVY)
-    d = chrome(c, i, n)
+    """Two sides on a diagonal, each with its own photo."""
     a, b = spec["sides"]
+    c = tile(b["photo"], W, H, dark=(150, 140, 120), light=PAPER)          # light print for the lower side
+    c.alpha_composite(Image.new("RGBA", (W, H), (*PAPER, 150)))
+    top = tile(a["photo"], W, H)
+    top.alpha_composite(Image.new("RGBA", (W, H), (*NAVY, 150)))
+    m = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(m).polygon([(0, 0), (W, 0), (W, 560), (0, 760)], fill=255)
+    c.paste(top, (0, 0), m)
+    d = chrome(c, i, n)
     d.text((60, 170), a["who"].upper(), font=font(800, 28), fill=TEAL)
     y = 220
     for l in even(a["said"], serif(700, 70), W - 140, 5):
@@ -161,65 +182,82 @@ def s_split(spec, out, i, n):
 def s_ripples(spec, out, i, n):
     c = Image.new("RGBA", (W, H), (*NAVY, 255))
     d = chrome(c, i, n)
-    d.text((60, 160), spec["kicker"].upper(), font=font(800, 26), fill=TEAL)
-    d.text((60, 200), spec["title"], font=serif(700, 70), fill=PAPER)
-    y = 360
+    d.text((60, 150), spec["kicker"].upper(), font=font(800, 26), fill=TEAL)
+    d.text((60, 190), spec["title"], font=serif(700, 70), fill=PAPER)
+    y, rh = 320, 300
     for k, it in enumerate(spec["items"]):
-        d.line((60, y, W - 60, y), fill=(240, 234, 220, 70), width=2)
-        nf = serif(700, 120)
-        d.text((60, y + 20), it["value"], font=nf, fill=TEAL if k % 2 == 0 else PAPER)
-        tf = font(600, 32)
-        yy = y + 52
-        for l in even(it["text"], tf, W - 520, 3):
-            d.text((470, yy), l, font=tf, fill=PAPER); yy += 42
-        y += 250
+        t = tile(it["photo"], 400, rh - 40, r=18)
+        c.alpha_composite(t, (60, y))
+        g = Image.new("RGBA", (400, rh - 40), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+        for yy in range(rh - 40):
+            gd.line((0, yy, 400, yy), fill=(*NAVY, int(200 * max(0, (yy / (rh - 40) - 0.35) / 0.65))))
+        m = Image.new("L", (400, rh - 40), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 400, rh - 40), 18, fill=255)
+        g.putalpha(ImageChops.multiply(g.split()[3], m)); c.alpha_composite(g, (60, y))
+        d = ImageDraw.Draw(c, "RGBA")
+        nf = serif(700, 96)
+        nb = nf.getbbox(it["value"])
+        d.text((84, y + rh - 40 - 20 - nb[3]), it["value"], font=nf, fill=TEAL)
+        tf = font(600, 34)
+        ls = even(it["text"], tf, W - 560, 4)
+        yy = y + (rh - 40 - len(ls) * 46) // 2
+        for l in ls:
+            d.text((500, yy), l, font=tf, fill=PAPER); yy += 46
+        y += rh
     src(d, "Sources: " + spec["source"])
     grain(c, 14).convert("RGB").save(out, quality=94)
 
 
 def s_statement(spec, out, i, n):
-    """A strong line on red, typographic only (no photo means no wrong-person risk)."""
-    c = Image.new("RGBA", (W, H), (*RED, 255))
-    tex = Image.new("RGBA", (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(tex)
-    for x in range(-H, W, 38):
-        td.line((x, H, x + H, 0), fill=(0, 0, 0, 14), width=2)
-    c.alpha_composite(tex)
+    """A strong line over a red-toned photo."""
+    c = tile(spec["photo"], W, H, dark=(52, 6, 8), light=(250, 120, 110))
+    c.alpha_composite(Image.new("RGBA", (W, H), (*RED, 120)))
+    veil(c, 40, 200, 0.2, color=(60, 6, 8))
     d = chrome(c, i, n)
     f = serif(700, 120)
     ls = even(spec["line"], f, W - 120, 6)
-    while len(ls) * f.size * 1.08 > 760:
+    while len(ls) * f.size * 1.08 > 700:
         f = serif(700, f.size - 6); ls = even(spec["line"], f, W - 120, 6)
-    block = 120 + len(ls) * int(f.size * 1.08) + 90
-    top = (H - block) // 2
-    d.text((60, top), spec["kicker"].upper(), font=font(800, 28), fill=PAPER)
-    d.rectangle((60, top + 50, 180, top + 58), fill=PAPER)
-    y = top + 120
+    y = H - 230 - len(ls) * int(f.size * 1.08) - 120
+    d.text((60, y), spec["kicker"].upper(), font=font(800, 28), fill=PAPER)
+    d.rectangle((60, y + 50, 180, y + 58), fill=PAPER)
+    y += 120
     for l in ls:
         d.text((58, y), l, font=f, fill=PAPER); y += int(f.size * 1.08)
-    d.text((60, y + 50), spec["who"].upper(), font=font(800, 28), fill=NAVY)
+    d.text((60, y + 40), spec["who"].upper(), font=font(800, 26), fill=PAPER)
     src(d, "Source: " + spec["source"])
-    grain(c, 14).convert("RGB").save(out, quality=94)
+    grain(c, 16).convert("RGB").save(out, quality=94)
 
 
 def s_next(spec, out, i, n):
     c = Image.new("RGBA", (W, H), (*PAPER, 255))
     d = chrome(c, i, n, dark=False)
-    d.text((60, 190), "WHAT HAPPENS NEXT", font=font(800, 26), fill=TEAL_DK)
-    y = 250
+    d.text((60, 170), "WHAT HAPPENS NEXT", font=font(800, 26), fill=TEAL_DK)
+    y, rh = 240, 330
     for k, it in enumerate(spec["items"], 1):
-        d.text((60, y - 10), f"{k}", font=serif(700, 130), fill=TEAL_DK)
-        yy = y + 14
-        d.text((180, yy), it["title"], font=serif(700, 58), fill=INK); yy += 78
-        for l in even(it["text"], font(600, 36), W - 250, 3):
-            d.text((182, yy), l, font=font(600, 36), fill=(70, 70, 66)); yy += 50
-        y = yy + 70
-        d.line((180, y - 36, W - 60, y - 36), fill=(205, 196, 178), width=2)
+        t = tile(it["photo"], 300, 270, r=150)              # round photo
+        c.alpha_composite(t, (W - 60 - 300, y))
+        d = ImageDraw.Draw(c, "RGBA")
+        d.text((60, y - 4), f"0{k}", font=serif(700, 54), fill=TEAL_DK)
+        yy = y + 76
+        for l in even(it["title"], serif(700, 54), W - 520, 2):
+            d.text((60, yy), l, font=serif(700, 54), fill=INK); yy += 62
+        for l in even(it["text"], font(600, 30), W - 520, 4):
+            d.text((62, yy), l, font=font(600, 30), fill=(70, 70, 66)); yy += 40
+        y += rh
+        if k < len(spec["items"]):
+            d.line((60, y - 30, W - 60, y - 30), fill=(205, 196, 178), width=2)
     src(d, "Sources: " + spec["source"], dark=False)
     grain(c, 12).convert("RGB").save(out, quality=94)
 
 
-def s_outro(out, i, n):
+def s_outro(out, i, n, photos=()):
     c = Image.new("RGBA", (W, H), (*NAVY, 255))
+    ph = [p for p in photos if p][:6]
+    if ph:                                       # soft collage of the photos used in this carousel
+        cw, chh = W // 2, H // 3
+        for k, p in enumerate(ph):
+            c.alpha_composite(tile(p, cw, chh), ((k % 2) * cw, (k // 2) * chh))
+        c.alpha_composite(Image.new("RGBA", (W, H), (*NAVY, 215)))
     d = chrome(c, i, n, label="")
     logo(c, W // 2 - 190, 420, 170)
     f = serif(700, 66)
