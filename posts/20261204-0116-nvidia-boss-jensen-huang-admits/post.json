@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "were smuggled",
   "caption": "Nvidia boss Jensen Huang admitted under hostile questioning from US senators that the company powerful chips were being smuggled overseas. 🖥️\n\nAccording to Dawn, Huang made the admission during a grilling by the Senate Banking Committee on Thursday following a major spying and smuggling scandal. Regretfully, I do believe that computers are being smuggled with our chips in it, Huang told lawmakers, blaming a very complicated supply chain.\n\nLawmakers are probing whether the leak of restricted chips constitutes a serious threat to US national security and whether Huang has been telling the truth. Republican Senator Tim Scott told Huang during the hearing that they are going to find out if national security was jeopardised wittingly or unwittingly.\n\nThe scandal has also raised questions about the Trump administration, with Democratic Senator Elizabeth Warren describing the situation as a huge national security scandal and a huge corruption scandal. The White House has denied any conflict of interest regarding Donald Trump holding millions of dollars of Nvidia stock through investment accounts.\n\nDo you think tech giants can truly control where their advanced chips end up? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Nvidia #ArtificialIntelligence #USPolitics",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T01:17+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.dawn.com/news/2048797/nvidia-boss-concedes-in-us-senate-grilling-that-top-chips-were-smuggled"
   ],
-  "issue": 313
+  "issue": 313,
+  "decided_at": "2026-12-04T01:31+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186502362988633",
+      "post_id": "790959357430859_122186502386988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186502362988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/924021260_122186502368988633_7048977105281420125_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFR7oD874K2Bk0G3aDMbafobfiRobxKDsVt-JGhvEoOxYSXgje7hcFSDEDg08IDKnt-Dh67bJUfaNdlf3iYmh30&_nc_ohc=dRdUukG9T8IQ7kNvwF5KgIJ&_nc_oc=AdoUHAWAFyHTHJCMkj-Ooi8HIula9VlQLzyJLS_ScSmbYxI_6HOM3fr4qYn-VThtz8Q&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=RNSAjK3ShoHVJmdhuwy1Rg&_nc_tpa=Q5bMBQLz7fZj6d1-3uJ6DLAwKjr0t3wu_NMcCVLJuJdY9kNzPGeq-ejG2EzxFLtjFKFYG1LrmTOMBM5QGQ&oh=00_AQWKMoYYnDISdR7Q2RCi4sA2yYYg1Zcn4-flHgOqsNGshw&oe=6B17ADAD"
+    },
+    "instagram": {
+      "media_id": "18137189587812264",
+      "permalink": "https://www.instagram.com/p/Dgf_l4BjasB/"
+    },
+    "story": {
+      "media_id": "18134719450698440"
+    }
+  },
+  "published_at": "2026-12-04T01:31+05:00"
 }
