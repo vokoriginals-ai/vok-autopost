@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "curb travel visas",
   "caption": "The European Union has agreed to further tighten visa restrictions and curb travel visas for Russian tourists to the minimum level amid the ongoing war in Ukraine. According to Reuters and POLITICO, EU ministers reached the agreement to choke off Schengen visas for Russians. The move comes as European nations continue to implement measures against Russia. What are your thoughts on travel restrictions for tourists during wartime? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #EuropeanUnion #Russia #Travel\n\n📸 ΣΙΤ / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T22:53+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 309,
   "decided_at": "2026-12-03T23:12+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186499800988633",
+      "post_id": "790959357430859_122186499824988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186499800988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/925852659_122186499806988633_8906963530191123100_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGLJf_HrC-GQl0JgpScFF5XiKrwYFmfTT2IqvBgWZ9NPeeS01ToDBNXDPMjC0sD5WLoTkt5yQvGnqcBo_NBET44&_nc_ohc=C5C5oMh-N-cQ7kNvwGlAr4P&_nc_oc=AdqoxF1vHNVWDam_s9PPF8XhimdK4p8DZxEJOqCPCw18aUbqoAXvw5LycxwxFdNuEOM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=bi1_QmlUxJiTw4xiVwLn3A&_nc_tpa=Q5bMBQKnoUOll_IYIwL8Oi6hBaV90Kj4i3hIa6oB4hMUD_ecp_RzDU2uXyH_N4r5zz7toGBeoql048XprA&oh=00_AQVs9DoP7YX52bAbmtpE0XpaMZ2xUAoDEdZ3onhUeRjdhw&oe=6B178321"
+    },
+    "instagram": {
+      "media_id": "18082386803408928",
+      "permalink": "https://www.instagram.com/p/Dgf8liPocFs/"
+    },
+    "story": {
+      "media_id": "18096251570289965"
+    }
+  },
+  "published_at": "2026-12-04T01:05+05:00"
 }
