@@ -2,83 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T00:41:42.586578+05:00",
-   "words": [
-    "briefing",
-    "donald",
-    "gaza",
-    "key",
-    "next",
-    "peace",
-    "plan",
-    "receive",
-    "steps",
-    "trump"
-   ],
-   "headline": "Donald Trump to receive key briefing on Gaza peace plan, next steps"
-  },
-  {
-   "at": "2026-11-30T00:41:44.026981+05:00",
-   "words": [
-    "000",
-    "257",
-    "agency",
-    "blue",
-    "displaced",
-    "fighting",
-    "flee",
-    "migration",
-    "nile",
-    "spreads",
-    "state",
-    "sudan"
-   ],
-   "headline": "Over 257,000 flee Blue Nile as fighting spreads"
-  },
-  {
-   "at": "2026-11-30T00:42:14.189705+05:00",
-   "words": [
-    "algeria",
-    "elections",
-    "front",
-    "leads",
-    "liberation",
-    "local",
-    "national",
-    "preliminary",
-    "results"
-   ],
-   "headline": "Algeria’s National Liberation Front leads local elections: Preliminary results"
-  },
-  {
-   "at": "2026-11-30T00:42:15.368846+05:00",
-   "words": [
-    "crowd",
-    "damascus",
-    "draws",
-    "festival",
-    "large",
-    "liberation",
-    "season",
-    "syria"
-   ],
-   "headline": "Syria’s Liberation Season festival draws large crowd in Damascus"
-  },
-  {
-   "at": "2026-11-30T00:42:16.669473+05:00",
-   "words": [
-    "arabia's",
-    "attacked",
-    "houthis",
-    "jeddah",
-    "port",
-    "saudi",
-    "they",
-    "yemen's"
-   ],
-   "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port"
-  },
-  {
    "at": "2026-11-30T00:42:43.435740+05:00",
    "words": [
     "bosnia",
@@ -29725,7 +29648,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Force_Master_Chief_Williams_Delivers_Remarks_to_the_USS_New_Orleans%E2%80%99_Chiefs_Mess_(10085479).jpg"
   }
  ],
- "drip_until": "2026-12-04T00:55:45.184233+05:00",
+ "drip_until": "2026-12-04T01:01:18.505629+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
