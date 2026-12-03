@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "Four children k!lled",
   "caption": "A tragic drone strike claims young lives in Yemen 🇾🇪\n\nFour children were k!lled and six other people were wounded in a Houthi drone strike in the Lahij governorate of Yemen, according to the Yemeni ministry of information.\n\nThe ministry said the drone struck a tent housing a displaced family in the Khabat al Rajaa area of Tur al Bahah District.\n\nWhat can be done to protect displaced families caught in ongoing conflicts? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Yemen #Houthis #MiddleEastNews\n\n📸 TSGT Val Gempis / Wikimedia Commons (CC0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-03T06:31+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent"
   ],
-  "issue": 284
+  "issue": 284,
+  "decided_at": "2026-12-03T06:42+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186410700988633",
+      "post_id": "790959357430859_122186410724988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186410700988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933026845_122186410706988633_2391076424388354092_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEcbRySF4-upGg4h5XPBcOZu8U8Qoxi9WW7xTxCjGL1ZeRk5iEGLMAWAny8zGZYaGA6JWQci8VgDQuOwC-XP965&_nc_ohc=fgzum043so8Q7kNvwFcinXG&_nc_oc=AdqhFglqNjOiDsaWXauJz_vaQi7tdStNoPxSjHTzmVr7U_IkaHx7gsDpbpReaJAo13g&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=pu5Y5x-2KETKwzh_hJ0_Ew&_nc_tpa=Q5bMBQKd1ulRYoJY4VRI-sCgGwJnrmrtrRjJCbVVkwGN8yHhR7I_IPqT45hOj4Tj4_8WFYh-RRbH-P83Kg&oh=00_AQWNLhLFfdA1BheSacEfJg52y202Ws6ChQZs0UbGoAhYgw&oe=6B16B61B"
+    },
+    "instagram": {
+      "media_id": "18380112826209575",
+      "permalink": "https://www.instagram.com/p/Dgd-aY4EX3E/"
+    },
+    "story": {
+      "media_id": "18122114077779932"
+    }
+  },
+  "published_at": "2026-12-03T06:42+05:00"
 }
