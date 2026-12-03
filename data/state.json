@@ -2,42 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T12:48:24.954138+05:00",
-   "words": [
-    "abu",
-    "airport",
-    "airport's",
-    "brings",
-    "closer",
-    "control",
-    "corridor",
-    "dhabi",
-    "free",
-    "gate",
-    "introduces",
-    "passport",
-    "sci",
-    "smart",
-    "step",
-    "travel",
-    "uae"
-   ],
-   "headline": "Abu Dhabi airport's new Smart Corridor brings sci-fi travel a step closer"
-  },
-  {
-   "at": "2026-11-29T12:49:10.748248+05:00",
-   "words": [
-    "becomes",
-    "crash",
-    "indians",
-    "numbers",
-    "studying",
-    "tougher",
-    "visa"
-   ],
-   "headline": "Studying in UK becomes tougher for Indians as visa numbers crash"
-  },
-  {
    "at": "2026-11-29T13:13:06.496500+05:00",
    "words": [
     "agree",
@@ -28772,6 +28736,26 @@
     "they"
    ],
    "headline": "'My seven siblings secretly left for Canary Islands, they all died'"
+  },
+  {
+   "at": "2026-12-03T12:51:09.660360+05:00",
+   "words": [
+    "big",
+    "challenge",
+    "cryptography",
+    "encryption",
+    "giants",
+    "gov",
+    "nsa",
+    "post",
+    "pushing",
+    "quantum",
+    "shift",
+    "tech",
+    "urge",
+    "warning"
+   ],
+   "headline": "A quantum challenge: What is post-quantum cryptography that the NSA and big tech are pushing for?"
   }
  ],
  "published": [
@@ -29805,6 +29789,10 @@
   {
    "at": "2026-12-03T12:30:12.567434+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Cox%27s_Bazar_Traditional_Fishing_Boat_Shore_Bangladesh.jpg"
+  },
+  {
+   "at": "2026-12-03T12:51:33.188753+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg"
   }
  ],
  "drip_until": "2026-12-03T13:05:41.842301+05:00",

@@ -1,0 +1,26 @@
+{
+  "headline": "Tech Giants Urge Rapid Shift to Post Quantum Encryption After NSA Security Warning",
+  "label": "NEWS",
+  "highlight": "Rapid Shift",
+  "caption": "Major tech companies are calling for an urgent security upgrade 💻\n\nAmazon, Apple, Google, Microsoft, and other tech giants have issued a rare joint statement urging organisations to swiftly transition to post quantum encryption. The call follows a warning from the United States National Security Agency advising government network operators to accelerate adoption due to cybersecurity threats.\n\nAccording to the National Security Agency, artificial intelligence companies recently disclosed discoveries that impacted older encryption standards, posing a significant threat to sensitive data networks. While authorities stated there is no immediate and widespread threat, officials emphasized that industries must prioritize the transition before outdated systems are exploited.\n\nCloudflare Chief Executive Officer Matthew Prince said firms had been briefed on the situation, writing on social media that it is a big deal and urgent to move encrypted systems. The announcement comes after Anthropic stated it discovered an algorithm theoretically capable of breaking security standards, though the firm added it poses no practical real world threat at this time.\n\nAre you concerned about artificial intelligence breaking internet security systems? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #CyberSecurity #TechNews #NSA\n\n📸 Esquilo / Wikimedia Commons (CC BY-SA 3.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-03T12:51+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Esquilo / Wikimedia Commons (CC BY-SA 3.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg",
+  "photo_sharpness": 3064.0,
+  "sources_named": [
+    "Al Jazeera",
+    "Firstpost"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2p4cjVJaGlSa21zeVlXMjNTUTZjbGRyTDh3ZFZjc01PaGE3U3B0R3o0SVdhb2RnX0w1X0Uwb3pac1hsdk1lTEZJQWFtX2gtOE9OeFN2X2FWaVB2MU1PR2c3ODRiQktZSVI2UVBLME05LVZycHgzMm90YVJXdGQ0OGdhbWtaRjA1SGE1NVM3SlJwbnhyb1dPclBoMkXSAaIBQVVfeXFMTVlBYzg2djVUMGhnRHBZbGUyY2xIblFNU0JRMEJuVTNPLXU1N0E0eE1aU0NvZFM1R3R5RmZvaVd6cEJjb1dPSnN4b21uZFNDWnNweEtZSHhLN0pUbmJqX0RXLVNMR2hKeUx0Sk5CdWtjMm84eG5uRUIxd0d4cV9qTnZyMU84emJiekgweFBuT1J0VEVqdUd6SGhWUVFQX2pvWnpR?oc=5",
+    "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+  ],
+  "issue": 290
+}
