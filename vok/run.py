@@ -206,7 +206,26 @@ def drip(max_hours: float = 5.5) -> None:
                 print("handover failed: the watchdog will restart the publisher")
 
 
+def publish_carousel_folder(pid: str) -> None:
+    """Carousels are made on Saad's request only (not daily). Folder: posts/<pid>/slide1..N.jpg"""
+    import json
+    from vok.publish import publish_carousel
+    from vok.state import POSTS, now, save_post
+    folder = POSTS / pid
+    m = json.loads((folder / "post.json").read_text())
+    slides = sorted(folder.glob("slide*.jpg"), key=lambda p: int(p.stem[5:]))
+    def step(r):
+        m["result"] = r; save_post(folder, m)
+    r = publish_carousel([str(p) for p in slides], m["caption"], done=m.get("result"), on_step=step)
+    m["status"] = "published"; m["published_at"] = now().isoformat(timespec="minutes"); m["result"] = r
+    save_post(folder, m)
+    print(f"carousel published: fb={r.get('facebook', {}).get('permalink')} ig={r.get('instagram', {}).get('permalink')}")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["carousel"]:
+        publish_carousel_folder(sys.argv[2])
+        sys.exit(0)
     if sys.argv[1:2] == ["drip"]:
         drip()
         sys.exit(0)

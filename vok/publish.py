@@ -268,3 +268,46 @@ def publish_reel(video_path: str, caption: str, public_url: str | None = None,
             raise last or PublishError("no public video link for Instagram")
         if on_step: on_step(result)
     return result
+
+
+# ------------------------------------------------------------------ carousels
+
+def publish_carousel(image_paths: list[str], caption: str, done: dict | None = None, on_step=None) -> dict:
+    """Facebook: one post with all slides. Instagram: one carousel (2 to 10 slides)."""
+    tok = _token()
+    result = dict(done or {})
+    hosted = [post_facebook(p, "", published=False) for p in image_paths]   # hidden uploads
+    if "facebook" not in result:
+        data = {"message": caption, "access_token": tok}
+        for k, h in enumerate(hosted):
+            data[f"attached_media[{k}]"] = '{"media_fbid":"%s"}' % h["photo_id"]
+        r = _call(net.post_form, f"{GRAPH}/{PAGE_ID}/feed", data)
+        pid = r.get("id", "")
+        link = _call(net.get_json, f"{GRAPH}/{pid}", {"fields": "permalink_url", "access_token": tok}).get("permalink_url")
+        result["facebook"] = {"post_id": pid, "permalink": link}
+        if on_step: on_step(result)
+    if "instagram" not in result:
+        kids = []
+        for h in hosted:
+            cid = _call(net.post_form, f"{GRAPH}/{IG_ID}/media",
+                        {"image_url": h["image_url"], "is_carousel_item": "true", "access_token": tok})["id"]
+            kids.append(cid)
+        for cid in kids:
+            for _ in range(30):
+                st = _call(net.get_json, f"{GRAPH}/{cid}", {"fields": "status_code", "access_token": tok}).get("status_code")
+                if st == "FINISHED": break
+                if st in {"ERROR", "EXPIRED"}: raise PublishError(f"Instagram slide failed ({st})")
+                time.sleep(4)
+        parent = _call(net.post_form, f"{GRAPH}/{IG_ID}/media",
+                       {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption,
+                        "access_token": tok})["id"]
+        for _ in range(30):
+            st = _call(net.get_json, f"{GRAPH}/{parent}", {"fields": "status_code", "access_token": tok}).get("status_code")
+            if st == "FINISHED": break
+            if st in {"ERROR", "EXPIRED"}: raise PublishError(f"Instagram carousel failed ({st})")
+            time.sleep(5)
+        mid = _call(net.post_form, f"{GRAPH}/{IG_ID}/media_publish", {"creation_id": parent, "access_token": tok})["id"]
+        link = _call(net.get_json, f"{GRAPH}/{mid}", {"fields": "permalink", "access_token": tok}).get("permalink")
+        result["instagram"] = {"media_id": mid, "permalink": link}
+        if on_step: on_step(result)
+    return result

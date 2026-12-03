@@ -264,9 +264,9 @@ def s_outro(out, i, n, photos=()):
         c.alpha_composite(Image.new("RGBA", (W, H), (*NAVY, 215)))
     d = chrome(c, i, n, label="")
     logo(c, W // 2 - 190, 420, 170)
-    f = serif(700, 66)
-    for k, t in enumerate(("The story behind", "the headlines.")):
-        d.text(((W - f.getlength(t)) / 2, 660 + k * 80), t, font=f, fill=PAPER if k == 0 else TEAL)
+    f = serif(700, 72)
+    for k, t in enumerate(("Where vision", "gets to speak.")):      # VOK tagline (Saad)
+        d.text(((W - f.getlength(t)) / 2, 650 + k * 86), t, font=f, fill=PAPER if k == 0 else TEAL)
     bf = font(800, 30); t = "FOLLOW @VOKORIGINALS"
     d.text(((W - bf.getlength(t)) / 2, 900), t, font=bf, fill=PAPER)
     d.line((W / 2 - 60, 960, W / 2 + 60, 960), fill=TEAL, width=4)
