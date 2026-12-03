@@ -2,99 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T22:09:43.344026+05:00",
-   "words": [
-    "confidence",
-    "consumer",
-    "elections",
-    "gas",
-    "mirror",
-    "prices",
-    "rearview",
-    "retreat",
-    "soars"
-   ],
-   "headline": "US consumer confidence soars with elections in the rearview mirror and gas prices in retreat"
-  },
-  {
-   "at": "2026-11-29T22:09:44.535177+05:00",
-   "words": [
-    "factory",
-    "kharkiv",
-    "morris",
-    "philip",
-    "russia",
-    "struck",
-    "tobacco"
-   ],
-   "headline": "Russia says it struck a Philip Morris tobacco factory in Kharkiv"
-  },
-  {
-   "at": "2026-11-29T22:09:45.558431+05:00",
-   "words": [
-    "capacity",
-    "contentious",
-    "decision",
-    "opec",
-    "production",
-    "puts"
-   ],
-   "headline": "OPEC+ puts off contentious production capacity decision"
-  },
-  {
-   "at": "2026-11-29T22:09:46.443962+05:00",
-   "words": [],
-   "headline": "القوات العراقية تتفقد خطوط أنابيب بالقرب من حقل الزبير النفطي في محافظة البصرة"
-  },
-  {
-   "at": "2026-11-29T22:09:47.431302+05:00",
-   "words": [
-    "5ek19",
-    "5ek98",
-    "fbms",
-    "price",
-    "stock",
-    "tre",
-    "ttkhol",
-    "tw0002606001",
-    "v22"
-   ],
-   "headline": "TW0002606001.TRE%5EK19 - | Stock Price & Latest News"
-  },
-  {
-   "at": "2026-11-29T22:09:48.405172+05:00",
-   "words": [
-    "accused",
-    "antisemitic",
-    "attacks",
-    "iran",
-    "linked",
-    "melbourne",
-    "men",
-    "named",
-    "orchestrating",
-    "sanctioned",
-    "sydney"
-   ],
-   "headline": "Men accused of orchestrating Iran-linked antisemitic attacks in Sydney and Melbourne named and sanctioned"
-  },
-  {
-   "at": "2026-11-29T22:09:49.408962+05:00",
-   "words": [
-    "adam",
-    "brian",
-    "caporn",
-    "coach",
-    "fire",
-    "interim",
-    "keefe",
-    "name",
-    "start",
-    "wizards"
-   ],
-   "headline": "Wizards fire coach Brian Keefe after 7-13 start, name Adam Caporn interim coach"
-  },
-  {
    "at": "2026-11-29T22:09:50.314254+05:00",
    "words": [
     "hendrix",
@@ -29940,7 +29847,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Istanbul,_Turkey_(November_2023)_-_640.jpg"
   }
  ],
- "drip_until": "2026-12-03T22:16:47.573507+05:00",
+ "drip_until": "2026-12-03T22:22:32.937186+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
