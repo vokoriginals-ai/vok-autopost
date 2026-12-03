@@ -232,20 +232,24 @@ def s_next(spec, out, i, n):
     c = Image.new("RGBA", (W, H), (*PAPER, 255))
     d = chrome(c, i, n, dark=False)
     d.text((60, 170), "WHAT HAPPENS NEXT", font=font(800, 26), fill=TEAL_DK)
-    y, rh = 240, 330
+    y, rh, ps = 235, 330, 250
+    tw = W - 60 - ps - 50 - 60
     for k, it in enumerate(spec["items"], 1):
-        t = tile(it["photo"], 300, 270, r=150)              # round photo
-        c.alpha_composite(t, (W - 60 - 300, y))
+        t = tile(it["photo"], ps, ps, r=ps // 2)              # round photo
+        c.alpha_composite(t, (W - 60 - ps, y + 20))
         d = ImageDraw.Draw(c, "RGBA")
-        d.text((60, y - 4), f"0{k}", font=serif(700, 54), fill=TEAL_DK)
-        yy = y + 76
-        for l in even(it["title"], serif(700, 54), W - 520, 2):
-            d.text((60, yy), l, font=serif(700, 54), fill=INK); yy += 62
-        for l in even(it["text"], font(600, 30), W - 520, 4):
-            d.text((62, yy), l, font=font(600, 30), fill=(70, 70, 66)); yy += 40
-        y += rh
+        d.text((60, y), f"0{k}", font=serif(700, 50), fill=TEAL_DK)
+        yy = y + 70
+        tf = serif(700, 52)
+        for l in even(it["title"], tf, tw, 2):
+            d.text((60, yy), l, font=tf, fill=INK); yy += 60
+        yy += 6
+        bf = font(600, 29)
+        for l in even(it["text"], bf, tw, 3):
+            d.text((62, yy), l, font=bf, fill=(70, 70, 66)); yy += 38
+        y = max(y + rh, yy + 40)
         if k < len(spec["items"]):
-            d.line((60, y - 30, W - 60, y - 30), fill=(205, 196, 178), width=2)
+            d.line((60, y - 22, W - 60, y - 22), fill=(205, 196, 178), width=2)
     src(d, "Sources: " + spec["source"], dark=False)
     grain(c, 12).convert("RGB").save(out, quality=94)
 
