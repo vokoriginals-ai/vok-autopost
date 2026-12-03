@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "20 countries",
   "caption": "Diplomats from more than 20 countries gathered in Cairo to push for a peaceful resolution to the ongoing conflict in Sudan 🌍\n\nAccording to TRT World, representatives met in the Egyptian capital to discuss ways to halt the fighting and bring stability back to the war torn nation.\n\nInternational pressure has been mounting as the humanitarian crisis deepens and millions remain displaced.\n\nParticipants emphasized the urgent need for coordinated diplomatic efforts to secure a lasting ceasefire and deliver humanitarian aid.\n\nCan international diplomacy finally bring an end to the war in Sudan? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Sudan #Cairo #Diplomacy\n\n📸 Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T13:05+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpVVpaWld1a0t1OEdXTk9kWUJTRmNnS1ZzRWFxdXJOd2M5MFI1bV9neUsyNmRzLVhWaWcwVnRxN2JneENKTnRsSGYzV3lxQ2o2bGM3UGtVc3c?oc=5"
   ],
-  "issue": 292
+  "issue": 292,
+  "decided_at": "2026-12-03T13:21+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
