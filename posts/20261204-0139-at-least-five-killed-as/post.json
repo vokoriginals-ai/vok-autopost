@@ -1,0 +1,36 @@
+{
+  "headline": "At least five k!lled as Russian strike hits Kyiv shopping centre amid deadly attacks",
+  "label": "BREAKING",
+  "highlight": "five k!lled",
+  "caption": "A deadly wave of Russian air attacks has hit Ukraine and caused severe casualties.\n\nAccording to the BBC, at least five people were k!lled in a strike on a Kyiv shopping centre on Thursday morning, as Mayor Vitali Klitschko reported 31 people wounded. The attack followed a day of strikes across Ukraine that k!lled 25 people, including an 80 year old musician near the National Opera House.\n\nPresident Volodymyr Zelensky condemned the strikes as deliberate Russian terr0r. Meanwhile, German Defence Minister Boris Pistorius announced that Berlin would supply Ukraine with more IRIS T air defence missiles this winter.\n\nHow can international pressure stop these escalating civilian attacks in major cities?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ukraine #Kyiv #Russia",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-04T01:40+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Volodymyr Zelenskyy",
+    "event": [
+      "Kyiv shopping centre strike",
+      "damaged building Kyiv"
+    ],
+    "ideas": [
+      "smoke rising from city building",
+      "emergency services near damaged building",
+      "shattered glass street debris"
+    ]
+  },
+  "sources_named": [
+    "BBC"
+  ],
+  "source_links": [
+    "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+  ],
+  "issue": 315
+}
