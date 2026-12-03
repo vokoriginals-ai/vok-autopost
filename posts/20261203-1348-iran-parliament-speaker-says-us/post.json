@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "worse than military conflict",
   "caption": "Iran is warning that current US actions pose severe economic threats. 🚨\n\nAccording to Al Jazeera and The Guardian, Iran's leaders have vowed to break a US naval blockade while the government braces for domestic protests.\n\nIran's parliament speaker stated that the US naval blockade is worse than a conventional military conflict.\n\nHow will this escalation affect the region in the coming weeks?\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n\n#Vok #VokOriginals #Iran #US #MiddleEastNews\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T13:48+05:00",
@@ -26,5 +26,21 @@
   ],
   "issue": 293,
   "decided_at": "2026-12-03T14:05+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186460386988633",
+      "post_id": "790959357430859_122186460410988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186460386988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/934356134_122186460392988633_2309273907566028489_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHwR0q5_3mBQxJ1cJwgRWrBmyf3wz_DShibJ_fDP8NKGPi4fMMLy3zaJ4oMq3P9oniRGxogO2umIXkHsMw7djlG&_nc_ohc=RvE3v3f0ubEQ7kNvwH5PxBr&_nc_oc=AdpDYST4u_xd0ldgoEFZ9Qa8RSxBd5QsKeF4xKDxbJ4vgETm5E79IFSeL4yV8AZv-sg&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=oJhL6VnbW7kAbmGtNXbyPg&_nc_tpa=Q5bMBQIBRM6Z-k7NPARb7WQZVUBkhNWE86ZrgewMWZ7l5PZMnHF6wC1X4YaRXDL3dzekHr3BEvuU3bz_UQ&oh=00_AQVcFm2J8L9g2_jxw4rGL7rwMGGqiHAKEsoh7IkXRG85iw&oe=6B174648"
+    },
+    "instagram": {
+      "media_id": "17965176987080510",
+      "permalink": "https://www.instagram.com/p/DgfHqn0DsMQ/"
+    },
+    "story": {
+      "media_id": "18112633739188289"
+    }
+  },
+  "published_at": "2026-12-03T17:22+05:00"
 }
