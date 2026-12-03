@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "5.5 earthquake",
   "caption": "A strong earthquake shakes residents across the region in a sudden disaster 🌍\n\nAccording to Anadolu Agency, a magnitude 5.5 earthquake has struck Turkiye in the northern Corum province.\n\nAuthorities are currently assessing the area for any potential damage or casualties following the tremor.\n\nEmergency teams remain on alert as updates continue to emerge from the affected region.\n\nDid you feel the tremor if you are in the area today? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Turkiye #Earthquake #Corum\n\n📸 Middle East Minorities / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T18:37+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 305,
   "decided_at": "2026-12-03T18:53+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186492972988633",
+      "post_id": "790959357430859_122186493002988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186492972988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935720677_122186492984988633_4086220403553550188_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFh47m7_tkfgPnEkcwqH9R7xKDLTkGkcrvEoMtOQaRyu7EKZyAxWmpGf4h5IeK-O5buJH6WmUNornp_f4DCLylr&_nc_ohc=an8_FUqjMn4Q7kNvwEEH1zq&_nc_oc=AdoWBZJerYMEiDbwW_1IfJ483BdXadhWfUmuZ_13jCI-zpRPvB9VHHRyUCPiMd8RROM&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=sS1cVFvxz5EE_DSgb8NLtQ&_nc_tpa=Q5bMBQJcrSKwcTBzr2hGsWeQ2fev7LC_EnC8wDjvhMuATiLZ7F7CGr4XRhO3aMVJyjD1DpMWfLiELFIxPg&oh=00_AQVP_pdVRUt6HsOx-lH1j1aSFuLs9QW9iCfPXfBmTeawXA&oe=6B178FEA"
+    },
+    "instagram": {
+      "media_id": "18152415181578251",
+      "permalink": "https://www.instagram.com/p/DgfwplMDxjx/"
+    },
+    "story": {
+      "media_id": "18107683202628163"
+    }
+  },
+  "published_at": "2026-12-03T23:20+05:00"
 }
