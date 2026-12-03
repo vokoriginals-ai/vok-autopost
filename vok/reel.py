@@ -184,7 +184,12 @@ def make_reel(folder: str | Path, out: str | Path | None = None) -> Path:
     music = sorted((ROOT / "assets" / "music").glob("*.mp3")) if (ROOT / "assets" / "music").exists() else []
     v = str(out) + ".v.mp4"
     if music:
-        track = random.choice(music)
+        names = {p.stem: p for p in music}
+        mideast = re.search(r"\b(iran|israel|gaza|saudi|uae|dubai|qatar|yemen|houthi|syria|lebanon|hezbollah|iraq|"
+                            r"jordan|egypt|oman|kuwait|bahrain|palestin|gulf|riyadh|tehran|beirut)", headline.lower())
+        want = ("vok_light" if label in ("VIRAL", "QUOTE") else "vok_mideast" if mideast
+                else "vok_breaking" if label == "BREAKING" else "vok_world")
+        track = names.get(want) or random.choice(music)
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", v, "-i", str(track), "-filter_complex",
                f"[1:a]volume=0.9,afade=t=out:st={total-1.5}:d=1.5[a]", "-map", "0:v", "-map", "[a]",
                "-shortest", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", str(out)]
