@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "five k!lled",
   "caption": "A deadly wave of Russian air attacks has hit Ukraine and caused severe casualties.\n\nAccording to the BBC, at least five people were k!lled in a strike on a Kyiv shopping centre on Thursday morning, as Mayor Vitali Klitschko reported 31 people wounded. The attack followed a day of strikes across Ukraine that k!lled 25 people, including an 80 year old musician near the National Opera House.\n\nPresident Volodymyr Zelensky condemned the strikes as deliberate Russian terr0r. Meanwhile, German Defence Minister Boris Pistorius announced that Berlin would supply Ukraine with more IRIS T air defence missiles this winter.\n\nHow can international pressure stop these escalating civilian attacks in major cities?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ukraine #Kyiv #Russia",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T01:40+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 315
+  "issue": 315,
+  "decided_at": "2026-12-04T01:54+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186505092988633",
+      "post_id": "790959357430859_122186505122988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186505092988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/928291678_122186505098988633_3090465042056168280_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFQJtpqMyv8d9nKbdKrhn-hd9AkRwZjMYl30CRHBmMxidqV4TXzUigdLyPbeaX_O9RxSvUaAO57Dz37o3KtXzVo&_nc_ohc=8IAwH1voTvcQ7kNvwEKUEbn&_nc_oc=AdpOqNJ4SjfAY8gRrkxe6gZyPY7orC3zvHXKgkJafZGs2Kv8dudKSQ3rZVrje8VyFzA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=qTuPw0eoQqu1ARN-ai86uw&_nc_tpa=Q5bMBQLnQLv88UHoWTz-miIfvZ8HJv4AVgzQB0kAhgny17rfRpDHHB1TGnseV6NKz7vl42aEKTqutA7csQ&oh=00_AQWVo5JqHluUpaKa56ufDfZLnBS3iuLZ98bFz4wVqj4QXw&oe=6B17BD80"
+    },
+    "instagram": {
+      "media_id": "17976144618185005",
+      "permalink": "https://www.instagram.com/p/DggCOOSoZ58/"
+    },
+    "story": {
+      "media_id": "18121621226101382"
+    }
+  },
+  "published_at": "2026-12-04T01:54+05:00"
 }
