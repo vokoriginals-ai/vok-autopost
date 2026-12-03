@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "security on borders",
   "caption": "Armenia is set to take over security responsibilities on its borders with Turkiye and Iran from Russian guards according to Anadolu Agency reports.\n\nThe decision marks a significant shift in border control operations as Russian forces step down from their previous positions in the region.\n\nFurther details regarding the timeline and implementation of the transition are expected to be released as authorities coordinate the handover.\n\nWhat does this mean for regional stability in the Caucasus? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Armenia #Russia #BorderSecurity\n\n📸 Yerevantsi / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T15:42+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 299,
   "decided_at": "2026-12-03T15:58+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186476250988633",
+      "post_id": "790959357430859_122186476274988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186476250988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938248859_122186476256988633_7928809390804371746_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=b2vx5MeWDxEQ7kNvwFlVxxQ&_nc_oc=Adp0UGMXGj8jkfoeTmUdiMCqqy5-UpLb36I7q427hhnnExtlruqbxaGNH5cleV8TsUE&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=S-ca7cYO1Oc7uke8rBUwhA&_nc_tpa=Q5bMBQIvLOUDNbH1OZMKqE8C2tJGGQstEM4qnkCAH5okkJ3VP3QwLC5gQsadLNkjhyKtRVCvo5Wh7Fwfcw&oh=00_AQXifCzZXvhODywoaUYQfifmgwI7KtVHrUDqad1FFYC_xA&oe=6B175DE9"
+    },
+    "instagram": {
+      "media_id": "17965858389249171",
+      "permalink": "https://www.instagram.com/p/DgfavvKo5X-/"
+    },
+    "story": {
+      "media_id": "18033315128874893"
+    }
+  },
+  "published_at": "2026-12-03T20:09+05:00"
 }
