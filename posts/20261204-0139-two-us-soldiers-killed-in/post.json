@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lled in vehicle accident",
   "caption": "Tragic news from the Middle East as a military accident claims American lives. 🇺🇸\n\nAccording to Sky News, two US soldiers were k!lled in a vehicle accident while in Jordan.\n\nNo further details about the exact location or circumstances of the accident have been released by authorities yet.\n\nHow do you think regional security is impacting military personnel stationed abroad? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USMilitary #Jordan #BreakingNews",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T01:39+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 314,
   "decided_at": "2026-12-04T01:54+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186511842988633",
+      "post_id": "790959357430859_122186511872988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186511842988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/925653756_122186511848988633_650165548178385059_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHUBnT3WPoqr9R7baTkHnIpulKC5CAKqGG6UoLkIAqoYZZFIAHyqf4DRu2jNI3rB_OwmxtUBLB6pQvopYFpaJxW&_nc_ohc=Qw1jaPUgsZUQ7kNvwGp6Tvf&_nc_oc=Adqi85O_ypQgda2mk0oezxbjdJPdgKdlud0fm6dmQADgzOJJf3XqDijw6PLA1sbWss4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=Mqg7xGRDY1EZAIkstdxfHQ&_nc_tpa=Q5bMBQICuhaYGIQK78jZfzUxIjU__5Uqrrx0x1lcdWoaRguyzbxacLuEfilPG5MhxGeRHGp0R_O1ZdfbHg&oh=00_AQWoGgSLMXXmb496RoN3BxF94g2CRBYJBPIgJFkH96kA1A&oe=6B179295"
+    },
+    "instagram": {
+      "media_id": "18102902960411486",
+      "permalink": "https://www.instagram.com/p/DggD5bujYHT/"
+    },
+    "story": {
+      "media_id": "17914059402669156"
+    }
+  },
+  "published_at": "2026-12-04T02:08+05:00"
 }
