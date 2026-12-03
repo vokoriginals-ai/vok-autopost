@@ -179,3 +179,8 @@ if __name__ == "__main__":
         make_and_publish(a[1] if len(a) > 1 else None, publish=False)
     else:
         make_and_publish(a[0] if a else None)
+    if os.environ.get("GITHUB_ACTIONS"):          # save the result; retry if the publisher pushed first
+        for _ in range(4):
+            if os.system('git add posts data; git commit -qm "reel result [skip ci]"; '
+                         'git pull -q --rebase -X ours && git push -q') == 0:
+                break
