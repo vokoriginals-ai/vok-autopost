@@ -2,21 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T05:46:46.906120+05:00",
-   "words": [
-    "apparent",
-    "game",
-    "hand",
-    "injury",
-    "jamal",
-    "leaves",
-    "missouri",
-    "oklahoma",
-    "roberts"
-   ],
-   "headline": "Missouri RB Jamal Roberts leaves game vs. Oklahoma with apparent hand injury"
-  },
-  {
    "at": "2026-11-29T06:08:57.220439+05:00",
    "words": [
     "abroad",
@@ -27630,10 +27615,90 @@
     "two"
    ],
    "headline": "Siniora: A tense car ride with Rafik Hariri and two Israeli soldiers"
+  },
+  {
+   "at": "2026-12-03T05:49:30.234512+05:00",
+   "words": [
+    "cape",
+    "crisis",
+    "housing",
+    "paradise",
+    "priced",
+    "town"
+   ],
+   "headline": "Priced out of paradise: Cape Town’s housing crisis"
+  },
+  {
+   "at": "2026-12-03T05:49:30.926572+05:00",
+   "words": [
+    "jackson",
+    "jesse",
+    "pays",
+    "phillips",
+    "sky's",
+    "trevor",
+    "tribute"
+   ],
+   "headline": "Sky's Trevor Phillips pays tribute to Jesse Jackson"
+  },
+  {
+   "at": "2026-12-03T05:49:31.670090+05:00",
+   "words": [
+    "attack",
+    "field",
+    "gas",
+    "iraq",
+    "khor",
+    "mor",
+    "restarting",
+    "seen"
+   ],
+   "headline": "Iraq’s Khor Mor Gas Field Seen Restarting in Days After Attack"
+  },
+  {
+   "at": "2026-12-03T05:49:32.624807+05:00",
+   "words": [
+    "bill",
+    "buffet",
+    "court",
+    "epstein",
+    "podcast",
+    "remembered",
+    "supreme",
+    "updated"
+   ],
+   "headline": "PODCAST: Supreme Court, Epstein bill, Buffet remembered (Updated)"
+  },
+  {
+   "at": "2026-12-03T05:49:33.499667+05:00",
+   "words": [
+    "apple",
+    "bloomberg",
+    "duo",
+    "face",
+    "iphone",
+    "parts",
+    "retail",
+    "shortages",
+    "stores"
+   ],
+   "headline": "Apple retail stores face iPhone Duo parts shortages, Bloomberg News reports"
+  },
+  {
+   "at": "2026-12-03T05:49:34.312047+05:00",
+   "words": [
+    "bereaved",
+    "failings",
+    "justice",
+    "maternity",
+    "needs",
+    "parents",
+    "there"
+   ],
+   "headline": "'There needs to be justice' for maternity failings, say bereaved parents"
   }
  ],
  "published": [
-  "2026-11-29T05:47+05:00",
   "2026-11-29T06:51+05:00",
   "2026-11-29T08:00+05:00",
   "2026-11-29T09:02+05:00",
