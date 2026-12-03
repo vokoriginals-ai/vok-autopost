@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "1.5 trillion dollars",
   "caption": "US President Donald Trump announced plans to sign a major new fast track permitting bill.\n\nAccording to AP News, the legislation promises 1.5 trillion dollars in new energy investment.\n\nThe initiative aims to boost domestic energy production and infrastructure development across the country.\n\nWhat are your thoughts on this massive financial push into energy development? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Trump #EnergyInvestment #USNews\n\n📸 Lauri Veerde / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T18:18+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVZDRlNhcVlid3JGdFkwRTNsZHhiaDJSRW1hOFFKZE1RbXZaNzhYb01zU3FQaURtbnRWVHBFRWl0MEk3UXZLNFkwdGpLTGpqNFhPVURMUThTbDdObWoycWpZX1plOVpnTkg3TGxtbXZBTWJCNTlQUWtHaTVCdVllZGFGeXU1ZmR0dDdMQjYydldNRVRBanVYMzNyZXo3QQ?oc=5"
   ],
-  "issue": 304
+  "issue": 304,
+  "decided_at": "2026-12-03T18:37+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
