@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "major political controversy",
   "caption": "A viral social media trend encouraging young boys and men to attend dawn prayers has sparked fierce debate across the Islamic world. \n\nAccording to Middle East Eye, the hashtag rijal al fajr started when Algerian imam Omar Aissaoui shared a video of young boys joining him on his walk to the local mosque. The movement quickly spread globally with participants across Algeria, Morocco, Jordan, Kuwait and other countries sharing videos online.\n\nHowever, the trend drew criticism from several religious figures in the Gulf who claimed the movement was linked to the Muslim Brotherhood. Critics warned that the viral trend could be exploited to drag young people into political conflicts or revolutionary plots.\n\nParticipants and other scholars have strongly defended the trend, celebrating its wholesome intentions and accusing critics of politicising children waking up to pray. Supporters noted that the challenge of waking up early builds strong character and encourages community solidarity.\n\nDo you think online prayer trends are genuinely helpful or just political tools? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #DawnPrayer #MuslimYouth #SocialMediaTrends\n\n📸 Another Believer / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-03T20:52+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/news/social-media-defends-men-dawn-prayers-trend-gulf-figures-blame-muslim-brotherhood"
   ],
-  "issue": 307
+  "issue": 307,
+  "decided_at": "2026-12-03T21:11+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
