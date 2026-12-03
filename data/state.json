@@ -2,83 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T15:13:56.125940+05:00",
-   "words": [
-    "assault",
-    "assaulted",
-    "covering",
-    "israeli",
-    "journalist",
-    "palestinians",
-    "settlers",
-    "spanish",
-    "violence"
-   ],
-   "headline": "Spanish journalist assaulted by Israeli settlers"
-  },
-  {
-   "at": "2026-11-29T15:14:35.417921+05:00",
-   "words": [
-    "american",
-    "latin"
-   ],
-   "headline": "Latin American News | Latest Latin American News"
-  },
-  {
-   "at": "2026-11-29T15:14:43.063950+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-11-29T15:14:47.292401+05:00",
-   "words": [
-    "costs",
-    "jump",
-    "oil",
-    "oman",
-    "prices",
-    "producer",
-    "surge"
-   ],
-   "headline": "Oman producer prices jump 24.8% in Q3 as oil costs surge"
-  },
-  {
-   "at": "2026-11-29T15:14:53.883107+05:00",
-   "words": [
-    "china",
-    "donkey",
-    "livelihoods",
-    "pakistan",
-    "puts",
-    "risk",
-    "rural",
-    "trade"
-   ],
-   "headline": "Pakistan’s donkey trade to China puts rural livelihoods at risk"
-  },
-  {
-   "at": "2026-11-29T15:14:59.915347+05:00",
-   "words": [
-    "deeper",
-    "economy",
-    "eyes",
-    "global",
-    "government",
-    "halal",
-    "livestock",
-    "major",
-    "minister",
-    "nigeria",
-    "rkiye",
-    "role",
-    "seeks",
-    "ties"
-   ],
-   "headline": "Nigeria eyes major role in $8T global halal economy, seeks deeper livestock ties with Türkiye: Government minister"
-  },
-  {
    "at": "2026-11-29T15:36:22.233630+05:00",
    "words": [
     "africa"
@@ -28836,6 +28759,20 @@
     "there's"
    ],
    "headline": "AI to create millions of jobs - but there's a big catch"
+  },
+  {
+   "at": "2026-12-03T15:19:05.479398+05:00",
+   "words": [
+    "beirut",
+    "dozens",
+    "fresh",
+    "gov",
+    "hezbollah",
+    "protests",
+    "stage",
+    "supporters"
+   ],
+   "headline": "Hezbollah supporters stage fresh protests in Beirut"
   }
  ],
  "published": [
@@ -29885,6 +29822,10 @@
   {
    "at": "2026-12-03T13:49:21.182910+05:00",
    "page": "https://pixabay.com/photos/bitcoin-btc-cryptocurrency-money-5511971/"
+  },
+  {
+   "at": "2026-12-03T15:19:19.931722+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Pro-Syria_demo_Beirut(2).jpeg"
   }
  ],
  "drip_until": "2026-12-03T15:33:20.842109+05:00",
