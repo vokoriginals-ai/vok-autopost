@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "Four people injured",
   "caption": "Four people sustained injuries after falling debris from an intercepted Houthi missile struck a tower in Riyadh 🚀\n\nAccording to The National, the missile was intercepted over the Saudi capital, but resulting debris caused damage and injuries on the ground.\n\nAuthorities have not yet released full details on the extent of the damage or the condition of the injured individuals.\n\nThe incident comes amid ongoing regional tensions involving Houthi military actions and air defense operations.\n\nWhat does this escalation mean for regional security moving forward? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Riyadh #SaudiArabia #MiddleEast",
-  "status": "pending",
+  "status": "rejected",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-03T12:52+05:00",
@@ -21,5 +21,7 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5"
   ],
-  "issue": 291
+  "issue": 291,
+  "decided_at": "2026-12-03T13:05+05:00",
+  "note": "VOK already posted this story"
 }
