@@ -2,141 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T18:55:26.921203+05:00",
-   "words": [
-    "000",
-    "above",
-    "bell",
-    "closing",
-    "companies",
-    "insurance",
-    "lead",
-    "market",
-    "return",
-    "saudi"
-   ],
-   "headline": "Closing Bell: Insurance companies lead Saudi market’s return above 10,000"
-  },
-  {
-   "at": "2026-11-29T18:55:28.352345+05:00",
-   "words": [
-    "000",
-    "arrive",
-    "crete",
-    "greece's",
-    "hours",
-    "island",
-    "migrants"
-   ],
-   "headline": "More than 2,000 migrants arrive on Greece's Crete island in 24 hours"
-  },
-  {
-   "at": "2026-11-29T18:55:56.715362+05:00",
-   "words": [
-    "market",
-    "need",
-    "oil",
-    "opec",
-    "reinvented",
-    "without",
-    "world"
-   ],
-   "headline": "A world without Opec: Why the oil market may need to be reinvented"
-  },
-  {
-   "at": "2026-11-29T18:55:57.699481+05:00",
-   "words": [
-    "bears",
-    "bus",
-    "consulate",
-    "crash",
-    "dubai",
-    "expenses",
-    "indian",
-    "khaimah",
-    "ras",
-    "repatriated",
-    "truck",
-    "victims"
-   ],
-   "headline": "Ras Al Khaimah bus-truck crash: Indian victims being repatriated as Consulate in Dubai bears expenses"
-  },
-  {
-   "at": "2026-11-29T18:55:58.788437+05:00",
-   "words": [
-    "bangladesh",
-    "build",
-    "cannot",
-    "evasions",
-    "old",
-    "order",
-    "political"
-   ],
-   "headline": "Bangladesh cannot build a new political order on old evasions"
-  },
-  {
-   "at": "2026-11-29T18:55:59.643677+05:00",
-   "words": [
-    "extremist",
-    "growing",
-    "israel",
-    "jewish",
-    "jews",
-    "palestinians",
-    "threat",
-    "violence",
-    "worldwide"
-   ],
-   "headline": "Jewish Extremist Violence Against Palestinians: A Growing Threat to Israel and Jews Worldwide"
-  },
-  {
-   "at": "2026-11-29T18:56:00.894284+05:00",
-   "words": [
-    "cabin",
-    "claim",
-    "dubai",
-    "fijians",
-    "fly",
-    "gulf",
-    "like",
-    "maintenance",
-    "sevens",
-    "staff",
-    "title",
-    "tuskers",
-    "women"
-   ],
-   "headline": "Dubai Sevens: Cabin maintenance staff fly like Fijians as Tuskers claim Gulf Women’s title"
-  },
-  {
-   "at": "2026-11-29T18:56:01.890711+05:00",
-   "words": [
-    "curriculum",
-    "england",
-    "forde",
-    "matt",
-    "morning",
-    "presenter",
-    "reflects",
-    "reforms",
-    "sunday"
-   ],
-   "headline": "Sunday Morning presenter Matt Forde reflects on the curriculum reforms in England"
-  },
-  {
-   "at": "2026-11-29T18:56:04.438386+05:00",
-   "words": [
-    "500",
-    "desert",
-    "discovered",
-    "egypt",
-    "old",
-    "settlement",
-    "western"
-   ],
-   "headline": "8,500-year-old settlement discovered in Egypt’s Western Desert"
-  },
-  {
    "at": "2026-11-29T19:17:05.569167+05:00",
    "words": [
     "derby",
@@ -28887,6 +28752,129 @@
     "seller"
    ],
    "headline": "'I bought a car from Autotrader seller and faults appeared on day one - can I return it?'"
+  },
+  {
+   "at": "2026-12-03T18:58:57.668093+05:00",
+   "words": [
+    "abused",
+    "children",
+    "children's",
+    "exploited",
+    "homes",
+    "illegal",
+    "risk"
+   ],
+   "headline": "Children at risk of being 'exploited or abused' at illegal children's homes"
+  },
+  {
+   "at": "2026-12-03T18:59:26.069831+05:00",
+   "words": [
+    "backlash",
+    "data",
+    "ice",
+    "israel",
+    "links",
+    "sparks",
+    "spotify",
+    "wrapped"
+   ],
+   "headline": "Spotify Wrapped sparks backlash over data and links to Israel and ICE"
+  },
+  {
+   "at": "2026-12-03T18:59:27.702540+05:00",
+   "words": [
+    "business",
+    "economy",
+    "foreign",
+    "immigration",
+    "leader",
+    "needs",
+    "rebukes",
+    "spain's",
+    "vox",
+    "workers"
+   ],
+   "headline": "Spain's business leader rebukes Vox over immigration, says economy needs foreign workers"
+  },
+  {
+   "at": "2026-12-03T18:59:30.075666+05:00",
+   "words": [
+    "coalition",
+    "form",
+    "governing",
+    "hit",
+    "israeli",
+    "race",
+    "ultimatum"
+   ],
+   "headline": "Race to form new Israeli governing coalition hit by ultimatum"
+  },
+  {
+   "at": "2026-12-03T18:59:56.355176+05:00",
+   "words": [
+    "alternative",
+    "launches",
+    "russia",
+    "satellites",
+    "starlink"
+   ],
+   "headline": "Russia launches new satellites for Starlink alternative"
+  },
+  {
+   "at": "2026-12-03T18:59:58.910879+05:00",
+   "words": [
+    "aerospace",
+    "climb",
+    "defence",
+    "exports",
+    "months",
+    "rkiye's"
+   ],
+   "headline": "Türkiye's defence, aerospace exports climb 25% to $9.3B in 11 months"
+  },
+  {
+   "at": "2026-12-03T19:00:00.197950+05:00",
+   "words": [
+    "114",
+    "annual",
+    "food",
+    "inflation",
+    "iran",
+    "prices",
+    "rate",
+    "rising",
+    "surges"
+   ],
+   "headline": "Iran’s annual inflation rate surges to 91%, with food prices rising by more than 114%"
+  },
+  {
+   "at": "2026-12-03T19:00:22.965226+05:00",
+   "words": [
+    "board",
+    "gaza",
+    "peace",
+    "recovery",
+    "rejects",
+    "revenues",
+    "tax",
+    "transfer",
+    "withheld"
+   ],
+   "headline": "PA rejects transfer of withheld tax revenues to Board of Peace for Gaza recovery"
+  },
+  {
+   "at": "2026-12-03T19:00:25.509441+05:00",
+   "words": [
+    "abu",
+    "conference",
+    "dhabi",
+    "khaled",
+    "president",
+    "serve",
+    "sheikh",
+    "water"
+   ],
+   "headline": "Sheikh Khaled to serve as President of UN Water Conference in Abu Dhabi"
   }
  ],
  "published": [
