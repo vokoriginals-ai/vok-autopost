@@ -2,112 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T04:57:03.126200+05:00",
-   "words": [
-    "amendment",
-    "assault",
-    "ban",
-    "bans",
-    "case",
-    "court",
-    "decide",
-    "hook",
-    "massacre",
-    "sandy",
-    "second",
-    "supreme",
-    "targets",
-    "violate",
-    "weapons",
-    "whether"
-   ],
-   "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment"
-  },
-  {
-   "at": "2026-11-29T04:57:04.080715+05:00",
-   "words": [
-    "cajuns",
-    "defeats",
-    "mcneese",
-    "moore",
-    "ragin",
-    "scores"
-   ],
-   "headline": "Moore scores 17 as McNeese defeats Ragin’ Cajuns 54-49"
-  },
-  {
-   "at": "2026-11-29T04:57:04.917952+05:00",
-   "words": [
-    "30m",
-    "back",
-    "braves",
-    "bring",
-    "deal",
-    "dubon",
-    "mauricio"
-   ],
-   "headline": "Braves bring back Mauricio Dubon on 3-year, $30M deal"
-  },
-  {
-   "at": "2026-11-29T04:57:50.852018+05:00",
-   "words": [
-    "bid",
-    "joint",
-    "lana",
-    "lead",
-    "letter",
-    "macron",
-    "nusseibeh",
-    "urges",
-    "veto"
-   ],
-   "headline": "Joint letter urges Macron to veto Lana Nusseibeh’s bid to lead UN"
-  },
-  {
-   "at": "2026-11-29T04:58:12.776589+05:00",
-   "words": [
-    "africa",
-    "championship",
-    "dream",
-    "final",
-    "france",
-    "nations",
-    "south",
-    "twickenham"
-   ],
-   "headline": "Dream first Nations Championship final at Twickenham: South Africa vs France"
-  },
-  {
-   "at": "2026-11-29T04:58:34.924973+05:00",
-   "words": [
-    "batroun",
-    "christmas",
-    "city",
-    "giant",
-    "holiday",
-    "kicking",
-    "lebanon",
-    "lights",
-    "season",
-    "tree"
-   ],
-   "headline": "Batroun city lights giant Christmas tree, kicking off holiday season in Lebanon"
-  },
-  {
-   "at": "2026-11-29T04:58:35.833710+05:00",
-   "words": [
-    "march",
-    "mark",
-    "non",
-    "protests",
-    "stop",
-    "tbilisi",
-    "thousands",
-    "two"
-   ],
-   "headline": "Thousands march in Tbilisi to mark two years of non-stop protests"
-  },
-  {
    "at": "2026-11-29T05:20:52.135432+05:00",
    "words": [
     "austin",
@@ -28623,7 +28517,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-03T05:16:50.341783+05:00",
+ "drip_until": "2026-12-03T05:21:57.055060+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
