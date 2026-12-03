@@ -2,21 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T07:58:26.726061+05:00",
-   "words": [
-    "clearing",
-    "crimes",
-    "erase",
-    "evidence",
-    "israel",
-    "lebanese",
-    "minister",
-    "rubble",
-    "war"
-   ],
-   "headline": "Lebanese minister says Israel is clearing rubble to erase war crimes evidence"
-  },
-  {
    "at": "2026-11-29T08:49:10.984449+05:00",
    "words": [
     "american",
@@ -28176,7 +28161,6 @@
   }
  ],
  "published": [
-  "2026-11-29T08:00+05:00",
   "2026-11-29T09:02+05:00",
   "2026-11-29T09:13+05:00",
   "2026-11-29T14:05+05:00",
@@ -29194,7 +29178,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Kibumba_refugee_camp_at_Goma,_6506675,_330-CFD-DF-ST-99-05606.jpg"
   }
  ],
- "drip_until": "2026-12-03T08:18:11.890433+05:00",
+ "drip_until": "2026-12-03T08:23:19.842834+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
