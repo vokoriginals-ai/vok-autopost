@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "100 migrants feared de@d",
   "caption": "A grieving community in Senegal is mourning relatives who lost their lives in a devastating migrant boat tragedy. 🌊\n\nMore than 100 people are feared de@d after an overcrowded wooden boat carrying migrants from Senegal ran aground off the coast of Mauritania, according to local officials and the BBC. Survivors and victims included young people who had embarked on the perilous journey in secret to seek better opportunities in Europe.\n\nAccording to the International Organization for Migration, those on board ran out of food and water within days. By the time the boat reached Nouadhibou, many survivors were sick, dehydrated and suffering from hypothermia, while Senegal recorded a record number of arrivals in Spain's Canary Islands in November.\n\nSenegal's Prime Minister Ahmadou Al Aminou visited the coastal town of Bargny to meet bereaved families and announced tougher legal action against people smuggling networks. Meanwhile, Senegal has asked TikTok to remove videos and livestreams that encourage young people to make the dangerous Atlantic crossing.\n\nWhat more can governments do to stop these deadly crossings? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Migration #Senegal #Mauritania\n\n📸 TausifAlHossain / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T12:30+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 289,
   "decided_at": "2026-12-03T12:45+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186437646988633",
+      "post_id": "790959357430859_122186437670988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186437646988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/933123079_122186437652988633_9119636322207799857_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGlhYEwwJK_htTdV-tdGZoNZDzeUgzUa8FkPN5SDNRrwYFhmMrVKXSpXGHvrpWD8HMxXguVCUlZpKYx55JVWgzJ&_nc_ohc=SCmiSlWmEbcQ7kNvwGlANvF&_nc_oc=AdpiYAc84IbhnLtj-FaoELUhLVZ-4NYdpih7-AiCjMGLifuyqRjiVaDfRBp0dOQPAk8&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=yd6hkcbJV0o7nCb2nf3OGw&_nc_tpa=Q5bMBQJMcmlsTPE-rVZ9px8I5vE2u3KO0oIEWy9Ym9HFEoKFQYo6OesaqoDuRLa5v2ir65ZsLVZp35Fu2w&oh=00_AQWMNqRNC4mNsoHTHkMw4Ip_bpmtOejI0ENpXylg7yeAIw&oe=6B16EFF2"
+    },
+    "instagram": {
+      "media_id": "18157175173467650",
+      "permalink": "https://www.instagram.com/p/Dgeq23TDY3r/"
+    },
+    "story": {
+      "media_id": "18081146834782465"
+    }
+  },
+  "published_at": "2026-12-03T13:10+05:00"
 }
