@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "1.5 trillion dollars",
   "caption": "US President Donald Trump announced plans to sign a major new fast track permitting bill.\n\nAccording to AP News, the legislation promises 1.5 trillion dollars in new energy investment.\n\nThe initiative aims to boost domestic energy production and infrastructure development across the country.\n\nWhat are your thoughts on this massive financial push into energy development? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Trump #EnergyInvestment #USNews\n\n📸 Lauri Veerde / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T18:18+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 304,
   "decided_at": "2026-12-03T18:37+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186488274988633",
+      "post_id": "790959357430859_122186488298988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186488274988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935739184_122186488280988633_5433774569527761901_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGxOLL8CNl6uN4vO_zgTPFKdeByls0HVvN14HKWzQdW82-WfgBd8hfAk4QYlHcwX-mptSJr4c__YOnemjtkbDKl&_nc_ohc=76s-b4Y_zWIQ7kNvwFbJt95&_nc_oc=AdqHo3Ljy9ef_NQjqZXf45rZ-g4nraV0MA9csdnNkT0_WOoybeAcN9EQnVtcCV23mqI&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=z8eFoSNPnC4tXRHwRN0oRQ&_nc_tpa=Q5bMBQLMQRY0qF-EK1WGoN-mCdepCy1WB9O0J2qCEQGE2sTUCFmcHfq-8sEK0NLQALIZorwuudIFKiQOiA&oh=00_AQUrUkhH5TrTAn5-nCUS3F7USV6SrtyQ7jJ4B27M63Uzlg&oe=6B177072"
+    },
+    "instagram": {
+      "media_id": "18103827350410491",
+      "permalink": "https://www.instagram.com/p/Dgfp3M2D7QJ/"
+    },
+    "story": {
+      "media_id": "18484773070117811"
+    }
+  },
+  "published_at": "2026-12-03T22:21+05:00"
 }
