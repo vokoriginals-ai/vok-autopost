@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Rapid Shift",
   "caption": "Major tech companies are calling for an urgent security upgrade 💻\n\nAmazon, Apple, Google, Microsoft, and other tech giants have issued a rare joint statement urging organisations to swiftly transition to post quantum encryption. The call follows a warning from the United States National Security Agency advising government network operators to accelerate adoption due to cybersecurity threats.\n\nAccording to the National Security Agency, artificial intelligence companies recently disclosed discoveries that impacted older encryption standards, posing a significant threat to sensitive data networks. While authorities stated there is no immediate and widespread threat, officials emphasized that industries must prioritize the transition before outdated systems are exploited.\n\nCloudflare Chief Executive Officer Matthew Prince said firms had been briefed on the situation, writing on social media that it is a big deal and urgent to move encrypted systems. The announcement comes after Anthropic stated it discovered an algorithm theoretically capable of breaking security standards, though the firm added it poses no practical real world threat at this time.\n\nAre you concerned about artificial intelligence breaking internet security systems? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #CyberSecurity #TechNews #NSA\n\n📸 Esquilo / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T12:51+05:00",
@@ -24,5 +24,21 @@
   ],
   "issue": 290,
   "decided_at": "2026-12-03T13:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186449340988633",
+      "post_id": "790959357430859_122186449364988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186449340988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/927854879_122186449346988633_7753491075988497945_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHdBnsf4dEQtkFrlJaknvYXxDt_BdJsWxLEO38F0mxbEr-GlncKJQ8NV2W5YgXhnPIXd-Qrsy1NQUhWDq0JIpNm&_nc_ohc=YYHUype9A3kQ7kNvwGoHnN6&_nc_oc=AdpgIcleh1abHKp0bkRkocNX0U0uFvCj5Wd-Evl4aLUOtdL3SqpjnySRslTVxOIGZKI&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=o4mQKN1mi1SkHwWvJQBrug&_nc_tpa=Q5bMBQIN9nbY9foGMUmnrhAwK0GsZKq4-WLdtuy4G0JMuijNI12XbCnfiNjEF59jYxBL5TtwupHIBFCM7g&oh=00_AQUZGckIP_i612Z2a4nlpa48fI7xXJCyuqRyteK0qwes4w&oe=6B172953"
+    },
+    "instagram": {
+      "media_id": "18088467368709709",
+      "permalink": "https://www.instagram.com/p/Dge5uQJDZk6/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,919,2"
+    }
+  },
+  "published_at": "2026-12-03T15:20+05:00"
 }
