@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demand audit",
   "caption": "Lawmakers in Nigeria have called for a major audit of Chinese businesses operating in the country amid growing fears over local job losses. 🇳🇬\n\nAccording to the BBC, parliament warned that Chinese manufacturers and retailers are bypassing supply chains to sell directly to consumers at low prices. Lawmakers argued this creates unfair competition and squeezes out Nigerian wholesalers and small traders.\n\nThe motion also raised serious concerns regarding the risk of counterfeit and substandard goods flooding the local market. Authorities have now been instructed to review permits and import records from the past decade.\n\nIn response, Chinese foreign ministry spokeswoman Mao Nin stated that China always requires its citizens and firms abroad to follow local laws and regulations. She also expressed trust that Nigeria will protect the legitimate rights of Chinese businesses.\n\nWould you stricter rules on foreign retail businesses in your country? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Nigeria #ChinaBusiness #RetailNews\n\n📸 Ayorinde Ogundele / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T20:35+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 306
+  "issue": 306,
+  "decided_at": "2026-12-03T20:55+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
