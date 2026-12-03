@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "nearly 15 years",
   "caption": "Syria has officially reopened its embassy in Ankara after nearly 15 years of closure according to The National.\n\nDiplomatic ties between the two nations are seeing a major shift with this latest development.\n\nFurther details on the reopening and future diplomatic talks have not yet been fully detailed.\n\nWhat does this diplomatic step mean for the region today? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Ankara #Diplomacy\n\n📸 Tolga Bakı / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T23:19+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 311,
   "decided_at": "2026-12-03T23:38+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186516006988633",
+      "post_id": "790959357430859_122186516030988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186516006988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/926158681_122186516012988633_3254572406223479826_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHMC3GScdacr3cLjCT20E21n1uXrknPVY6fW5euSc9Vju-5XOJZLR7NoWXlk5d0jAbhoDtt9UVkRjps6zF_RcQT&_nc_ohc=EWY1LIANuBgQ7kNvwEwy89Z&_nc_oc=AdoJuirkUxjNUSzXoIKXI--nwPah3Bmh5LbTL6zJs6aIHzPLxyEMJPkf_e6dF8gLpVI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=oq_kK2UMXG-RoNM941BJmA&_nc_tpa=Q5bMBQLyiSDKBewVfUeFRhgGId0tf6QcJj4nzTYiukOksM3DWx1FgrdItKVWrBNHOl3CmPDt4ABLBDtzjg&oh=00_AQWg7xRlvAGeuGhb1k5G9UeDpVxl3ILOk2LonXSF76ptmQ&oe=6B179E1C"
+    },
+    "instagram": {
+      "media_id": "18101870705556317",
+      "permalink": "https://www.instagram.com/p/DggKHXUjYYH/"
+    },
+    "story": {
+      "media_id": "18455653021126946"
+    }
+  },
+  "published_at": "2026-12-04T03:03+05:00"
 }
