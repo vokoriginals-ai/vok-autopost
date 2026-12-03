@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "ironclad blockade",
   "caption": "US naval forces have redirected 163 commercial ships away from Iranian ports during an ongoing ironclad blockade according to US Central Command.\n\nCentcom stated in a post on X that its forces continue to enforce the blockade against all commercial vessels attempting to enter or depart Iranian ports and coastal areas.\n\nPatrol ships including the USS Donald Cook and the USS Wayne E Meyer are currently operating in regional waters in the Middle East.\n\nUS forces turned around the commercial vessels as of Dec 3 to ensure full compliance with the naval measures.\n\nHow will this naval blockade impact regional trade and stability in the Middle East? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Centcom #IranBlockade #MiddleEast\n\n📸 U.S. Navy photo by Seaman Apprentice Christopher Carson / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T00:17+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-163-vessels-redirected-under-iran-blockade"
   ],
-  "issue": 312
+  "issue": 312,
+  "decided_at": "2026-12-04T00:35+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
