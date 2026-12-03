@@ -2,136 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T23:14:28.088412+05:00",
-   "words": [
-    "2023",
-    "election",
-    "higher",
-    "pivotal",
-    "record",
-    "spanish",
-    "turnout",
-    "voter"
-   ],
-   "headline": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election"
-  },
-  {
-   "at": "2026-11-29T23:14:29.099969+05:00",
-   "words": [
-    "bournemouth",
-    "extend",
-    "fulham",
-    "games",
-    "point",
-    "predators",
-    "red",
-    "streak",
-    "victory",
-    "win",
-    "wings",
-    "winning"
-   ],
-   "headline": "Bournemouth extend winning streak to 11 games with victory at Fulham"
-  },
-  {
-   "at": "2026-11-29T23:14:29.918530+05:00",
-   "words": [
-    "hanukkah",
-    "israel",
-    "stopped",
-    "story",
-    "telling"
-   ],
-   "headline": "The Hanukkah Story about Israel We Stopped Telling"
-  },
-  {
-   "at": "2026-11-29T23:14:30.687302+05:00",
-   "words": [
-    "adding",
-    "deal",
-    "enyel",
-    "los",
-    "reds",
-    "rhp",
-    "santos"
-   ],
-   "headline": "Reports: Reds adding RHP Enyel De Los Santos on 2-year deal"
-  },
-  {
-   "at": "2026-11-29T23:14:32.203018+05:00",
-   "words": [
-    "900",
-    "assad",
-    "back",
-    "factories",
-    "fall",
-    "operation",
-    "since",
-    "syria"
-   ],
-   "headline": "Syria says more than 3,900 factories back in operation since Assad’s fall"
-  },
-  {
-   "at": "2026-11-29T23:15:00.168375+05:00",
-   "words": [
-    "bows",
-    "marquez",
-    "motogp",
-    "own",
-    "tears",
-    "terms",
-    "tributes"
-   ],
-   "headline": "Marquez bows out of MotoGP with tears and tributes but on his own terms"
-  },
-  {
-   "at": "2026-11-29T23:15:01.114363+05:00",
-   "words": [
-    "astronaut",
-    "back",
-    "begins",
-    "carrying",
-    "china's",
-    "earth",
-    "journey",
-    "pakistani",
-    "shenzhou",
-    "spacecraft"
-   ],
-   "headline": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth"
-  },
-  {
-   "at": "2026-11-29T23:15:02.432181+05:00",
-   "words": [
-    "allow",
-    "buyback",
-    "calls",
-    "group",
-    "letter",
-    "sale",
-    "sons",
-    "stake",
-    "tata"
-   ],
-   "headline": "SP Group letter calls for Tata Sons buyback to allow stake sale"
-  },
-  {
-   "at": "2026-11-29T23:15:03.428563+05:00",
-   "words": [
-    "aggression",
-    "athletes",
-    "ban",
-    "estonia",
-    "kremlin",
-    "legitimise",
-    "pushes",
-    "russian",
-    "sport",
-    "using"
-   ],
-   "headline": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes"
-  },
-  {
    "at": "2026-11-29T23:36:14.686409+05:00",
    "words": [
     "andrew",
@@ -28745,10 +28615,44 @@
     "visit"
    ],
    "headline": "American Christian advocate held by Israeli border authorities during Palestine visit"
+  },
+  {
+   "at": "2026-12-03T23:18:40.845146+05:00",
+   "words": [
+    "asia",
+    "commentary",
+    "crisis",
+    "declares",
+    "emergency",
+    "energy",
+    "giants",
+    "gulf",
+    "head",
+    "hedge",
+    "iran",
+    "national",
+    "overseas",
+    "philippines",
+    "risks",
+    "war"
+   ],
+   "headline": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks"
+  },
+  {
+   "at": "2026-12-03T23:18:45.809478+05:00",
+   "words": [
+    "122b",
+    "across",
+    "europe",
+    "extreme",
+    "losses",
+    "rack",
+    "weather"
+   ],
+   "headline": "Extreme weather to rack up $122B in losses across Europe this year"
   }
  ],
  "published": [
-  "2026-11-29T23:15+05:00",
   "2026-11-30T00:20+05:00",
   "2026-11-30T01:25+05:00",
   "2026-11-30T01:35+05:00",
@@ -29851,6 +29755,10 @@
   {
    "at": "2026-12-03T22:53:50.929620+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Embassy_of_Croatia_in_Belgrade_at_night.jpg"
+  },
+  {
+   "at": "2026-12-03T23:19:19.716589+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Flooded_street_in_Clausen_(51313737196).jpg"
   }
  ],
  "drip_until": "2026-12-03T23:32:46.209301+05:00",
