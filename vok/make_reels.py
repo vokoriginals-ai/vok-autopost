@@ -1,7 +1,7 @@
 """Daily VOK reels (Saad: decide the count, photos found online by the system itself).
 
 Plan: up to 4 reels a cycle (12pm to 10am), at least 3 hours apart, so they don't crowd the feed:
-roughly afternoon, evening, prime time (9 to 11pm) and late night.
+roughly 2pm, 5pm, 8pm and 11pm PKT (window 2pm to 2am).
 Pick: the strongest story published in the last 3 hours (BREAKING > VIRAL > NEWS, then
 priority), not already a reel. Photos: the post's own photo opens the reel, then up to 2
 MORE photos are found online (official sources, Wikimedia, Openverse, Pexels, Pixabay)
@@ -36,10 +36,7 @@ def _queries(m: dict) -> tuple[str, list[str], list[str]]:
             person = ""
     event = list(q.get("event") or [])
     ideas = list(q.get("ideas") or [])
-    if not (person or event):                       # older posts: build simple searches
-        h = re.sub(r"k!ll|de@th|[^\w\s]", " ", m["headline"])
-        words = [w for w in h.split() if w[:1].isupper() and len(w) > 3]
-        event = [" ".join(words[:3])] if words else [" ".join(h.split()[:4])]
+    # older posts have no saved searches: their reel uses the post's own photo only
     return person, event, ideas
 
 
@@ -64,7 +61,10 @@ def find_extra_photos(m: dict, folder: Path, need: int, used: set, cfg: dict) ->
             used.add(c["page"])
             dst = folder / f"reel_photo{len(got) + 2}.jpg"
             shutil.copy(c["path"], dst)
-            ok, why = check_photo(str(dst), m["headline"], m.get("caption", "")[:600], cfg["gemini_models"])
+            strict = ("STRICT FOR VIDEO: reject unless the photo DIRECTLY shows this story's people, place, "
+                      "event or its exact subject (e.g. a boat at sea for a boat disaster). Everyday scenes, "
+                      "people relaxing, tourism or loosely related places are NOT ok. Story: ")
+            ok, why = check_photo(str(dst), m["headline"], strict + m.get("caption", "")[:500], cfg["gemini_models"])
             print(f"  reel photo {c['page'][:70]}: {'OK' if ok else 'REJECTED'} ({why})")
             if ok:
                 c["file"] = str(dst); got.append(c)
@@ -97,7 +97,7 @@ def due(st: dict) -> bool:
     done = [r for r in st.get("reels", []) if r.get("at", "") >= start]
     if len(done) >= MAX_PER_CYCLE:
         return False
-    if t.hour < 14 and t.hour >= 10:                  # first reel from ~2pm (news needs to build up)
+    if 2 <= t.hour < 14:                              # reels 2pm to 2am PKT (Gulf evening is prime time)
         return False
     last = max((r["at"] for r in st.get("reels", [])), default="")
     return not last or last <= (t - timedelta(hours=MIN_GAP_H)).isoformat()
