@@ -2,92 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T15:36:56.687211+05:00",
-   "words": [
-    "award",
-    "children",
-    "dedicates",
-    "draws",
-    "envoy's",
-    "filmmaker",
-    "gaza",
-    "iffi",
-    "ire",
-    "israel",
-    "turkish"
-   ],
-   "headline": "Turkish filmmaker dedicates IFFI award to Gaza children, draws Israel envoy's ire"
-  },
-  {
-   "at": "2026-11-29T15:37:03.171701+05:00",
-   "words": [
-    "america",
-    "armoury",
-    "europe",
-    "holds",
-    "own",
-    "shield",
-    "wants"
-   ],
-   "headline": "Europe wants its own shield, but America still holds the armoury"
-  },
-  {
-   "at": "2026-11-29T15:37:29.674401+05:00",
-   "words": [
-    "abu",
-    "aims",
-    "businesses",
-    "dhabi",
-    "halve",
-    "open",
-    "takes",
-    "time"
-   ],
-   "headline": "How Abu Dhabi aims to halve the time it takes businesses to open"
-  },
-  {
-   "at": "2026-11-29T15:37:33.831702+05:00",
-   "words": [
-    "bajaj",
-    "boost",
-    "ceo",
-    "efficiency",
-    "energy",
-    "operations",
-    "plant",
-    "power",
-    "transform"
-   ],
-   "headline": "AI to transform power plant operations, boost efficiency, says Bajaj Energy CEO"
-  },
-  {
-   "at": "2026-11-29T15:37:40.756155+05:00",
-   "words": [
-    "000",
-    "300",
-    "coverage",
-    "immigrants",
-    "law",
-    "lose",
-    "medicare",
-    "trump's"
-   ],
-   "headline": "300,000 immigrants might lose medicare coverage in US under Trump's new law"
-  },
-  {
-   "at": "2026-11-29T15:38:23.033066+05:00",
-   "words": [
-    "canceled",
-    "got",
-    "government",
-    "india",
-    "job",
-    "land",
-    "took"
-   ],
-   "headline": "It Took Her Years to Land a Government Job in India. Then It Got Canceled."
-  },
-  {
    "at": "2026-11-29T15:59:06.874232+05:00",
    "words": [
     "aged",
@@ -28965,6 +28879,35 @@
     "junk"
    ],
    "headline": "How junk food advertisements are influencing what Indian children eat"
+  },
+  {
+   "at": "2026-12-03T15:42:05.253450+05:00",
+   "words": [
+    "deeper",
+    "defence",
+    "growth",
+    "india",
+    "indonesia",
+    "medicine",
+    "seeks",
+    "space",
+    "ties"
+   ],
+   "headline": "Indonesia seeks deeper ties with India in Defence AI, space and medicine for growth"
+  },
+  {
+   "at": "2026-12-03T15:42:12.119404+05:00",
+   "words": [
+    "armenia",
+    "borders",
+    "guards",
+    "iran",
+    "rkiye",
+    "russian",
+    "security",
+    "take"
+   ],
+   "headline": "Armenia to take over security on borders with Türkiye, Iran from Russian guards"
   }
  ],
  "published": [
@@ -30030,6 +29973,10 @@
   {
    "at": "2026-12-03T15:27:04.865033+05:00",
    "page": "library:xi-jinping.png"
+  },
+  {
+   "at": "2026-12-03T15:42:28.010430+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish-Armenian_border_barb_wire_fence_near_Yereruyk.jpg"
   }
  ],
  "drip_until": "2026-12-03T15:56:32.199095+05:00",
