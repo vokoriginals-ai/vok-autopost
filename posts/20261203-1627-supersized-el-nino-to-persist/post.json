@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "persist into 2027",
   "caption": "Extreme weather risks will continue globally for longer than expected. 🌍\n\nAccording to the World Meteorological Organization, a supersized El Nino is set to persist into the year 2027, according to Reuters.\n\nThe prolonged climate pattern will continue to heighten the risk of extreme weather events around the world.\n\nMeteorologists warn that the extended phenomenon could impact global temperatures, rainfall, and agriculture significantly.\n\nHow is extreme weather affecting your region right now? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ElNino #ExtremeWeather #ClimateChange\n\n📸 Kenothia / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T16:28+05:00",
@@ -20,5 +20,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzVpOTlUTW5xRlVyRXB4d1JPakt1UGwwSUptSkdRSnRjQjJOc0M3dWZ1V2xUSkhxWE41N095cHQ1WWxEZklwQ2wtSFVGSFBsRmoxY2hZVWFLd2JvTjk4QjZLZ1VOcHhyNzBUTDBCTURhc0FZMXhoOWR3SG50eWlkN0xuOFJBSldPbVI2YjBod3R1Z0UyWTYwajFhQ3pENkRTakJJMjgtcmtiN0duS2RHNXdRVGNsdXZtMk1ZU3FjNTQtQmhGWVlNNjI3aktnZw?oc=5"
   ],
-  "issue": 300
+  "issue": 300,
+  "decided_at": "2026-12-03T16:43+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
