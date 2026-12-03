@@ -2,70 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-29T15:12:20.199461+05:00",
-   "words": [
-    "army",
-    "boat",
-    "drone",
-    "fishing",
-    "hit",
-    "hormuz",
-    "hostile",
-    "iran",
-    "iranian",
-    "media",
-    "missing",
-    "one",
-    "owner",
-    "person",
-    "shafaq",
-    "sirik",
-    "state",
-    "strikes",
-    "struck"
-   ],
-   "headline": "Shafaq News..Iran: US drone hit fishing boat"
-  },
-  {
-   "at": "2026-11-29T15:12:55.240192+05:00",
-   "words": [
-    "author",
-    "breaking",
-    "europe",
-    "european",
-    "international",
-    "today",
-    "top",
-    "world"
-   ],
-   "headline": "Europe News | Breaking European News Today"
-  },
-  {
-   "at": "2026-11-29T15:13:11.805240+05:00",
-   "words": [
-    "air",
-    "akasa",
-    "dammam",
-    "express",
-    "extends",
-    "flights",
-    "india",
-    "india's",
-    "january",
-    "jeddah",
-    "keeps",
-    "resumes",
-    "riyadh",
-    "saudi",
-    "select",
-    "services",
-    "suspended",
-    "suspension",
-    "until"
-   ],
-   "headline": "Saudi flights: Air India Express resumes select Jeddah services, keeps Riyadh and Dammam suspended"
-  },
-  {
    "at": "2026-11-29T15:13:56.125940+05:00",
    "words": [
     "assault",
@@ -29951,7 +29887,7 @@
    "page": "https://pixabay.com/photos/bitcoin-btc-cryptocurrency-money-5511971/"
   }
  ],
- "drip_until": "2026-12-03T15:28:13.200685+05:00",
+ "drip_until": "2026-12-03T15:33:20.842109+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
