@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "nuns and friars",
   "caption": "A shocking new Vatican report reveals widespread ab*se of nuns and friars by their superiors around the world 🚨\n\nAccording to AP News, the investigation found that many members of religious orders have faced ab*se by those in authority over them.\n\nThe findings shed light on systemic issues within global religious institutions and demand immediate accountability.\n\nWhat reforms do you think the Vatican should implement now? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Vatican #ChurchNews #GlobalNews\n\n📸 Timothy A. Gonsalves / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-03T16:49+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 302,
   "decided_at": "2026-12-03T17:05+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186481776988633",
+      "post_id": "790959357430859_122186481800988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186481776988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/923006874_122186481782988633_3276481525079238648_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGdIvO0JqjBlelImmgKD4V242AJAgKPCe7jYAkCAo8J7lO1iLvyzDUjehOF2CjLrHvmDlquKcTKdgwGiRPBUN3t&_nc_ohc=lHdSqtnkgxUQ7kNvwGN0k2d&_nc_oc=Adr7ZARPYN3djaAbs1TcjUksmlnfad42y8CWFnYrUQHvk1ySI0lk4147WxL_iSjkxZU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=hdIHvZ8noNB3MLEW2_UgKw&_nc_tpa=Q5bMBQIjLItL_1aRA84-X5s343Ig2VCCpuQ_MYQcGjn6CS_iFtaWORc4H9wCvQYnDYaMJ_EC6uPgZ--XSg&oh=00_AQU740l7kOy9iCxK5LC--p-nZrhDUB5W7bWOkMyxC7EISA&oe=6B178465"
+    },
+    "instagram": {
+      "media_id": "18650481151003064",
+      "permalink": "https://www.instagram.com/p/Dgfixtxo_r6/"
+    },
+    "story": {
+      "media_id": "18156379096539789"
+    }
+  },
+  "published_at": "2026-12-03T21:19+05:00"
 }
