@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lls orchestra member",
   "caption": "A devastating drone strike has claimed the life of a musician. 🎻\n\nAccording to Reuters, a Russian drone attack has k!lled an orchestra member in Ukraine.\n\nFollowing the tragic de@th, the Ukrainian opera has suspended all its activities.\n\nFurther details about the attack and the victim have not yet been fully detailed in the initial reports.\n\nHow should cultural institutions protect their artists during conflict? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Ukraine #Russia #Music\n\n📸 ESDomingos / Pixabay",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-03T09:58+05:00",
@@ -20,5 +20,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFF3dGR5YnB6Wk0zbUdRRGFEU1lzWm12bzRpQzUyN3Rwb0NObElzSUtiX0t1cDZCVjc4eFpfVGRvdHBBOGF6Mmdsb0hfbVV3NGh6c2JtQVlvazl6Rk1nZE43cmxtSUN0OEZpb2hfc2plNjh0RmZQcGRiWTFHWjlMN1IycldJci12MmhpR2VOUWNYbWU0aFc4OEJ3R0U3ZEpjd29oc0pPaWpDbno2TlRHbks0alFVNUQ1dncw?oc=5"
   ],
-  "issue": 285
+  "issue": 285,
+  "decided_at": "2026-12-03T12:07+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186432990988633",
+      "post_id": "790959357430859_122186433014988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186432990988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932329397_122186432996988633_8744211286054004560_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEH0GW-4C64nTu-jdxiPDvIwukb8bqFHsbC6RvxuoUexlz6h-HEhH1acvIc6zVpbRC7oucBISfisAMJrtH9rGyd&_nc_ohc=abnYC6Wd6fUQ7kNvwGjN4nd&_nc_oc=Adq7gquG8bPLlR8L8jzDdYKME5bo8HaDbpayvmjrfMu1EMhlKVgZn4pqxWm9HtahZ0Y&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=43xcu5tf1fCrLP2yzKJKKw&_nc_tpa=Q5bMBQLj71FSeS_MR15Tip0XzdQpjaMLkXYF2yvunD540JSWukUrOhNrv4-MXBEwSb40BxZtq3FuEkQZog&oh=00_AQVmlqXpQBZ7u6RZ1W_MuIUyBNJJ6IUM1R9izDU1sWMIcw&oe=6B16F774"
+    },
+    "instagram": {
+      "media_id": "18150820495585237",
+      "permalink": "https://www.instagram.com/p/DgejkLamCud/"
+    },
+    "story": {
+      "media_id": "18420218551082437"
+    }
+  },
+  "published_at": "2026-12-03T12:07+05:00"
 }
