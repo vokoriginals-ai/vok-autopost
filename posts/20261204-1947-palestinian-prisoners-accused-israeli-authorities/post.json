@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "dog shampoo",
   "caption": "Palestinian prisoners are facing severe health risks in custody 🧴\n\nAccording to the Palestinian Prisoners Society, Israeli prison authorities distributed shampoo suspected of being intended for dogs to Palestinian detainees amid a widespread scabies outbreak in Nafha and Naqab prisons.\n\nAmjad al Najjar, the director general of the advocacy group, stated that prisoners grew suspicious after developing severe itching and skin irritation, with one Hebrew fluent detainee noticing a dog image on an unlabelled container.\n\nAl Najjar also raised concerns over medication practices, stating that nurses handed out loose pills through cell bars without original blister packs or proper medical oversight.\n\nAdvocacy groups attributed the scabies outbreak to severe overcrowding and shortages of clean clothing, bedding and hygiene supplies, while holding the Israeli Prison Service and National Security Minister Itamar Ben Gvir responsible.\n\nWhat measures should be taken to protect prisoners' rights and health in detention facilities? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Palestine #Israel #MiddleEastNews\n\n📸 Desertrose7 / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T19:48+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 344,
   "decided_at": "2026-12-04T20:12+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186629562988633",
+      "post_id": "790959357430859_122186629586988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186629562988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933068532_122186629568988633_8807565977012043374_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFDzn75Ev0F9E5Z3H3OLBXrx-xwYNvOkC3H7HBg286QLXi3ZjF9LaOVW4kn6H_8OAzlorAY8fhjPbLAguQMbo7e&_nc_ohc=iqvrd-Viv1kQ7kNvwHFA8wk&_nc_oc=Adpf99zXfJSVTD0Kob8i2Zc7ns-aRursGyUIpLxdWGLtqH4g2XqK3RU7_2uNEBL2ZfU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=ofkn0a2WqXx3Apn0SPZ_NQ&_nc_tpa=Q5bMBQJ24084GTJSFaCibT4vsF_aETC5vrfxGUxtSQWcojvWMmkvIzzBCjSM_xeYo1he8aiKP6FLQDsJUA&oh=00_AQUZ_lYMxY-8oKyjOf5MpYHBXI-jBGu_MVllcpSpCYaO9g&oe=6B1926E7"
+    },
+    "instagram": {
+      "media_id": "17969761332230753",
+      "permalink": "https://www.instagram.com/p/DgiyzOFmvHp/"
+    },
+    "story": {
+      "media_id": "18141201568654341"
+    }
+  },
+  "published_at": "2026-12-05T03:37+05:00"
 }

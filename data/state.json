@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T03:34:59.226776+05:00",
-   "words": [
-    "horizon",
-    "investigation",
-    "office",
-    "police",
-    "post",
-    "scandal",
-    "suspects"
-   ],
-   "headline": "More suspects in Post Office Horizon scandal police investigation"
-  },
-  {
-   "at": "2026-12-01T03:35:00.628687+05:00",
-   "words": [
-    "commander",
-    "discusses",
-    "guarantees",
-    "nato",
-    "security",
-    "top",
-    "ukraine's",
-    "zelenskiy"
-   ],
-   "headline": "Ukraine's Zelenskiy discusses security guarantees with top NATO commander"
-  },
-  {
-   "at": "2026-12-01T03:35:30.551386+05:00",
-   "words": [
-    "above",
-    "blogs",
-    "conscience",
-    "consciousness"
-   ],
-   "headline": "The Blogs: Conscience Over and Above Consciousness"
-  },
-  {
-   "at": "2026-12-01T03:35:32.249479+05:00",
-   "words": [
-    "choose",
-    "earth",
-    "end",
-    "jewish",
-    "light"
-   ],
-   "headline": "At the End of the Jewish Earth, We Choose Light"
-  },
-  {
-   "at": "2026-12-01T03:35:33.558655+05:00",
-   "words": [
-    "000",
-    "21st",
-    "attend",
-    "celebration",
-    "festival",
-    "gaza",
-    "london",
-    "palestine",
-    "palestinian",
-    "resilience",
-    "solidarity"
-   ],
-   "headline": "Over 1,000 attend 21st Palestine Festival in London in solidarity with Gaza and celebration of Palestinian resilience"
-  },
-  {
-   "at": "2026-12-01T03:36:07.013622+05:00",
-   "words": [
-    "coroner",
-    "deaths",
-    "dies",
-    "marilyn",
-    "monroe",
-    "noguchi",
-    "other",
-    "probed",
-    "rfk",
-    "stars",
-    "thomas"
-   ],
-   "headline": "Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99"
-  },
-  {
-   "at": "2026-12-01T03:36:08.262916+05:00",
-   "words": [
-    "areas",
-    "attack",
-    "colombia",
-    "drone",
-    "fighting",
-    "intensifies",
-    "kills",
-    "northern",
-    "rural",
-    "soldier"
-   ],
-   "headline": "Drone attack kills a soldier in northern Colombia as fighting intensifies in rural areas"
-  },
-  {
-   "at": "2026-12-01T03:36:09.364116+05:00",
-   "words": [
-    "amjad",
-    "asharq",
-    "awsat",
-    "cartoon",
-    "courtesy",
-    "rasmi"
-   ],
-   "headline": "Cartoon by Amjad Rasmi. (Courtesy of Asharq Al-Awsat)"
-  },
-  {
-   "at": "2026-12-01T03:36:11.037478+05:00",
-   "words": [
-    "borders",
-    "coastal",
-    "fears",
-    "fleeing",
-    "gangs",
-    "grow",
-    "haiti",
-    "jamaica",
-    "reinforces"
-   ],
-   "headline": "Jamaica reinforces its coastal borders as fears grow over gangs fleeing Haiti"
-  },
-  {
    "at": "2026-12-01T03:58:02.798531+05:00",
    "words": [
     "bank",
@@ -25998,7 +25873,8 @@
   "2026-12-05T00:24+05:00",
   "2026-12-05T01:10+05:00",
   "2026-12-05T01:57+05:00",
-  "2026-12-05T02:44+05:00"
+  "2026-12-05T02:44+05:00",
+  "2026-12-05T03:37+05:00"
  ],
  "photos": [
   {
@@ -27114,7 +26990,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T03:51:52.766995+05:00",
+ "drip_until": "2026-12-05T03:57:06.132466+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
