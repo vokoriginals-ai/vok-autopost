@@ -2,17 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T02:28:34.935407+05:00",
-   "words": [
-    "flooding",
-    "gaza",
-    "palestinian",
-    "pledges",
-    "refugees"
-   ],
-   "headline": "UK pledges $6.5m for Palestinian refugees amid Gaza flooding"
-  },
-  {
    "at": "2026-12-01T02:29:15.046364+05:00",
    "words": [
     "arrested",
@@ -27502,7 +27491,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T02:43:39.848075+05:00",
+ "drip_until": "2026-12-05T02:48:50.981925+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
