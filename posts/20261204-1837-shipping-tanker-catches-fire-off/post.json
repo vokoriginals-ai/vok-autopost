@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "catches fire",
   "caption": "A ship caught fire off the coast of the UAE leaving multiple crew members injured 🚨\n\nA shipping tanker caught fire nine nautical miles east of the port of Fujairah in the United Arab Emirates, injuring several crew members, according to the United Kingdom Maritime Trade Operations.\n\nThe United Kingdom Maritime Trade Operations reported on Friday that the cause of the fire, which reportedly affected the engine room, remains unconfirmed.\n\nDozens of vessels have been hit in the Strait of Hormuz and nearby waters in recent weeks, with Iran attributing the damage to these vessels to its sea mine installations.\n\nWhat do you think is happening in these waters lately? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UAE #Fujairah #MiddleEastNews\n\n📸 Ginevrajocosa88 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T18:38+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 341,
   "decided_at": "2026-12-04T18:56+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186626754988633",
+      "post_id": "790959357430859_122186626778988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186626754988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/928234003_122186626760988633_23705042106113595_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHlzuDWaZHTrVoCwYbR5cWYwyuhhvd1LgnDK6GG93UuCRBJKBi1JNPkxiU5KXkWMxBkIqykufEAooR8UVj5EkXX&_nc_ohc=APKx4ZnfiM4Q7kNvwEhRNpT&_nc_oc=AdpeuVKEPrjpHBK3R5AJJsArSFBxwkVgVa0fQOlHifmfXMxWrblDYgjVEbjnMsfbNnw&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=R5UsQuugxymoID7rWelPBg&_nc_tpa=Q5bMBQIuHFkj_xLRPMXOZ554iJ-ad9qDX70qaQ9h5iRAq5sJtkRSj-hzZu1FBpxE5G8pz4tQQTCTba9d3A&oh=00_AQXZWDTaq6LG5_yARNDSu2BXOi-DIAoR0pYUOipFTpEyWw&oe=6B191A63"
+    },
+    "instagram": {
+      "media_id": "17967202533215088",
+      "permalink": "https://www.instagram.com/p/DgisxkemFVj/"
+    },
+    "story": {
+      "media_id": "18132590521845672"
+    }
+  },
+  "published_at": "2026-12-05T02:44+05:00"
 }
