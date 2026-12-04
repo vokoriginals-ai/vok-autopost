@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "single network",
   "caption": "Iran warns nations in the US naval blockade will face network based responses 🚨\n\nA senior official of Islamic Revolutionary Guard Corps Navy has warned that Iran will treat countries involved in the ongoing US naval blockade as a single network, according to Fars news agency. Ali Mohammadi, the political deputy of the IRGC Navy, stated that any potential Iranian response would be shaped by this network view.\n\nIran's foreign ministry also described any naval blockade, port blockage, or prevention of oil exports as a clear violation of national sovereignty. The ministry stated that any country participating in the blockade and sanctions bears responsibility for the consequences of its unlawful conduct.\n\nWhat do you think will happen next in the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Iran #USNavy #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T13:34+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/countries-involved-naval-blockade-will-be-treated-single-network-irgc"
   ],
-  "issue": 327
+  "issue": 327,
+  "decided_at": "2026-12-04T13:45+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186561804988633",
+      "post_id": "790959357430859_122186561828988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186561804988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932123237_122186561810988633_7337172715341496075_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFGxq-xwRotqs4tYl_bwSLCFDq86pZ5mTUUOrzqlnmZNUQbrfeEBVu5ZqkPFiFi2Oo890Ueo0Rp_CvYJb6t_ic1&_nc_ohc=bW1vIsU6o2AQ7kNvwFNHMSQ&_nc_oc=AdoCZjRQctVbfSCTqyIR2RHr3lrvio0jZ4EuUZ4oA0XuKLlA1_G5Op96uBM7YotKivY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=V6xcBihuPuJTm5K5-cPAig&_nc_tpa=Q5bMBQInR70Lnkji5pQxSLbVBR6J3ziWZ_QDDEPxjTB7YMNuWSJi7XYsbMC_qr6qb2C9L1XqNJrVNtjr8A&oh=00_AQV1u2daZ9rWBkV7eLBnr28vUmJ_NolVEYBltmey_RggnA&oe=6B1840EB"
+    },
+    "instagram": {
+      "media_id": "17998889294843854",
+      "permalink": "https://www.instagram.com/p/DghTp_hmC-j/"
+    },
+    "story": {
+      "media_id": "18090405716367985"
+    }
+  },
+  "published_at": "2026-12-04T13:45+05:00"
 }
