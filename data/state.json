@@ -2,145 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T00:13:20.452771+05:00",
-   "words": [
-    "600",
-    "downtown",
-    "dubai",
-    "mark",
-    "month",
-    "national",
-    "parade",
-    "uae's",
-    "vehicle"
-   ],
-   "headline": "600-vehicle parade to mark UAE's National Month in Downtown Dubai"
-  },
-  {
-   "at": "2026-12-01T00:13:21.528509+05:00",
-   "words": [
-    "drop",
-    "gonzaga",
-    "holds",
-    "houston",
-    "jumps",
-    "louisville",
-    "memphis",
-    "top"
-   ],
-   "headline": "Louisville jumps to No. 7 in AP Top 25, Gonzaga and Memphis drop out; Houston holds down No. 1"
-  },
-  {
-   "at": "2026-12-01T00:13:22.696276+05:00",
-   "words": [
-    "firstpost",
-    "fly",
-    "goes",
-    "meet",
-    "moment",
-    "mosquito",
-    "museveni's",
-    "officer",
-    "president's",
-    "uganda",
-    "vantage",
-    "viral"
-   ],
-   "headline": "Meet Museveni's 'Fly Officer': Uganda President's Mosquito Moment Goes Viral | Vantage on Firstpost"
-  },
-  {
-   "at": "2026-12-01T00:13:23.920220+05:00",
-   "words": [
-    "33bn",
-    "authority",
-    "content",
-    "investments",
-    "local",
-    "localization",
-    "products",
-    "saudi",
-    "targets"
-   ],
-   "headline": "Saudi Local Content Authority targets localization of over 80 products, $5.33bn in investments"
-  },
-  {
-   "at": "2026-12-01T00:13:25.201243+05:00",
-   "words": [
-    "cuts",
-    "diesel",
-    "exports",
-    "fuel",
-    "india",
-    "jet",
-    "tax",
-    "windfall"
-   ],
-   "headline": "India cuts windfall tax on diesel and jet fuel exports"
-  },
-  {
-   "at": "2026-12-01T00:13:26.270532+05:00",
-   "words": [
-    "center",
-    "hands",
-    "kristersson",
-    "parliament",
-    "party",
-    "sides",
-    "sweden",
-    "switches",
-    "term"
-   ],
-   "headline": "Sweden’s parliament hands Kristersson a new term after the Center Party switches sides"
-  },
-  {
-   "at": "2026-12-01T00:13:27.232321+05:00",
-   "words": [
-    "advances",
-    "attorney",
-    "curbing",
-    "general",
-    "knesset",
-    "law",
-    "panel",
-    "powers",
-    "repeal"
-   ],
-   "headline": "Knesset panel advances repeal of law curbing attorney general’s powers"
-  },
-  {
-   "at": "2026-12-01T00:13:28.493017+05:00",
-   "words": [
-    "2025",
-    "425",
-    "antisemitic",
-    "changing",
-    "count",
-    "czech",
-    "incidents",
-    "jews",
-    "method",
-    "tracking"
-   ],
-   "headline": "Czech Jews report 425 antisemitic incidents in 2025 with a new tracking method changing the count"
-  },
-  {
-   "at": "2026-12-01T00:14:03.987671+05:00",
-   "words": [
-    "assets",
-    "bid",
-    "court",
-    "government",
-    "hears",
-    "hong",
-    "jimmy",
-    "kong",
-    "lai",
-    "millions",
-    "seize"
-   ],
-   "headline": "Hong Kong court hears government’s bid to seize millions in assets from Jimmy Lai"
-  },
-  {
    "at": "2026-12-01T00:35:26.885838+05:00",
    "words": [
     "cook",
@@ -26990,6 +26851,95 @@
     "zero"
    ],
    "headline": "WWF warns UN maritime body’s delays threaten global shipping’s net-zero transition"
+  },
+  {
+   "at": "2026-12-05T00:13:10.901771+05:00",
+   "words": [
+    "committee",
+    "get",
+    "global",
+    "head",
+    "implications",
+    "move",
+    "nobel",
+    "peace",
+    "prize",
+    "rare",
+    "second",
+    "term",
+    "won't"
+   ],
+   "headline": "Head of Nobel Peace Prize committee won't get second term in rare move with global implications"
+  },
+  {
+   "at": "2026-12-05T00:13:15.090201+05:00",
+   "words": [
+    "arizona",
+    "boom",
+    "bruising",
+    "headlines",
+    "heads",
+    "highlight",
+    "jobs",
+    "nvidia",
+    "tied",
+    "trump"
+   ],
+   "headline": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines"
+  },
+  {
+   "at": "2026-12-05T00:13:43.815576+05:00",
+   "words": [
+    "108",
+    "billion",
+    "businesses",
+    "costing",
+    "cyberattacks",
+    "german",
+    "official",
+    "top"
+   ],
+   "headline": "Cyberattacks on German businesses costing over $108 billion, says top official"
+  },
+  {
+   "at": "2026-12-05T00:14:07.013959+05:00",
+   "words": [
+    "berbera",
+    "hundreds",
+    "military",
+    "port",
+    "rsf",
+    "somaliland's",
+    "supply",
+    "uae",
+    "used",
+    "vehicles"
+   ],
+   "headline": "UAE used Somaliland's Berbera port to supply RSF with hundreds of military vehicles: Report"
+  },
+  {
+   "at": "2026-12-05T00:14:33.086172+05:00",
+   "words": [
+    "260",
+    "democrats",
+    "house",
+    "seats",
+    "secure"
+   ],
+   "headline": "Democrats secure 260 seats in US House – the most in more than 30 years"
+  },
+  {
+   "at": "2026-12-05T00:14:36.880029+05:00",
+   "words": [
+    "agency",
+    "cancer",
+    "cannabis",
+    "causes",
+    "probably",
+    "research",
+    "smoking"
+   ],
+   "headline": "Cannabis smoking probably causes cancer, WHO research agency says"
   }
  ],
  "published": [
