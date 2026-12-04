@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "wounded in grenade",
   "caption": "Three Lebanese soldiers suffered injuries after a hand grenade was thrown and shots were fired during protests on the road to Beirut airport, according to the Lebanese army.\n\nThe violence erupted as Hezbollah called for a day of anger on Friday, with sit ins and gatherings planned all across the country.\n\nThe group has been protesting against the Lebanese government decision to refer a seized explosives case to the Judicial Council.\n\nWhat are your thoughts on this escalation in Lebanon? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Lebanon #Beirut #Hezbollah\n\n📸 Lannie Naas / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T12:49+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 325,
   "decided_at": "2026-12-04T13:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186584028988633",
+      "post_id": "790959357430859_122186584052988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186584028988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/923970826_122186584034988633_7024887817141039814_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEBb4JLsr8VwA7UUMf9fbTfU-NxziZr261T43HOJmvbrbtEwiSBSIyoN7mCu0a-4aGSymnxZUk5x6E5TDuxuC-3&_nc_ohc=5imBrO3LBWMQ7kNvwFhwTZ7&_nc_oc=AdrLMLTz9GjOgnnVS1DQpMKGSkiq5B0pq4nNfaJF7AeVcYsOyXZcVVUCX1Syolq2gdM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=3giNRADu2_iWohF6nzP8eg&_nc_tpa=Q5bMBQJrwqY0hSe8D-6EnHncMcM0B0X-RZHAJcRznU2MDrxAeXbL6qYa4b2QyQ9ZDHlcuIRsU5H5Wzabtw&oh=00_AQUWmmjDChK0-ut1cM09-Nv7ekhPFwdn8V2YlwQJZWA_Hg&oe=6B188388"
+    },
+    "instagram": {
+      "media_id": "18148387759596579",
+      "permalink": "https://www.instagram.com/p/DghwXIkDVsk/"
+    },
+    "story": {
+      "media_id": "18006625109808420"
+    }
+  },
+  "published_at": "2026-12-04T17:56+05:00"
 }
