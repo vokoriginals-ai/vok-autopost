@@ -2,22 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T18:06:59.284397+05:00",
-   "words": [
-    "alleged",
-    "attacks",
-    "border",
-    "closes",
-    "estonia",
-    "intimidated",
-    "plot",
-    "russia",
-    "sabotage",
-    "shut"
-   ],
-   "headline": "‘We will not be intimidated’: Estonia closes border with Russia over sabotage attacks"
-  },
-  {
    "at": "2026-11-30T18:10:46.429154+05:00",
    "words": [
     "businesses",
@@ -29224,6 +29208,10 @@
   {
    "at": "2026-12-04T16:24:07.693633+05:00",
    "post": "20261204-1222-france-opens-war-crimes-investigation"
+  },
+  {
+   "at": "2026-12-04T18:06:11.675764+05:00",
+   "post": "20261204-1248-iraqi-prime-minister-vows-to"
   }
  ]
 }
