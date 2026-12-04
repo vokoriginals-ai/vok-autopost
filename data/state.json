@@ -2,154 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T19:45:27.081312+05:00",
-   "words": [
-    "africa",
-    "attack",
-    "back",
-    "hippo",
-    "husband",
-    "killed",
-    "kills",
-    "lodge",
-    "russian",
-    "she",
-    "south",
-    "tourist",
-    "walked"
-   ],
-   "headline": "Hippo kills tourist as she walked back to lodge with husband in South Africa"
-  },
-  {
-   "at": "2026-11-30T19:45:54.368825+05:00",
-   "words": [
-    "argument",
-    "bid",
-    "court",
-    "decades",
-    "execution",
-    "fort",
-    "goes",
-    "gunman",
-    "hasan's",
-    "hear",
-    "hood",
-    "judge",
-    "last",
-    "military's",
-    "minute",
-    "shooter",
-    "stay",
-    "stop"
-   ],
-   "headline": "US judge to hear Fort Hood shooter Hasan's argument for stay of execution"
-  },
-  {
-   "at": "2026-11-30T19:45:55.253922+05:00",
-   "words": [
-    "2026",
-    "bby",
-    "chemical",
-    "choosin",
-    "dat",
-    "discoveries",
-    "songs",
-    "spend",
-    "texas",
-    "top",
-    "wow"
-   ],
-   "headline": "What were your top chemical discoveries of 2026?"
-  },
-  {
-   "at": "2026-11-30T19:45:56.608303+05:00",
-   "words": [
-    "appoint",
-    "chip",
-    "deploy",
-    "executives",
-    "nvidia",
-    "oversight",
-    "security",
-    "tech",
-    "tighten",
-    "tracking"
-   ],
-   "headline": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight"
-  },
-  {
-   "at": "2026-11-30T19:45:57.418295+05:00",
-   "words": [
-    "arab",
-    "betray",
-    "citizens",
-    "decade",
-    "eight",
-    "israel's",
-    "palestinian",
-    "parties",
-    "struggle"
-   ],
-   "headline": "How Israel's 'Arab' parties betray the eight-decade struggle of Palestinian citizens"
-  },
-  {
-   "at": "2026-11-30T19:45:58.092834+05:00",
-   "words": [
-    "11th",
-    "2050",
-    "become",
-    "biggest",
-    "course",
-    "economy",
-    "rkiye",
-    "world's"
-   ],
-   "headline": "Türkiye on course to become world's 11th-biggest economy by 2050: report"
-  },
-  {
-   "at": "2026-11-30T19:45:58.856853+05:00",
-   "words": [
-    "boost",
-    "expands",
-    "financing",
-    "fund",
-    "industrial",
-    "localization",
-    "saudi",
-    "supplier"
-   ],
-   "headline": "Saudi industrial fund expands supplier financing to boost localization"
-  },
-  {
-   "at": "2026-11-30T19:45:59.861995+05:00",
-   "words": [
-    "chain",
-    "expands",
-    "finance",
-    "idf",
-    "include",
-    "orders",
-    "program",
-    "purchase",
-    "supply"
-   ],
-   "headline": "IDF expands supply chain finance program to include purchase orders"
-  },
-  {
-   "at": "2026-11-30T19:46:01.026731+05:00",
-   "words": [
-    "countries",
-    "israel",
-    "mexico",
-    "other",
-    "rapporteur",
-    "sever",
-    "ties",
-    "urges"
-   ],
-   "headline": "UN rapporteur urges Mexico, other countries to sever ties with Israel"
-  },
-  {
    "at": "2026-11-30T20:07:37.737895+05:00",
    "words": [
     "705",
@@ -27759,6 +27611,25 @@
     "trophy"
    ],
    "headline": "Sanju Samson dropped from India hours after golden duck in Syed Mushtaq Ali Trophy"
+  },
+  {
+   "at": "2026-12-04T19:47:48.175331+05:00",
+   "words": [
+    "accused",
+    "accuses",
+    "club",
+    "detainees",
+    "dog",
+    "giving",
+    "israel",
+    "outbreak",
+    "palestinian",
+    "prisoners",
+    "providing",
+    "scabies",
+    "shampoo"
+   ],
+   "headline": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak"
   }
  ],
  "published": [
@@ -28954,6 +28825,10 @@
   {
    "at": "2026-12-04T19:22:01.142660+05:00",
    "page": "library:shehbaz-sharif-1.png"
+  },
+  {
+   "at": "2026-12-04T19:48:13.371338+05:00",
+   "page": "https://pixabay.com/photos/prison-jail-dark-creepy-lockup-1331203/"
   }
  ],
  "drip_until": "2026-12-04T20:00:34.047016+05:00",
