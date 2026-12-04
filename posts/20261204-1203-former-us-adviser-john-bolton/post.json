@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "five years in prison",
   "caption": "Former US national security adviser John Bolton faces sentencing after pleading guilty to violating the Espionage Act. 🏛️\n\nAccording to Al Jazeera, federal prosecutors are seeking a five year prison sentence for the 78 year old, who admitted to mishandling classified information and allowing a suspected Iran linked hacker to access sensitive US intelligence.\n\nBolton is scheduled to appear before US District Judge Theodore Chuang at a federal courthouse in Greenbelt, Maryland, according to Al Jazeera and AP News reports.\n\nBolton’s lawyers are seeking probation, arguing that imprisonment could leave him vulnerable to assassination threats from Iran, while prosecutors maintain he can be adequately protected in prison.\n\nUnder a plea agreement reached earlier this year, prosecutors agreed not to seek more than five years, and Bolton has also agreed to pay a 2.25 million dollar fine and undergo intelligence debriefings.\n\nDo you think John Bolton should face prison time for mishandling classified documents? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #JohnBolton #USPolitics #EspionageAct\n\n📸 Warren LeMay from Cincinnati, OH, United States / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T12:03+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 321,
   "decided_at": "2026-12-04T12:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186557406988633",
+      "post_id": "790959357430859_122186557430988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186557406988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932775535_122186557412988633_5677174493664718678_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGNSnHnNDfHfHltIqKBxpeJqtP-Cl3KmcKq0_4KXcqZwuQtjZa2ZunIrd9SGt2tIKENolwNzMUq7bR0R0DFZpiK&_nc_ohc=GuX_JSgcqYYQ7kNvwFEQwdo&_nc_oc=Adqwgk5E6Ms1fFVs65aXXnrxbieKtPaOUhebOCN69z24Lg2TDPcNqSjmU5n3auJ0azw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Fj36Cwddga3E5M0ZXneTbA&_nc_tpa=Q5bMBQIe0-jlpdxRUcDybH62uavkfyJPv028EAsQgfTh79BCc7f-9YVaQubyliCZNkJx30YYKTjQwF1T9A&oh=00_AQUfvKMORf-w_7PxaLgWTpctYkY2wUejPbw7cg1tDLdAfQ&oe=6B183FF7"
+    },
+    "instagram": {
+      "media_id": "18216950593364793",
+      "permalink": "https://www.instagram.com/p/DghOdUYGOtT/"
+    },
+    "story": {
+      "media_id": "17970581760230784"
+    }
+  },
+  "published_at": "2026-12-04T13:00+05:00"
 }
