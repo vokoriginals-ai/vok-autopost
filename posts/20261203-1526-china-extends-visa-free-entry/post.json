@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "visa free entry",
   "caption": "China has announced an extension of visa free entry for citizens of Saudi Arabia. According to Gulf News, the policy will remain in place until the end of 2028. This move aims to further strengthen diplomatic and travel ties between the two nations. What other countries should offer visa free travel next? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n\n#Vok #VokOriginals #China #SaudiArabia #Travel\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-03T15:27+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 298,
   "decided_at": "2026-12-03T15:42+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186532614988633",
+      "post_id": "790959357430859_122186532638988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186532614988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/934056279_122186532620988633_5568067851471880800_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGro490pQwa1j0mxXX612GUv9z2QRW7k5e_3PZBFbuTl7SAX1Z8ZaGEQsRh58NBnsfEZYLfvTjdl1qV4BtUK9HT&_nc_ohc=bQP5OnIoKSAQ7kNvwFUDWxd&_nc_oc=AdqMD_TaUpIIRfTjMjLYCFE5JYd7yaCoAAysbWxbbdfps_Kmcr9He5fKPiEJIj-PuGQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=xAbhGm8iHv_Giiu-XKZO0Q&_nc_tpa=Q5bMBQJCqA6154GR29rASnkJEXVhuuaBoLJwXg-dyIIPg6D4XRMpAtPAqvxpi1o7mE20gP8AmHqRCUSE2g&oh=00_AQUYBIpDZ8IxI_s9ZZw1RhdbEb0F3CSqD-qUJLZVmgT-rw&oe=6B17DCA1"
+    },
+    "instagram": {
+      "media_id": "17900374251418863",
+      "permalink": "https://www.instagram.com/p/DggipgbDS5l/"
+    },
+    "story": {
+      "media_id": "18086320883361503"
+    }
+  },
+  "published_at": "2026-12-04T06:37+05:00"
 }
