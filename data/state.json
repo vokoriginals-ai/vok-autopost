@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T18:18:36.159773+05:00",
-   "words": [
-    "british",
-    "ended",
-    "households",
-    "iran",
-    "must",
-    "squeezing",
-    "war"
-   ],
-   "headline": "The Iran war is squeezing British households. It must be ended"
-  },
-  {
-   "at": "2026-11-30T18:18:37.324693+05:00",
-   "words": [
-    "changing",
-    "film",
-    "industry",
-    "mini",
-    "think",
-    "way",
-    "you"
-   ],
-   "headline": "Mini op-ed: AI is changing the film industry but not in the way you think"
-  },
-  {
-   "at": "2026-11-30T18:18:38.413808+05:00",
-   "words": [
-    "abdulaziz",
-    "beauty",
-    "concludes",
-    "contest",
-    "falcon",
-    "festival",
-    "king"
-   ],
-   "headline": "Falcon beauty contest concludes at King Abdulaziz Falcon Festival"
-  },
-  {
-   "at": "2026-11-30T18:18:40.186993+05:00",
-   "words": [
-    "action",
-    "alleged",
-    "government",
-    "iraqi",
-    "kurdish",
-    "legal",
-    "officials",
-    "oil",
-    "panel",
-    "smuggling",
-    "urges"
-   ],
-   "headline": "Iraqi government panel urges legal action against Kurdish officials over alleged oil smuggling"
-  },
-  {
-   "at": "2026-11-30T18:18:41.085738+05:00",
-   "words": [
-    "campaign",
-    "dubai",
-    "gdrfa",
-    "launches",
-    "promote",
-    "tolerance",
-    "unity"
-   ],
-   "headline": "GDRFA Dubai launches campaign to promote tolerance and unity"
-  },
-  {
-   "at": "2026-11-30T18:18:42.054479+05:00",
-   "words": [
-    "baseless",
-    "calls",
-    "china",
-    "claims",
-    "denies",
-    "gujarat",
-    "operation",
-    "satellite",
-    "sindoor",
-    "spying",
-    "study"
-   ],
-   "headline": "China denies satellite spying over Gujarat during Operation Sindoor, calls study claims 'baseless'"
-  },
-  {
-   "at": "2026-11-30T18:18:43.716378+05:00",
-   "words": [
-    "attack",
-    "bank",
-    "cyber",
-    "financial",
-    "ghana",
-    "limits",
-    "system",
-    "targeting",
-    "withdrawals"
-   ],
-   "headline": "Ghana limits bank withdrawals over cyber-attack targeting financial system"
-  },
-  {
-   "at": "2026-11-30T18:18:44.460513+05:00",
-   "words": [
-    "changes",
-    "doesn't",
-    "investing"
-   ],
-   "headline": "Watch: What AI changes about investing, and what it doesn't"
-  },
-  {
-   "at": "2026-11-30T18:18:45.772527+05:00",
-   "words": [
-    "abu",
-    "challenges",
-    "culture",
-    "dhabi",
-    "global",
-    "innovators",
-    "invites",
-    "solve",
-    "tourism"
-   ],
-   "headline": "Abu Dhabi invites global innovators to solve culture and tourism challenges"
-  },
-  {
    "at": "2026-11-30T18:40:04.833158+05:00",
    "words": [
     "appeal",
@@ -27897,6 +27772,137 @@
     "strait"
    ],
    "headline": "Why are attacks intensifying in the Strait of Hormuz and what’s next?"
+  },
+  {
+   "at": "2026-12-04T18:16:04.911299+05:00",
+   "words": [
+    "deputy",
+    "foreign",
+    "minister",
+    "rkiye's",
+    "russia",
+    "there",
+    "ukraine",
+    "war",
+    "winner"
+   ],
+   "headline": "No winner in Russia-Ukraine war, says Türkiye's deputy foreign minister"
+  },
+  {
+   "at": "2026-12-04T18:16:33.029373+05:00",
+   "words": [
+    "country",
+    "exclusive",
+    "family",
+    "firms",
+    "heat",
+    "investing",
+    "journalist",
+    "killed",
+    "syria",
+    "turns"
+   ],
+   "headline": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country"
+  },
+  {
+   "at": "2026-12-04T18:17:02.385044+05:00",
+   "words": [
+    "alone",
+    "bennett",
+    "ends",
+    "gambles",
+    "israel",
+    "power"
+   ],
+   "headline": "Israel’s Bennett gambles for power and ends up alone"
+  },
+  {
+   "at": "2026-12-04T18:19:07.652609+05:00",
+   "words": [
+    "bus",
+    "cousin",
+    "crash",
+    "death",
+    "expat",
+    "indian",
+    "khaimah",
+    "ras",
+    "silent",
+    "struggle",
+    "truck"
+   ],
+   "headline": "Ras Al Khaimah bus-truck crash: Indian expat’s days of silent struggle after cousin’s death"
+  },
+  {
+   "at": "2026-12-04T18:19:34.896788+05:00",
+   "words": [
+    "central",
+    "declares",
+    "emergency",
+    "floods",
+    "landslides",
+    "ngai",
+    "province",
+    "quang",
+    "vietnam"
+   ],
+   "headline": "Vietnam’s central Quang Ngai province declares emergency over floods, landslides"
+  },
+  {
+   "at": "2026-12-04T18:19:43.001373+05:00",
+   "words": [
+    "108",
+    "biennale",
+    "delhi",
+    "heritage",
+    "india",
+    "monuments",
+    "redraw",
+    "route",
+    "take",
+    "three",
+    "visitors"
+   ],
+   "headline": "Three monuments take most of Delhi’s heritage visitors. The India Biennale has 108 days to redraw the route"
+  },
+  {
+   "at": "2026-12-04T18:19:43.787083+05:00",
+   "words": [
+    "bank",
+    "change",
+    "chief",
+    "countering",
+    "creation",
+    "efforts",
+    "emerging",
+    "employment",
+    "focus",
+    "gap",
+    "job",
+    "large",
+    "markets",
+    "projected",
+    "projections",
+    "world",
+    "youth"
+   ],
+   "headline": "World Bank chief says focus is on countering projected youth employment gap in emerging markets"
+  },
+  {
+   "at": "2026-12-04T18:20:12.285927+05:00",
+   "words": [
+    "chip",
+    "cloud",
+    "falls",
+    "openai",
+    "reportedly",
+    "revenue",
+    "short",
+    "slide",
+    "stocks",
+    "target"
+   ],
+   "headline": "Chip, AI cloud stocks slide as OpenAI reportedly falls short of revenue target"
   }
  ],
  "published": [
@@ -29078,6 +29084,10 @@
   {
    "at": "2026-12-04T17:26:46.787510+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:BeirutParliament.jpg"
+  },
+  {
+   "at": "2026-12-04T18:20:50.083299+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Samson_UB1_-_board_-_Microchip_93L46BXI-2146.jpg"
   }
  ],
  "drip_until": "2026-12-04T18:24:04.448399+05:00",
