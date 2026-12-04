@@ -2,80 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T18:40:04.833158+05:00",
-   "words": [
-    "appeal",
-    "case",
-    "court",
-    "financing",
-    "france",
-    "french",
-    "guilty",
-    "libya",
-    "rejects",
-    "sarkozy"
-   ],
-   "headline": "French court rejects Sarkozy’s appeal in Libya financing case"
-  },
-  {
-   "at": "2026-11-30T18:40:06.007695+05:00",
-   "words": [
-    "antonelli",
-    "damage",
-    "fidget",
-    "george",
-    "inspects",
-    "jinxed",
-    "kimi",
-    "mercedes",
-    "qatar",
-    "russell",
-    "seals",
-    "season",
-    "spinner",
-    "sums",
-    "teammate",
-    "win"
-   ],
-   "headline": "George Russell inspects 'fidget spinner' Mercedes damage as Qatar GP \"sums up our season\""
-  },
-  {
-   "at": "2026-11-30T18:40:06.947899+05:00",
-   "words": [
-    "deal",
-    "dubai",
-    "emirates",
-    "expands",
-    "front",
-    "landlords",
-    "monthly",
-    "nbd",
-    "now",
-    "options",
-    "paid",
-    "pay",
-    "payment",
-    "rent",
-    "tenants"
-   ],
-   "headline": "Dubai tenants can now pay rent monthly while landlords are paid up front"
-  },
-  {
-   "at": "2026-11-30T18:40:07.987348+05:00",
-   "words": [
-    "airport",
-    "all",
-    "due",
-    "easyjet",
-    "edinburgh",
-    "incident",
-    "operations",
-    "plane",
-    "suspends"
-   ],
-   "headline": "Edinburgh Airport suspends all operations due to easyJet plane 'incident'"
-  },
-  {
    "at": "2026-11-30T18:40:08.812407+05:00",
    "words": [
     "ate",
@@ -27935,6 +27861,85 @@
     "ukraine"
    ],
    "headline": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine"
+  },
+  {
+   "at": "2026-12-04T18:39:41.555288+05:00",
+   "words": [
+    "china",
+    "german",
+    "next",
+    "polish",
+    "trade",
+    "ukraine",
+    "visit",
+    "woes"
+   ],
+   "headline": "Polish PM, German FM to visit China next week amid Ukraine, trade woes"
+  },
+  {
+   "at": "2026-12-04T18:39:45.967370+05:00",
+   "words": [
+    "backed",
+    "energy",
+    "hungary",
+    "nuclear",
+    "paks",
+    "project",
+    "reassesses",
+    "russian",
+    "shift"
+   ],
+   "headline": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift"
+  },
+  {
+   "at": "2026-12-04T18:39:46.690749+05:00",
+   "words": [
+    "cut",
+    "hands",
+    "hezbollah",
+    "members",
+    "off",
+    "targeting",
+    "threatens",
+    "weapons"
+   ],
+   "headline": "Hezbollah threatens to 'cut off' hands of those targeting its members or weapons"
+  },
+  {
+   "at": "2026-12-04T18:39:50.956089+05:00",
+   "words": [
+    "angered",
+    "china",
+    "flag",
+    "gta"
+   ],
+   "headline": "Why a flag in GTA 6 has angered China"
+  },
+  {
+   "at": "2026-12-04T18:39:51.745644+05:00",
+   "words": [
+    "calls",
+    "conditions",
+    "hormuz",
+    "pre",
+    "return",
+    "rkiye",
+    "war"
+   ],
+   "headline": "Türkiye calls for return to pre-war conditions in Hormuz"
+  },
+  {
+   "at": "2026-12-04T18:39:53.408813+05:00",
+   "words": [
+    "catches",
+    "crew",
+    "fire",
+    "fujairah",
+    "injuries",
+    "ship",
+    "uae's"
+   ],
+   "headline": "Crew injuries as ship catches fire off UAE's Fujairah"
   }
  ],
  "published": [
@@ -29123,7 +29128,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Samson_UB1_-_board_-_Microchip_93L46BXI-2146.jpg"
   },
   {
-   "at": "2026-12-04T18:38:39.240104+05:00",
+   "at": "2026-12-04T18:40:08.067112+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Shipping_vessel_anchored_at_Fujairah_Port_in_UAE.jpg"
   }
  ],
