@@ -2,128 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T02:50:56.433074+05:00",
-   "words": [
-    "derangement",
-    "does",
-    "israel",
-    "outrage",
-    "selective",
-    "such",
-    "syndrome",
-    "syria",
-    "vision",
-    "want",
-    "world"
-   ],
-   "headline": "Israel Derangement Syndrome. Why does world outrage have such selective vision?"
-  },
-  {
-   "at": "2026-12-01T02:50:57.360308+05:00",
-   "words": [
-    "discuss",
-    "guarantees",
-    "officials",
-    "security",
-    "ukraine",
-    "zelenskyy"
-   ],
-   "headline": "Zelenskyy, US, EU officials discuss security guarantees for Ukraine"
-  },
-  {
-   "at": "2026-12-01T02:50:58.362638+05:00",
-   "words": [
-    "among",
-    "country's",
-    "priorities",
-    "programme",
-    "ranks",
-    "return",
-    "rkiye",
-    "strategic",
-    "top"
-   ],
-   "headline": "Türkiye says return to F-35 programme ranks among country's top strategic priorities"
-  },
-  {
-   "at": "2026-12-01T02:51:00.292926+05:00",
-   "words": [
-    "administration",
-    "arizona",
-    "bid",
-    "biden",
-    "court",
-    "denies",
-    "held",
-    "ice",
-    "palestinian",
-    "release",
-    "since"
-   ],
-   "headline": "Arizona court denies bid to release Palestinian held by ICE since Biden administration"
-  },
-  {
-   "at": "2026-12-01T02:51:30.298416+05:00",
-   "words": [
-    "advisory",
-    "business",
-    "china",
-    "issues",
-    "riskier",
-    "saying"
-   ],
-   "headline": "US issues advisory saying China is riskier for business"
-  },
-  {
-   "at": "2026-12-01T02:51:54.532292+05:00",
-   "words": [
-    "control",
-    "human",
-    "limits",
-    "openai",
-    "preserve",
-    "proposes",
-    "superintelligence"
-   ],
-   "headline": "OpenAI proposes limits on superintelligence to preserve human control"
-  },
-  {
-   "at": "2026-12-01T02:51:56.704283+05:00",
-   "words": [
-    "abortion",
-    "bid",
-    "blocks",
-    "ease",
-    "poland",
-    "president",
-    "restrictions"
-   ],
-   "headline": "Poland’s president blocks bid to ease restrictions on abortion"
-  },
-  {
-   "at": "2026-12-01T02:52:33.179084+05:00",
-   "words": [
-    "administration",
-    "china",
-    "companies",
-    "issues",
-    "risks",
-    "trump",
-    "warning"
-   ],
-   "headline": "Trump administration issues new warning to US companies about risks in China"
-  },
-  {
-   "at": "2026-12-01T02:52:34.272171+05:00",
-   "words": [
-    "butler",
-    "great",
-    "real",
-    "world"
-   ],
-   "headline": "The Great Butler and the Real World"
-  },
-  {
    "at": "2026-12-01T03:13:53.313823+05:00",
    "words": [
     "activists",
@@ -27368,7 +27246,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T03:10:19.153387+05:00",
+ "drip_until": "2026-12-05T03:15:30.671839+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
