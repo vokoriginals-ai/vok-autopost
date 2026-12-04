@@ -2,57 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T06:11:31.391579+05:00",
-   "words": [
-    "behind",
-    "continues",
-    "explain",
-    "ferrari",
-    "frustration",
-    "hamilton",
-    "issues",
-    "leclerc",
-    "painful",
-    "qatar",
-    "run",
-    "weaves"
-   ],
-   "headline": "Ferrari frustration continues in Qatar as Leclerc weaves behind Hamilton"
-  },
-  {
-   "at": "2026-11-30T06:11:32.331867+05:00",
-   "words": [
-    "authorities",
-    "caretaker",
-    "church",
-    "homs",
-    "inside",
-    "job",
-    "link",
-    "robbery",
-    "syrian"
-   ],
-   "headline": "Inside job: Syrian authorities link Homs church robbery to caretaker"
-  },
-  {
-   "at": "2026-11-30T06:11:33.924913+05:00",
-   "words": [
-    "end",
-    "give",
-    "package",
-    "proposed",
-    "push",
-    "russia",
-    "trump",
-    "ukraine",
-    "victory",
-    "war",
-    "weapons",
-    "zelenskyy"
-   ],
-   "headline": "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war"
-  },
-  {
    "at": "2026-11-30T06:33:26.424487+05:00",
    "words": [
     "cloud",
@@ -28308,6 +28257,98 @@
     "zin"
    ],
    "headline": "China moves US scholar Min Zin to criminal detention facility, State Dept says"
+  },
+  {
+   "at": "2026-12-04T06:14:04.888987+05:00",
+   "words": [
+    "accessed",
+    "addresses",
+    "affairs",
+    "breach",
+    "confirms",
+    "consular",
+    "data",
+    "delivery",
+    "department",
+    "doordash",
+    "emails",
+    "government",
+    "hackers",
+    "major",
+    "minister's",
+    "names",
+    "office",
+    "prime",
+    "thai"
+   ],
+   "headline": "DoorDash confirms major data breach: Hackers accessed names, emails and delivery addresses"
+  },
+  {
+   "at": "2026-12-04T06:14:06.307903+05:00",
+   "words": [
+    "buffett",
+    "chanukah",
+    "handshake",
+    "jar",
+    "oil",
+    "teach",
+    "warren"
+   ],
+   "headline": "A Handshake and a Jar of Oil: What Warren Buffett Can Teach Us About Chanukah"
+  },
+  {
+   "at": "2026-12-04T06:14:07.755520+05:00",
+   "words": [
+    "baths",
+    "caracalla",
+    "jews",
+    "rome"
+   ],
+   "headline": "The Baths of Caracalla and the Jews of Rome"
+  },
+  {
+   "at": "2026-12-04T06:14:12.142574+05:00",
+   "words": [
+    "among",
+    "best",
+    "differing",
+    "emerging",
+    "form",
+    "government",
+    "lawmakers",
+    "opinions",
+    "way",
+    "yashar"
+   ],
+   "headline": "Differing opinions said emerging among Yashar lawmakers about best way to form government"
+  },
+  {
+   "at": "2026-12-04T06:14:16.215829+05:00",
+   "words": [
+    "agent",
+    "aikman",
+    "espn",
+    "going",
+    "gone",
+    "returning",
+    "season"
+   ],
+   "headline": "Agent: Aikman “gone after the season’s over. He’s not going to be returning to ESPN.\""
+  },
+  {
+   "at": "2026-12-04T06:14:18.189141+05:00",
+   "words": [
+    "affair",
+    "both",
+    "ceo",
+    "faces",
+    "nvidia",
+    "parties",
+    "rebuke",
+    "ridicule",
+    "scandal"
+   ],
+   "headline": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal"
   }
  ],
  "published": [
