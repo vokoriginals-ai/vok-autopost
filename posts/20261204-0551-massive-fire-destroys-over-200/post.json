@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "over 200 homes",
   "caption": "A devastating fire left hundreds of people without shelter after sweeping through a community in the Philippines. 🔥\n\nAccording to Anadolu, a massive fire destroyed over 200 homes in the Parola community located in Manila.\n\nEmergency services and local authorities responded to the blaze, which tore rapidly through the densely populated residential area.\n\nDetails regarding casualties or the exact cause of the fire were not immediately available in the initial reports.\n\nWhat measures should cities take to prevent such devastating community fires? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ManilaFire #PhilippinesNews #BreakingNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T05:52+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM3lCMEV5UVhSSW9kYnZsUG5qdmU5S0RMbndkTkw4TVdsc1RhQmFJdlZEMlJjZ3UtQUNNTnl2OWNDaXMyTUNlaGI0dE5jVVJPaEFJNUlHSVNUejhSSzcyNlJnalpIcWVuYmk0eTNtOW1ia0E4RG05QmNBeUlTZ3FrcTZvOVM2bGpJVE1NNDhSRy0taS1jNUhVZ0tWeXJOMWJtcnFZXzVZSTRJelVSQUR6MzZRdG1ucW96elhGRFc4cjRpbFl6TlE?oc=5"
   ],
-  "issue": 319
+  "issue": 319,
+  "decided_at": "2026-12-04T06:03+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186528858988633",
+      "post_id": "790959357430859_122186528882988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186528858988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928814683_122186528864988633_6563492203444449875_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFMNiZaWsCiBu9xAZubvIcHfdv6NLIzPfF92_o0sjM98QNc88t1R_w_DtDrEMnztT6abtMn1aenv24prE72_IPS&_nc_ohc=823l3RzIpLcQ7kNvwFsr5U3&_nc_oc=AdqLVANcyrVo0BhBrtTz1rw6G2r19oVbDYQJBuo1P6mMqZcAC12VZ_FVqP4bCGuEicI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=RvsezOm41_FTh-RsVyj7wg&_nc_tpa=Q5bMBQL8KiDpubwXJEiGsgTZ_Fp-n9bMequmZYArutDgOG7Gqi76t7u5OHQjGhhLJESqjSX46Wx0qCM7ag&oh=00_AQUuuRgxOPQsQN60wI-hkSpcDlEylS_KQ9l1GNyNPId2LA&oe=6B17CC0F"
+    },
+    "instagram": {
+      "media_id": "18184587616439888",
+      "permalink": "https://www.instagram.com/p/DggesJxnEwx/"
+    },
+    "story": {
+      "media_id": "17942326434404627"
+    }
+  },
+  "published_at": "2026-12-04T06:03+05:00"
 }
