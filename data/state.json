@@ -2,143 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T19:23:18.215318+05:00",
-   "words": [
-    "amodei",
-    "anthropic",
-    "ceo",
-    "improving",
-    "itself",
-    "limit",
-    "outlines",
-    "plan",
-    "put",
-    "speed"
-   ],
-   "headline": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself"
-  },
-  {
-   "at": "2026-11-30T19:23:19.461282+05:00",
-   "words": [
-    "breaking",
-    "burglary",
-    "guilty",
-    "home",
-    "kate's",
-    "men",
-    "norfolk",
-    "plead",
-    "two",
-    "william"
-   ],
-   "headline": "Two men plead guilty to burglary after breaking into William and Kate's Norfolk home"
-  },
-  {
-   "at": "2026-11-30T19:23:20.863287+05:00",
-   "words": [
-    "afp",
-    "arrests",
-    "france",
-    "general",
-    "lebanon",
-    "official",
-    "security",
-    "syria",
-    "wanted"
-   ],
-   "headline": "Lebanon arrests Syria ex-general wanted by France: security official to AFP"
-  },
-  {
-   "at": "2026-11-30T19:23:44.125297+05:00",
-   "words": [
-    "among",
-    "award",
-    "bodour",
-    "book",
-    "emiratis",
-    "five",
-    "longlisted",
-    "qasimi",
-    "sheikh",
-    "sheikha",
-    "zayed"
-   ],
-   "headline": "Sheikha Bodour Al Qasimi among five Emiratis longlisted for Sheikh Zayed Book Award"
-  },
-  {
-   "at": "2026-11-30T19:23:44.919238+05:00",
-   "words": [
-    "ardent",
-    "defeat",
-    "europe's",
-    "one",
-    "palestine",
-    "removes",
-    "sanchez",
-    "supporters"
-   ],
-   "headline": "Sanchez defeat removes one of Europe's most ardent Palestine supporters"
-  },
-  {
-   "at": "2026-11-30T19:23:45.806302+05:00",
-   "words": [
-    "deadlock",
-    "ending",
-    "kristersson",
-    "minister",
-    "parliament",
-    "prime",
-    "reelects",
-    "swedish",
-    "ulf"
-   ],
-   "headline": "Swedish parliament reelects Ulf Kristersson as prime minister, ending 78-day deadlock"
-  },
-  {
-   "at": "2026-11-30T19:23:47.000647+05:00",
-   "words": [
-    "higher",
-    "open",
-    "run",
-    "set",
-    "steadies",
-    "stocks",
-    "trade",
-    "volatile"
-   ],
-   "headline": "US stocks set for higher open as AI trade steadies after volatile run"
-  },
-  {
-   "at": "2026-11-30T19:23:48.190144+05:00",
-   "words": [
-    "aviv",
-    "breaks",
-    "court",
-    "detainees",
-    "district",
-    "evacuated",
-    "fire",
-    "tel"
-   ],
-   "headline": "Fire breaks out at Tel Aviv District Court, over 60 detainees evacuated: Report"
-  },
-  {
-   "at": "2026-11-30T19:24:13.891340+05:00",
-   "words": [
-    "austria's",
-    "diplomat",
-    "fears",
-    "killed",
-    "left",
-    "people",
-    "russia",
-    "stateless",
-    "ties",
-    "top"
-   ],
-   "headline": "'I have not killed people': Austria's ex-top diplomat fears being left stateless over Russia ties"
-  },
-  {
    "at": "2026-11-30T19:45:27.081312+05:00",
    "words": [
     "africa",
@@ -27840,10 +27703,65 @@
     "remains"
    ],
    "headline": "More infant remains recovered at former mother-and-babies home"
+  },
+  {
+   "at": "2026-12-04T19:28:58.542159+05:00",
+   "words": [
+    "000",
+    "added",
+    "boom",
+    "construction",
+    "creates",
+    "economy",
+    "factory",
+    "falls",
+    "jobs",
+    "likely",
+    "loses",
+    "november",
+    "solid",
+    "unemployment",
+    "unexpectedly",
+    "work"
+   ],
+   "headline": "US economy unexpectedly loses 6,000 jobs in November as unemployment falls to 4%"
+  },
+  {
+   "at": "2026-12-04T19:29:21.520557+05:00",
+   "words": [
+    "charles",
+    "existential",
+    "head",
+    "iii",
+    "king",
+    "leaders",
+    "principles",
+    "risks",
+    "tackle",
+    "tech",
+    "unveil"
+   ],
+   "headline": "King Charles III and tech leaders unveil 10 principles to tackle existential risks of AI"
+  },
+  {
+   "at": "2026-12-04T19:30:14.407688+05:00",
+   "words": [
+    "ali",
+    "dropped",
+    "duck",
+    "golden",
+    "hours",
+    "india",
+    "mushtaq",
+    "samson",
+    "sanju",
+    "syed",
+    "trophy"
+   ],
+   "headline": "Sanju Samson dropped from India hours after golden duck in Syed Mushtaq Ali Trophy"
   }
  ],
  "published": [
-  "2026-11-30T19:29+05:00",
   "2026-11-30T20:29+05:00",
   "2026-11-30T21:34+05:00",
   "2026-11-30T22:38+05:00",
