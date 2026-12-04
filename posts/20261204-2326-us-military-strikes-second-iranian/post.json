@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "second Iranian sea drone",
   "caption": "The US military struck an Iranian sea drone attempting to lay mines in the strategic Strait of Hormuz. 🌊\n\nAccording to US Central Command, American forces destroyed the unmanned vessel after it was launched from Iran central coastal region. This marks the second time US forces have thwarted an Iranian mine laying threat in the span of a week.\n\nCentcom stated that international transit lanes through the Strait of Hormuz remain clear of sea mines. The US military continues to monitor regional waters to protect freedom of navigation following the incidents.\n\nAre these rising tensions likely to spark a wider conflict in the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #StraitOfHormuz #USIran #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T23:26+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/us-hits-second-iranian-sea-drone-week-attempting-mine-hormuz"
   ],
-  "issue": 349
+  "issue": 349,
+  "decided_at": "2026-12-04T23:37+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186614256988633",
+      "post_id": "790959357430859_122186614280988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186614256988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/930207225_122186614262988633_617441157047412787_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHXpBxbfcmPxXRSVunsU9yj-Y81GU9njNH5jzUZT2eM0R4LsjULd7aGgE_rzLg8NW7DckVqRsVKxGU2K_fMBgMK&_nc_ohc=NZvAueXKGi8Q7kNvwGumJae&_nc_oc=AdpEjYcHeV0HJddkKAnty4VYxbjR5pYyxgvekNjS64VStNys51Ah5gUPB3BA0rWf_9I&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=chMj_JFm1b4ljG46VY1KrQ&_nc_tpa=Q5bMBQJf27zmbwIJPmYRagptI0dCOMCfR9wy-evOzrlihBiFvN86kHlnGwc2WV2hEXd57QxCEl25oLE-MA&oh=00_AQW_-pyc1hUCqAqcmrY49pfVGFfqGbOOhBC2FbCK5ryQaQ&oe=6B18DC56"
+    },
+    "instagram": {
+      "media_id": "17882302086565250",
+      "permalink": "https://www.instagram.com/p/DgiXVg6o_u0/"
+    },
+    "story": {
+      "media_id": "18207500071376480"
+    }
+  },
+  "published_at": "2026-12-04T23:37+05:00"
 }
