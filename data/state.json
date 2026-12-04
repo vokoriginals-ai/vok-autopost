@@ -2,94 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T09:13:49.455990+05:00",
-   "words": [
-    "cities",
-    "ecuador",
-    "elections",
-    "eyes",
-    "key",
-    "local",
-    "noboa",
-    "president",
-    "turnout",
-    "wraps"
-   ],
-   "headline": "Ecuador wraps up local elections with over 80% turnout as President Noboa eyes key cities"
-  },
-  {
-   "at": "2026-11-30T09:13:50.815888+05:00",
-   "words": [
-    "alleged",
-    "attack",
-    "bullying",
-    "demand",
-    "dies",
-    "indonesians",
-    "justice",
-    "teen"
-   ],
-   "headline": "Indonesians demand justice after teen dies in alleged bullying attack"
-  },
-  {
-   "at": "2026-11-30T09:13:51.763268+05:00",
-   "words": [
-    "blood",
-    "brutal",
-    "championship",
-    "chess",
-    "draws",
-    "gukesh",
-    "overeagerness",
-    "pays",
-    "price",
-    "sindarov",
-    "world"
-   ],
-   "headline": "Gukesh pays brutal price for overeagerness as Sindarov draws first blood in World Chess Championship"
-  },
-  {
-   "at": "2026-11-30T09:13:52.753233+05:00",
-   "words": [
-    "data",
-    "decline",
-    "focus",
-    "gold",
-    "jobs",
-    "monthly",
-    "poised",
-    "shifts",
-    "third"
-   ],
-   "headline": "Gold poised for third monthly decline as focus shifts to US jobs data"
-  },
-  {
-   "at": "2026-11-30T09:13:53.555009+05:00",
-   "words": [
-    "dogs",
-    "fight",
-    "gangs",
-    "haitian",
-    "join",
-    "robot"
-   ],
-   "headline": "Robot dogs join the fight against Haitian gangs"
-  },
-  {
-   "at": "2026-11-30T09:13:54.319678+05:00",
-   "words": [
-    "bright",
-    "bullish",
-    "gold's",
-    "likely",
-    "outlook",
-    "rebound",
-    "remains",
-    "slow"
-   ],
-   "headline": "Gold's bullish outlook remains bright, but rebound likely to be slow"
-  },
-  {
    "at": "2026-11-30T09:23:19.385231+05:00",
    "words": [
     "china",
@@ -29571,7 +29483,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p2.jpg"
   }
  ],
- "drip_until": "2026-12-04T09:29:01.678141+05:00",
+ "drip_until": "2026-12-04T09:35:26.623689+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
