@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "four billion barrels",
   "caption": "Iraq just announced a major new oil discovery holding billions of barrels near its border with Saudi Arabia 🛢️\n\nAccording to Middle East Monitor, Iraqi officials reported finding up to 4 billion barrels in estimated oil reserves in the border region.\n\nThe significant energy find adds substantial potential to the country's existing petroleum wealth and regional energy output.\n\nWhat does this massive discovery mean for regional energy markets and oil prices down the road? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #IraqOil #EnergyNews #SaudiBorder\n\n📸 ---=XEON=--- / Wikimedia Commons (CC BY 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T13:57+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 329,
   "decided_at": "2026-12-04T14:23+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186601836988633",
+      "post_id": "790959357430859_122186601860988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186601836988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936806239_122186601842988633_5927573616384916534_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG8CYGyYcj1br-XwNnSKhWeLsffjaS-bUYux9-NpL5tRrpyQ5n5HXUdC0akcMvX6-utA09Fq-g-iWl8OWK3-kGO&_nc_ohc=yobFoQyKwVEQ7kNvwHCzBv1&_nc_oc=Adr8zQF-cZLD7auxRtK6jHCXi3HfKpMXCeVSHazz-sQBqzrGtx_OvX43oN2PtmStb90&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=oNs0cWFiMpXa59l2flnukg&_nc_tpa=Q5bMBQKPnmn6v6dNpliBDhnZZ3ii68-gJEpaxO6UNHqVDHfZPpcvrDJSdLLp7aD0zeAE-j2i7a00IRSv1Q&oh=00_AQWcnXnjGHiR8g0yyHCDBR65R-SpGLdef3P4tO01YTIogQ&oe=6B18BEAD"
+    },
+    "instagram": {
+      "media_id": "18119069915179318",
+      "permalink": "https://www.instagram.com/p/DgiIR1WDzWB/"
+    },
+    "story": {
+      "media_id": "18125420110942559"
+    }
+  },
+  "published_at": "2026-12-04T21:25+05:00"
 }
