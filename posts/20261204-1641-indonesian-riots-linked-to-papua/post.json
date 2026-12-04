@@ -1,0 +1,36 @@
+{
+  "headline": "Indonesian riots linked to Papua independence ambitions k!ll 64 people and displace thousands",
+  "label": "BREAKING",
+  "highlight": "k!ll 64 people",
+  "caption": "Devastating riots across Indonesia leave dozens de@d and thousands displaced after a student dormitory attack. 💔\n\nAccording to police, two days of violence linked to Papua independence ambitions k!lled 64 people across multiple cities. The unrest erupted after an attack on a university residence for Papuan students in Kendari.\n\nNational police spokesman Johnny Isir stated that most de@ths occurred in Wamena town, while thousands of residents fled their homes following clashes and arson attacks. Officials reported that more than 270 buildings were damaged during the unrest.\n\nPresident Prabowo Subianto extended his condolences to victims relatives and ordered security forces to restore order and protect the public. Amnesty International called on authorities to protect human rights and prevent further loss of life.\n\nHow can governments better address long running regional conflicts before they erupt into violence? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Indonesia #Papua #Riots",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-04T16:42+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Prabowo Subianto",
+    "event": [
+      "Papua Indonesia",
+      "Jakarta police"
+    ],
+    "ideas": [
+      "protest smoke in city street",
+      "security forces on patrol",
+      "displaced families in temporary shelter"
+    ]
+  },
+  "sources_named": [
+    "Dawn"
+  ],
+  "source_links": [
+    "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands"
+  ],
+  "issue": 335
+}
