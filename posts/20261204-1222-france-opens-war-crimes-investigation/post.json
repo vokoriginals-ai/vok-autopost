@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "war crimes investigation",
   "caption": "France has officially opened an investigation into a former adviser to Bashar al Assad regarding war crimes. 🇫🇷\n\nAccording to Reuters, the investigation focuses on an individual named Hassan and follows questions surrounding accountability for past actions in Syria.\n\nArab News reports that legal experts are examining whether potential extraditions could finally unlock justice for victims of chemical attacks.\n\nAuthorities have not yet released full details on the specific charges or the timeline of the upcoming legal proceedings.\n\nWhat steps should international courts take next to deliver justice for victims in Syria? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #France #WarCrimes\n\n📸 MarcJP46 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T12:24+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 322,
   "decided_at": "2026-12-04T12:43+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186566448988633",
+      "post_id": "790959357430859_122186566472988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186566448988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935740333_122186566454988633_5624920913851334375_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE0atvjNPxA5uujt66NcRZepJT4pV3RHpGklPilXdEekZ9729xveIDg-Zr-LEPd_FAQaV_VJ9D_YGJmjNcJD8xp&_nc_ohc=RjP8zgZQWFgQ7kNvwG3YJ4a&_nc_oc=AdqN2tfsW7f9XZ2ucJKJSDUDdLajCWMEkjXxbkIiBH3VaW9cbQuBxDXtr7EYQh11MQY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=sMBVBlVt0Eodj_9q4aktdg&_nc_tpa=Q5bMBQKv5rb3BhnOpyEuJqV9c4vzGDF201gc5jzUqzbNcVqgYKmay1DsRLW4bpmIkodmDCMSbcDc46tb0w&oh=00_AQXFtqDP84OsiCFfIZ_JTAy2nI2xaag9C3dvIHzOixKNhw&oe=6B1869C6"
+    },
+    "instagram": {
+      "media_id": "17993957844076538",
+      "permalink": "https://www.instagram.com/p/DgharFTmNIS/"
+    },
+    "story": {
+      "media_id": "17892711486621551"
+    }
+  },
+  "published_at": "2026-12-04T14:47+05:00"
 }
