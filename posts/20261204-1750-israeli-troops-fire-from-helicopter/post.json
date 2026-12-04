@@ -1,0 +1,39 @@
+{
+  "headline": "Israeli troops fire from helicopter at armed suspects approaching Syrian buffer zone",
+  "label": "BREAKING",
+  "highlight": "fire from helicopter",
+  "caption": "Israeli forces have engaged armed suspects in southern Syria. 🚁\n\nIsraeli troops identified unidentified armed suspects approaching the buffer zone in southern Syria, according to reports citing the military.\n\nForces fired at the suspects from a helicopter amid an active gunfight, according to reports by The Times of Israel.\n\nIsraeli troops are currently searching the area for the suspects, while further details regarding the outcome have not yet been confirmed.\n\nWhat do you think about these developments in southern Syria? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #IDF #MiddleEast",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-04T17:50+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "military helicopter Syria",
+      "Syria border buffer zone"
+    ],
+    "ideas": [
+      "military helicopter in sky",
+      "border buffer zone patrol",
+      "armed soldiers searching area"
+    ]
+  },
+  "sources_named": [
+    "The Jerusalem Post",
+    "Times of Israel"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGtDaDQ4dHQ3WWtqU09ja1lja2tZRllxVUlON0ZHQ0lHMUpjWXp6dUstdmJxUXJwOFdPd1hzemYxM1ZWWF9Eel95ZVRtQ3lUV3NZX3dRRDBlNmNfZTZMV2oxeUFNMF9xTGt1bHdkcUc1d29sbDIyeERSUk1kMUo1WlI4Um5xSDZWcnI1ZEVqYWVjMWVJQktUYWpmbE9fM0NBMlExaW1hZjA4NnAybWViaTlyMXZWZE5wQ1Axb1ZB?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXNtbWFoVlNqNnJzVTdxQS02aWxuaHM4VWI2eWJOUV91NEpHb2tVQXViQjlmeU1fcE9raW9HMEZCczRleTFZSTNRaXFLbHNXajhJMWE1NGpfcHRSanJvUC1HUE42TnpnTHR5dTJSSU1Pb004WmN5SWtJMVpKUlhLa2hvX21BaWgwZG1uVVlvcFpUSVJnRzRkVjgzYTU2VlVJVFU1UmxLdnRCdnVONDFxaGl3?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1icTZadEtpeE95Z1hWWmg4MEcwSzdaTnJ0RzhCTEdUMnFneGpRTVl3UjRPcGxJYXlBcW5lUndubVFEUlNPNWxtSTEtLXpCeGRrdUpLMHA5SS0xUzl5ZmJmelNmS01yYUNrYnYxTEh3?oc=5"
+  ],
+  "issue": 338
+}
