@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T15:32:05.612002+05:00",
-   "words": [
-    "any",
-    "approach",
-    "force",
-    "israel",
-    "lebanon",
-    "peacekeeping",
-    "post",
-    "pragmatic",
-    "spoil",
-    "trying",
-    "unifil"
-   ],
-   "headline": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?"
-  },
-  {
-   "at": "2026-11-30T15:32:07.127909+05:00",
-   "words": [
-    "600",
-    "960",
-    "bombs",
-    "drone",
-    "drones",
-    "elite",
-    "fires",
-    "firstpost",
-    "russia",
-    "targets",
-    "ukraine",
-    "unit"
-   ],
-   "headline": "Russia Fires 1,960 Drones and 1,600 Bombs, Ukraine Targets Elite Drone Unit | Firstpost Live | 4K"
-  },
-  {
-   "at": "2026-11-30T15:32:10.297514+05:00",
-   "words": [
-    "agrees",
-    "crude",
-    "depleted",
-    "help",
-    "japan",
-    "replenish",
-    "stockpiles",
-    "uae"
-   ],
-   "headline": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles"
-  },
-  {
-   "at": "2026-11-30T15:32:15.454766+05:00",
-   "words": [
-    "affects",
-    "body",
-    "drinking",
-    "here's",
-    "less",
-    "water",
-    "winter"
-   ],
-   "headline": "Drinking less water in winter? Here's how it affects your body"
-  },
-  {
-   "at": "2026-11-30T15:32:17.676639+05:00",
-   "words": [
-    "2026",
-    "arabia",
-    "awards",
-    "best",
-    "celebrates",
-    "dana",
-    "designer",
-    "dressed",
-    "fashion",
-    "palestinian",
-    "riad",
-    "stars",
-    "trust",
-    "win"
-   ],
-   "headline": "6 best-dressed stars at the Fashion Trust Arabia Awards 2026"
-  },
-  {
-   "at": "2026-11-30T15:32:20.419603+05:00",
-   "words": [
-    "backed",
-    "billion",
-    "fund",
-    "nvidia",
-    "quantum",
-    "raising",
-    "riverlane",
-    "start",
-    "valued"
-   ],
-   "headline": "Nvidia-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising"
-  },
-  {
-   "at": "2026-11-30T15:32:22.312146+05:00",
-   "words": [
-    "alleged",
-    "arrested",
-    "gang",
-    "holon",
-    "minor",
-    "rape",
-    "several",
-    "teens"
-   ],
-   "headline": "Several teens arrested over alleged gang rape of minor in Holon"
-  },
-  {
-   "at": "2026-11-30T15:32:24.434745+05:00",
-   "words": [
-    "000",
-    "clock",
-    "defence",
-    "firms",
-    "readiness",
-    "ticks",
-    "wait",
-    "war"
-   ],
-   "headline": "UK defence firms wait as 1,000-day war-readiness clock ticks"
-  },
-  {
    "at": "2026-11-30T15:32:26.659943+05:00",
    "words": [
     "activates",
@@ -28112,6 +27987,87 @@
     "security"
    ],
    "headline": "Japanese, Australian and Philippine defense chiefs discuss security environment in Indo-Pacific"
+  },
+  {
+   "at": "2026-12-04T15:30:33.228372+05:00",
+   "words": [
+    "hanukkah",
+    "meditation",
+    "men",
+    "shamash"
+   ],
+   "headline": "Be the Shamash: A Hanukkah Meditation for Men"
+  },
+  {
+   "at": "2026-12-04T15:30:41.617202+05:00",
+   "words": [
+    "arriving",
+    "body",
+    "found",
+    "grave",
+    "months",
+    "shallow",
+    "woman's",
+    "woodland"
+   ],
+   "headline": "Woman's body found in woodland shallow grave months after arriving in UK"
+  },
+  {
+   "at": "2026-12-04T15:30:43.095171+05:00",
+   "words": [
+    "britain's",
+    "colonial",
+    "councils",
+    "declaring",
+    "legacy",
+    "perpetuate",
+    "racism",
+    "zionism"
+   ],
+   "headline": "UK councils declaring 'Zionism is not racism' perpetuate Britain's colonial legacy"
+  },
+  {
+   "at": "2026-12-04T15:30:44.167986+05:00",
+   "words": [
+    "actress",
+    "bollywood",
+    "expressions",
+    "eyesight",
+    "jokes",
+    "kajol",
+    "khan's",
+    "missing",
+    "reveals",
+    "rukh",
+    "shah",
+    "struggle"
+   ],
+   "headline": "Bollywood actress Kajol reveals eyesight struggle, jokes about missing Shah Rukh Khan's expressions"
+  },
+  {
+   "at": "2026-12-04T15:30:52.964659+05:00",
+   "words": [
+    "death",
+    "democracy",
+    "flouts",
+    "israel",
+    "justice",
+    "law",
+    "penalty"
+   ],
+   "headline": "Israel’s New Death Penalty Law Flouts Justice — and Democracy"
+  },
+  {
+   "at": "2026-12-04T15:32:05.810111+05:00",
+   "words": [
+    "genocide",
+    "myanmar",
+    "protest",
+    "rohingya",
+    "ruling",
+    "thousands"
+   ],
+   "headline": "Thousands protest in Myanmar against Rohingya genocide ruling"
   }
  ],
  "published": [
@@ -29279,6 +29235,10 @@
   {
    "at": "2026-12-04T14:46:40.821688+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg"
+  },
+  {
+   "at": "2026-12-04T15:32:24.930370+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_against_military_coup_(9_Feb_2021,_Hpa-An,_Kayin_State,_Myanmar)_(1).jpg"
   }
  ],
  "drip_until": "2026-12-04T15:42:15.793454+05:00",
