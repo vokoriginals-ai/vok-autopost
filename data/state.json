@@ -2,93 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T05:29:02.663917+05:00",
-   "words": [
-    "associated",
-    "breaking",
-    "here",
-    "press",
-    "sec",
-    "sports",
-    "today"
-   ],
-   "headline": "Associated Press News: Breaking News | Latest News Today"
-  },
-  {
-   "at": "2026-11-30T05:29:04.139001+05:00",
-   "words": [
-    "2027",
-    "disclosing",
-    "end",
-    "major",
-    "meeting",
-    "members",
-    "opec",
-    "production",
-    "targets",
-    "without"
-   ],
-   "headline": "Major OPEC+ members end meeting without disclosing 2027 production targets"
-  },
-  {
-   "at": "2026-11-30T05:29:05.551099+05:00",
-   "words": [
-    "2050",
-    "dominate",
-    "economy",
-    "emerging",
-    "gdp",
-    "global",
-    "india's",
-    "markets",
-    "reach",
-    "set",
-    "trillion"
-   ],
-   "headline": "India's economy to reach $19.5 trillion by 2050, emerging markets set to dominate global GDP: Report"
-  },
-  {
-   "at": "2026-11-30T05:29:06.541127+05:00",
-   "words": [
-    "business",
-    "cost",
-    "crimp",
-    "optimism",
-    "pressures",
-    "rising",
-    "show",
-    "surveys"
-   ],
-   "headline": "Rising cost pressures crimp UK business optimism, surveys show"
-  },
-  {
-   "at": "2026-11-30T05:29:08.051110+05:00",
-   "words": [
-    "allegedly",
-    "archaeological",
-    "arrests",
-    "athletes",
-    "chile",
-    "desecrating",
-    "french",
-    "site"
-   ],
-   "headline": "Chile arrests 14 French athletes for allegedly desecrating archaeological site"
-  },
-  {
-   "at": "2026-11-30T05:29:35.623224+05:00",
-   "words": [
-    "beneath",
-    "coastal",
-    "hidden",
-    "hillside",
-    "lost",
-    "seaford",
-    "village"
-   ],
-   "headline": "The lost village hidden beneath a coastal hillside near Seaford"
-  },
-  {
    "at": "2026-11-30T05:50:16.534286+05:00",
    "words": [
     "factory",
@@ -29503,7 +29416,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_damaged_building_in_Kyiv_after_the_invasion_of_Russian_troops_p2.jpg"
   }
  ],
- "drip_until": "2026-12-04T05:48:51.345221+05:00",
+ "drip_until": "2026-12-04T05:53:59.159519+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
