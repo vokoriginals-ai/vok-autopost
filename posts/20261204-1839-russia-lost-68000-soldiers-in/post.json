@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "68000 soldiers",
   "caption": "Russia suffered a record 68104 k!lled or seriously wounded soldiers in November while making minimal territorial gains, according to estimates by the Ukrainian General Staff.\n\nRussian forces achieved a net territorial gain of less than 20 square kilometres during November, according to the Institute for the Study of War. Meanwhile, devastating attacks on Ukrainian cities since Tuesday have k!lled at least 33 civilians.\n\nPresident Volodymyr Zelenskyy said Russia launched some 1960 drones into Ukrainian cities last week. Ukrainian forces have improved their detection and elimination of infiltrators, making Russia's method of gradual infiltration less effective.\n\nDo you think these high casualty rates will change the course of the war soon? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UkraineWar #Russia #Kyiv",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T18:39+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 342,
   "decided_at": "2026-12-04T18:51+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186589752988633",
+      "post_id": "790959357430859_122186589776988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186589752988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/926464978_122186589758988633_1873586022852100122_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGdNT3tkpAzG981NXtnN6pSqL1lSX8InsaovWVJfwiexjCCnX2ejz33y7gqRPbCghOqsIp_MGuR4oc50oMnXuF4&_nc_ohc=tasaUa5hl0oQ7kNvwF9Qr66&_nc_oc=AdqxrWfrHDhnVm-QI1AhTHizuTED5N77g7Fn7C9MnfZG3JXkyEwUrjB3Hepovw3SeKI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=VuwqwSqsNWzmahDFa3dH9A&_nc_tpa=Q5bMBQLclEuhkideNNu7giV4UrQqpJzp2EEi2a7r0M-SMRmq1Fe28yuy-CI2TcK0wn3ud0XXIK0InqlY6w&oh=00_AQVtWTzGOWFOjD4wTfkC_K33cEy4KvQ1bNel1-P4xcLeKg&oe=6B188F52"
+    },
+    "instagram": {
+      "media_id": "18144314908733483",
+      "permalink": "https://www.instagram.com/p/Dgh3QJ1Deq_/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,919,4"
+    }
+  },
+  "published_at": "2026-12-04T18:56+05:00"
 }
