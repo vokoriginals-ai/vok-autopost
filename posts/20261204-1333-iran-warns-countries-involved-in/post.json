@@ -1,0 +1,36 @@
+{
+  "headline": "Iran warns countries involved in naval blockade will be treated as single network",
+  "label": "BREAKING",
+  "highlight": "single network",
+  "caption": "Iran warns nations in the US naval blockade will face network based responses 🚨\n\nA senior official of Islamic Revolutionary Guard Corps Navy has warned that Iran will treat countries involved in the ongoing US naval blockade as a single network, according to Fars news agency. Ali Mohammadi, the political deputy of the IRGC Navy, stated that any potential Iranian response would be shaped by this network view.\n\nIran's foreign ministry also described any naval blockade, port blockage, or prevention of oil exports as a clear violation of national sovereignty. The ministry stated that any country participating in the blockade and sanctions bears responsibility for the consequences of its unlawful conduct.\n\nWhat do you think will happen next in the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Iran #USNavy #MiddleEastNews",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-04T13:34+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "military warship",
+      "Strait of Hormuz"
+    ],
+    "ideas": [
+      "warship at sea",
+      "naval fleet patrolling ocean",
+      "military port facility"
+    ]
+  },
+  "sources_named": [
+    "Middle East Eye"
+  ],
+  "source_links": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/countries-involved-naval-blockade-will-be-treated-single-network-irgc"
+  ],
+  "issue": 327
+}
