@@ -79,7 +79,8 @@ def pick(st: dict) -> tuple[str, dict] | None:
     rank = {"BREAKING": 0, "VIRAL": 1, "NEWS": 2}
     best = None
     for pid, m in all_posts():
-        if m.get("status") != "published" or m.get("reel") or m.get("label") == "QUOTE":
+        if m.get("status") != "published" or m.get("reel") or m.get("label") == "QUOTE" \
+                or m.get("photo_page") == "text-card":
             continue
         pa = m.get("published_at", "")
         if not pa or pa < (t - timedelta(hours=3)).isoformat()[:16]:
@@ -129,6 +130,10 @@ def make_and_publish(pid: str | None = None, publish: bool = True) -> str | None
     folder = POSTS / pid
     used = {u["page"] for u in st.setdefault("photos", [])} | {m.get("photo_page", "")}
     card = m.get("photo_page") == "text-card" or not (folder / "photo.jpg").exists()
+    if card:                                    # no safe photo was found for the post itself:
+        print(f"reel skipped (headline card post): {pid}")   # don't spend the Gemini quota retrying
+        m["reel"] = {"skipped": "headline card post"}; save_post(folder, m)
+        return None
     extra = find_extra_photos(m, folder, 3 if card else 2, used, cfg)
     if card and len(extra) < 2:
         print(f"reel skipped (headline card and only {len(extra)} safe photo found): {pid}")

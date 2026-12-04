@@ -11,7 +11,7 @@ from __future__ import annotations
 import sys
 
 from vok.publish import PublishError, publish
-from vok.state import load_post, now, save_post
+from vok.state import all_posts, load_post, now, save_post
 
 
 def do_render(post_id: str):
@@ -138,6 +138,10 @@ def drip(max_hours: float = 5.5) -> None:
             gap = max(30, min(60, int(left_min / max(queue, 1))))
             cfg["min_minutes_between_posts"] = gap
             # hourly: look for new stories too (GitHub's own timer isn't reliable)
+            queued = sum(1 for _, m in all_posts() if m.get("status") in ("approved", "pending"))
+            if queued >= 6 and time.time() - last_news > 1200:
+                last_news = time.time()        # enough waiting: save the Gemini quota for photo checks
+                print(f"news check skipped: {queued} posts already waiting")
             if time.time() - last_news > 1200 and os.environ.get("GEMINI_API_KEY"):
                 last_news = time.time()
                 try:
