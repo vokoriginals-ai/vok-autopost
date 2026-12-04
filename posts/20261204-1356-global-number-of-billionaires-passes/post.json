@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "passes 3000",
   "caption": "The number of billionaires worldwide hit an all time high in 2026 and surpassed 3000 for the first time, according to an annual report by Swiss bank UBS.\n\nUBS counted 3302 billionaires, which is an increase of 13 percent from 2025, and reported that the group commanded nearly $20 trillion in wealth.\n\nThe United States was home to 1009 billionaires, while the Asia Pacific region had the most billionaires overall, led by mainland China and India.\n\nBenjamin Cavalli, head of strategic clients at UBS Global Wealth Management, stated that many billionaires are looking to back breakthrough innovation and address major societal challenges.\n\nDo you think wealth inequality is the biggest global issue today? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Billionaires #Wealth #UBS\n\n📸 Julian Lupyan / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T13:57+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 328,
   "decided_at": "2026-12-04T14:23+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186594210988633",
+      "post_id": "790959357430859_122186594240988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186594210988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932344862_122186594216988633_3478009112093816323_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE6Gt7i0AOlh8Bgut7ByepAo4v6V-O_nkiji_pX47-eSMyBz7oJebtUtPmejTQs5tI1eTV_9IrBrQbuAY4Ezs3I&_nc_ohc=N2sOWFb7Jz8Q7kNvwEngn6A&_nc_oc=AdqrsoQ6JDsmERCutCQN6jMynEuyYrUK4lxWw0PhXppVQwQjfsVObyf1UkNfeZVblj4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=ago0vnpOWVly5rFcIUe_9A&_nc_tpa=Q5bMBQLVijRaA65K09Mga0b2er2dbayu1cG1k0YpUis5J0z3xhkQlpp1ULDH0AVYi0CN91hXXjSLE7GQXw&oh=00_AQWpHzHy98vy0GTTwxAx-OP8pBxQUQuCXy_zPn4EtTk8Cw&oe=6B189481"
+    },
+    "instagram": {
+      "media_id": "18257253049312537",
+      "permalink": "https://www.instagram.com/p/Dgh94Q3If3c/"
+    },
+    "story": {
+      "media_id": "17968963593232775"
+    }
+  },
+  "published_at": "2026-12-04T19:54+05:00"
 }
