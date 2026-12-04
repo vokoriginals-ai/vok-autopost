@@ -2,138 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T03:13:53.313823+05:00",
-   "words": [
-    "activists",
-    "crown",
-    "crumble",
-    "custard",
-    "jewels",
-    "throw"
-   ],
-   "headline": "Activists throw crumble and custard at Crown Jewels"
-  },
-  {
-   "at": "2026-12-01T03:13:54.549493+05:00",
-   "words": [
-    "actually",
-    "asking",
-    "eight",
-    "hanukkah",
-    "mission",
-    "nights",
-    "one"
-   ],
-   "headline": "Eight Nights, One Mission: What Hanukkah Is Actually Asking of Us"
-  },
-  {
-   "at": "2026-12-01T03:13:55.419377+05:00",
-   "words": [
-    "israel",
-    "judicial",
-    "key",
-    "netanyahu",
-    "overturn",
-    "parliament",
-    "passes",
-    "reform",
-    "step"
-   ],
-   "headline": "Israel parliament passes key step to overturn Netanyahu’s judicial reform"
-  },
-  {
-   "at": "2026-12-01T03:13:56.380124+05:00",
-   "words": [
-    "countries",
-    "deal",
-    "driven",
-    "european",
-    "migration",
-    "money",
-    "premier",
-    "rwanda"
-   ],
-   "headline": "Rwanda’s premier says migration deal with European countries not driven by money"
-  },
-  {
-   "at": "2026-12-01T03:13:57.916711+05:00",
-   "words": [
-    "arrested",
-    "conservationist",
-    "guns",
-    "kenyan",
-    "reveals",
-    "search",
-    "skins",
-    "tusks"
-   ],
-   "headline": "Kenyan conservationist arrested after search reveals guns, tusks and skins"
-  },
-  {
-   "at": "2026-12-01T03:13:59.035121+05:00",
-   "words": [
-    "batters",
-    "nasdaq",
-    "november",
-    "ride",
-    "trade's",
-    "wild"
-   ],
-   "headline": "AI trade's wild November ride batters Nasdaq"
-  },
-  {
-   "at": "2026-12-01T03:14:00.257057+05:00",
-   "words": [
-    "bankers",
-    "central",
-    "ecb's",
-    "female",
-    "governments",
-    "lagarde",
-    "pick",
-    "urges"
-   ],
-   "headline": "ECB's Lagarde urges governments to pick female central bankers"
-  },
-  {
-   "at": "2026-12-01T03:14:01.267998+05:00",
-   "words": [
-    "concerns",
-    "former",
-    "leader",
-    "raised",
-    "rfk",
-    "samoa",
-    "vaccine",
-    "visited",
-    "wasn"
-   ],
-   "headline": "RFK Jr. raised vaccine concerns in Samoa, but that wasn’t why he visited, former leader says"
-  },
-  {
-   "at": "2026-12-01T03:14:02.435615+05:00",
-   "words": [
-    "broke",
-    "browns",
-    "calls",
-    "carted",
-    "coach",
-    "deshaun",
-    "injured",
-    "injury",
-    "knee",
-    "late",
-    "left",
-    "leg",
-    "loss",
-    "raiders",
-    "season",
-    "significant",
-    "watson"
-   ],
-   "headline": "Browns QB Deshaun Watson broke his left leg, injured his knee and is out for the season"
-  },
-  {
    "at": "2026-12-01T03:34:59.226776+05:00",
    "words": [
     "horizon",
@@ -27246,7 +27114,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T03:31:06.879392+05:00",
+ "drip_until": "2026-12-05T03:36:18.405357+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
