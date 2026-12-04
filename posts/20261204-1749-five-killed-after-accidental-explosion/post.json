@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "Five k!lled",
   "caption": "A fatal explosion has struck a Russian nuclear research center 🚨\n\nFive staff members were k!lled at a Russian nuclear arms research facility in Sarov after an incident inside the complex, according to reports from Reuters and local authorities.\n\nThe Guardian reported that an accidental gunpowder detonation caused a fire at the facility, leading to five casualties.\n\nRussian officials have launched an investigation into the nuclear incident, according to a report by The National.\n\nWhat are your thoughts on this? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Russia #Sarov #Nuclear",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T17:49+05:00",
@@ -34,5 +34,7 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxObm51S1JVZ3E4b2F0YlV6R29rdXVBbk55YXgtMklrUW1iQm9BOFNoZWVFZTlBcHFGMTdtVU1TajF6OWlBSFZta0FBUng3T0QxNnhZWHN0V293UF9hTzVBMW9VdVhGNkZTWG11VFFwdHRhbnNZblg0MmNTQ0pzRVBOcklvQ0lxY2ZjWnRVU2ZIaDRwVzEwQUR6Y18yb0FDUVo3d2NWR0phOERMSWZLQ25N?oc=5"
   ],
-  "issue": 337
+  "issue": 337,
+  "decided_at": "2026-12-04T18:04+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

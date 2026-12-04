@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "fire from helicopter",
   "caption": "Israeli forces have engaged armed suspects in southern Syria. 🚁\n\nIsraeli troops identified unidentified armed suspects approaching the buffer zone in southern Syria, according to reports citing the military.\n\nForces fired at the suspects from a helicopter amid an active gunfight, according to reports by The Times of Israel.\n\nIsraeli troops are currently searching the area for the suspects, while further details regarding the outcome have not yet been confirmed.\n\nWhat do you think about these developments in southern Syria? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #IDF #MiddleEast",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T17:50+05:00",
@@ -35,5 +35,7 @@
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXNtbWFoVlNqNnJzVTdxQS02aWxuaHM4VWI2eWJOUV91NEpHb2tVQXViQjlmeU1fcE9raW9HMEZCczRleTFZSTNRaXFLbHNXajhJMWE1NGpfcHRSanJvUC1HUE42TnpnTHR5dTJSSU1Pb004WmN5SWtJMVpKUlhLa2hvX21BaWgwZG1uVVlvcFpUSVJnRzRkVjgzYTU2VlVJVFU1UmxLdnRCdnVONDFxaGl3?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1icTZadEtpeE95Z1hWWmg4MEcwSzdaTnJ0RzhCTEdUMnFneGpRTVl3UjRPcGxJYXlBcW5lUndubVFEUlNPNWxtSTEtLXpCeGRrdUpLMHA5SS0xUzl5ZmJmelNmS01yYUNrYnYxTEh3?oc=5"
   ],
-  "issue": 338
+  "issue": 338,
+  "decided_at": "2026-12-04T18:04+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
