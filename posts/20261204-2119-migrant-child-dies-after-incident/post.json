@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "child d!es",
   "caption": "A tragic incident in the Channel has claimed the life of a young child 💔\n\nAccording to Sky News, a migrant child has d!ed following an incident on a small boat in the English Channel.\n\nEmergency services and authorities responded to the situation as the vessel attempted the dangerous crossing.\n\nDetails surrounding the exact cause and circumstances of the incident remain limited as investigations continue.\n\nWhat more can governments do to stop these deadly crossings? Tell us below? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #EnglishChannel #MigrantCrisis #BreakingNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T21:20+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWp1bXB4ZDhYUjc2cWZ1NUxEcjA2dW0yOUowakhJTEZSOWljc2pZSmo2VFRMaE0taEZXa0x1eUEwMTY0Ql9NSEMyQktkMmZid3FjbDJfZlpXZHhtYTlMZHF0dG9ycWJaMUNWem1lTnplc3kyVEluSkN3aTlFQ2VvWE5WVjlFLW9xYVJjcmZVdTlYVmpmUjlzRWp5ZF9FTEp2dWNReg?oc=5"
   ],
-  "issue": 347
+  "issue": 347,
+  "decided_at": "2026-12-04T21:31+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
