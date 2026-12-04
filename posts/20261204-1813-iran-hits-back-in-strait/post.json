@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "tanker explosions",
   "caption": "Rising tensions in a vital global trade route lead to major security concerns. 🚢\n\nAttacks in the critical Strait of Hormuz are intensifying as Iran and the United States maintain competing blockades. According to Al Jazeera, commercial vessels have faced missiles, drones, and sea mines while attempting to navigate the waterway.\n\nMohsen Rezaei, the head of the Iranian Supreme National Security Council, stated that the US president lacks the courage to admit defeat. Iran insists that seven specific conditions must be met before the strait is fully reopened.\n\nThe International Maritime Organization confirmed 150 incidents involving commercial vessels over nine months of conflict. MarineTraffic reported that Strait of Hormuz crossings fell 18.3 percent in late November.\n\nHow will this ongoing maritime conflict impact global energy prices in the coming weeks?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #StraitOfHormuz #MiddleEastNews #OilTanker",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T18:15+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 339,
   "decided_at": "2026-12-04T18:26+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186588720988633",
+      "post_id": "790959357430859_122186588744988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186588720988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936169056_122186588726988633_2960118826141621734_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFbAur9sDPAOchC9uJ1oJUNDBJAkKiuPIsMEkCQqK48i1pMzeYG6Bj05nipu7CXVSDXCk8wTf-KJcdaIAFPfMd6&_nc_ohc=JhNRx_cOFN0Q7kNvwErIhL_&_nc_oc=AdoigwAK6jxfvSeJ0ZjoGndlX_k_o7xiVymDGi46OaqTtR28JdITMBiQHDnpBsUAcbA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=yJyPOdaG2wLuyyKfWE5X5g&_nc_tpa=Q5bMBQLYVMf12aF7exzC6SbQZQNis0Iku1VqDm0yth4Gkpf1qNXJfPVCtlA2FGM3iH4058-XpLwwicob4Q&oh=00_AQXB7UmixPiIrvRfGYuPc7gNS_lonpepOWE8eQZsiSX8dA&oe=6B189C97"
+    },
+    "instagram": {
+      "media_id": "18057378812600073",
+      "permalink": "https://www.instagram.com/p/Dgh1_qyFBIQ/"
+    },
+    "story": {
+      "media_id": "17982903401915754"
+    }
+  },
+  "published_at": "2026-12-04T18:45+05:00"
 }
