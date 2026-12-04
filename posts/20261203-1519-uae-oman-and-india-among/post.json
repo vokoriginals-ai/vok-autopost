@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "UNESCO",
   "caption": "Seventeen nations including the UAE, Oman and India have been officially recognised by UNESCO for their shared cultural henna traditions. \n\nAccording to Gulf News, the collective acknowledgment highlights the deep historical and social roots of henna across these regions. The inclusion celebrates the diverse customs and artistic expressions linked to henna use in celebrations and daily life.\n\nWhat is your favourite memory involving henna? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UNESCO #Henna #Culture\n\n📸 Gayu Subramani / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-03T15:19+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 296,
   "decided_at": "2026-12-03T15:36+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186526386988633",
+      "post_id": "790959357430859_122186526410988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186526386988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/927946269_122186526392988633_2921985312020936160_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFRngJiHhuiMNg6w4PbTNPJP0w-OaFWPWg_TD45oVY9aDBji3fJSPOm_Tafp6fAyFYWNzX88B_nnV8_4vqWNRsw&_nc_ohc=G7vYyNcrTJgQ7kNvwGxE9T5&_nc_oc=AdrSKDUhorEkMtytArsb_ZYtXB2x9CD_TUfCWk8lmAyu5j1UDBnNzNDPAEHF9xjPznE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=wtpH4NtXbjq5w5rv1PhWPA&_nc_tpa=Q5bMBQKfoEc8BbtwoBDBRaij3Trbi3Wa6RwgpzsOHYhGSjqUD4XnZ7_I2j3tRFKc8EgUfWOBsJ2eMtAooA&oh=00_AQVkBzVS0lmm7JJJNKXp-IgEw9cI-iS97A5rAl374LxBUw&oe=6B17C390"
+    },
+    "instagram": {
+      "media_id": "17979034311152517",
+      "permalink": "https://www.instagram.com/p/Dggb-ElDSxa/"
+    },
+    "story": {
+      "media_id": "18123660922753876"
+    }
+  },
+  "published_at": "2026-12-04T05:39+05:00"
 }
