@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Bitcoin falls",
   "caption": "Crypto markets took a hit as investors reacted to growing concerns about security 📉\n\nAccording to Anadolu, Bitcoin dropped by more than 6 percent as worries over quantum security weighed heavily on the cryptocurrency market.\n\nThe decline highlights ongoing anxiety within the digital asset sector regarding future technological challenges.\n\nWhat are your thoughts on the future of crypto security? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Bitcoin #Crypto #QuantumSecurity\n\n📸 vjkombajn / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-03T13:49+05:00",
@@ -22,5 +22,21 @@
   ],
   "issue": 294,
   "decided_at": "2026-12-03T14:05+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186522822988633",
+      "post_id": "790959357430859_122186522852988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186522822988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/927602234_122186522828988633_189568294881887944_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFiGS1Ueny9t6QB4IYo0KEDtOAFSnK1FVq04AVKcrUVWpYy6uFv5myAC8XwbNYV9LIC8VQKT4nRsKdoUxyZsoO7&_nc_ohc=c29O-1r4itIQ7kNvwG-ZgkR&_nc_oc=AdohdRf2EOpaYevy9gXg-ZOGdY6kA3j_WE6_XNA2DFKur34XxAWSw8YhmpN8xtFHNME&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=geS24la1e9CVlTEkzdY3ng&_nc_tpa=Q5bMBQKyGjOhtJPXvUN-lzclCYH-SJVLhjqo1aWCMNfQe9UOogyks--YknW2h_wX0JL3IlslDVbwvoXmxw&oh=00_AQVTsz_mafAgX4EAMQKINfUplcJkJvwDbT-R5Hk1oPdUMA&oe=6B17EED8"
+    },
+    "instagram": {
+      "media_id": "17917305801282433",
+      "permalink": "https://www.instagram.com/p/DggXn_PjRBc/"
+    },
+    "story": {
+      "media_id": "17909276163348603"
+    }
+  },
+  "published_at": "2026-12-04T05:01+05:00"
 }
