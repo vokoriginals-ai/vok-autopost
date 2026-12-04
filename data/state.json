@@ -2,124 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T04:41:06.275039+05:00",
-   "words": [
-    "end",
-    "note",
-    "november",
-    "positive",
-    "rough",
-    "stocks"
-   ],
-   "headline": "Stocks end rough November on a positive note"
-  },
-  {
-   "at": "2026-12-01T04:41:07.302378+05:00",
-   "words": [
-    "allegiance",
-    "allows",
-    "charles",
-    "court",
-    "iii",
-    "king",
-    "lawmakers",
-    "quebec",
-    "ruling",
-    "skip",
-    "swearing"
-   ],
-   "headline": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III"
-  },
-  {
-   "at": "2026-12-01T04:41:08.535160+05:00",
-   "words": [
-    "beat",
-    "day",
-    "duties",
-    "firm",
-    "law",
-    "liberation",
-    "proposed",
-    "suit",
-    "tariffs",
-    "trump's",
-    "weighs"
-   ],
-   "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties"
-  },
-  {
-   "at": "2026-12-01T04:41:09.707801+05:00",
-   "words": [
-    "call",
-    "collective",
-    "commitment",
-    "defense",
-    "nato",
-    "polish",
-    "president",
-    "reaffirms",
-    "trump"
-   ],
-   "headline": "Trump reaffirms US commitment to NATO collective defense in call with Polish president"
-  },
-  {
-   "at": "2026-12-01T04:41:34.130704+05:00",
-   "words": [
-    "ajax",
-    "armoured",
-    "billion",
-    "extra",
-    "pump",
-    "troubled",
-    "vehicles"
-   ],
-   "headline": "UK to pump extra £2.2 billion into troubled Ajax armoured vehicles"
-  },
-  {
-   "at": "2026-12-01T04:41:35.908458+05:00",
-   "words": [
-    "activity",
-    "arrest",
-    "probe",
-    "qaeda",
-    "six",
-    "suspected",
-    "swiss"
-   ],
-   "headline": "Swiss arrest six in probe into suspected IS, Al Qaeda activity"
-  },
-  {
-   "at": "2026-12-01T04:41:57.574595+05:00",
-   "words": [
-    "back",
-    "cash",
-    "earnings",
-    "foreign",
-    "india",
-    "nifty",
-    "revive",
-    "roar",
-    "stocks"
-   ],
-   "headline": "India stocks roar back as foreign cash, earnings revive Nifty"
-  },
-  {
-   "at": "2026-12-01T04:41:59.045668+05:00",
-   "words": [
-    "children",
-    "dead",
-    "egypt",
-    "found",
-    "gas",
-    "grandmother",
-    "leak",
-    "mother",
-    "suspected",
-    "two"
-   ],
-   "headline": "Mother, two children, grandmother found dead in Egypt in suspected gas leak"
-  },
-  {
    "at": "2026-12-01T04:42:24.716774+05:00",
    "words": [
     "accelerate",
@@ -25523,7 +25405,6 @@
   }
  ],
  "published": [
-  "2026-12-01T04:42+05:00",
   "2026-12-01T05:45+05:00",
   "2026-12-01T06:38+05:00",
   "2026-12-01T07:30+05:00",
@@ -26743,7 +26624,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T04:56:48.592855+05:00",
+ "drip_until": "2026-12-05T05:02:00.202890+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
