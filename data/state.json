@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T00:35:26.885838+05:00",
-   "words": [
-    "cook",
-    "cum",
-    "househelp",
-    "personal",
-    "villa"
-   ],
-   "headline": "Personal Cook cum househelp – For a villa"
-  },
-  {
-   "at": "2026-12-01T00:35:28.070442+05:00",
-   "words": [
-    "discusses",
-    "financial",
-    "future",
-    "gntalks",
-    "matthew",
-    "resilience",
-    "uae",
-    "whitehouse",
-    "work"
-   ],
-   "headline": "GNTALKS: Matthew Whitehouse discusses financial resilience, future of work in UAE"
-  },
-  {
-   "at": "2026-12-01T00:35:28.993656+05:00",
-   "words": [
-    "bangladesh",
-    "climate",
-    "cop31",
-    "grants",
-    "mln",
-    "only",
-    "secured"
-   ],
-   "headline": "Bangladesh secured only $62.9 mln in climate grants at COP31"
-  },
-  {
-   "at": "2026-12-01T00:35:30.139107+05:00",
-   "words": [
-    "considers",
-    "expansion",
-    "expressway",
-    "flexible",
-    "hours",
-    "million",
-    "muscat",
-    "oman",
-    "ro157",
-    "working"
-   ],
-   "headline": "Oman considers flexible working hours during RO157 million Muscat Expressway expansion"
-  },
-  {
-   "at": "2026-12-01T00:35:31.476511+05:00",
-   "words": [
-    "airport",
-    "busiest",
-    "december",
-    "dubai",
-    "international",
-    "retains",
-    "scheduled",
-    "seats",
-    "title",
-    "world"
-   ],
-   "headline": "Dubai retains title as world’s busiest international airport with 9.5m seats scheduled for December"
-  },
-  {
-   "at": "2026-12-01T00:35:32.578369+05:00",
-   "words": [
-    "confiscation",
-    "displaced",
-    "homes",
-    "mass",
-    "ukrainians",
-    "warns"
-   ],
-   "headline": "UN warns of 'mass confiscation' of displaced Ukrainians' homes"
-  },
-  {
-   "at": "2026-12-01T00:35:33.741407+05:00",
-   "words": [
-    "certain",
-    "china",
-    "controls",
-    "export",
-    "imposes",
-    "related",
-    "robots",
-    "technology"
-   ],
-   "headline": "China imposes export controls on certain robots and related technology"
-  },
-  {
-   "at": "2026-12-01T00:35:35.132273+05:00",
-   "words": [
-    "calls",
-    "come",
-    "missed"
-   ],
-   "headline": "Your Missed Calls Come at 11 A.M., Not 11 P.M."
-  },
-  {
-   "at": "2026-12-01T00:35:36.214498+05:00",
-   "words": [
-    "000",
-    "150",
-    "ajman",
-    "ancient",
-    "bid",
-    "channels",
-    "prize",
-    "students",
-    "towers",
-    "turn",
-    "water",
-    "wind",
-    "zayed"
-   ],
-   "headline": "Ajman students turn to wind towers and ancient water channels in bid for $150,000 Zayed prize"
-  },
-  {
    "at": "2026-12-01T00:57:07.800657+05:00",
    "words": [
     "bibi's",
@@ -26940,10 +26815,99 @@
     "smoking"
    ],
    "headline": "Cannabis smoking probably causes cancer, WHO research agency says"
+  },
+  {
+   "at": "2026-12-05T00:35:49.233295+05:00",
+   "words": [
+    "arizona",
+    "break",
+    "chip",
+    "chipmaking",
+    "donald",
+    "expansion",
+    "ground",
+    "heart",
+    "open",
+    "plant",
+    "push",
+    "taiwan",
+    "trump",
+    "tsmc"
+   ],
+   "headline": "Watch Donald Trump open expansion of Taiwan chip plant in Arizona"
+  },
+  {
+   "at": "2026-12-05T00:35:56.906584+05:00",
+   "words": [
+    "death",
+    "measles",
+    "related",
+    "second",
+    "state",
+    "york"
+   ],
+   "headline": "New York state reports second measles-related death"
+  },
+  {
+   "at": "2026-12-05T00:36:20.467828+05:00",
+   "words": [
+    "far",
+    "right",
+    "spain's",
+    "trump",
+    "work"
+   ],
+   "headline": "Why the far-right and Trump will work with Spain's new PM"
+  },
+  {
+   "at": "2026-12-05T00:36:27.968975+05:00",
+   "words": [
+    "000",
+    "116",
+    "british",
+    "gaza",
+    "inquiry",
+    "israel",
+    "operations",
+    "petition",
+    "public",
+    "rejects",
+    "role",
+    "signatures",
+    "tops"
+   ],
+   "headline": "UK rejects public inquiry into British role in Israel’s Gaza operations as petition tops 116,000 signatures"
+  },
+  {
+   "at": "2026-12-05T00:36:30.020696+05:00",
+   "words": [
+    "armed",
+    "attacks",
+    "canadian",
+    "group",
+    "guards",
+    "jewish",
+    "pushes",
+    "shooting",
+    "synagogues"
+   ],
+   "headline": "After shooting attacks, Canadian Jewish group pushes for armed guards at synagogues"
+  },
+  {
+   "at": "2026-12-05T00:36:32.646531+05:00",
+   "words": [
+    "announces",
+    "december",
+    "diversion",
+    "dubai",
+    "road",
+    "traffic",
+    "wasl"
+   ],
+   "headline": "Dubai announces traffic diversion on Al Wasl Road from December 5"
   }
  ],
  "published": [
-  "2026-12-01T00:35+05:00",
   "2026-12-01T01:37+05:00",
   "2026-12-01T02:39+05:00",
   "2026-12-01T03:41+05:00",
