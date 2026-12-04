@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Gold drops",
   "caption": "Gold prices dropped over 2 percent as a resilient dollar dragged down the market ahead of US payroll data.\n\nAccording to Reuters, the drop comes as investors await crucial employment numbers from the United States.\n\nFinancial markets reacted swiftly to the strengthening dollar, putting downward pressure on precious metal prices.\n\nHow do you think these market shifts will affect your investments this year? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gold #Economy #Market\n\n📸 Stevebidmead / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-04T12:25+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 323,
   "decided_at": "2026-12-04T12:43+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186632526988633",
+      "post_id": "790959357430859_122186632550988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186632526988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933782212_122186632532988633_328471372207008410_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFZVNwcJd-k_y9uL_hapEh8XldLThPaUp9eV0tOE9pSn3v5bTDwz_PHI_AUHxUgsi0VWNbaxsfS3aBi001qc_Qn&_nc_ohc=JsanHDY1cl0Q7kNvwHACypv&_nc_oc=AdqL2dIojxs90Wod2kjCROefoJTxRMCak_ZnZl2zJCCJPlhOwkrkB4F-EBsCcoUVbv4&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=ZCSxb0eHZnIdd9yLfiGTXQ&_nc_tpa=Q5bMBQJrG-EdC01iFaHGafc-C4rezi74ST90YGcCTVmU7F6uq12Cof83Y44zoVlJl2bLRqZd0rHPYKaxWQ&oh=00_AQXDpFiqiGAPFjqlUUa4M81_2je1jfYtfbjIAAT5C7GqWQ&oe=6B192FD3"
+    },
+    "instagram": {
+      "media_id": "18398804617161561",
+      "permalink": "https://www.instagram.com/p/Dgi4ZRbgCAM/"
+    },
+    "story": {
+      "media_id": "17962834725015309"
+    }
+  },
+  "published_at": "2026-12-05T04:26+05:00"
 }
