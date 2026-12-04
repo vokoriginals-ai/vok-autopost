@@ -2,133 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T23:51:33.950578+05:00",
-   "words": [
-    "active",
-    "anti",
-    "apparently",
-    "central",
-    "established",
-    "gaza",
-    "hamas",
-    "militia",
-    "palestinian",
-    "reportedly"
-   ],
-   "headline": "New anti-Hamas Palestinian militia reportedly active in Gaza"
-  },
-  {
-   "at": "2026-11-30T23:51:36.386029+05:00",
-   "words": [
-    "bbc",
-    "chief",
-    "government",
-    "israeli",
-    "opportunity",
-    "reset",
-    "tells",
-    "unrwa"
-   ],
-   "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC"
-  },
-  {
-   "at": "2026-11-30T23:52:14.024331+05:00",
-   "words": [
-    "calls",
-    "centcom",
-    "chief",
-    "commander",
-    "counterterrorism",
-    "former",
-    "national",
-    "removal",
-    "security",
-    "team",
-    "trump's"
-   ],
-   "headline": "Former US counterterrorism chief calls for removal of CENTCOM commander, Trump's national security team"
-  },
-  {
-   "at": "2026-11-30T23:52:15.122638+05:00",
-   "words": [
-    "get",
-    "jewish",
-    "must",
-    "right",
-    "schools",
-    "yeshivot"
-   ],
-   "headline": "AI vs. HI in our Jewish Day Schools and Yeshivot: Why We Must Get this Right"
-  },
-  {
-   "at": "2026-11-30T23:52:16.081580+05:00",
-   "words": [
-    "continues",
-    "loom",
-    "losses",
-    "november",
-    "rebound",
-    "rises",
-    "though",
-    "wall"
-   ],
-   "headline": "Wall St rises as AI rebound continues, though November losses loom"
-  },
-  {
-   "at": "2026-11-30T23:52:16.925366+05:00",
-   "words": [
-    "abortion",
-    "ban",
-    "bills",
-    "polish",
-    "preserving",
-    "president",
-    "total",
-    "vetoes"
-   ],
-   "headline": "Polish president vetoes abortion bills, preserving near-total ban"
-  },
-  {
-   "at": "2026-11-30T23:52:17.899130+05:00",
-   "words": [
-    "charged",
-    "girl",
-    "london",
-    "man",
-    "murder",
-    "named",
-    "old",
-    "victim"
-   ],
-   "headline": "Man charged with the murder of 16-year-old girl in London"
-  },
-  {
-   "at": "2026-11-30T23:52:19.012724+05:00",
-   "words": [
-    "abusing",
-    "charged",
-    "man",
-    "marriage",
-    "murdering",
-    "throughout",
-    "wife"
-   ],
-   "headline": "Man charged with murdering wife after abusing her throughout 22-year marriage"
-  },
-  {
-   "at": "2026-11-30T23:52:19.925008+05:00",
-   "words": [
-    "author",
-    "book",
-    "chi",
-    "jails",
-    "minh",
-    "publishers",
-    "vietnam"
-   ],
-   "headline": "Vietnam jails author and publishers of a book about Ho Chi Minh"
-  },
-  {
    "at": "2026-12-01T00:13:20.452771+05:00",
    "words": [
     "600",
@@ -28330,7 +28203,7 @@
    "page": "https://pixabay.com/photos/mosque-minaret-dome-temple-5773586/"
   }
  ],
- "drip_until": "2026-12-05T00:08:02.836891+05:00",
+ "drip_until": "2026-12-05T00:14:46.657160+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
