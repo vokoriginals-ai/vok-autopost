@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "with sanctions",
   "caption": "The United States has threatened Lebanese parliament speaker Nabih Berri with sanctions in an effort to push Hezbollah to disarm. 🚨\n\nAccording to a report by Reuters citing four sources familiar with the matter, the threat aims to force Berri to distance himself from the group.\n\nThe 88 year old speaker leads the Amal Movement and has long served as a key political ally of Hezbollah in the Lebanese parliament.\n\nReports indicate the move comes amid broader efforts by Washington to push for Hezbollah to disarm and reduce its political influence in the region.\n\nDo you think sanctions will impact political alliances in Lebanon? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Lebanon #Hezbollah #MiddleEast\n\n📸 Heretiq / Wikimedia Commons (CC BY-SA 2.5)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T17:26+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 336,
   "decided_at": "2026-12-04T17:44+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186624162988633",
+      "post_id": "790959357430859_122186624186988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186624162988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935396104_122186624168988633_6077483168196522955_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHJul2zR47u2LgQ2ucSiY-XiYRCW5ra7B6JhEJbmtrsHm1aejEZIyBA3JLuKhN7ZQiRwumAfUJ_RKiUuOKV6VLf&_nc_ohc=I_eiRUfb_2kQ7kNvwFrgsU_&_nc_oc=AdoGWkvdHZ9hDJRfJa4eUUnB5T5kwZtnI85CCGq0EFl3EyJ3p0nnM-F708has6-inVE&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=l90IARReb633OhyMq3PqGQ&_nc_tpa=Q5bMBQK6gUI5urcBMido5SBQVfdIfT7VXZBNBoyjCS2Aj-kZQqz3f3qwC--qWV676cxkwK53ioHeeqcPkw&oh=00_AQVp2dzWqDIjdhJv_jmITIPf67-TdacZ6PmLALXdUlfo6A&oe=6B18ED47"
+    },
+    "instagram": {
+      "media_id": "18098549144163082",
+      "permalink": "https://www.instagram.com/p/DginWeLmpfj/"
+    },
+    "story": {
+      "media_id": "17914210308574324"
+    }
+  },
+  "published_at": "2026-12-05T01:57+05:00"
 }
