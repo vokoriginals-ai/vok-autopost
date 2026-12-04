@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "68000 soldiers",
   "caption": "Russia suffered a record 68104 k!lled or seriously wounded soldiers in November while making minimal territorial gains, according to estimates by the Ukrainian General Staff.\n\nRussian forces achieved a net territorial gain of less than 20 square kilometres during November, according to the Institute for the Study of War. Meanwhile, devastating attacks on Ukrainian cities since Tuesday have k!lled at least 33 civilians.\n\nPresident Volodymyr Zelenskyy said Russia launched some 1960 drones into Ukrainian cities last week. Ukrainian forces have improved their detection and elimination of infiltrators, making Russia's method of gradual infiltration less effective.\n\nDo you think these high casualty rates will change the course of the war soon? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UkraineWar #Russia #Kyiv",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T18:39+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss"
   ],
-  "issue": 342
+  "issue": 342,
+  "decided_at": "2026-12-04T18:51+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
