@@ -2,151 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T17:00:24.155741+05:00",
-   "words": [
-    "antiochus",
-    "central",
-    "chanukah",
-    "coin",
-    "depicting",
-    "elephant",
-    "evil",
-    "featuring",
-    "israel",
-    "king",
-    "unearthed",
-    "war"
-   ],
-   "headline": "Coin of Antiochus depicting war elephant unearthed ahead of Chanukah"
-  },
-  {
-   "at": "2026-11-30T17:00:25.066874+05:00",
-   "words": [
-    "attacks",
-    "claim",
-    "east",
-    "facilities",
-    "gas",
-    "houthis",
-    "middle",
-    "military",
-    "saudi",
-    "sites",
-    "today"
-   ],
-   "headline": "Middle East News | Latest News From The Middle East Today"
-  },
-  {
-   "at": "2026-11-30T17:00:26.204870+05:00",
-   "words": [
-    "145",
-    "approves",
-    "cases",
-    "citizens",
-    "debt",
-    "dh52",
-    "million",
-    "relief",
-    "settle",
-    "sharjah"
-   ],
-   "headline": "Sharjah approves Dh52 million debt relief for 145 citizens"
-  },
-  {
-   "at": "2026-11-30T17:00:26.954210+05:00",
-   "words": [
-    "action",
-    "colombo",
-    "conclave",
-    "dialogue",
-    "indian",
-    "matters",
-    "ocean",
-    "security"
-   ],
-   "headline": "From dialogue to action: Why Colombo Security Conclave matters for Indian Ocean security"
-  },
-  {
-   "at": "2026-11-30T17:00:27.812782+05:00",
-   "words": [
-    "300m",
-    "growth",
-    "japan",
-    "jordan",
-    "led",
-    "loan",
-    "private",
-    "sector",
-    "sign",
-    "support"
-   ],
-   "headline": "Jordan, Japan sign $300m loan to support private sector-led growth"
-  },
-  {
-   "at": "2026-11-30T17:00:28.543214+05:00",
-   "words": [
-    "abu",
-    "buyers",
-    "car",
-    "dhabi's",
-    "hand",
-    "know",
-    "marketplace",
-    "need",
-    "second",
-    "sellers",
-    "tamm"
-   ],
-   "headline": "Abu Dhabi's Tamm Marketplace: What second-hand car buyers and sellers need to know"
-  },
-  {
-   "at": "2026-11-30T17:00:29.380476+05:00",
-   "words": [
-    "across",
-    "alerts",
-    "amber",
-    "issued",
-    "parts",
-    "place",
-    "rain",
-    "southern",
-    "wales",
-    "warning",
-    "weather",
-    "yellow"
-   ],
-   "headline": "UK weather: Amber warning issued for southern parts of Wales - as yellow alerts for rain in place across UK"
-  },
-  {
-   "at": "2026-11-30T17:00:30.413939+05:00",
-   "words": [
-    "enter",
-    "expected",
-    "foreign",
-    "gaza",
-    "january",
-    "peacekeepers",
-    "soon",
-    "sources"
-   ],
-   "headline": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say"
-  },
-  {
-   "at": "2026-11-30T17:00:31.159926+05:00",
-   "words": [
-    "claiming",
-    "dozens",
-    "filipinos",
-    "forced",
-    "military",
-    "philippines",
-    "russia",
-    "tracks",
-    "training"
-   ],
-   "headline": "Philippines tracks dozens of Filipinos claiming forced military training in Russia"
-  },
-  {
    "at": "2026-11-30T17:21:12.877197+05:00",
    "words": [
     "2026",
@@ -28059,6 +27914,142 @@
     "very"
    ],
    "headline": "Microsoft offers 60,000 employees buyouts amid AI push, but expects very few to leave"
+  },
+  {
+   "at": "2026-12-04T17:04:53.397149+05:00",
+   "words": [
+    "anger",
+    "calls",
+    "case",
+    "enter",
+    "explosives",
+    "fourth",
+    "hezbollah",
+    "protests"
+   ],
+   "headline": "Hezbollah calls for ‘day of anger’ as protests over explosives case enter fourth day"
+  },
+  {
+   "at": "2026-12-04T17:05:19.218582+05:00",
+   "words": [
+    "all",
+    "base",
+    "drinking",
+    "imposes",
+    "japan",
+    "military",
+    "overnight",
+    "restrictions",
+    "troops"
+   ],
+   "headline": "US military imposes off-base overnight drinking restrictions on all troops in Japan"
+  },
+  {
+   "at": "2026-12-04T17:05:20.024403+05:00",
+   "words": [
+    "000",
+    "100",
+    "bleeding",
+    "ftse",
+    "hits",
+    "milestone",
+    "resumes",
+    "tech"
+   ],
+   "headline": "FTSE 100 hits 11,000 milestone as tech bleeding resumes"
+  },
+  {
+   "at": "2026-12-04T17:06:24.445473+05:00",
+   "words": [
+    "ally",
+    "distances",
+    "hezbollah",
+    "himself",
+    "lebanon's",
+    "pressure",
+    "saudi",
+    "top"
+   ],
+   "headline": "Top ally distances himself from Lebanon's Hezbollah as US and Saudi up pressure"
+  },
+  {
+   "at": "2026-12-04T17:06:25.216761+05:00",
+   "words": [
+    "bollywood",
+    "candid",
+    "fatehi",
+    "gets",
+    "heartbreak",
+    "international",
+    "love",
+    "nora",
+    "song",
+    "star"
+   ],
+   "headline": "Bollywood star Nora Fatehi gets candid about love and heartbreak in new international song"
+  },
+  {
+   "at": "2026-12-04T17:06:26.284767+05:00",
+   "words": [
+    "afghan",
+    "assault",
+    "erased",
+    "identities",
+    "name",
+    "reveal",
+    "wider",
+    "without",
+    "woman",
+    "women"
+   ],
+   "headline": "A woman without a name: Reports of erased identities reveal the wider assault on Afghan women"
+  },
+  {
+   "at": "2026-12-04T17:06:29.447887+05:00",
+   "words": [
+    "backing",
+    "baghdad",
+    "friday",
+    "gather",
+    "mass",
+    "national",
+    "prayers",
+    "reform",
+    "thousands",
+    "unity"
+   ],
+   "headline": "Thousands gather in Baghdad for mass Friday prayers backing reform, national unity"
+  },
+  {
+   "at": "2026-12-04T17:07:00.020417+05:00",
+   "words": [
+    "aide",
+    "derogatory",
+    "indian",
+    "islamophobic",
+    "minister",
+    "modi",
+    "muslims",
+    "parliament",
+    "slur",
+    "uses"
+   ],
+   "headline": "Indian minister uses derogatory slur against Muslims in parliament"
+  },
+  {
+   "at": "2026-12-04T17:08:26.382977+05:00",
+   "words": [
+    "attack",
+    "capital",
+    "condemns",
+    "houthi",
+    "kingdom",
+    "reaffirms",
+    "saudi",
+    "solidarity",
+    "uae"
+   ],
+   "headline": "UAE condemns Houthi attack on Saudi capital, reaffirms solidarity with kingdom"
   }
  ],
  "published": [
