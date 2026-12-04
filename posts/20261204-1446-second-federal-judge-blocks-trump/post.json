@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "blocks Trump proposed arch",
   "caption": "A federal judge has stepped in to halt a major construction plan 🏛️\n\nAccording to AP News, a second federal judge has blocked Donald Trump's proposed arch, adding another barrier to the contentious project.\n\nThe ruling creates further legal hurdles for the initiative, which has already faced significant opposition in the courts.\n\nWhat are your thoughts on these ongoing legal challenges to the project? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Trump #USNews #Courts\n\n📸 Richie Diesterheft / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T14:46+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 332,
   "decided_at": "2026-12-04T15:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186617400988633",
+      "post_id": "790959357430859_122186617424988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186617400988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/928114777_122186617406988633_4963845822352136496_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGAeEjs9_Y60pLRVb9YKVMJxFTxEPe0FrLEVPEQ97QWssnPSWXlTLiokiyyWJ0ba6EkRu1hOHdLbW_cJBc_q3XY&_nc_ohc=0QYtFEZ-LrIQ7kNvwHMHk_9&_nc_oc=Adp3qlhnBC1UCtAtUlAIl1brUjx_QD9x4VfCBcAK3SRVUNVP9ZLdJBUPXMW7yLj55sY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=JXfYjHZtW6W6Pcu2Blx3Ww&_nc_tpa=Q5bMBQKk_UC6Svb3m-pQiH_N2wq2Mw4nEtG2wdNxScMMpIH3jmk2uD1wcUVxoaAAVYr-PcdYL0JpxVlTPQ&oh=00_AQWXejMHOyZaoFX8gYa7uuV3JOaRbBcM4Yqtz73Krnbs7A&oe=6B18ECEF"
+    },
+    "instagram": {
+      "media_id": "18165672475505304",
+      "permalink": "https://www.instagram.com/p/Dgicy3XjaIX/"
+    },
+    "story": {
+      "media_id": "18417941803088831"
+    }
+  },
+  "published_at": "2026-12-05T00:24+05:00"
 }
