@@ -2,145 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T20:28:27.313563+05:00",
-   "words": [
-    "arabia",
-    "houthis",
-    "mediation",
-    "offer",
-    "oman",
-    "peace",
-    "proposal",
-    "saudi",
-    "saudis",
-    "sent",
-    "via"
-   ],
-   "headline": "Houthis offer Saudi Arabia peace proposal via Oman"
-  },
-  {
-   "at": "2026-11-30T20:28:45.978305+05:00",
-   "words": [
-    "convene",
-    "global",
-    "investor",
-    "investors",
-    "london",
-    "rkiye"
-   ],
-   "headline": "Global investors convene in London for Türkiye Investor Day"
-  },
-  {
-   "at": "2026-11-30T20:28:46.982300+05:00",
-   "words": [
-    "balkans",
-    "commissioner",
-    "enlargement",
-    "integrating",
-    "priority",
-    "strategic",
-    "western"
-   ],
-   "headline": "Integrating Western Balkans into EU is strategic priority: Enlargement commissioner"
-  },
-  {
-   "at": "2026-11-30T20:28:47.919286+05:00",
-   "words": [
-    "000",
-    "america",
-    "beware",
-    "child",
-    "debt",
-    "firstpost",
-    "ground",
-    "holders",
-    "passport",
-    "support",
-    "travel"
-   ],
-   "headline": "US Passport Holders Beware! $10,000 Child Support Debt Could Ground Your Travel | Firstpost America"
-  },
-  {
-   "at": "2026-11-30T20:28:48.841565+05:00",
-   "words": [
-    "belgian",
-    "degree",
-    "gets",
-    "him",
-    "istanbul",
-    "jailed",
-    "let",
-    "mayor",
-    "opens",
-    "president",
-    "probe",
-    "prosecutor",
-    "run"
-   ],
-   "headline": "Jailed Istanbul mayor gets Belgian degree that could let him run for president; prosecutor opens probe"
-  },
-  {
-   "at": "2026-11-30T20:28:49.685514+05:00",
-   "words": [
-    "ancestors",
-    "british",
-    "bury",
-    "colonial",
-    "nagas",
-    "remains",
-    "rule",
-    "seized"
-   ],
-   "headline": "Nagas bury remains of ancestors seized during British colonial rule"
-  },
-  {
-   "at": "2026-11-30T20:28:50.499909+05:00",
-   "words": [
-    "america",
-    "become",
-    "don't",
-    "firstpost",
-    "iran",
-    "iraq",
-    "land",
-    "routes",
-    "squeezes",
-    "tehran's",
-    "tool",
-    "trump's",
-    "warns"
-   ],
-   "headline": "'Don't Become Trump's Tool': Iran Warns Iraq As US Squeezes Tehran's Land Routes | Firstpost America"
-  },
-  {
-   "at": "2026-11-30T20:28:52.128284+05:00",
-   "words": [
-    "burnham",
-    "cyberattack",
-    "department",
-    "enabled",
-    "pensions",
-    "tools"
-   ],
-   "headline": "UK PM Burnham says pensions department cyberattack enabled by AI tools"
-  },
-  {
-   "at": "2026-11-30T20:29:13.273304+05:00",
-   "words": [
-    "ali",
-    "bin",
-    "club",
-    "dh400m",
-    "hamdan",
-    "jebel",
-    "mohammed",
-    "redevelopment",
-    "shooting",
-    "visits"
-   ],
-   "headline": "Hamdan bin Mohammed visits Jebel Ali Shooting Club after Dh400m redevelopment"
-  },
-  {
    "at": "2026-11-30T20:50:22.971704+05:00",
    "words": [
     "alliance",
@@ -27610,10 +27471,84 @@
     "transport"
    ],
    "headline": "General strike disrupts transport, healthcare across Italy"
+  },
+  {
+   "at": "2026-12-04T20:34:14.043343+05:00",
+   "words": [
+    "acts",
+    "ann",
+    "farage",
+    "guilty",
+    "man",
+    "murdering",
+    "nigel",
+    "pleads",
+    "preparing",
+    "terrorist",
+    "widdecombe"
+   ],
+   "headline": "Man pleads not guilty to murdering Ann Widdecombe and preparing terrorist acts against Nigel Farage"
+  },
+  {
+   "at": "2026-12-04T20:34:21.191359+05:00",
+   "words": [
+    "arrested",
+    "international",
+    "investigation",
+    "iraqi",
+    "major",
+    "nationals",
+    "part",
+    "people",
+    "smuggling",
+    "three"
+   ],
+   "headline": "Three Iraqi nationals arrested in UK as part of major international people smuggling investigation"
+  },
+  {
+   "at": "2026-12-04T20:34:28.264672+05:00",
+   "words": [
+    "all",
+    "ambassador",
+    "arabia",
+    "attack",
+    "attacks",
+    "humanity",
+    "mauritian",
+    "saudi"
+   ],
+   "headline": "Attacks on Saudi Arabia are an attack on all of humanity: Mauritian ambassador"
+  },
+  {
+   "at": "2026-12-04T20:34:57.577037+05:00",
+   "words": [
+    "auctioned",
+    "botswana",
+    "cut",
+    "diamond",
+    "set",
+    "star",
+    "tour",
+    "world"
+   ],
+   "headline": "Botswana Star diamond set for world tour before it is cut up and auctioned"
+  },
+  {
+   "at": "2026-12-04T20:35:21.620231+05:00",
+   "words": [
+    "arizona",
+    "dog",
+    "fast",
+    "floodwaters",
+    "moving",
+    "people",
+    "rescued",
+    "two"
+   ],
+   "headline": "Two people and dog rescued from fast moving floodwaters in Arizona"
   }
  ],
  "published": [
-  "2026-11-30T20:29+05:00",
   "2026-11-30T21:34+05:00",
   "2026-11-30T22:38+05:00",
   "2026-11-30T23:32+05:00",
