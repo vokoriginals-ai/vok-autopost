@@ -50,5 +50,8 @@
       "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,919,4"
     }
   },
-  "published_at": "2026-12-04T18:56+05:00"
+  "published_at": "2026-12-04T18:56+05:00",
+  "reel": {
+    "skipped": "not enough safe photos"
+  }
 }
