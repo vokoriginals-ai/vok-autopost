@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Rohingya gen0cide",
   "caption": "Thousands of people took to the streets in Myanmar to protest against a recent ruling regarding the Rohingya gen0cide case 🇲🇲\n\nAccording to Arab News, the demonstrations drew large crowds who expressed opposition to the court decision.\n\nFurther details on the specific demands of the protesters and the exact court ruling were reported by Arab News during the ongoing unrest.\n\nLocal authorities have been monitoring the situation as the demonstrations continue to unfold across the region.\n\nWhat do you think will happen next in this ongoing situation? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Myanmar #Rohingya #Protests\n\n📸 Ninjastrikers / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T15:32+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 333,
   "decided_at": "2026-12-04T15:59+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186620940988633",
+      "post_id": "790959357430859_122186620964988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186620940988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/924001615_122186620946988633_58427386717095181_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGNrYqUAeKuNP3N1Zj9-Ibp9hU0chOdMBP2FTRyE50wE1W5VfbADlUhAiCXyAilhHuQsMRPzOcHUS5wHmCIF1wW&_nc_ohc=hu9IqlSt1V0Q7kNvwEIlgRN&_nc_oc=AdpXwfH58XTjByrTL9biSnKhW7HY3_UdLP3GL8cCf1cVprZxBsz30znVL26o_AWEdP8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=jMNgaxagq7BRvG2MGu2gyA&_nc_tpa=Q5bMBQJLu6_3pYAGm-UUb4xoV8uuYixfQSif1Tt19jRA40F94_bnP13hI9me5LNCkxntk6XKvu2DQA0wzA&oh=00_AQXB_fA2yCTJDF_t3VnQNFSUs_LTCh91l-0NsmVrd9d0aA&oe=6B18F7AF"
+    },
+    "instagram": {
+      "media_id": "18363519064170695",
+      "permalink": "https://www.instagram.com/p/DgiiBhco97q/"
+    },
+    "story": {
+      "media_id": "18654160009038239"
+    }
+  },
+  "published_at": "2026-12-05T01:10+05:00"
 }
