@@ -2,129 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T21:33:20.884543+05:00",
-   "words": [
-    "arrests",
-    "attack",
-    "checkpoint",
-    "deadly",
-    "hasakeh",
-    "linked",
-    "suspects",
-    "syria"
-   ],
-   "headline": "Syria arrests suspects linked to deadly Hasakeh checkpoint attack"
-  },
-  {
-   "at": "2026-11-30T21:33:21.621470+05:00",
-   "words": [
-    "abbas",
-    "blogs",
-    "bluff",
-    "call",
-    "elections",
-    "israel",
-    "should"
-   ],
-   "headline": "The Blogs: Israel Should Call Abbas’s Bluff on Elections"
-  },
-  {
-   "at": "2026-11-30T21:33:22.560210+05:00",
-   "words": [
-    "abbas",
-    "attend",
-    "bethlehem",
-    "christmas",
-    "invited",
-    "mass",
-    "palestine"
-   ],
-   "headline": "Palestine’s Abbas invited to attend Christmas Mass in Bethlehem"
-  },
-  {
-   "at": "2026-11-30T21:33:23.267858+05:00",
-   "words": [
-    "adnoc's",
-    "argentina",
-    "billion",
-    "lng",
-    "moves",
-    "project",
-    "xrg"
-   ],
-   "headline": "Adnoc's XRG moves ahead with $51 billion Argentina LNG project"
-  },
-  {
-   "at": "2026-11-30T21:33:25.157996+05:00",
-   "words": [
-    "compliance",
-    "congressional",
-    "control",
-    "export",
-    "meetings",
-    "nvidia",
-    "tightens"
-   ],
-   "headline": "Nvidia tightens export control compliance ahead of congressional meetings"
-  },
-  {
-   "at": "2026-11-30T21:33:26.061948+05:00",
-   "words": [
-    "bilateral",
-    "call",
-    "discuss",
-    "egyptian",
-    "phone",
-    "presidents",
-    "russian",
-    "ties"
-   ],
-   "headline": "Russian, Egyptian presidents discuss bilateral ties in phone call"
-  },
-  {
-   "at": "2026-11-30T21:33:27.180371+05:00",
-   "words": [
-    "airport",
-    "convicted",
-    "french",
-    "hailing",
-    "lod",
-    "member",
-    "parliament",
-    "post",
-    "terrorist"
-   ],
-   "headline": "French parliament member convicted over post hailing Lod Airport terrorist"
-  },
-  {
-   "at": "2026-11-30T21:34:06.083190+05:00",
-   "words": [
-    "business",
-    "council",
-    "dubai",
-    "marks",
-    "national",
-    "pakistan",
-    "uae"
-   ],
-   "headline": "Pakistan Business Council Dubai marks UAE National Day"
-  },
-  {
-   "at": "2026-11-30T21:34:07.389013+05:00",
-   "words": [
-    "attention",
-    "children",
-    "creativity",
-    "excessive",
-    "memory",
-    "uae",
-    "use",
-    "warns",
-    "weaken"
-   ],
-   "headline": "UAE warns excessive AI use could weaken children’s memory, attention and creativity"
-  },
-  {
    "at": "2026-11-30T21:55:40.755865+05:00",
    "words": [
     "arabia",
@@ -27434,7 +27311,6 @@
   }
  ],
  "published": [
-  "2026-11-30T21:34+05:00",
   "2026-11-30T22:38+05:00",
   "2026-11-30T23:32+05:00",
   "2026-12-01T00:35+05:00",
@@ -27535,7 +27411,8 @@
   "2026-12-04T19:54+05:00",
   "2026-12-04T20:21+05:00",
   "2026-12-04T20:35+05:00",
-  "2026-12-04T21:25+05:00"
+  "2026-12-04T21:25+05:00",
+  "2026-12-04T21:36+05:00"
  ],
  "photos": [
   {
@@ -28635,7 +28512,7 @@
    "page": "https://pixabay.com/photos/prison-jail-dark-creepy-lockup-1331203/"
   }
  ],
- "drip_until": "2026-12-04T21:51:10.735713+05:00",
+ "drip_until": "2026-12-04T21:56:22.063449+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
