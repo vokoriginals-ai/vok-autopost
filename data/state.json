@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T04:19:32.120736+05:00",
-   "words": [
-    "attacks",
-    "iran",
-    "launch",
-    "legitimate",
-    "sites",
-    "targets",
-    "used"
-   ],
-   "headline": "Iran says sites used to launch attacks against it will be ‘legitimate targets’"
-  },
-  {
-   "at": "2026-12-01T04:19:33.354028+05:00",
-   "words": [
-    "controversial",
-    "israeli",
-    "judicial",
-    "moves",
-    "netanyahu's",
-    "parliament",
-    "reforms",
-    "reverse"
-   ],
-   "headline": "Israeli parliament moves to reverse Netanyahu's controversial judicial reforms"
-  },
-  {
-   "at": "2026-12-01T04:19:34.416052+05:00",
-   "words": [
-    "break",
-    "chief",
-    "deadlock",
-    "hopeful",
-    "proposes",
-    "single",
-    "term"
-   ],
-   "headline": "UN chief hopeful proposes single term to break deadlock"
-  },
-  {
-   "at": "2026-12-01T04:19:35.559674+05:00",
-   "words": [
-    "1st",
-    "approves",
-    "committee",
-    "judicial",
-    "knesset",
-    "politicization",
-    "reading",
-    "repealing",
-    "selection"
-   ],
-   "headline": "Knesset approves in 1st reading repealing politicization of Judicial Selection Committee"
-  },
-  {
-   "at": "2026-12-01T04:19:36.331753+05:00",
-   "words": [
-    "1971",
-    "apology",
-    "bangladesh",
-    "changes",
-    "demands",
-    "india's",
-    "pakistan",
-    "role",
-    "speaker",
-    "stance"
-   ],
-   "headline": "Bangladesh Speaker changes stance on India's 1971 role, demands apology from Pakistan"
-  },
-  {
-   "at": "2026-12-01T04:19:37.421702+05:00",
-   "words": [
-    "controls",
-    "dutch",
-    "export",
-    "impose",
-    "joins",
-    "law",
-    "urging"
-   ],
-   "headline": "EU joins Dutch in urging US not to impose export controls law"
-  },
-  {
-   "at": "2026-12-01T04:19:38.770956+05:00",
-   "words": [
-    "bundibugyo",
-    "deliver",
-    "ebola",
-    "prevention",
-    "results",
-    "three",
-    "treatment",
-    "trials"
-   ],
-   "headline": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks"
-  },
-  {
-   "at": "2026-12-01T04:20:10.595312+05:00",
-   "words": [
-    "blogs",
-    "child",
-    "hates",
-    "jews",
-    "teacher"
-   ],
-   "headline": "The Blogs: When your child’s teacher hates Jews"
-  },
-  {
-   "at": "2026-12-01T04:20:11.526666+05:00",
-   "words": [
-    "delay",
-    "despite",
-    "face",
-    "medicaid",
-    "option",
-    "recipients",
-    "requirements",
-    "states",
-    "uncertainty",
-    "work"
-   ],
-   "headline": "Medicaid recipients face uncertainty over new work requirements despite states’ option to delay"
-  },
-  {
    "at": "2026-12-01T04:41:06.275039+05:00",
    "words": [
     "end",
@@ -26867,7 +26742,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T04:34:01.452142+05:00",
+ "drip_until": "2026-12-05T04:40:50.288861+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
