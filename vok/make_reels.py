@@ -17,8 +17,8 @@ from pathlib import Path
 from vok import images
 from vok.state import all_posts, config, load_state, now, save_post, save_state
 
-MAX_PER_CYCLE = 4
-MIN_GAP_H = 3.0
+MAX_PER_CYCLE = 8          # reels reach 5 to 15x more people than photo posts (report, 4 Dec)
+MIN_GAP_H = 1.5
 REPO = os.environ.get("GITHUB_REPOSITORY", "vokoriginals-ai/vok-autopost")
 
 
@@ -87,7 +87,7 @@ def pick(st: dict) -> tuple[str, dict] | None:
         key = (rank.get(m.get("label"), 3), -int(m.get("priority") or 1),
                m.get("photo_page") == "text-card", pa)
         if best is None or key < best[0]:
-            best = (key, pid, m)
+            best = (key, pid.name if hasattr(pid, 'name') else pid, m)
     return (best[1], best[2]) if best else None
 
 
@@ -97,7 +97,7 @@ def due(st: dict) -> bool:
     done = [r for r in st.get("reels", []) if r.get("at", "") >= start]
     if len(done) >= MAX_PER_CYCLE:
         return False
-    if 2 <= t.hour < 14:                              # reels 2pm to 2am PKT (Gulf evening is prime time)
+    if 2 <= t.hour < 12:                              # reels 12pm to 2am PKT
         return False
     last = max((r["at"] for r in st.get("reels", [])), default="")
     return not last or last <= (t - timedelta(hours=MIN_GAP_H)).isoformat()
