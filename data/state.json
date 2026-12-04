@@ -2,130 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T23:20:42.422605+05:00",
-   "words": [
-    "110b",
-    "bank",
-    "defence",
-    "eight",
-    "joins",
-    "launching",
-    "nations",
-    "rkiye"
-   ],
-   "headline": "Türkiye joins eight nations in launching $110B defence bank"
-  },
-  {
-   "at": "2026-11-30T23:20:43.209915+05:00",
-   "words": [
-    "face",
-    "holiday",
-    "playthings",
-    "price",
-    "rare",
-    "rises",
-    "shoppers",
-    "toyflation"
-   ],
-   "headline": "Toyflation? US holiday shoppers face rare price rises for playthings"
-  },
-  {
-   "at": "2026-11-30T23:20:44.182664+05:00",
-   "words": [
-    "compromise",
-    "putin",
-    "ready",
-    "russia",
-    "ukraine"
-   ],
-   "headline": "Ukraine says it is ready to compromise, but Russia’s Putin is not"
-  },
-  {
-   "at": "2026-11-30T23:20:45.196475+05:00",
-   "words": [
-    "ancestors",
-    "british",
-    "india",
-    "laid",
-    "museum",
-    "naga",
-    "rest",
-    "return"
-   ],
-   "headline": "Naga ancestors laid to rest in India after their return from a British museum"
-  },
-  {
-   "at": "2026-11-30T23:20:46.973348+05:00",
-   "words": [
-    "crisis",
-    "grapples",
-    "scarred",
-    "silent",
-    "sudan",
-    "suicide",
-    "trauma",
-    "war"
-   ],
-   "headline": "War-scarred Sudan grapples with silent crisis of suicide and trauma"
-  },
-  {
-   "at": "2026-11-30T23:21:04.435947+05:00",
-   "words": [
-    "israeli",
-    "lebanon",
-    "reported",
-    "southern",
-    "strikes"
-   ],
-   "headline": "New Israeli strikes reported in southern Lebanon"
-  },
-  {
-   "at": "2026-11-30T23:21:31.073404+05:00",
-   "words": [
-    "changes",
-    "expand",
-    "government's",
-    "indian",
-    "lok",
-    "modi",
-    "plan",
-    "sabha",
-    "vantage",
-    "voters"
-   ],
-   "headline": "Modi Government's Plan to Expand Lok Sabha by 50%: What Changes for Indian Voters? | Vantage"
-  },
-  {
-   "at": "2026-11-30T23:21:32.087241+05:00",
-   "words": [
-    "bukele",
-    "drop",
-    "firstpost",
-    "gangs",
-    "haiti",
-    "nayib",
-    "run",
-    "surrender",
-    "ultimatum",
-    "vantage",
-    "weapons"
-   ],
-   "headline": "Nayib Bukele Ultimatum to Haiti Gangs 'Surrender, Drop Your Weapons & Run' | Vantage on Firstpost"
-  },
-  {
-   "at": "2026-11-30T23:21:33.312742+05:00",
-   "words": [
-    "gaza",
-    "girl",
-    "killed",
-    "southern",
-    "strike",
-    "woman",
-    "wounded"
-   ],
-   "headline": "Reports: Girl and woman killed, 17 wounded in strike in southern Gaza"
-  },
-  {
    "at": "2026-11-30T23:43:23.002759+05:00",
    "words": [
     "build",
@@ -27202,6 +27078,49 @@
     "taste"
    ],
    "headline": "Aldabaran Alain Ducasse review: A taste of the French Riviera high above Rabat"
+  },
+  {
+   "at": "2026-12-04T23:25:42.479701+05:00",
+   "words": [
+    "allies",
+    "clampdown",
+    "diplomats",
+    "european",
+    "fleet",
+    "russia",
+    "shadow",
+    "tougher",
+    "ukraine",
+    "vow",
+    "western"
+   ],
+   "headline": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’"
+  },
+  {
+   "at": "2026-12-04T23:26:04.455689+05:00",
+   "words": [
+    "cold",
+    "daily",
+    "dies",
+    "gaza",
+    "jerusalem",
+    "newborn"
+   ],
+   "headline": "Jerusalem Daily: Newborn dies of cold in Gaza"
+  },
+  {
+   "at": "2026-12-04T23:26:06.344687+05:00",
+   "words": [
+    "attempting",
+    "drone",
+    "hits",
+    "hormuz",
+    "iranian",
+    "mine",
+    "sea",
+    "second"
+   ],
+   "headline": "US hits second Iranian sea drone this week attempting to mine Hormuz"
   }
  ],
  "published": [

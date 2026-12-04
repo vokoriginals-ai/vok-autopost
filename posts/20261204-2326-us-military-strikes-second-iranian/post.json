@@ -1,0 +1,36 @@
+{
+  "headline": "US military strikes second Iranian sea drone attempting to mine Hormuz",
+  "label": "BREAKING",
+  "highlight": "second Iranian sea drone",
+  "caption": "The US military struck an Iranian sea drone attempting to lay mines in the strategic Strait of Hormuz. 🌊\n\nAccording to US Central Command, American forces destroyed the unmanned vessel after it was launched from Iran central coastal region. This marks the second time US forces have thwarted an Iranian mine laying threat in the span of a week.\n\nCentcom stated that international transit lanes through the Strait of Hormuz remain clear of sea mines. The US military continues to monitor regional waters to protect freedom of navigation following the incidents.\n\nAre these rising tensions likely to spark a wider conflict in the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #StraitOfHormuz #USIran #MiddleEastNews",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-04T23:26+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Strait of Hormuz",
+      "US Navy warship"
+    ],
+    "ideas": [
+      "warship at sea",
+      "naval drone in water",
+      "ocean horizon patrol"
+    ]
+  },
+  "sources_named": [
+    "Middle East Eye"
+  ],
+  "source_links": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/us-hits-second-iranian-sea-drone-week-attempting-mine-hormuz"
+  ],
+  "issue": 349
+}
