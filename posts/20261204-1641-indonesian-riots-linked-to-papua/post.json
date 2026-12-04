@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!ll 64 people",
   "caption": "Devastating riots across Indonesia leave dozens de@d and thousands displaced after a student dormitory attack. 💔\n\nAccording to police, two days of violence linked to Papua independence ambitions k!lled 64 people across multiple cities. The unrest erupted after an attack on a university residence for Papuan students in Kendari.\n\nNational police spokesman Johnny Isir stated that most de@ths occurred in Wamena town, while thousands of residents fled their homes following clashes and arson attacks. Officials reported that more than 270 buildings were damaged during the unrest.\n\nPresident Prabowo Subianto extended his condolences to victims relatives and ordered security forces to restore order and protect the public. Amnesty International called on authorities to protect human rights and prevent further loss of life.\n\nHow can governments better address long running regional conflicts before they erupt into violence? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Indonesia #Papua #Riots",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T16:42+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands"
   ],
-  "issue": 335
+  "issue": 335,
+  "decided_at": "2026-12-04T16:53+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186577260988633",
+      "post_id": "790959357430859_122186577284988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186577260988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/931787815_122186577266988633_3569151583629690695_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGeBnl8aEWOEiz6UrQzaX4-gLLTRV8PgayAstNFXw-BrDelUodJOJTuHCytvlKw7asKqGeIQ3qibd3L_0DMoFbL&_nc_ohc=k0ukTUrxCZEQ7kNvwG0FRmF&_nc_oc=Adp1cK8B_doJVGpA3EbKkB-PhrMV6BaIwwzFrqKg4JdYjBk5G5iES8J5ec7rjimpEGY&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=UIt_QONIZtlXPeyCpO0fuw&_nc_tpa=Q5bMBQJ9jYnhJpQzYQ8_Tj5AJcs4T3OnzVlRZHD3ZhHK_78WSrfo59FG03owZTx6vweVzMFtoxYpkis7gQ&oh=00_AQWUElZY22q1wdq4iVoejLowd9-5w4RalUBvOyBebi6Cog&oe=6B187AE0"
+    },
+    "instagram": {
+      "media_id": "18117608078336957",
+      "permalink": "https://www.instagram.com/p/DghpLUqIVLG/"
+    },
+    "story": {
+      "media_id": "17961386523274018"
+    }
+  },
+  "published_at": "2026-12-04T16:53+05:00"
 }
