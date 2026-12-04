@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "fire from helicopter",
   "caption": "Israeli forces have engaged armed suspects in southern Syria. 🚁\n\nIsraeli troops identified unidentified armed suspects approaching the buffer zone in southern Syria, according to reports citing the military.\n\nForces fired at the suspects from a helicopter amid an active gunfight, according to reports by The Times of Israel.\n\nIsraeli troops are currently searching the area for the suspects, while further details regarding the outcome have not yet been confirmed.\n\nWhat do you think about these developments in southern Syria? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #IDF #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T17:50+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 338,
   "decided_at": "2026-12-04T18:04+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186587196988633",
+      "post_id": "790959357430859_122186587220988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186587196988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933224986_122186587202988633_7698838299102866746_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHJjDIKLnLnSdbX-DsBnVm9-f_lKp_8T-z5_-Uqn_xP7P8uU3E6redA_YbwBJSQwd24arB7BmEyxDUag-LPbAaj&_nc_ohc=-S0zyLla8v8Q7kNvwFkQ1RS&_nc_oc=AdqxURsXTaGToSXEo2qchwKX6gWDmN_mlvghHSPYki__jF095CAqavRqD42wRM-_Z-k&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=zlFbzDsGbfUQRMy46LAIkA&_nc_tpa=Q5bMBQIzJKPVoxLs14qnUMpB1B2EyI4Ypcige6SbY3700LggsL8G2XfqCce_ZKY59P1BS3zH9WMqZMO7-A&oh=00_AQXQNh94CAbmfOjTOiQvX0_VBr2b2iQIpHlRumItZOs9Hg&oe=6B18978B"
+    },
+    "instagram": {
+      "media_id": "18113909252622035",
+      "permalink": "https://www.instagram.com/p/Dgh0YiHITLL/"
+    },
+    "story": {
+      "media_id": "17884127235543860"
+    }
+  },
+  "published_at": "2026-12-04T18:31+05:00"
 }
