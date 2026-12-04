@@ -50,5 +50,8 @@
       "media_id": "18199901026400526"
     }
   },
-  "published_at": "2026-12-04T21:36+05:00"
+  "published_at": "2026-12-04T21:36+05:00",
+  "reel": {
+    "skipped": "not enough safe photos"
+  }
 }
