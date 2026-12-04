@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "further US strikes",
   "caption": "US President Donald Trump has stated that further military strikes on Iran would make sense amid rising regional tensions. 🌍\n\nAccording to Middle East Eye, Trump made the comments during an interview with the US television channel NewsNation when asked about the possibility of more US and Israeli attacks. \n\nTrump addressed the situation while discussing shipping attacks in the Strait of Hormuz and potential political developments in Israel. He also praised Israeli leaders Benjamin Netanyahu and Eisenkot as good men during the interview.\n\nWould further military action help stabilize the region or make things worse? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #DonaldTrump #Iran #MiddleEast",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T20:10+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/trump-floats-possibility-further-attacks-iran"
   ],
-  "issue": 345
+  "issue": 345,
+  "decided_at": "2026-12-04T20:21+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186596244988633",
+      "post_id": "790959357430859_122186596268988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186596244988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/927917217_122186596250988633_2773810661257009034_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGkihKiL6taPvwfaFKEW7iyva0BKmy7zH-9rQEqbLvMf97IxWRlxhyjTjZsazSQZZJkUq0T6hhVyb7RBVktmBg1&_nc_ohc=S_aosmc39GMQ7kNvwHlO8kx&_nc_oc=AdqnXF1wGa6T2bB4i6Sm7mHiJQASOtFQOl4K-SvoxIwZLlYH3I5uBRXAYZqJLQws8T4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=qwWhIV40LQXmIOLWRu8J2Q&_nc_tpa=Q5bMBQISJTQ1nGU2oHDxqo-QyykuBpsSqRqjvdmLJz5qDO7BjlKLNqMDsdDb68rVdJZAmFaUmYYGhH2ObA&oh=00_AQVgsdG9FIyFixRqiHcG-k0UANFPkv2nvhnRzszDgKzkYw&oe=6B18C580"
+    },
+    "instagram": {
+      "media_id": "17977060968176419",
+      "permalink": "https://www.instagram.com/p/DgiA-QqDemT/"
+    },
+    "story": {
+      "media_id": "18112542905202806"
+    }
+  },
+  "published_at": "2026-12-04T20:21+05:00"
 }
