@@ -2,88 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T06:33:26.424487+05:00",
-   "words": [
-    "cloud",
-    "court",
-    "criminal",
-    "international",
-    "meets",
-    "sanctions"
-   ],
-   "headline": "International Criminal Court meets under cloud of US sanctions"
-  },
-  {
-   "at": "2026-11-30T06:33:27.647475+05:00",
-   "words": [
-    "asia",
-    "extend",
-    "nvidia",
-    "rally",
-    "remains",
-    "risk",
-    "shares"
-   ],
-   "headline": "Asia shares extend rally, Nvidia remains a risk"
-  },
-  {
-   "at": "2026-11-30T06:33:28.779294+05:00",
-   "words": [
-    "basketball",
-    "college",
-    "hands",
-    "iowa",
-    "loss",
-    "state",
-    "usc",
-    "women's"
-   ],
-   "headline": "Women's college basketball: No. 4 USC hands Iowa State first loss"
-  },
-  {
-   "at": "2026-11-30T06:33:30.112004+05:00",
-   "words": [
-    "aftershocks",
-    "authorities",
-    "california's",
-    "continue",
-    "earthquakes",
-    "expected",
-    "following",
-    "magnitude"
-   ],
-   "headline": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say"
-  },
-  {
-   "at": "2026-11-30T06:33:32.106561+05:00",
-   "words": [
-    "barbecue",
-    "boom",
-    "cash",
-    "crime",
-    "cyber",
-    "influx",
-    "korean",
-    "north",
-    "points",
-    "war"
-   ],
-   "headline": "North Korean barbecue boom points to cash influx from war and cyber-crime"
-  },
-  {
-   "at": "2026-11-30T06:33:33.519979+05:00",
-   "words": [
-    "full",
-    "home",
-    "one",
-    "portugal",
-    "resident",
-    "time",
-    "town"
-   ],
-   "headline": "A Town in Portugal Is Home to Just One Full-Time Resident"
-  },
-  {
    "at": "2026-11-30T06:54:17.476348+05:00",
    "words": [
     "biggest",
@@ -28433,6 +28351,94 @@
     "tests"
    ],
    "headline": "Independent tests find no contamination downwind from Iowa lead-azide blast"
+  },
+  {
+   "at": "2026-12-04T06:37:15.991361+05:00",
+   "words": [
+    "artificial",
+    "breaking",
+    "encryption",
+    "intelligence",
+    "scared",
+    "you"
+   ],
+   "headline": "Artificial intelligence"
+  },
+  {
+   "at": "2026-12-04T06:37:17.957132+05:00",
+   "words": [
+    "allies",
+    "celebrations",
+    "deaths",
+    "express",
+    "liberation",
+    "officers",
+    "solidarity",
+    "suspends",
+    "syria"
+   ],
+   "headline": "Syria suspends Liberation Day celebrations as allies express solidarity over officers’ deaths"
+  },
+  {
+   "at": "2026-12-04T06:37:23.384313+05:00",
+   "words": [
+    "admitted",
+    "custody",
+    "demands",
+    "dhs",
+    "ice",
+    "journalist's",
+    "moscow",
+    "release",
+    "shouldn't"
+   ],
+   "headline": "Moscow demands journalist's release from ICE custody. DHS says he shouldn't have been admitted to US"
+  },
+  {
+   "at": "2026-12-04T06:37:26.645925+05:00",
+   "words": [
+    "australian",
+    "court",
+    "customers",
+    "discounts",
+    "fake",
+    "giant",
+    "grocery",
+    "misled",
+    "rules",
+    "woolworths"
+   ],
+   "headline": "Australian grocery giant Woolworths misled customers with fake discounts, court rules"
+  },
+  {
+   "at": "2026-12-04T06:37:28.496704+05:00",
+   "words": [
+    "ban",
+    "bikes",
+    "city",
+    "crashes",
+    "fast",
+    "fatal",
+    "york"
+   ],
+   "headline": "New York City to ban fast e-bikes after fatal crashes"
+  },
+  {
+   "at": "2026-12-04T06:37:32.130521+05:00",
+   "words": [
+    "africa",
+    "country's",
+    "embassy",
+    "estonia",
+    "foreign",
+    "kenya",
+    "minister",
+    "opens",
+    "saharan",
+    "sub",
+    "visits"
+   ],
+   "headline": "Estonia’s foreign minister visits Kenya, opens country's first embassy in sub-Saharan Africa"
   }
  ],
  "published": [
