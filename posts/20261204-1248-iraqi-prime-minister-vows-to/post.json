@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "ban weapons",
   "caption": "Iraqi leadership has made a major security pledge to tackle armed chaos in the country. 🇮🇶\n\nAccording to Anadolu and TRT World, the Iraqi premier has vowed to ban weapons that are outside state control.\n\nSpeaking in Baghdad, the leader stated his commitment to ending the current chaos.\n\nNo further details on the implementation timeline were immediately provided.\n\nWhat do you think of this new security measure in Iraq? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Iraq #Baghdad #MiddleEastNews\n\n📸 NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Sci / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-04T12:48+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 324,
   "decided_at": "2026-12-04T13:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186571830988633",
+      "post_id": "790959357430859_122186571872988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186571830988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932200421_122186571842988633_98093805306872691_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHxU0i6jICCm9vBjw-GEcokfT05vpY1IO19PTm-ljUg7RgCResPl6e4mfyNxHufzWEmtYe7m_7Q9UtQoxissb5K&_nc_ohc=j7DjrF4s_5EQ7kNvwFMKnY_&_nc_oc=AdrrAh3FilmwdwvSGDFm0OVRUOzxuXunMv9NNIeED5z7U3qQsja6BonIAn51L-rWfwQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=6Y_yVamcM9RiTbGMgkDSAw&_nc_tpa=Q5bMBQJNv0ReEZU-0ZwKsNY46uzp4-p6zy2oo_zu4PNWomtRtmttzeHrwD9PYkzU1pBhmpSRYV_EfxSnSA&oh=00_AQVqzP_j3rLO92fhweMI-2FNKB3ehJApX037Q1cLI4EacA&oe=6B187126"
+    },
+    "instagram": {
+      "media_id": "18106342094426135",
+      "permalink": "https://www.instagram.com/p/Dghi9PomO6j/"
+    },
+    "story": {
+      "media_id": "17971101054235696"
+    }
+  },
+  "published_at": "2026-12-04T15:59+05:00"
 }
