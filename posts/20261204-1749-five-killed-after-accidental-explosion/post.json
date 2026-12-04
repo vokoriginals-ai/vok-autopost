@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "Five k!lled",
   "caption": "A fatal explosion has struck a Russian nuclear research center 🚨\n\nFive staff members were k!lled at a Russian nuclear arms research facility in Sarov after an incident inside the complex, according to reports from Reuters and local authorities.\n\nThe Guardian reported that an accidental gunpowder detonation caused a fire at the facility, leading to five casualties.\n\nRussian officials have launched an investigation into the nuclear incident, according to a report by The National.\n\nWhat are your thoughts on this? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Russia #Sarov #Nuclear",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-04T17:49+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 337,
   "decided_at": "2026-12-04T18:04+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186586284988633",
+      "post_id": "790959357430859_122186586308988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186586284988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938796148_122186586290988633_5449537325630887610_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGS5UuR6I2nunEpBF6V0TsRgWviiYlaaW2Ba-KJiVppbRmKsRFTM2IpSePdKvg1JZaGNmL7O-2Q706fxMuU-t1s&_nc_ohc=iDnnnfM3RM8Q7kNvwHF5zkT&_nc_oc=Adp3Dl-fqrCnZH4oOZdC26wEFXza3MSucajxaE41s3T_aNNHTPkPdlw8Er5dIu6s-wU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=n34YNHm7y84f1lepIYZepA&_nc_tpa=Q5bMBQIQAw8OAvABsfPOan_MnYwaFpuZVIJyTEQcdJrZDFVy3cfiJaVtRRrWE-OsRiDV_mENKOks35XRcg&oh=00_AQUFtCXEFKqp2pRduBPI5XGBKPYY_zqbbwVDYv8l3xswyg&oe=6B188AB9"
+    },
+    "instagram": {
+      "media_id": "17915104587658106",
+      "permalink": "https://www.instagram.com/p/DghzIz-IVuf/"
+    },
+    "story": {
+      "media_id": "18050810090830035"
+    }
+  },
+  "published_at": "2026-12-04T18:20+05:00"
 }
