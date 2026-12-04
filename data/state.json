@@ -2,146 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T16:16:53.962089+05:00",
-   "words": [
-    "arrested",
-    "avowed",
-    "bangladesh",
-    "clashes",
-    "firstpost",
-    "grip",
-    "hasina's",
-    "killed",
-    "minister",
-    "rahman",
-    "return",
-    "supporters",
-    "tightens",
-    "two"
-   ],
-   "headline": "Bangladesh: Hasina's Supporters 'Killed', Minister Arrested As Rahman Tightens Grip | Firstpost Live"
-  },
-  {
-   "at": "2026-11-30T16:17:44.808158+05:00",
-   "words": [
-    "app",
-    "booking",
-    "car",
-    "drivers",
-    "enhanced",
-    "introduces",
-    "lease",
-    "quick",
-    "rental",
-    "uae",
-    "website"
-   ],
-   "headline": "Quick Lease Car Rental introduces new website and enhanced booking app for UAE drivers"
-  },
-  {
-   "at": "2026-11-30T16:17:46.133667+05:00",
-   "words": [
-    "1942",
-    "anamika",
-    "behind",
-    "collaboration",
-    "craftsmanship",
-    "design",
-    "don",
-    "julio",
-    "khanna",
-    "minis",
-    "symbolism"
-   ],
-   "headline": "Anamika Khanna on design, symbolism and the craftsmanship behind her Don Julio 1942 Minis collaboration"
-  },
-  {
-   "at": "2026-11-30T16:17:47.347044+05:00",
-   "words": [
-    "boy",
-    "ended",
-    "hindi",
-    "khariboli",
-    "making",
-    "medium",
-    "meerut",
-    "shakespeare",
-    "swear"
-   ],
-   "headline": "The Hindi-medium boy from Meerut who ended up making Shakespeare swear in Khariboli"
-  },
-  {
-   "at": "2026-11-30T16:17:48.435876+05:00",
-   "words": [
-    "black",
-    "carry",
-    "four",
-    "national",
-    "points",
-    "remove",
-    "them",
-    "traffic",
-    "uae",
-    "violations"
-   ],
-   "headline": "UAE National Day: How to remove four black points and which traffic violations carry them"
-  },
-  {
-   "at": "2026-11-30T16:17:49.423876+05:00",
-   "words": [
-    "barrett",
-    "jordie",
-    "named",
-    "player",
-    "world",
-    "zealand's"
-   ],
-   "headline": "New Zealand's Jordie Barrett named World Player of the Year"
-  },
-  {
-   "at": "2026-11-30T16:17:50.847299+05:00",
-   "words": [
-    "already",
-    "cognition",
-    "declining",
-    "make",
-    "point",
-    "some",
-    "studies",
-    "stupid"
-   ],
-   "headline": "Will AI make us stupid? Some studies already point to declining cognition"
-  },
-  {
-   "at": "2026-11-30T16:17:51.920274+05:00",
-   "words": [
-    "clay",
-    "generations",
-    "hungarian",
-    "legacy",
-    "passed",
-    "potters",
-    "preserve",
-    "through",
-    "unesco"
-   ],
-   "headline": "UNESCO: Hungarian potters preserve in clay a legacy passed through generations"
-  },
-  {
-   "at": "2026-11-30T16:17:53.022651+05:00",
-   "words": [
-    "arms",
-    "denied",
-    "firms",
-    "government",
-    "israel",
-    "selling",
-    "support",
-    "welsh"
-   ],
-   "headline": "Firms selling arms to Israel to be denied Welsh government support"
-  },
-  {
    "at": "2026-11-30T16:39:06.681619+05:00",
    "words": [
     "1st",
@@ -28099,6 +27959,145 @@
     "two"
    ],
    "headline": "Kerala apartment blast near Guruvayur temple kills two, injures three"
+  },
+  {
+   "at": "2026-12-04T16:18:40.231936+05:00",
+   "words": [
+    "area",
+    "burnout",
+    "car",
+    "dangerous",
+    "driver",
+    "dubai",
+    "impound",
+    "impounds",
+    "performs",
+    "police",
+    "residential"
+   ],
+   "headline": "Dubai Police impounds car after driver performs burnout in residential area"
+  },
+  {
+   "at": "2026-12-04T16:18:45.458720+05:00",
+   "words": [
+    "army",
+    "drone",
+    "israeli",
+    "lebanon",
+    "shells",
+    "southern",
+    "strikes",
+    "truck"
+   ],
+   "headline": "Israeli drone strikes truck, army shells southern Lebanon"
+  },
+  {
+   "at": "2026-12-04T16:19:16.494444+05:00",
+   "words": [
+    "christians",
+    "christmas",
+    "government",
+    "hometown",
+    "hope",
+    "israeli",
+    "jesus",
+    "nazareth",
+    "prepare"
+   ],
+   "headline": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government"
+  },
+  {
+   "at": "2026-12-04T16:19:39.502603+05:00",
+   "words": [
+    "bbc",
+    "boss",
+    "debate",
+    "funding",
+    "jeopardy",
+    "media",
+    "real",
+    "warns"
+   ],
+   "headline": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate"
+  },
+  {
+   "at": "2026-12-04T16:20:04.147578+05:00",
+   "words": [
+    "alive",
+    "embroidery",
+    "gaza",
+    "kept",
+    "killed",
+    "names",
+    "palestinians",
+    "portraits",
+    "through"
+   ],
+   "headline": "Names of Palestinians killed in Gaza kept alive through embroidery, portraits"
+  },
+  {
+   "at": "2026-12-04T16:20:25.500112+05:00",
+   "words": [
+    "cannot",
+    "chance",
+    "india",
+    "indonesia",
+    "leave",
+    "malacca",
+    "sea",
+    "security",
+    "shared",
+    "stakes",
+    "strait's"
+   ],
+   "headline": "Shared sea, shared stakes: India and Indonesia cannot leave Malacca Strait's security to chance"
+  },
+  {
+   "at": "2026-12-04T16:20:31.038184+05:00",
+   "words": [
+    "bomb",
+    "data",
+    "exclusive",
+    "hackers",
+    "inmate",
+    "iran",
+    "jails",
+    "linked",
+    "send",
+    "steal",
+    "threats"
+   ],
+   "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails"
+  },
+  {
+   "at": "2026-12-04T16:20:32.006673+05:00",
+   "words": [
+    "afd",
+    "becomes",
+    "body",
+    "chair",
+    "german",
+    "intelligence",
+    "oversight",
+    "politician",
+    "right",
+    "wing"
+   ],
+   "headline": "German right-wing AfD politician becomes chair of intelligence oversight body"
+  },
+  {
+   "at": "2026-12-04T16:20:37.143109+05:00",
+   "words": [
+    "former",
+    "handed",
+    "owner",
+    "pot",
+    "poundland",
+    "retention",
+    "scrutiny",
+    "staff"
+   ],
+   "headline": "Poundland staff to be handed retention pot amid scrutiny of former owner"
   }
  ],
  "published": [
@@ -29275,7 +29274,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Jordanian_Embassy_in_Baghdad_after_an_exploded_car_bomb.JPEG"
   }
  ],
- "drip_until": "2026-12-04T16:29:36.918689+05:00",
+ "drip_until": "2026-12-04T16:36:19.565466+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
