@@ -2,134 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-11-30T19:01:09.142123+05:00",
-   "words": [
-    "budget",
-    "dissolve",
-    "dissolving",
-    "open",
-    "parliament",
-    "president",
-    "senegal's",
-    "standoff",
-    "threatening"
-   ],
-   "headline": "Why Senegal's president is threatening to dissolve parliament"
-  },
-  {
-   "at": "2026-11-30T19:01:51.924383+05:00",
-   "words": [
-    "aids",
-    "apple",
-    "five",
-    "globa",
-    "mark",
-    "partnership",
-    "products",
-    "red",
-    "unveils",
-    "world"
-   ],
-   "headline": "Apple unveils five new (RED) products to mark World AIDS Day and 20 years of its partnership with the globa..."
-  },
-  {
-   "at": "2026-11-30T19:01:53.046771+05:00",
-   "words": [
-    "crimes",
-    "former",
-    "guilty",
-    "humanity",
-    "philippines",
-    "pleads",
-    "president"
-   ],
-   "headline": "Former Philippines president pleads not guilty to crimes against humanity"
-  },
-  {
-   "at": "2026-11-30T19:02:13.981773+05:00",
-   "words": [
-    "baghdad",
-    "beirut",
-    "iranian",
-    "line",
-    "red"
-   ],
-   "headline": "Baghdad, Beirut and the Iranian red line"
-  },
-  {
-   "at": "2026-11-30T19:02:15.306951+05:00",
-   "words": [
-    "cuts",
-    "daily",
-    "energy",
-    "faces",
-    "iran",
-    "plans",
-    "power",
-    "shortages",
-    "tehran"
-   ],
-   "headline": "Tehran plans daily power cuts as Iran faces energy shortages"
-  },
-  {
-   "at": "2026-11-30T19:02:35.578471+05:00",
-   "words": [
-    "arm",
-    "bank",
-    "closes",
-    "iran's",
-    "pressure",
-    "sanctions",
-    "sepah"
-   ],
-   "headline": "Iran's Bank Sepah closes UK arm after sanctions pressure"
-  },
-  {
-   "at": "2026-11-30T19:02:36.544925+05:00",
-   "words": [
-    "app",
-    "banking",
-    "customers",
-    "faces",
-    "hsbc",
-    "leaving",
-    "mobile",
-    "money",
-    "outage",
-    "payday",
-    "transfer",
-    "unable"
-   ],
-   "headline": "HSBC mobile banking app faces outage on payday, leaving UK customers unable to transfer money"
-  },
-  {
-   "at": "2026-11-30T19:02:37.442756+05:00",
-   "words": [
-    "again",
-    "far",
-    "power",
-    "relying",
-    "right",
-    "stays",
-    "sweden's"
-   ],
-   "headline": "Sweden's PM stays in power, relying again on far right"
-  },
-  {
-   "at": "2026-11-30T19:02:38.183405+05:00",
-   "words": [
-    "arafat",
-    "begin",
-    "david",
-    "hotel",
-    "king",
-    "pizza",
-    "sbarro",
-    "shop"
-   ],
-   "headline": "Begin is not Arafat and King David Hotel is not Sbarro Pizza shop"
-  },
-  {
    "at": "2026-11-30T19:23:18.215318+05:00",
    "words": [
     "amodei",
@@ -27879,6 +27751,95 @@
     "young"
    ],
    "headline": "More than 1 in 3 young adults in Italy report anxiety or depression"
+  },
+  {
+   "at": "2026-12-04T19:02:32.801245+05:00",
+   "words": [
+    "adds",
+    "astro",
+    "coffee",
+    "festival",
+    "hornbill",
+    "initiatives",
+    "local",
+    "nagaland's",
+    "sustainability",
+    "tourism"
+   ],
+   "headline": "Nagaland's Hornbill Festival adds astro-tourism, local coffee and sustainability initiatives"
+  },
+  {
+   "at": "2026-12-04T19:03:39.513201+05:00",
+   "words": [
+    "anjali",
+    "enquire",
+    "health",
+    "hospital",
+    "meet",
+    "mumbai",
+    "pawar",
+    "sachin",
+    "sharad",
+    "tendulkar",
+    "wife"
+   ],
+   "headline": "Sachin Tendulkar and wife Anjali meet Sharad Pawar at Mumbai hospital, enquire about his health"
+  },
+  {
+   "at": "2026-12-04T19:04:06.098486+05:00",
+   "words": [
+    "deaths",
+    "infiltrators",
+    "israel",
+    "reported",
+    "strikes",
+    "syria",
+    "zone"
+   ],
+   "headline": "Israel says strikes infiltrators in Syria zone, deaths reported"
+  },
+  {
+   "at": "2026-12-04T19:04:13.599748+05:00",
+   "words": [
+    "action",
+    "attack",
+    "australia",
+    "border",
+    "condemn",
+    "cross",
+    "india",
+    "pahalgam",
+    "stronger",
+    "terrorism",
+    "vow"
+   ],
+   "headline": "India, Australia vow stronger action against cross-border terrorism, condemn Pahalgam attack"
+  },
+  {
+   "at": "2026-12-04T19:04:19.935119+05:00",
+   "words": [
+    "500",
+    "data",
+    "futures",
+    "jobs",
+    "losses",
+    "november",
+    "trim"
+   ],
+   "headline": "S&P 500 futures trim losses after November jobs data"
+  },
+  {
+   "at": "2026-12-04T19:05:32.742584+05:00",
+   "words": [
+    "babies",
+    "former",
+    "home",
+    "infant",
+    "mother",
+    "recovered",
+    "remains"
+   ],
+   "headline": "More infant remains recovered at former mother-and-babies home"
   }
  ],
  "published": [
