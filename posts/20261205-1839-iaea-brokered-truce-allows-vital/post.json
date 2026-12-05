@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "vital power repairs",
   "caption": "A new truce has made urgent electrical repairs possible at a major nuclear facility.\n\nAccording to TRT World, an IAEA brokered truce has allowed power repairs to take place at Ukraine's Zaporizhzhia nuclear plant.\n\nThe agreement helps restore critical infrastructure connections at the heavily disputed facility.\n\nInternational monitors continue to oversee safety measures around the atomic site.\n\nHow concerned are you about safety near nuclear plants during active conflicts? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Zaporizhzhia #IAEA #Ukraine\n\n📸 IAEA Imagebank / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-05T18:39+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 367,
   "decided_at": "2026-12-05T18:56+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186721614988633",
+      "post_id": "790959357430859_122186721638988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186721614988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931663285_122186721620988633_1891606068273172745_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFq02ILkfEqYh8DOlbCDM_idSnZ36e8_eZ1Kdnfp7z95q0bJ8qEtLR2KNt_o9AJ2jmUAHme32cjoUxJpfuuecHd&_nc_ohc=0IAuQc_LkBkQ7kNvwHowGH5&_nc_oc=AdplyQLYwiuA98wJTmiTheqkK_2FW8mTHuIFFZpeX6xc0irBBmrcsCGdc0BUkseTFiI&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=nmlSttR6GNXu5rPLSlq8xA&_nc_tpa=Q5bMBQLuIYMcCJX35MJPEIb8jjLAnmw7tsngHfGRMWPoReF2SFkf_aUYBk1_GXEQmUEXBsKJ4JX48o7VDQ&oh=00_AQVMLqOaoo65WmbmH1hc251iaXzm36VbTMKS-AJLbUdnCg&oe=6B1A012C"
+    },
+    "instagram": {
+      "media_id": "18135168403834992",
+      "permalink": "https://www.instagram.com/p/DgknDylGKYf/"
+    },
+    "story": {
+      "media_id": "18490526773113805"
+    }
+  },
+  "published_at": "2026-12-05T20:33+05:00"
 }
