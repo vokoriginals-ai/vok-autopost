@@ -1,0 +1,38 @@
+{
+  "headline": "Russian ballistic missiles slam homes in Kyiv k!lling at least 2 people",
+  "label": "BREAKING",
+  "highlight": "k!lling at least 2",
+  "caption": "A deadly missile strike hits residential areas in the Ukrainian capital 🇺🇦\n\nRussian ballistic missiles have slammed into homes in Kyiv, k!lling at least 2 people and injuring 17 others according to reports from The Kyiv Independent and AP News.\n\nOfficials stated that the attack caused severe damage in the city, shattering windows and affecting local neighborhoods.\n\nThe strikes come as Russia continues to target urban centers across the country.\n\nHow should international leaders respond to these attacks on residential areas? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #KyivAttack #UkraineNews #RussiaUkraine",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-05T17:35+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Kyiv skyline smoke",
+      "damaged building Kyiv"
+    ],
+    "ideas": [
+      "smoke over city skyline",
+      "emergency rescue vehicles street",
+      "shattered apartment building window"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "The Kyiv Independent"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5"
+  ],
+  "issue": 364
+}
