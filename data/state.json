@@ -2,136 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T20:35:35.948924+05:00",
-   "words": [
-    "2026",
-    "arab",
-    "creator",
-    "dubbing",
-    "egypt",
-    "expands",
-    "joo",
-    "mena",
-    "named",
-    "rankings",
-    "reach",
-    "stories",
-    "top",
-    "yosef",
-    "youtube"
-   ],
-   "headline": "Egypt’s Yosef Joo named top Arab creator as dubbing expands reach in YouTube’s 2026 MENA rankings"
-  },
-  {
-   "at": "2026-12-01T20:35:37.410783+05:00",
-   "words": [
-    "aircraft",
-    "drone",
-    "exports",
-    "military",
-    "related",
-    "soared",
-    "start",
-    "sudan",
-    "uae",
-    "war"
-   ],
-   "headline": "UK military aircraft and drone-related exports to UAE soared after start of Sudan war"
-  },
-  {
-   "at": "2026-12-01T20:35:45.675636+05:00",
-   "words": [
-    "2026",
-    "goods",
-    "imported",
-    "israel",
-    "saw",
-    "surge",
-    "turkish"
-   ],
-   "headline": "Israel saw a surge in Turkish imported goods in 2026"
-  },
-  {
-   "at": "2026-12-01T20:36:10.036781+05:00",
-   "words": [
-    "blogs",
-    "defense",
-    "right",
-    "self",
-    "ukraine"
-   ],
-   "headline": "The Blogs: Ukraine Has A Right To Self-Defense"
-  },
-  {
-   "at": "2026-12-01T20:36:10.900307+05:00",
-   "words": [
-    "abandon",
-    "diaspora",
-    "government",
-    "jewry",
-    "lean",
-    "must"
-   ],
-   "headline": "A lean government must not abandon Diaspora Jewry"
-  },
-  {
-   "at": "2026-12-01T20:36:12.638845+05:00",
-   "words": [
-    "agrees",
-    "cabinet",
-    "divide",
-    "form",
-    "government",
-    "israel",
-    "moves",
-    "opposition",
-    "posts"
-   ],
-   "headline": "Israel’s opposition moves to form government and agrees to divide cabinet posts"
-  },
-  {
-   "at": "2026-12-01T20:36:44.933015+05:00",
-   "words": [
-    "climb",
-    "highest",
-    "job",
-    "level",
-    "million",
-    "october",
-    "openings",
-    "two"
-   ],
-   "headline": "US job openings climb to 7.74 million in October, highest level in more than two years"
-  },
-  {
-   "at": "2026-12-01T20:36:45.717917+05:00",
-   "words": [
-    "developments",
-    "discusses",
-    "iraq",
-    "iraqi",
-    "minister",
-    "office",
-    "prime",
-    "trump"
-   ],
-   "headline": "Iraqi prime minister discusses developments in Iraq with Trump, office says"
-  },
-  {
-   "at": "2026-12-01T20:36:46.607550+05:00",
-   "words": [
-    "army",
-    "film",
-    "israeli",
-    "milan",
-    "protesters",
-    "rally",
-    "reservists",
-    "screening"
-   ],
-   "headline": "Protesters in Milan rally against screening of film by Israeli army reservists"
-  },
-  {
    "at": "2026-12-01T20:58:19.194044+05:00",
    "words": [
     "iran",
@@ -23648,10 +23518,67 @@
     "war"
    ],
    "headline": "Sudan’s War Looms Over the Race to Lead the United Nations"
+  },
+  {
+   "at": "2026-12-05T20:41:23.804266+05:00",
+   "words": [
+    "araghchi",
+    "deal",
+    "ended",
+    "failed",
+    "goals",
+    "interim",
+    "iran",
+    "lebanon",
+    "negotiated",
+    "solution",
+    "urges",
+    "wants",
+    "war"
+   ],
+   "headline": "Iran’s Araghchi says US war goals have failed, urges negotiated solution"
+  },
+  {
+   "at": "2026-12-05T20:41:40.212091+05:00",
+   "words": [
+    "eupia",
+    "mena",
+    "recap",
+    "siegwerk",
+    "stories",
+    "top",
+    "weekly"
+   ],
+   "headline": "Latest MENA News & Top Stories"
+  },
+  {
+   "at": "2026-12-05T20:41:42.265479+05:00",
+   "words": [
+    "at",
+    "away",
+    "deals",
+    "israel",
+    "last",
+    "moment",
+    "sharaa",
+    "syria's",
+    "walked"
+   ],
+   "headline": "Syria's Sharaa says Israel walked away from deals 'at the last moment'"
+  },
+  {
+   "at": "2026-12-05T20:42:09.522733+05:00",
+   "words": [
+    "araghchi",
+    "care",
+    "don't",
+    "israel",
+    "running"
+   ],
+   "headline": "Araghchi: We don't care who is running Israel"
   }
  ],
  "published": [
-  "2026-12-01T20:42+05:00",
   "2026-12-01T21:31+05:00",
   "2026-12-01T22:35+05:00",
   "2026-12-01T23:30+05:00",
@@ -24938,6 +24865,10 @@
   {
    "at": "2026-12-05T19:32:06.757414+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:%EC%98%A4%ED%94%84%EB%A0%88_%EB%9F%B0%EC%B9%98_%EC%BD%94%EC%8A%A4_01.jpg"
+  },
+  {
+   "at": "2026-12-05T20:42:14.634667+05:00",
+   "page": "library:person-01-iran-flag.png"
   }
  ],
  "drip_until": "2026-12-05T20:31:32.435824+05:00",
