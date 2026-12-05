@@ -2,50 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T02:54:47.257857+05:00",
-   "words": [
-    "hits",
-    "losses",
-    "nvidia",
-    "other",
-    "recover",
-    "stocks",
-    "streak",
-    "street's",
-    "wall",
-    "winning"
-   ],
-   "headline": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days"
-  },
-  {
-   "at": "2026-12-02T02:54:48.368357+05:00",
-   "words": [
-    "anthropic",
-    "debut",
-    "ipo",
-    "opening",
-    "post",
-    "price",
-    "shakes",
-    "slump",
-    "surpass"
-   ],
-   "headline": "Anthropic shakes off post-IPO slump to surpass debut opening price"
-  },
-  {
-   "at": "2026-12-02T02:54:49.214061+05:00",
-   "words": [
-    "bill",
-    "compel",
-    "epstein",
-    "house",
-    "records",
-    "release",
-    "voting"
-   ],
-   "headline": "House is voting on a bill to compel the release of more Epstein records"
-  },
-  {
    "at": "2026-12-02T03:15:58.098538+05:00",
    "words": [
     "chief",
@@ -24136,7 +24092,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg"
   }
  ],
- "drip_until": "2026-12-06T03:12:20.753807+05:00",
+ "drip_until": "2026-12-06T03:17:32.560500+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
