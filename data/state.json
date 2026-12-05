@@ -2,134 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T16:01:48.912569+05:00",
-   "words": [
-    "author",
-    "breaking",
-    "europe",
-    "european",
-    "international",
-    "today",
-    "top",
-    "world"
-   ],
-   "headline": "Europe News | Breaking European News Today"
-  },
-  {
-   "at": "2026-12-01T16:01:49.985277+05:00",
-   "words": [
-    "arab",
-    "attacks",
-    "bank",
-    "church",
-    "incitement",
-    "joint",
-    "links",
-    "list",
-    "netanyahu's",
-    "west"
-   ],
-   "headline": "Arab Joint List links West Bank church attacks to Netanyahu's 'incitement'"
-  },
-  {
-   "at": "2026-12-01T16:01:51.421877+05:00",
-   "words": [
-    "anthropic's",
-    "encryption",
-    "finds",
-    "future",
-    "now",
-    "risk",
-    "spot",
-    "weak"
-   ],
-   "headline": "Anthropic's AI finds weak spot in future encryption, says no risk for now"
-  },
-  {
-   "at": "2026-12-01T16:02:33.742436+05:00",
-   "words": [
-    "eurozone",
-    "expectations",
-    "inflation",
-    "lower",
-    "november"
-   ],
-   "headline": "Eurozone inflation at 3.7% in November, lower than expectations"
-  },
-  {
-   "at": "2026-12-01T16:02:34.622624+05:00",
-   "words": [
-    "chips",
-    "country",
-    "curbs",
-    "firms",
-    "foreign",
-    "malaysia",
-    "premier",
-    "producing",
-    "rejects"
-   ],
-   "headline": "Malaysia rejects curbs on foreign firms producing chips in country: Premier"
-  },
-  {
-   "at": "2026-12-01T16:02:36.007338+05:00",
-   "words": [
-    "air",
-    "camp",
-    "gaza",
-    "israeli",
-    "kills",
-    "nuseirat",
-    "one",
-    "strike"
-   ],
-   "headline": "Israeli air strike kills one near Gaza’s Nuseirat camp"
-  },
-  {
-   "at": "2026-12-01T16:02:56.634488+05:00",
-   "words": [
-    "advancing",
-    "discuss",
-    "egypt",
-    "electricity",
-    "iraq",
-    "jordan",
-    "link",
-    "trilateral"
-   ],
-   "headline": "Egypt, Iraq discuss advancing trilateral electricity link with Jordan"
-  },
-  {
-   "at": "2026-12-01T16:02:57.877213+05:00",
-   "words": [
-    "emiratis",
-    "great",
-    "mansour",
-    "pride",
-    "private",
-    "sector",
-    "sheikh",
-    "speaks"
-   ],
-   "headline": "Sheikh Mansour speaks of 'great pride' at Emiratis in the private sector"
-  },
-  {
-   "at": "2026-12-01T16:02:58.755646+05:00",
-   "words": [
-    "accused",
-    "charities",
-    "financing",
-    "hamas",
-    "italian",
-    "judge",
-    "orders",
-    "six",
-    "through",
-    "trial"
-   ],
-   "headline": "Italian judge orders trial for six accused of financing Hamas through charities"
-  },
-  {
    "at": "2026-12-01T16:23:52.522133+05:00",
    "words": [
     "damage",
@@ -23867,6 +23739,78 @@
     "ticket"
    ],
    "headline": "Kerala murder: Son allegedly kills father over Qatar return flight ticket dispute"
+  },
+  {
+   "at": "2026-12-05T16:05:37.269562+05:00",
+   "words": [
+    "doha",
+    "drag",
+    "forum",
+    "frustration",
+    "gaza",
+    "iran",
+    "leaders",
+    "strikes",
+    "voice",
+    "war"
+   ],
+   "headline": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on"
+  },
+  {
+   "at": "2026-12-05T16:05:42.744051+05:00",
+   "words": [
+    "carter",
+    "centre",
+    "chief",
+    "community",
+    "development",
+    "global",
+    "international",
+    "needs",
+    "step",
+    "up"
+   ],
+   "headline": "Carter Centre chief says global community needs to 'step up' on international development"
+  },
+  {
+   "at": "2026-12-05T16:05:46.724066+05:00",
+   "words": [
+    "asked",
+    "bid",
+    "break",
+    "deadlock",
+    "help",
+    "iran",
+    "mediator",
+    "pressure",
+    "recruit",
+    "that"
+   ],
+   "headline": "Iran asked UK to help break deadlock, in bid to recruit mediator 'that can pressure' US -- report"
+  },
+  {
+   "at": "2026-12-05T16:05:50.629566+05:00",
+   "words": [
+    "ability",
+    "authentically",
+    "depend",
+    "era",
+    "future",
+    "human",
+    "remain"
+   ],
+   "headline": "In an AI era, the future may depend on our ability to remain authentically human"
+  },
+  {
+   "at": "2026-12-05T16:05:55.519548+05:00",
+   "words": [
+    "dead",
+    "explosion",
+    "france",
+    "injured",
+    "southern"
+   ],
+   "headline": "1 dead, 4 injured after explosion in southern France"
   }
  ],
  "published": [
@@ -25117,6 +25061,10 @@
   {
    "at": "2026-12-05T14:59:21.297967+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Madagascar_Constitutional_Court.jpg"
+  },
+  {
+   "at": "2026-12-05T16:06:16.889351+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Bandes_%22police_municipale%22,_Poissy_-_France.jpg"
   }
  ],
  "drip_until": "2026-12-05T16:20:16.515762+05:00",
