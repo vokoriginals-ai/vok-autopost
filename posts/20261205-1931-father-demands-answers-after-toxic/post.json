@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "toxic limoncello",
   "caption": "A grieving father is still searching for answers two years after his daughter and her fiance d!ed from methanol poisoning in Vietnam. 💔\n\nGreta Otteson and her fiance Arno Els drank complimentary limoncello from a restaurant in Hoi An in late 2024, and later bought two bottles for Christmas. Within 48 hours of drinking the lemon liqueur at home, both were de@d after consuming a drink that police found contained 51.9 percent methanol instead of ethanol.\n\nA BBC investigation has revealed conflicting internal police reports over the case, including an initial claim that a head chef routinely swapped drinkable alcohol for medical alcohol. While one restaurant owner was initially charged with a food safety offence, a later police report dropped the prosecution after finding she had no knowledge of the practice.\n\nMethanol is a cheap chemical used for de icing surfaces and thinning paint that can be fatal in small doses, with experts stating just 30ml can k!ll an adult. Paul Otteson continues to push for full accountability as new evidence emerges from the documentary investigation into the tragic de@ths.\n\nDo you think restaurants should face stricter penalties for food safety violations? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #MethanolPoisoning #VietnamNews #BBCInvestigation\n\n📸 자바루 / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-05T19:32+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 369,
   "decided_at": "2026-12-05T19:51+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186726810988633",
+      "post_id": "790959357430859_122186726834988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186726810988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935666240_122186726816988633_3125369706129157725_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGf4l5X_O0XHMFyGgQ3zHPmfFR_61Zcuhh8VH_rVly6GBKnTrRHgHauCyxo_A0wnZ2ojGaUsSz6LBMbupPVTwln&_nc_ohc=ihrsGmORWRwQ7kNvwEoFlH3&_nc_oc=Adqy3fHxdHuMcJ1zNvxV4nRDtDwCtQny_9wzV0ay9473lehp4JGB30ppcytAbntj1RA&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=WdeHCHZjV1l6ybIgTnOEYw&_nc_tpa=Q5bMBQKlIxoKGAEhurXSyGb729M2Kktxy6jEoaBC1nkoj6-LrHVN2W6pT5ECDXWJ67IsGgAsDG5_QLr-OA&oh=00_AQWSZWqvfrNWhaP_jYl92VN_IE3jfWJEybTg-2xJ04FrYQ&oe=6B19F69B"
+    },
+    "instagram": {
+      "media_id": "17982601437169537",
+      "permalink": "https://www.instagram.com/p/DgkuF2XmC5y/"
+    },
+    "story": {
+      "media_id": "18024335714730472"
+    }
+  },
+  "published_at": "2026-12-05T21:34+05:00"
 }
