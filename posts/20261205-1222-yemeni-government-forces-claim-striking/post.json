@@ -1,0 +1,38 @@
+{
+  "headline": "Yemeni government forces claim striking Houthi positions as fighting continues around Taiz city",
+  "label": "BREAKING",
+  "highlight": "striking Houthi positions",
+  "caption": "Heavy fighting breaks out in Yemen as government forces target Houthi positions. 💥\n\nAccording to Middle East Eye and Breakingthenews.net, Yemeni government forces said they hit Houthi fighters in and around the city of Taiz with several air strikes.\n\nArmy spokesman Majid al Nazili stated that the forces had neutralised 81 Houthi fighters and damaged a number of combat vehicles during the operations.\n\nMeanwhile, Houthi military spokesman Yahya Saree claimed that Saudi warplanes had carried out 52 air and missile attacks across Yemen over a 24 hour period, causing civilian casualties.\n\nWhat are your thoughts on the ongoing conflict in Yemen? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Yemen #Taiz #Houthis",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-05T12:22+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Taiz city Yemen",
+      "Yemen conflict smoke"
+    ],
+    "ideas": [
+      "military trucks on dusty road",
+      "smoke rising over city skyline",
+      "desert mountain landscape at dusk"
+    ]
+  },
+  "sources_named": [
+    "Breakingthenews.net",
+    "Middle East Eye"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUW9pV01Uak9Kajg5eTZacG4yM3JlZU8zcEYzNWFpSWVWbFZpRFFOZHBvdThOdkozRmJ5MW9tWGY3R3lVVktaUS15cUd0MFBUYl9tczZYUjlSaXV2OXVIN2pURC1FUnJsRWFOVDVucG5UYWV6ZGlONGk3VFFTQWZQREJsRFZ3X0cyWU8xWVdHY2pQRnVXcEdKdzhZeEc0cEo0UzVr?oc=5",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-strike-houthi-positions-and-around-taiz"
+  ],
+  "issue": 352
+}

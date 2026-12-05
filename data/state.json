@@ -2,35 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T12:20:56.127655+05:00",
-   "words": [
-    "concern",
-    "counter",
-    "disruptions",
-    "gains",
-    "glut",
-    "mideast",
-    "oil",
-    "supply"
-   ],
-   "headline": "Oil gains over $1 as Mideast disruptions counter supply glut concern"
-  },
-  {
-   "at": "2026-12-01T12:20:57.599914+05:00",
-   "words": [
-    "accountability",
-    "call",
-    "gaza",
-    "hold",
-    "honoring",
-    "killed",
-    "lawmakers",
-    "palestinians",
-    "vigil"
-   ],
-   "headline": "US lawmakers hold vigil honoring Palestinians killed in Gaza, call for accountability"
-  },
-  {
    "at": "2026-12-01T12:23:52.871499+05:00",
    "words": [
     "inspires",
@@ -24475,10 +24446,71 @@
     "several"
    ],
    "headline": "Hackers linked to China behind breaches in several US agencies: Report"
+  },
+  {
+   "at": "2026-12-05T12:21:09.231872+05:00",
+   "words": [
+    "added",
+    "ambassador",
+    "appoints",
+    "chat",
+    "envoy",
+    "house",
+    "journalist",
+    "michael",
+    "mike",
+    "named",
+    "names",
+    "next",
+    "picks",
+    "press",
+    "secretary",
+    "signal",
+    "trump",
+    "waltz",
+    "white"
+   ],
+   "headline": "Trump names UN ambassador Mike Waltz as White House Press Secretary"
+  },
+  {
+   "at": "2026-12-05T12:22:26.487116+05:00",
+   "words": [
+    "boat",
+    "corsair",
+    "crashes",
+    "drone",
+    "goes",
+    "iran",
+    "jet",
+    "media",
+    "pilot",
+    "rescue",
+    "rescued",
+    "rescues",
+    "saronic",
+    "used"
+   ],
+   "headline": "Drone boat rescues pilot after F-16 goes down near Iran"
+  },
+  {
+   "at": "2026-12-05T12:22:30.660300+05:00",
+   "words": [
+    "around",
+    "claim",
+    "forces",
+    "gov't",
+    "government",
+    "houthi",
+    "positions",
+    "strike",
+    "strikes",
+    "taiz",
+    "yemeni"
+   ],
+   "headline": "Yemeni gov't forces claim 16 strikes on Houthi positions"
   }
  ],
  "published": [
-  "2026-12-01T12:15+05:00",
   "2026-12-01T15:27+05:00",
   "2026-12-01T16:28+05:00",
   "2026-12-01T17:09+05:00",
@@ -25692,7 +25724,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T12:34:55.047227+05:00",
+ "drip_until": "2026-12-05T12:40:55.625665+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
