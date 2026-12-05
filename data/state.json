@@ -2,126 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T22:34:19.587222+05:00",
-   "words": [
-    "crimes",
-    "gambian",
-    "humanity",
-    "jails",
-    "life",
-    "minister",
-    "switzerland"
-   ],
-   "headline": "Switzerland jails Gambian ex-minister for life for crimes against humanity"
-  },
-  {
-   "at": "2026-12-01T22:34:38.020610+05:00",
-   "words": [
-    "boost",
-    "defence",
-    "investment",
-    "private",
-    "strategy",
-    "unveils"
-   ],
-   "headline": "UK unveils new strategy to boost private investment in defence"
-  },
-  {
-   "at": "2026-12-01T22:35:03.947165+05:00",
-   "words": [
-    "announces",
-    "birth",
-    "company",
-    "dire",
-    "extinction",
-    "two",
-    "wolves"
-   ],
-   "headline": "De-extinction company announces birth of two more dire wolves"
-  },
-  {
-   "at": "2026-12-01T22:35:04.723167+05:00",
-   "words": [
-    "baltic",
-    "extending",
-    "germany",
-    "high",
-    "risks",
-    "sea",
-    "ukraine",
-    "war",
-    "warns"
-   ],
-   "headline": "Germany warns of high risks in extending Ukraine war to Baltic Sea"
-  },
-  {
-   "at": "2026-12-01T22:35:05.632231+05:00",
-   "words": [
-    "arab",
-    "countries",
-    "exodus",
-    "israeli",
-    "jews",
-    "learn",
-    "mass",
-    "students"
-   ],
-   "headline": "Israeli students to learn about the mass exodus of Jews from Arab countries"
-  },
-  {
-   "at": "2026-12-01T22:35:06.533429+05:00",
-   "words": [
-    "agrees",
-    "back",
-    "coalition",
-    "early",
-    "german",
-    "option",
-    "retirement",
-    "scale",
-    "sources"
-   ],
-   "headline": "German coalition agrees to scale back early retirement option, sources say"
-  },
-  {
-   "at": "2026-12-01T22:35:08.150977+05:00",
-   "words": [
-    "business",
-    "data",
-    "elections",
-    "page"
-   ],
-   "headline": "More From Data Business - Page 26"
-  },
-  {
-   "at": "2026-12-01T22:35:08.950524+05:00",
-   "words": [
-    "007",
-    "become",
-    "bond",
-    "craig",
-    "daniel",
-    "james",
-    "pattinson",
-    "robert",
-    "succeed"
-   ],
-   "headline": "Robert Pattinson to become new James Bond and succeed Daniel Craig as 007"
-  },
-  {
-   "at": "2026-12-01T22:35:10.490056+05:00",
-   "words": [
-    "ban",
-    "fast",
-    "government",
-    "law",
-    "ticket",
-    "touting",
-    "tracks"
-   ],
-   "headline": "Government fast-tracks law to ban ticket touting"
-  },
-  {
    "at": "2026-12-01T22:56:30.461051+05:00",
    "words": [
     "according",
@@ -23148,7 +23028,6 @@
   }
  ],
  "published": [
-  "2026-12-01T22:35+05:00",
   "2026-12-01T23:30+05:00",
   "2026-12-02T00:34+05:00",
   "2026-12-02T00:57+05:00",
@@ -23252,7 +23131,8 @@
   "2026-12-05T18:50+05:00",
   "2026-12-05T19:13+05:00",
   "2026-12-05T20:33+05:00",
-  "2026-12-05T21:34+05:00"
+  "2026-12-05T21:34+05:00",
+  "2026-12-05T22:36+05:00"
  ],
  "photos": [
   {
@@ -24448,7 +24328,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_and_Grant_Memorial.JPG"
   }
  ],
- "drip_until": "2026-12-05T22:51:38.866284+05:00",
+ "drip_until": "2026-12-05T22:56:46.809470+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
