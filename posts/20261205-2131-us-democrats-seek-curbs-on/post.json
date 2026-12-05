@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Iran war funding",
   "caption": "US lawmakers are pushing for restrictions on military spending regarding Iran. 🏛️\n\nAccording to Firstpost, US Democrats are seeking curbs on President Donald Trump and his Iran war funding.\n\nThe upcoming government shutdown deadline has reportedly given lawmakers fresh leverage to push for these restrictions.\n\nPolitical battles in Washington continue to center around oversight of foreign military actions and federal spending.\n\nWhat do you think about using shutdown deadlines for policy leverage? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #USDebt #IranWar #WhiteHouse\n\n📸 Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-05T21:32+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 372,
   "decided_at": "2026-12-05T21:50+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186736524988633",
+      "post_id": "790959357430859_122186736548988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186736524988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935782154_122186736530988633_3697401464850078615_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHPL_CedF2E1O1GIHgMmUu1-8Ee0onBPxP7wR7SicE_E9wERfjcK1pt1Y-D1Uk4RYbCMpVrlK68GmM1-Q5lZZ6-&_nc_ohc=S5glI3zRjD0Q7kNvwEz2h3Z&_nc_oc=AdqId8-S7ercsx8p15nSVCeFp3dJKLYIYMS6Qf0J1MU5jVCNfIq5IeGsbRzJLuIzK-s&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=PZVPeWxEWY0A_euxPzptlw&_nc_tpa=Q5bMBQL9Iur0zZz3Ad7qbM21aV7LhiZ0qgOnDd7FNiGYyinpanqzQnE7ie2NyfqwOmXDU5Fq5G7pa7EM7g&oh=00_AQWkFsSPE4wClgbk7N-wd1DNxl6xrFPzFLTUQ5LDMDq_ZQ&oe=6B1A3A80"
+    },
+    "instagram": {
+      "media_id": "18649029949022582",
+      "permalink": "https://www.instagram.com/p/Dgk9IhUDzlK/"
+    },
+    "story": {
+      "media_id": "18103298093427249"
+    }
+  },
+  "published_at": "2026-12-05T23:46+05:00"
 }
