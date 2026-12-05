@@ -1,0 +1,36 @@
+{
+  "headline": "IRGC claims seizure of US unmanned vessel as questions mount over F 16 crash",
+  "label": "BREAKING",
+  "highlight": "seizure of US",
+  "caption": "Iran says it seized an American drone boat while Washington and Tehran offer different explanations for a downed US jet. ⚡\n\nThe IRGC Navy said it seized an American unmanned vessel overnight during an intelligence and military operation, according to Middle East Eye.\n\nEarlier, Iran's Khatam alAnbiya military command claimed a US F 16 aircraft was struck by a missile fired by another American F 16.\n\nThat claim differs from a separate report by Iran's semi official Mehr news agency, which stated that Iranian air defences brought down the jet.\n\nWashington confirmed that the pilot was rescued in good condition after ejecting near Oman's coast on Friday.\n\nUS President Donald Trump stated that it remained unclear whether the aircraft had been hit or suffered a technical failure.\n\nWho do you think is telling the truth about this incident? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #USMilitary #MiddleEastNews",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-05T15:01+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Donald Trump",
+    "event": [
+      "Strait of Hormuz",
+      "Oman coast"
+    ],
+    "ideas": [
+      "military drone at sea",
+      "fighter jet in flight",
+      "naval ship on ocean"
+    ]
+  },
+  "sources_named": [
+    "Middle East Eye"
+  ],
+  "source_links": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash"
+  ],
+  "issue": 359
+}
