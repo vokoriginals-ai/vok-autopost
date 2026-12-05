@@ -2,90 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T06:06:39.945461+05:00",
-   "words": [
-    "bid",
-    "chile",
-    "impeachment",
-    "justice",
-    "lawmakers",
-    "minister",
-    "vote"
-   ],
-   "headline": "Lawmakers in Chile vote down impeachment bid against justice minister"
-  },
-  {
-   "at": "2026-12-01T06:06:41.449990+05:00",
-   "words": [
-    "access",
-    "healthcare",
-    "nigeria",
-    "remote",
-    "surgery",
-    "transform"
-   ],
-   "headline": "How remote surgery could transform access to healthcare in Nigeria"
-  },
-  {
-   "at": "2026-12-01T06:06:42.841453+05:00",
-   "words": [
-    "billion",
-    "crypto",
-    "hit",
-    "investor",
-    "linked",
-    "losses",
-    "plummets",
-    "token",
-    "trump"
-   ],
-   "headline": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion"
-  },
-  {
-   "at": "2026-12-01T06:07:08.388338+05:00",
-   "words": [
-    "azerbaijan",
-    "cooperation",
-    "end",
-    "official",
-    "restrictions",
-    "trump"
-   ],
-   "headline": "Trump to end restrictions on cooperation with Azerbaijan, US official says"
-  },
-  {
-   "at": "2026-12-01T06:07:09.604824+05:00",
-   "words": [
-    "cancer",
-    "china",
-    "drug",
-    "keytruda",
-    "late",
-    "licensed",
-    "lung",
-    "rivals",
-    "stage",
-    "summit's",
-    "trial"
-   ],
-   "headline": "Summit's China-licensed lung cancer drug rivals Keytruda in late-stage trial"
-  },
-  {
-   "at": "2026-12-01T06:07:10.528256+05:00",
-   "words": [
-    "family",
-    "group",
-    "india's",
-    "listing",
-    "patriarch",
-    "plan",
-    "pushes",
-    "setback",
-    "tata"
-   ],
-   "headline": "India's Tata group pushes ahead with listing plan in setback for family patriarch"
-  },
-  {
    "at": "2026-12-01T06:27:55.601510+05:00",
    "words": [
     "1mdb",
@@ -26449,7 +26365,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T06:25:00.614803+05:00",
+ "drip_until": "2026-12-05T06:30:11.718439+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
