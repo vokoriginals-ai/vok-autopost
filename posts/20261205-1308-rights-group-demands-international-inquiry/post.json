@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "suspected Israeli looting",
   "caption": "Human rights monitors are calling for an urgent international investigation into suspected looting of Palestinian property in Gaza. 🚨\n\naccording to a report by the Euro Med Human Rights Monitor released on Friday, preliminary data shows at least 10 million tonnes of rubble has been cleared in Israeli controlled areas of Gaza. The group reported that heavy machinery and trucks are separating steel and scrap metal from concrete, which has coincided with a near doubling of European Union scrap metal imports from Israel between 2024 and 2025.\n\nItaly, Greece and Portugal accounted for roughly 94 percent of these imports, though the report noted a direct link between the rubble clearance and the scrap exports has not yet been established. The monitors warned that the clearance operations could also destroy human remains and physical evidence of possible war crimes buried underneath the destroyed buildings.\n\nThe Palestinian Civil Defence estimates that about 8,000 b0dies remain beneath the rubble across the enclave. The human rights group urged European importing nations to suspend scrap metal imports from Israel pending an independent inquiry.\n\nDo you think international b0dies will launch an investigation into these claims? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Israel #MiddleEast\n\n📸 gloucester2gaza / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-05T13:08+05:00",
@@ -35,5 +35,21 @@
   ],
   "issue": 355,
   "decided_at": "2026-12-05T13:24+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186684312988633",
+      "post_id": "790959357430859_122186684336988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186684312988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/923026950_122186684318988633_2970695882392162704_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGuWz23ADMIrdWDe-km0IsAOA2T_iVpVHs4DZP-JWlUeyJyicOkk4HtCZRiRIe1QqKjZM7w_2G2JuAITEH8gXXC&_nc_ohc=kbzVfVY87z0Q7kNvwGF1DIr&_nc_oc=AdrLM5vcAUNT6Glp6g-qnaGaqtHIpatSDaEhcEBoSvEXvdmyEtZCc-4k_pcTAlbgtrU&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=634M3ImVuaqgbSBDBG9cSQ&_nc_tpa=Q5bMBQL7EAlBSS19uHQ9OiH8fuaP4Z_whMWK6jSECnvW_wMXFEm66TupBXn5RFhwFGCpZa_1r0p7OxUSDQ&oh=00_AQUWw80kGSC902yiJM11yjHB1dq45Wh6To56V3jIPXltrg&oe=6B199F6C"
+    },
+    "instagram": {
+      "media_id": "18355476202283203",
+      "permalink": "https://www.instagram.com/p/Dgj8ypADXqo/"
+    },
+    "story": {
+      "media_id": "18139014965496750"
+    }
+  },
+  "published_at": "2026-12-05T14:23+05:00"
 }
