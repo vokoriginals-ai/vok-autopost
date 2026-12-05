@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "one person is de@d",
   "caption": "Tragedy strikes as an explosion in southern France leaves casualties behind. 💥\n\nAccording to Anadolu Ajansı, one person has d!ed and four others were injured following the blast.\n\nAuthorities have not yet released further details regarding the cause of the explosion.\n\nWhat do you think could have caused this sudden blast? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #FranceNews #BreakingNews #FranceExplosion\n\n📸 Kevin.B / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T16:06+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 360,
   "decided_at": "2026-12-05T16:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186697776988633",
+      "post_id": "790959357430859_122186697800988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186697776988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935413970_122186697782988633_2105121160243270965_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG-ENJ-EmaSeNkrnBbu68RsELDk0n9uBrEQsOTSf24GsYPOclEaEz3kuw9_f1CDzEPwwGSdZVqXgHGbTd4nkUtL&_nc_ohc=QuL8ETnVD5wQ7kNvwHzCJjh&_nc_oc=AdpWlIMRlf_YIeHnzkceFt5gcdsH4_1Rr2JtjDRO2GZgSpQffGOXjtVLqOVMwA-wmdc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=W_znZeiF-Gz6CEZo0UYoXA&_nc_tpa=Q5bMBQKnTpQrMGt7fnjy4445oEDr4SpHQP5Xo_iUeDpfLEzYuHM4YViXAF8kJXDEjMIFDhi3MvAPOlC1Zw&oh=00_AQU2oUyEp6olK3d64DIRK5RoTHbTtDIwdF7eMW8ykqFYpA&oe=6B19AF65"
+    },
+    "instagram": {
+      "media_id": "18355295167284834",
+      "permalink": "https://www.instagram.com/p/DgkKpjIDA6P/"
+    },
+    "story": {
+      "media_id": "18101990690386553"
+    }
+  },
+  "published_at": "2026-12-05T16:24+05:00"
 }

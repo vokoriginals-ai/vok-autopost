@@ -2,43 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T16:23:52.522133+05:00",
-   "words": [
-    "damage",
-    "earthquake",
-    "halts",
-    "hits",
-    "magnitude",
-    "major",
-    "mexico",
-    "pemex",
-    "powerful",
-    "quake",
-    "refinery",
-    "reported",
-    "rocks",
-    "some",
-    "southern",
-    "units"
-   ],
-   "headline": "Powerful quake hits southern Mexico, Pemex halts some refinery units"
-  },
-  {
-   "at": "2026-12-01T16:24:26.140418+05:00",
-   "words": [
-    "costs",
-    "greece",
-    "last",
-    "living",
-    "power",
-    "purchasing",
-    "ranks",
-    "rising",
-    "wage"
-   ],
-   "headline": "Greece ranks last in EU for wage purchasing power amid rising living costs"
-  },
-  {
    "at": "2026-12-01T16:28:19.751797+05:00",
    "words": [
     "attacked",
@@ -23978,7 +23941,8 @@
   "2026-12-05T13:19+05:00",
   "2026-12-05T14:23+05:00",
   "2026-12-05T15:11+05:00",
-  "2026-12-05T16:12+05:00"
+  "2026-12-05T16:12+05:00",
+  "2026-12-05T16:24+05:00"
  ],
  "photos": [
   {
@@ -25130,7 +25094,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Bandes_%22police_municipale%22,_Poissy_-_France.jpg"
   }
  ],
- "drip_until": "2026-12-05T16:39:34.836348+05:00",
+ "drip_until": "2026-12-05T16:44:48.685598+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
