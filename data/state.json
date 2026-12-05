@@ -2,144 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T14:54:57.689583+05:00",
-   "words": [
-    "controversy",
-    "egyptian",
-    "media",
-    "post",
-    "professor",
-    "sleeping",
-    "social",
-    "sparks",
-    "street",
-    "university"
-   ],
-   "headline": "Social media post about Egyptian university professor sleeping on street sparks controversy"
-  },
-  {
-   "at": "2026-12-01T14:54:58.631873+05:00",
-   "words": [
-    "call",
-    "china",
-    "does",
-    "korea's",
-    "morning",
-    "navigate",
-    "north",
-    "relationship",
-    "russia"
-   ],
-   "headline": "How does China navigate North Korea's relationship with Russia? | Morning Call"
-  },
-  {
-   "at": "2026-12-01T14:54:59.774603+05:00",
-   "words": [
-    "barkat",
-    "beholden",
-    "defection",
-    "fears",
-    "likud",
-    "longer",
-    "nir",
-    "party"
-   ],
-   "headline": "Reports: Likud’s Nir Barkat says he’s no longer beholden to PM, party fears defection"
-  },
-  {
-   "at": "2026-12-01T14:55:01.052552+05:00",
-   "words": [
-    "angry",
-    "attacks",
-    "coach",
-    "cricketers",
-    "criticising",
-    "exclusion",
-    "gambhir",
-    "india",
-    "siraj"
-   ],
-   "headline": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion"
-  },
-  {
-   "at": "2026-12-01T14:55:23.428024+05:00",
-   "words": [
-    "cleaning",
-    "judgement",
-    "last",
-    "michelangelo's",
-    "portrait",
-    "recent",
-    "reveals",
-    "self",
-    "technique",
-    "the"
-   ],
-   "headline": "Recent cleaning of Michelangelo's 'The Last Judgement' reveals new technique and self-portrait"
-  },
-  {
-   "at": "2026-12-01T14:55:24.563981+05:00",
-   "words": [
-    "centuries",
-    "cheesemaking",
-    "greek",
-    "islands",
-    "old",
-    "recognition",
-    "seek",
-    "tradition",
-    "unesco"
-   ],
-   "headline": "Greek islands seek UNESCO recognition for centuries-old cheesemaking tradition"
-  },
-  {
-   "at": "2026-12-01T14:55:25.461983+05:00",
-   "words": [
-    "21st",
-    "execution",
-    "faces",
-    "florida",
-    "gonzalez",
-    "injection",
-    "lethal",
-    "ricardo",
-    "set"
-   ],
-   "headline": "Florida is set for its 21st execution this year as Ricardo Gonzalez faces lethal injection"
-  },
-  {
-   "at": "2026-12-01T14:55:26.648594+05:00",
-   "words": [
-    "acl",
-    "agency",
-    "confirms",
-    "cut",
-    "hoshi's",
-    "military",
-    "service",
-    "seventeen",
-    "short",
-    "surgery"
-   ],
-   "headline": "SEVENTEEN Hoshi's military service cut short after ACL surgery, agency confirms"
-  },
-  {
-   "at": "2026-12-01T14:55:27.734099+05:00",
-   "words": [
-    "among",
-    "climbs",
-    "hedgers",
-    "indian",
-    "past",
-    "rupee",
-    "speculators",
-    "tide",
-    "turns",
-    "usd"
-   ],
-   "headline": "Indian rupee climbs past 92/USD as tide turns among speculators, hedgers"
-  },
-  {
    "at": "2026-12-01T15:02:08.435802+05:00",
    "words": [
     "africa"
@@ -24140,6 +24002,45 @@
     "struggling"
    ],
    "headline": "Why Europe is struggling to contain the rise of the far right"
+  },
+  {
+   "at": "2026-12-05T14:59:02.280803+05:00",
+   "words": [
+    "british",
+    "catastrophic",
+    "chemical",
+    "chief",
+    "conflict",
+    "emerging",
+    "inexorable",
+    "involving",
+    "mi6",
+    "peril",
+    "potentially",
+    "risks",
+    "russia",
+    "spies",
+    "spy",
+    "tracking",
+    "warns",
+    "weapons"
+   ],
+   "headline": "MI6 chief: UK Spies tracking 'emerging, potentially catastrophic risks' from AI"
+  },
+  {
+   "at": "2026-12-05T14:59:04.595498+05:00",
+   "words": [
+    "arrest",
+    "court",
+    "former",
+    "international",
+    "issues",
+    "madagascar",
+    "president",
+    "rajoelina",
+    "warrant"
+   ],
+   "headline": "Madagascar issues international arrest warrant for former President Rajoelina"
   }
  ],
  "published": [
@@ -25386,6 +25287,10 @@
   {
    "at": "2026-12-05T14:28:10.747037+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Destruction_of_Gaza_-_3387645665.jpg"
+  },
+  {
+   "at": "2026-12-05T14:59:21.297967+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Madagascar_Constitutional_Court.jpg"
   }
  ],
  "drip_until": "2026-12-05T15:13:43.008162+05:00",
