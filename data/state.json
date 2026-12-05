@@ -2,73 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T23:19:01.404492+05:00",
-   "words": [
-    "attack",
-    "barely",
-    "bridge",
-    "daytime",
-    "gasoline",
-    "half",
-    "key",
-    "major",
-    "needs",
-    "produce",
-    "russia",
-    "strikes",
-    "ukrainian"
-   ],
-   "headline": "Russia strikes key Ukrainian bridge in major daytime attack"
-  },
-  {
-   "at": "2026-12-01T23:19:36.137576+05:00",
-   "words": [
-    "authority",
-    "cases",
-    "disease",
-    "health",
-    "identified",
-    "london",
-    "meningitis",
-    "risk",
-    "security",
-    "serious",
-    "warns"
-   ],
-   "headline": "Meningitis cases identified in London as UK health security authority warns of serious disease risk"
-  },
-  {
-   "at": "2026-12-01T23:19:37.495331+05:00",
-   "words": [
-    "anniversary",
-    "assad",
-    "cell",
-    "damascus",
-    "detained",
-    "fall",
-    "foiled",
-    "plot",
-    "sabotage",
-    "suspects",
-    "syria",
-    "terrorist"
-   ],
-   "headline": "Syria says it foiled sabotage plot near Damascus, detained 2 suspects"
-  },
-  {
-   "at": "2026-12-01T23:20:04.754270+05:00",
-   "words": [
-    "defies",
-    "economic",
-    "iran",
-    "prepares",
-    "regional",
-    "siege",
-    "summit"
-   ],
-   "headline": "Iran prepares for regional economic summit as it defies US siege"
-  },
-  {
    "at": "2026-12-01T23:20:23.265200+05:00",
    "words": [
     "caine's",
@@ -24331,7 +24264,7 @@
    "page": "library:person-03-lectern-iran-flag.png"
   }
  ],
- "drip_until": "2026-12-05T23:35:06.539309+05:00",
+ "drip_until": "2026-12-05T23:40:14.796527+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
