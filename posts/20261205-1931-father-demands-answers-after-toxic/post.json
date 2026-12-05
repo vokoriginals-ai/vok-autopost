@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "toxic limoncello",
   "caption": "A grieving father is still searching for answers two years after his daughter and her fiance d!ed from methanol poisoning in Vietnam. 💔\n\nGreta Otteson and her fiance Arno Els drank complimentary limoncello from a restaurant in Hoi An in late 2024, and later bought two bottles for Christmas. Within 48 hours of drinking the lemon liqueur at home, both were de@d after consuming a drink that police found contained 51.9 percent methanol instead of ethanol.\n\nA BBC investigation has revealed conflicting internal police reports over the case, including an initial claim that a head chef routinely swapped drinkable alcohol for medical alcohol. While one restaurant owner was initially charged with a food safety offence, a later police report dropped the prosecution after finding she had no knowledge of the practice.\n\nMethanol is a cheap chemical used for de icing surfaces and thinning paint that can be fatal in small doses, with experts stating just 30ml can k!ll an adult. Paul Otteson continues to push for full accountability as new evidence emerges from the documentary investigation into the tragic de@ths.\n\nDo you think restaurants should face stricter penalties for food safety violations? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #MethanolPoisoning #VietnamNews #BBCInvestigation\n\n📸 자바루 / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-05T19:32+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 369
+  "issue": 369,
+  "decided_at": "2026-12-05T19:51+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
