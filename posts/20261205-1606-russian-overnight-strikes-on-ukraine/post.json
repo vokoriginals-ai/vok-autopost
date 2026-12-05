@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!ll 5 people",
   "caption": "A devastating night of attacks leaves families in mourning across the region. 🕯️\n\nAccording to Anadolu, Russian overnight strikes on Ukraine have k!lled 5 people and injured 19 others.\n\nThe military actions caused widespread destruction and emergency services responded to multiple sites.\n\nFurther updates on the extent of the damage are expected as rescue operations continue.\n\nHow can civilians be better protected from escalating attacks? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Ukraine #Russia #WorldNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T16:07+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHBqdDVxVG1NdHc2VkZPeDFGM0x2N29wTkpaOWNRYXlXb2U1NjBZYzhzZ1pad2k3bkNiekg4UVQ0bUE3OWM3M0FrTlQxMHBlUUdHbTlHU0pJSHVLamxQRE1kMlBZMDFDT2VsNExrT3B0YThza2xqelFza2djSkdyby1sTEZlM2hYd2ZYd09xUFM0NFFfYUhZd2lod0NVYy1mNG9sTVphcw?oc=5"
   ],
-  "issue": 361
+  "issue": 361,
+  "decided_at": "2026-12-05T16:19+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

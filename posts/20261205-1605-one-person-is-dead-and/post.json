@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "one person is de@d",
   "caption": "Tragedy strikes as an explosion in southern France leaves casualties behind. 💥\n\nAccording to Anadolu Ajansı, one person has d!ed and four others were injured following the blast.\n\nAuthorities have not yet released further details regarding the cause of the explosion.\n\nWhat do you think could have caused this sudden blast? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #FranceNews #BreakingNews #FranceExplosion\n\n📸 Kevin.B / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T16:06+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQem9XMUU5MFNVSDMzU2plQ1pVblNVRGpCNTludnRPdHZuMGZWdXNhNF9IZzBEUzdIdnhhVzMwY2pWa2psX3VuNzdyanpMcThWNG50R09CY01mWldhcjlFUmpwT1kwV3Z6ZXVCNmtkLVM1eTMzSGtzQWthX0NXQ1NSSkFoU2hLNDU5cmxRVXIwVms2WU9mbmc?oc=5"
   ],
-  "issue": 360
+  "issue": 360,
+  "decided_at": "2026-12-05T16:19+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
