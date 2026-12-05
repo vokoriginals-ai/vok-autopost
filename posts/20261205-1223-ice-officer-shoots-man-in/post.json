@@ -1,0 +1,40 @@
+{
+  "headline": "ICE officer shoots man in Texas during immigration traffic stop probe underway",
+  "label": "BREAKING",
+  "highlight": "shoots man",
+  "caption": "An immigration enforcement agent shot a man during a traffic stop in San Antonio Texas. 🇺🇸\n\nAccording to San Antonio Police Chief Jesus Salame, two ICE agents were pursuing a man on the city north side when an agent fired and hit the man. Police stated the injured man was hospitalised in critical condition and underwent surgery.\n\nICE disputed the police account by claiming the man was struck in the shoulder and is in stable condition. ICE stated in a written statement that agents conducted a vehicle stop on a man in the country illegally who tried to flee on foot and got into a physical altercation with an agent.\n\nSan Antonio police and ICE are both conducting separate investigations into the shooting incident. The event marks the latest in a string of shootings across the US as agents carry out mass deportations.\n\nHow should federal immigration enforcement operations be regulated during routine traffic stops?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ICE #SanAntonio #TexasNews\n\n📸 Kidfly182 / Wikimedia Commons (CC BY-SA 4.0)",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-05T12:23+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Kidfly182 / Wikimedia Commons (CC BY-SA 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_002.jpg",
+  "photo_sharpness": 1560.1,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "San Antonio police car",
+      "police tape street"
+    ],
+    "ideas": [
+      "police tape at crime scene",
+      "police lights flashing at night",
+      "law enforcement officers on street"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Al Jazeera",
+    "Firstpost"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVVETDJxRUhIRXBkaEJDbFdKYVVSMGU2STMzWWZaLVRQLWxfZzJjQlJaeWF1Y2xuYTZGbU83dzB1M1VHNUpLZ1JGWnZfd2xqSmlreUY3QkQ3a2hnSlpaNEpiODVUbHR5Q2dJVlR3REpiamFVNW1jbWF6eDEwN0N6UTVnUGxFc04yY05wMUIzM0xMZ2NsUkdlYW13Ri10bkRWd1JoSmFWTk1uQ3VVbU1DNnBMTWdWaDd4Y3d3LVhB0gHDAUFVX3lxTE1QOTdqTDRiNnd6cy02d0hRU3lvb3pLODh5cU01ZlJUUVFJdlhlT3RtT2k3czJpdEJsWXU1LTN1VVlHV1N2VlZTR2pHZkFILWkyckFHQzk4amJfRmJJaTMtMjJORGw5alNhRWpXcXpOaWVTZ0hsSFZaeTY5RkNVaGN3U0hxenBHOUV5NmNuZ0xpYlYzSHc4Mjhzc0U0R19acTVfTmV6MmVCVjhmcENJVkpMQ0xwU2Q1enFSTDAzVlJCV3BuYw?oc=5",
+    "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWxmNkJkTkpHRlY3Y0pIUXp4ZHVsYzJFdnprSE16WHlfQjlxVnNCQi1hVEJMWF92UEUzbWJhZEtSaXRKMGhGN1hRVV9oejBsYmlxbGs0czlPaEIwRF8tclZPbHAyMGRKYVdFQ0dHUGg0aG9Da1NxcFZobTlpbkdsN2ktTktsd0VaakhfSQ?oc=5"
+  ],
+  "issue": 353
+}
