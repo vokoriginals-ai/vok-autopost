@@ -5,7 +5,7 @@
   "quote": "And we're not looking really for an agreement. We don't think we need an agreement any longer. They haven't lived up to what they were supposed to be doing.",
   "speaker": "Donald Trump",
   "title": "US President",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "created_at": "2026-12-06T01:13+05:00",
   "decided_at": "2026-12-06T01:13+05:00",
@@ -23,5 +23,21 @@
   ],
   "caption": "US President Donald Trump says Washington is no longer looking for an agreement with Iran.\n\nSpeaking at the White House on 1 December, Trump said the US does not think it needs an agreement any longer, adding that Iran had not lived up to what it was supposed to be doing, according to Gray DC.\n\nEarlier the same day, he said he was willing to wait before ending the war with Iran, now in its 10th month.\n\nDo you think talks between Washington and Tehran can still restart? 👇\n\nFollow Vok for more stories like this.\n\n📸 Official White House Photo by Daniel Torok\n\n#Vok #VokOriginals #Trump #Iran #US",
   "note": "made on Saad's request; quote word for word from the Gray DC report; official White House photo from the same day",
-  "force": true
+  "force": true,
+  "result": {
+    "facebook": {
+      "photo_id": "122186742146988633",
+      "post_id": "790959357430859_122186742170988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186742146988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933391714_122186742152988633_3995555757494581101_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHGky2EzbGJA05JNDETy-avuDLIqqKwtk64MsiqorC2Tr_OLxdsO29fP7MhgEVHooY2CA6-DtNucxkr_GDJtez5&_nc_ohc=5MM6pKj6jG8Q7kNvwHPcDtv&_nc_oc=AdoDv-fNZynLsnESSbMpGdhHmgUURKLyDjxXiFB4KWdG0tZyTKoAABqdrw8zom4ZFW8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=3WYE4ZcyTX2r330WKuew6Q&_nc_tpa=Q5bMBQJ7MpzZlwrl6v8Vdi_TYDIQk5MBimwM_MUPVwi_5PT_uWf4nnCwo1BqlUdXLxUeD3Df-bqghb_dsA&oh=00_AQUWbJ8LSTeQU2Vsj-Y5R2Yn2Y3ualvkDA1M9fQ-sbfUMA&oe=6B1A2788"
+    },
+    "instagram": {
+      "media_id": "17919865278519928",
+      "permalink": "https://www.instagram.com/p/DglHSiSDLKf/"
+    },
+    "story": {
+      "media_id": "18031717427926611"
+    }
+  },
+  "published_at": "2026-12-06T01:15+05:00"
 }
