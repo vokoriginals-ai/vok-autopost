@@ -2,87 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T04:50:16.487465+05:00",
-   "words": [
-    "azerbaijan",
-    "lifts",
-    "permanently",
-    "sanctions",
-    "trump"
-   ],
-   "headline": "Trump permanently lifts 30-year US sanctions on Azerbaijan"
-  },
-  {
-   "at": "2026-12-02T04:50:17.307897+05:00",
-   "words": [
-    "china",
-    "pentagon",
-    "recently",
-    "space",
-    "tested",
-    "weapon"
-   ],
-   "headline": "Pentagon says China recently tested a space weapon"
-  },
-  {
-   "at": "2026-12-02T04:50:18.541535+05:00",
-   "words": [
-    "bombs",
-    "car",
-    "cartel",
-    "central",
-    "mexico",
-    "north",
-    "rages",
-    "series",
-    "shake",
-    "turf",
-    "war"
-   ],
-   "headline": "Series of car bombs shake north-central Mexico as cartel turf war rages"
-  },
-  {
-   "at": "2026-12-02T04:50:20.161267+05:00",
-   "words": [
-    "behind",
-    "dozens",
-    "hit",
-    "hormuz",
-    "mines",
-    "missiles",
-    "strait",
-    "vessels"
-   ],
-   "headline": "Mines or missiles?: What’s behind dozens of vessels being hit in the Strait of Hormuz"
-  },
-  {
-   "at": "2026-12-02T04:50:21.093251+05:00",
-   "words": [
-    "above",
-    "estimates",
-    "forecasts",
-    "largely",
-    "marvell",
-    "quarterly",
-    "revenue"
-   ],
-   "headline": "Marvell forecasts quarterly revenue largely above estimates"
-  },
-  {
-   "at": "2026-12-02T04:50:22.031751+05:00",
-   "words": [
-    "affirms",
-    "determination",
-    "emir",
-    "palestinian",
-    "qatar",
-    "self",
-    "statehood",
-    "support"
-   ],
-   "headline": "Emir of Qatar affirms support for Palestinian self-determination and statehood"
-  },
-  {
    "at": "2026-12-02T05:11:07.090459+05:00",
    "words": [
     "anti",
@@ -22702,6 +22621,36 @@
     "teens"
    ],
    "headline": "More Than Music: How Rock ’n’ Roll Is Changing the Lives of Jerusalem’s Teens"
+  },
+  {
+   "at": "2026-12-06T04:54:13.939846+05:00",
+   "words": [
+    "chief",
+    "determination",
+    "east",
+    "heart",
+    "hinges",
+    "instability",
+    "middle",
+    "palestinian",
+    "peace",
+    "question",
+    "remains",
+    "self"
+   ],
+   "headline": "UN chief hinges Middle East peace on Palestinian self-determination"
+  },
+  {
+   "at": "2026-12-06T04:54:15.427605+05:00",
+   "words": [
+    "bethlehem",
+    "christmas",
+    "lights",
+    "times",
+    "tree",
+    "troubled"
+   ],
+   "headline": "Bethlehem Christmas tree lights up during troubled times"
   }
  ],
  "published": [
@@ -24019,6 +23968,10 @@
   {
    "at": "2026-12-06T02:47:06.986383+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg"
+  },
+  {
+   "at": "2026-12-06T04:54:33.187294+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Manger_Square.jpg"
   }
  ],
  "drip_until": "2026-12-06T05:08:52.837141+05:00",
