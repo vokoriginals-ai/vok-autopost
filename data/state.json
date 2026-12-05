@@ -2,92 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T16:28:19.751797+05:00",
-   "words": [
-    "attacked",
-    "christos",
-    "colleague",
-    "dead",
-    "gaza",
-    "georgalas",
-    "hospital",
-    "israel",
-    "mourn",
-    "volunteered"
-   ],
-   "headline": "Israel attacked the hospital in Gaza where I volunteered. I mourn my dead colleague | Christos Georgalas"
-  },
-  {
-   "at": "2026-12-01T16:28:20.664731+05:00",
-   "words": [
-    "jails",
-    "killing",
-    "medic",
-    "soldiers",
-    "syria",
-    "volunteer"
-   ],
-   "headline": "Syria jails soldiers for 2 years over volunteer medic’s killing"
-  },
-  {
-   "at": "2026-12-01T16:28:22.470535+05:00",
-   "words": [
-    "countries",
-    "falls",
-    "funding",
-    "hiv",
-    "infections",
-    "prevention",
-    "rise",
-    "several"
-   ],
-   "headline": "HIV infections rise in several countries as prevention funding falls"
-  },
-  {
-   "at": "2026-12-01T16:28:23.303882+05:00",
-   "words": [
-    "2028",
-    "auto",
-    "cologne",
-    "end",
-    "factory",
-    "ford",
-    "mid",
-    "production",
-    "source"
-   ],
-   "headline": "Ford to end auto production at Cologne factory in mid-2028, source says"
-  },
-  {
-   "at": "2026-12-01T16:28:24.236531+05:00",
-   "words": [
-    "clock",
-    "encryption",
-    "faster",
-    "puts",
-    "quantum",
-    "techie",
-    "test",
-    "ticks",
-    "tonic"
-   ],
-   "headline": "Techie Tonic: AI puts encryption to the test as the quantum clock ticks faster"
-  },
-  {
-   "at": "2026-12-01T16:28:25.065123+05:00",
-   "words": [
-    "across",
-    "flooding",
-    "forecast",
-    "heavy",
-    "israel",
-    "rain",
-    "severe",
-    "warnings"
-   ],
-   "headline": "Days of heavy rain forecast across Israel, with warnings of severe flooding"
-  },
-  {
    "at": "2026-12-01T16:35:58.917571+05:00",
    "words": [
     "avenues",
@@ -23836,10 +23750,76 @@
     "unprecedented"
    ],
    "headline": "UAE’s Economic Openness Strategy drives non-oil foreign trade to unprecedented record levels"
+  },
+  {
+   "at": "2026-12-05T16:30:49.205178+05:00",
+   "words": [
+    "actor's",
+    "airport",
+    "bernardino",
+    "california",
+    "county",
+    "dispute",
+    "drops",
+    "forest",
+    "john",
+    "late",
+    "mocks",
+    "name",
+    "names",
+    "national",
+    "order",
+    "orders",
+    "peak",
+    "racist",
+    "remarks",
+    "removal",
+    "rename",
+    "renames",
+    "renaming",
+    "san",
+    "signs",
+    "trump",
+    "wayne"
+   ],
+   "headline": "Trump mocks California county, renames forest after John Wayne"
+  },
+  {
+   "at": "2026-12-05T16:31:15.748002+05:00",
+   "words": [
+    "attack",
+    "ballistic",
+    "coalition",
+    "farasan",
+    "houthis",
+    "missile",
+    "port",
+    "saudi",
+    "strike"
+   ],
+   "headline": "Coalition: Houthis attack Farasan port with ballistic missile"
+  },
+  {
+   "at": "2026-12-05T16:31:21.395396+05:00",
+   "words": [
+    "000",
+    "camps",
+    "deepens",
+    "displacement",
+    "flood",
+    "gaza",
+    "gaza's",
+    "heavy",
+    "housing",
+    "palestinians",
+    "rains",
+    "suffering",
+    "tent"
+   ],
+   "headline": "Heavy rains flood 12 displacement camps housing over 4,000 Palestinians in Gaza"
   }
  ],
  "published": [
-  "2026-12-01T16:28+05:00",
   "2026-12-01T17:09+05:00",
   "2026-12-01T17:21+05:00",
   "2026-12-01T18:25+05:00",
