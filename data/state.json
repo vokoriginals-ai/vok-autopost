@@ -2,65 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T12:24:33.426584+05:00",
-   "words": [
-    "commerce",
-    "duty",
-    "much",
-    "owes",
-    "parcel",
-    "small",
-    "stock",
-    "top",
-    "world"
-   ],
-   "headline": "World’s Top E-Commerce Stock Owes Much to EU’s Small-Parcel Duty"
-  },
-  {
-   "at": "2026-12-01T12:24:35.632263+05:00",
-   "words": [
-    "calls",
-    "disarm",
-    "envoy",
-    "hamas",
-    "kushner"
-   ],
-   "headline": "US envoy Kushner calls on Hamas to disarm"
-  },
-  {
-   "at": "2026-12-01T12:25:00.046150+05:00",
-   "words": [
-    "abuse",
-    "alleged",
-    "arriving",
-    "bail",
-    "counts",
-    "dubai",
-    "faces",
-    "filipino",
-    "old"
-   ],
-   "headline": "49-year-old Filipino arriving from Dubai faces 10 counts of alleged abuse, bail at ₱1.8m"
-  },
-  {
-   "at": "2026-12-01T12:25:01.229335+05:00",
-   "words": [
-    "airplane",
-    "alaska",
-    "beer",
-    "bush",
-    "court",
-    "dry",
-    "flying",
-    "pilot",
-    "review",
-    "seizure",
-    "supreme",
-    "village"
-   ],
-   "headline": "Supreme Court to review seizure of Alaska bush pilot’s airplane for flying beer to dry village"
-  },
-  {
    "at": "2026-12-01T12:45:41.609675+05:00",
    "words": [
     "amending",
@@ -25801,7 +25742,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_002.jpg"
   }
  ],
- "drip_until": "2026-12-05T12:40:55.634128+05:00",
+ "drip_until": "2026-12-05T12:49:00.404237+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
