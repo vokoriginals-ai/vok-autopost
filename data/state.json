@@ -2,133 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T18:46:57.140043+05:00",
-   "words": [
-    "allies",
-    "ankara",
-    "brussels",
-    "discuss",
-    "fidan",
-    "heads",
-    "nato",
-    "pledges",
-    "review",
-    "rkiye's",
-    "summit",
-    "ukraine"
-   ],
-   "headline": "Türkiye's Fidan heads to Brussels as NATO allies review Ankara summit pledges, discuss Ukraine"
-  },
-  {
-   "at": "2026-12-01T18:47:00.323212+05:00",
-   "words": [
-    "antiquities",
-    "defamation",
-    "egyptologist",
-    "hawas",
-    "rival",
-    "star",
-    "sues",
-    "zahi"
-   ],
-   "headline": "Antiquities star Zahi Hawas sues rival Egyptologist for defamation"
-  },
-  {
-   "at": "2026-12-01T18:47:01.675911+05:00",
-   "words": [
-    "attacks",
-    "candidate",
-    "christians",
-    "french",
-    "israeli",
-    "occupier",
-    "palestinian",
-    "presidential",
-    "support",
-    "urges"
-   ],
-   "headline": "French presidential candidate urges support for Palestinian Christians after Israeli occupier attacks"
-  },
-  {
-   "at": "2026-12-01T18:47:03.242555+05:00",
-   "words": [
-    "alula",
-    "commission",
-    "deal",
-    "develop",
-    "hospitality",
-    "investment",
-    "project",
-    "royal",
-    "signs"
-   ],
-   "headline": "AlUla Royal Commission signs investment deal to develop new hospitality project"
-  },
-  {
-   "at": "2026-12-01T18:47:04.334326+05:00",
-   "words": [
-    "chief",
-    "defense",
-    "end",
-    "eyes",
-    "spat",
-    "turkiye",
-    "visits"
-   ],
-   "headline": "Turkiye eyes end to F-35 spat as defense chief visits US"
-  },
-  {
-   "at": "2026-12-01T18:47:05.606635+05:00",
-   "words": [
-    "advance",
-    "guterres",
-    "mission",
-    "tirelessly",
-    "worked"
-   ],
-   "headline": "Guterres has worked tirelessly to advance UN’s mission"
-  },
-  {
-   "at": "2026-12-01T18:47:07.958335+05:00",
-   "words": [
-    "ailing",
-    "call",
-    "capita",
-    "help",
-    "lenders",
-    "outsourcer"
-   ],
-   "headline": "Lenders to ailing outsourcer Capita call for help"
-  },
-  {
-   "at": "2026-12-01T18:47:09.352618+05:00",
-   "words": [
-    "foreign",
-    "meet",
-    "ministers",
-    "pakistani",
-    "putin",
-    "russian",
-    "sharif",
-    "talks"
-   ],
-   "headline": "Russian, Pakistani foreign ministers meet ahead of Putin-Sharif talks"
-  },
-  {
-   "at": "2026-12-01T18:47:11.189206+05:00",
-   "words": [
-    "advance",
-    "burundi",
-    "congo",
-    "flee",
-    "kabila",
-    "led",
-    "rebels",
-    "thousands"
-   ],
-   "headline": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo"
-  },
-  {
    "at": "2026-12-01T19:08:30.414970+05:00",
    "words": [
     "appreciate",
@@ -23982,7 +23855,8 @@
   "2026-12-05T16:34+05:00",
   "2026-12-05T16:45+05:00",
   "2026-12-05T17:23+05:00",
-  "2026-12-05T17:47+05:00"
+  "2026-12-05T17:47+05:00",
+  "2026-12-05T18:50+05:00"
  ],
  "photos": [
   {
@@ -25154,7 +25028,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:IAEA_Mission_to_Zaporizhzhya_(2022)_F.jpg"
   }
  ],
- "drip_until": "2026-12-05T19:05:39.257858+05:00",
+ "drip_until": "2026-12-05T19:10:51.417690+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",

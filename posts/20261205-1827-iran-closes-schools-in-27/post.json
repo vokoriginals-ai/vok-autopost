@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "deadly influenza outbreak",
   "caption": "A severe influenza outbreak is sweeping across Iran as health authorities struggle to contain the virus. 🦠\n\nSchools in 27 of Iran's 32 provinces have closed for one to two days to stop the spread of influenza B. The virus has k!lled at least 10 people so far this autumn and winter.\n\nAccording to the Centre for Communicable Disease Control, influenza cases rose by 30 percent in the last week of November compared with the previous week. Authorities report that a naval blockade by the United States and the impact of the US Israel war have severely restricted access to vaccines and medicine.\n\nIran's Ministry of Health distributed about 700,000 vaccine doses this year, but citizens and doctors report severe shortages and soaring prices. Some universities have also switched to remote learning to limit the spread of the illness and reduce gas consumption.\n\nHow is your city handling winter flu season this year? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #HealthNews #FluOutbreak\n\n📸 Luckytent / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-05T18:27+05:00",
@@ -35,5 +35,21 @@
   ],
   "issue": 366,
   "decided_at": "2026-12-05T18:45+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186712278988633",
+      "post_id": "790959357430859_122186712302988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186712278988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/936468425_122186712284988633_5535197057812696386_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHovjLAuJYsB_bhBP1tqTCC4s5ALTNU-Z3izkAtM1T5naR1XVFSe0QQdobVNBLu74wll8NlQEke3jFAnsI0pL3B&_nc_ohc=-yTrdTomkqIQ7kNvwEMOi3t&_nc_oc=AdoS9WcK699bf1XgcWYlQrR5maAKqBD-KRnpoIU3arer-Q0rdUdi6HEd05WY0bA59zQ&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AMAeTUEEAAAA&_nc_gid=YruksgIuRve4-DtWFpdDjw&_nc_tpa=Q5bMBQJR8d8kF6zrjq60gxpFlKWZmN_4Kas6blR6fZ3VRO4vdZQcDm1QGy6DN8cqDVg9ubaJlTmNYWPRBg&oh=00_AQVzf8yQIxw8lT8T116UUtL21w1RCPFX2OFwnsDkPKZY0w&oe=6B19F2F2"
+    },
+    "instagram": {
+      "media_id": "18141138958649467",
+      "permalink": "https://www.instagram.com/p/DgkbXpyGkKh/"
+    },
+    "story": {
+      "media_id": "18177488431497747"
+    }
+  },
+  "published_at": "2026-12-05T18:50+05:00"
 }
