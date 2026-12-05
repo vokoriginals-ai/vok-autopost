@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "hand of God",
   "caption": "Iranian Foreign Minister Abbas Araghchi suggested that the hand of God was involved in the crash of a US F 16 fighter jet.\n\nAccording to Middle East Eye, the plane crashed over the Strait of Hormuz on Friday and the pilot escaped uninjured.\n\nIran's Khatam al Anbiya military command stated that the jet was struck by another American F 16, while Mehr news agency claimed Iranian air defences brought it down.\n\nUS President Donald Trump stated that the plane could have been hit or experienced a technical problem.\n\nWhat do you think really happened to the jet? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #US #MiddleEast",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T19:02+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-begins-doha-address-says-perhaps-hand-god-downed-us-f-16"
   ],
-  "issue": 368
+  "issue": 368,
+  "decided_at": "2026-12-05T19:12+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186714438988633",
+      "post_id": "790959357430859_122186714462988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186714438988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/933597660_122186714444988633_6649169328820712785_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE2pOTxUf_M9RjoufpWrorvFG_hVgOdunoUb-FWA526eoZV_kj1x9Rk0bhHRSZNF1mjaWt4ibWkTXtLeNTITQ6S&_nc_ohc=8XbBI7LSdo4Q7kNvwGREuPk&_nc_oc=Adr5GWdTmxRHYiNbZTJ8CusgKTlXmFziOkWxoJtCf1yAk4uSCuM-pa39bir7-plLOt8&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AMAeTUEEAAAA&_nc_gid=yWYwnBlQ-WEoSKfUX8mijw&_nc_tpa=Q5bMBQLIyb-3HMNcyphxc-aAZ1tSDkFvHmCUeJbrPaHD7Y6q1gG8i2fAGbOUTfcAW7IQ_NZa_pYpeWNFFA&oh=00_AQVrBmR4UWkKQVMXxmMFE3KZV_XaULVQKVyZ74HSXbZ4WA&oe=6B19ED12"
+    },
+    "instagram": {
+      "media_id": "18123828041082587",
+      "permalink": "https://www.instagram.com/p/Dgkd43DGtRV/"
+    },
+    "story": {
+      "media_id": "18339674038278703"
+    }
+  },
+  "published_at": "2026-12-05T19:13+05:00"
 }

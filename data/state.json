@@ -2,132 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T19:08:30.414970+05:00",
-   "words": [
-    "appreciate",
-    "land"
-   ],
-   "headline": "To live in the land and appreciate it"
-  },
-  {
-   "at": "2026-12-01T19:08:31.833049+05:00",
-   "words": [
-    "bond",
-    "james",
-    "jeff",
-    "koons",
-    "luxury",
-    "surprising",
-    "watches",
-    "world"
-   ],
-   "headline": "Jeff Koons, James Bond and the surprising new world of luxury watches"
-  },
-  {
-   "at": "2026-12-01T19:08:33.218181+05:00",
-   "words": [
-    "deal",
-    "expansion",
-    "india",
-    "lng",
-    "long",
-    "push",
-    "qatarenergy",
-    "signs",
-    "supply",
-    "term"
-   ],
-   "headline": "QatarEnergy signs long-term LNG supply deal with India in expansion push"
-  },
-  {
-   "at": "2026-12-01T19:08:34.216353+05:00",
-   "words": [
-    "car",
-    "century",
-    "ford",
-    "germany",
-    "nearly",
-    "production",
-    "stops"
-   ],
-   "headline": "Ford stops car production in Germany after nearly a century"
-  },
-  {
-   "at": "2026-12-01T19:08:35.653425+05:00",
-   "words": [
-    "2027",
-    "anadolu's",
-    "applications",
-    "awards",
-    "open",
-    "photo",
-    "stanbul"
-   ],
-   "headline": "Applications open for Anadolu's İstanbul Photo Awards 2027"
-  },
-  {
-   "at": "2026-12-01T19:08:37.145393+05:00",
-   "words": [
-    "act",
-    "bam",
-    "bhuvan",
-    "condemns",
-    "faces",
-    "fir",
-    "lyricist",
-    "manoj",
-    "muntashir",
-    "second"
-   ],
-   "headline": "Bhuvan Bam faces second FIR, lyricist Manoj Muntashir condemns act"
-  },
-  {
-   "at": "2026-12-01T19:08:38.105153+05:00",
-   "words": [
-    "alongside",
-    "back",
-    "decades",
-    "growing",
-    "hotpack",
-    "looks",
-    "three",
-    "uae"
-   ],
-   "headline": "Hotpack looks back on three decades of growing alongside the UAE"
-  },
-  {
-   "at": "2026-12-01T19:08:39.852116+05:00",
-   "words": [
-    "000",
-    "abu",
-    "behind",
-    "circuit",
-    "dhabi",
-    "five",
-    "iconic",
-    "marina",
-    "moments",
-    "spectacular",
-    "workers",
-    "yas"
-   ],
-   "headline": "Abu Dhabi GP: 40,000 workers behind Yas Marina Circuit spectacular"
-  },
-  {
-   "at": "2026-12-01T19:08:41.113103+05:00",
-   "words": [
-    "chemicals",
-    "china's",
-    "explore",
-    "huayi",
-    "operation",
-    "shanghai",
-    "ta'ziz",
-    "uae's"
-   ],
-   "headline": "UAE's Ta'ziz and China's Shanghai Huayi to explore chemicals co-operation"
-  },
-  {
    "at": "2026-12-01T19:29:28.077096+05:00",
    "words": [
     "kremlin",
@@ -23991,7 +23865,8 @@
   "2026-12-05T16:45+05:00",
   "2026-12-05T17:23+05:00",
   "2026-12-05T17:47+05:00",
-  "2026-12-05T18:50+05:00"
+  "2026-12-05T18:50+05:00",
+  "2026-12-05T19:13+05:00"
  ],
  "photos": [
   {
@@ -25163,7 +25038,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:IAEA_Mission_to_Zaporizhzhya_(2022)_F.jpg"
   }
  ],
- "drip_until": "2026-12-05T19:27:41.450910+05:00",
+ "drip_until": "2026-12-05T19:32:50.204285+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
