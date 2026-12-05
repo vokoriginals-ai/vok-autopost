@@ -2,52 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T06:49:03.863601+05:00",
-   "words": [
-    "defence",
-    "make",
-    "ready",
-    "reforms",
-    "secretary",
-    "unveiling",
-    "warfighting"
-   ],
-   "headline": "Defence secretary unveiling reforms to make the UK 'warfighting ready'"
-  },
-  {
-   "at": "2026-12-01T06:49:04.923177+05:00",
-   "words": [
-    "265",
-    "export",
-    "hits",
-    "korea",
-    "milestone",
-    "semiconductor",
-    "shipments",
-    "soar",
-    "south",
-    "trillion"
-   ],
-   "headline": "South Korea hits $1 trillion export milestone as semiconductor shipments soar 265%"
-  },
-  {
-   "at": "2026-12-01T06:49:06.207792+05:00",
-   "words": [
-    "already",
-    "burkina",
-    "content",
-    "creators",
-    "dorado",
-    "faso",
-    "like",
-    "made",
-    "people",
-    "seem",
-    "visiting"
-   ],
-   "headline": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso"
-  },
-  {
    "at": "2026-12-01T07:09:49.464901+05:00",
    "words": [
     "challenge",
@@ -26329,7 +26283,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T07:07:42.436755+05:00",
+ "drip_until": "2026-12-05T07:12:51.069532+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
