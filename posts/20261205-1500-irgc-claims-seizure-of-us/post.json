@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "seizure of US",
   "caption": "Iran says it seized an American drone boat while Washington and Tehran offer different explanations for a downed US jet. ⚡\n\nThe IRGC Navy said it seized an American unmanned vessel overnight during an intelligence and military operation, according to Middle East Eye.\n\nEarlier, Iran's Khatam alAnbiya military command claimed a US F 16 aircraft was struck by a missile fired by another American F 16.\n\nThat claim differs from a separate report by Iran's semi official Mehr news agency, which stated that Iranian air defences brought down the jet.\n\nWashington confirmed that the pilot was rescued in good condition after ejecting near Oman's coast on Friday.\n\nUS President Donald Trump stated that it remained unclear whether the aircraft had been hit or suffered a technical failure.\n\nWho do you think is telling the truth about this incident? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #USMilitary #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T15:01+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash"
   ],
-  "issue": 359
+  "issue": 359,
+  "decided_at": "2026-12-05T15:11+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186688968988633",
+      "post_id": "790959357430859_122186688992988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186688968988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931884200_122186688974988633_6072879565693798270_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEFVYWF6Cy6DGvdleRHpt6jBiXSHgiZYZUGJdIeCJlhlTFM9NEJ8p8xTu8CiKGXGR6AbBleRkDZRmnMy0YDtRNa&_nc_ohc=pv_QrXpuswAQ7kNvwE0miRA&_nc_oc=AdqFnSkSJdjfPdXXSQUEKkL6ml19-EZJP8O1eei1EsnjHmHS2ri9Ja2OaBaWTumzuXM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=qJ9sLw_FQ3LEzCNhyK9SkA&_nc_tpa=Q5bMBQLM04Jd4_OzhMjNCr3X10OdeLrT5vMLGLr6ME_nW3hGw5JDjPpUR4AOJxIonPExIE-eO4ntiXQAcA&oh=00_AQUQraDHiXsuDVuRgsgU6qR9alMRWfwYopgCDyk9g91VRw&oe=6B19AEA1"
+    },
+    "instagram": {
+      "media_id": "17882749011635217",
+      "permalink": "https://www.instagram.com/p/DgkCSfKjAeI/"
+    },
+    "story": {
+      "media_id": "17969698305209134"
+    }
+  },
+  "published_at": "2026-12-05T15:11+05:00"
 }
