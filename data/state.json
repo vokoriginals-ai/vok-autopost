@@ -2,140 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T18:25:18.074567+05:00",
-   "words": [
-    "17m",
-    "700",
-    "care",
-    "children",
-    "countries",
-    "european",
-    "evacuate",
-    "gaza",
-    "medical",
-    "nations",
-    "pledge",
-    "seven"
-   ],
-   "headline": "Seven European nations pledge $17M to evacuate 700 Gaza children for medical care"
-  },
-  {
-   "at": "2026-12-01T18:25:35.058998+05:00",
-   "words": [
-    "autism",
-    "children",
-    "connect",
-    "gaza",
-    "learn",
-    "offers",
-    "space",
-    "tent"
-   ],
-   "headline": "A tent in Gaza offers children with autism a space to learn and connect"
-  },
-  {
-   "at": "2026-12-01T18:25:36.112678+05:00",
-   "words": [
-    "cent",
-    "discount",
-    "drivers",
-    "fines",
-    "get",
-    "per",
-    "quwain",
-    "traffic",
-    "uae",
-    "umm"
-   ],
-   "headline": "UAE drivers can get 40 per cent discount on traffic fines in Umm Al Quwain"
-  },
-  {
-   "at": "2026-12-01T18:25:37.212566+05:00",
-   "words": [
-    "agreements",
-    "deepen",
-    "economic",
-    "lebanon",
-    "sign",
-    "ties",
-    "tourism",
-    "uae"
-   ],
-   "headline": "Lebanon and UAE sign agreements to deepen economic and tourism ties"
-  },
-  {
-   "at": "2026-12-01T18:25:38.262416+05:00",
-   "words": [
-    "blogs",
-    "israel",
-    "jewish",
-    "problem",
-    "terrorism",
-    "yes"
-   ],
-   "headline": "The Blogs: Yes, Israel has a Jewish Terrorism Problem"
-  },
-  {
-   "at": "2026-12-01T18:25:39.020183+05:00",
-   "words": [
-    "2027",
-    "500",
-    "brokerages",
-    "extending",
-    "gains",
-    "index",
-    "major",
-    "see"
-   ],
-   "headline": "Major brokerages see S&P 500 index extending gains in 2027"
-  },
-  {
-   "at": "2026-12-01T18:25:39.828568+05:00",
-   "words": [
-    "2026",
-    "ilt20",
-    "khan",
-    "left",
-    "rashid",
-    "record",
-    "setting",
-    "shaking",
-    "world"
-   ],
-   "headline": "Rashid Khan left shaking after setting world record during 2026 ILT20"
-  },
-  {
-   "at": "2026-12-01T18:25:40.853046+05:00",
-   "words": [
-    "centers",
-    "ceo",
-    "data",
-    "debuts",
-    "lawmakers",
-    "nvidia",
-    "scrutiny",
-    "space",
-    "supercomputer"
-   ],
-   "headline": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO"
-  },
-  {
-   "at": "2026-12-01T18:25:41.649271+05:00",
-   "words": [
-    "dubai",
-    "holiday",
-    "homes",
-    "hotels",
-    "luxury",
-    "picks",
-    "season",
-    "tilt",
-    "tourism",
-    "towards"
-   ],
-   "headline": "More Dubai hotels, holiday homes tilt towards luxury as tourism season picks up"
-  },
-  {
    "at": "2026-12-01T18:46:57.140043+05:00",
    "words": [
     "allies",
@@ -23768,10 +23634,51 @@
     "wake"
    ],
    "headline": "Channel 4 braced for board shake-up in wake of Huw Edwards documentary row"
+  },
+  {
+   "at": "2026-12-05T18:27:24.710510+05:00",
+   "words": [
+    "coffee",
+    "doesn't",
+    "expensive",
+    "italian",
+    "machine",
+    "require",
+    "secret"
+   ],
+   "headline": "The Italian coffee secret that doesn't require an expensive machine"
+  },
+  {
+   "at": "2026-12-05T18:27:26.741072+05:00",
+   "words": [
+    "dead",
+    "doctor",
+    "exposing",
+    "found",
+    "hospital",
+    "kerala",
+    "lapses",
+    "patient",
+    "suspended",
+    "toilet"
+   ],
+   "headline": "Kerala doctor suspended for exposing hospital lapses after patient found dead in toilet"
+  },
+  {
+   "at": "2026-12-05T18:27:29.566064+05:00",
+   "words": [
+    "bites",
+    "deadlier",
+    "influenza",
+    "iran",
+    "outbreak",
+    "siege",
+    "winter"
+   ],
+   "headline": "Iran’s influenza outbreak could be deadlier this winter as US siege bites"
   }
  ],
  "published": [
-  "2026-12-01T18:25+05:00",
   "2026-12-01T19:40+05:00",
   "2026-12-01T20:42+05:00",
   "2026-12-01T21:31+05:00",
@@ -25037,6 +24944,10 @@
   {
    "at": "2026-12-05T17:50:32.083485+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:20111102_Incendie_Charlie_Hebdo_Paris_XXe_11.jpg"
+  },
+  {
+   "at": "2026-12-05T18:27:59.215430+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Hallway_05-03-2025.jpg"
   }
  ],
  "drip_until": "2026-12-05T18:33:08.503779+05:00",
