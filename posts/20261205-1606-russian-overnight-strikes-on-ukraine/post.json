@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!ll 5 people",
   "caption": "A devastating night of attacks leaves families in mourning across the region. 🕯️\n\nAccording to Anadolu, Russian overnight strikes on Ukraine have k!lled 5 people and injured 19 others.\n\nThe military actions caused widespread destruction and emergency services responded to multiple sites.\n\nFurther updates on the extent of the damage are expected as rescue operations continue.\n\nHow can civilians be better protected from escalating attacks? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Ukraine #Russia #WorldNews",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T16:07+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 361,
   "decided_at": "2026-12-05T16:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186698970988633",
+      "post_id": "790959357430859_122186698994988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186698970988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932087604_122186698976988633_5413326598680625500_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFq8pM-vx2RGZNbd2WMse2aKd1Ayg6IFFMp3UDKDogUUx4ASMRUyXD6I_WJDyfT56bsBQ_3q9CyMFVe3Ybig1av&_nc_ohc=3_YQRQYqPgcQ7kNvwF8Nk69&_nc_oc=Ado1coz4UAgF2tBlDbhAQwcxCJ169xZxkvRgjT_5DROPF4Uv5neajwiYQMYA0_Dz0qM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=NZPOkTvwOekSzON5YBvKKg&_nc_tpa=Q5bMBQJP1BDPiCR_XdFrVNk2ef96zmutg-s_I0T2VpA8W-w42sa8TMdd4kKkJQBoDWGE2PgC1orVbYcfxA&oh=00_AQV8LswcsFzG3iiRNz93-pL-6JJG1uO7ebaavwnjk9JEHA&oe=6B19B298"
+    },
+    "instagram": {
+      "media_id": "18094810409236952",
+      "permalink": "https://www.instagram.com/p/DgkLwgdDBCa/"
+    },
+    "story": {
+      "media_id": "18030483983877524"
+    }
+  },
+  "published_at": "2026-12-05T16:34+05:00"
 }
