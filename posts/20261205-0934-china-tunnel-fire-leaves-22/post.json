@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "22 people de@d",
   "caption": "A tragic fire inside a tunnel in China has claimed many lives.\n\nAccording to TRT World and Gulf News, a tunnel fire in China has left 22 people de@d after dozens of individuals were trapped.\n\nEmergency services responded to the incident as rescue operations unfolded at the site.\n\nFurther details regarding the exact cause of the blaze have not yet been fully released by authorities.\n\nWhat safety measures should be enforced in long tunnel networks to prevent such tragedies? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ChinaNews #TunnelFire #BreakingNews",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T09:36+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 350,
   "decided_at": "2026-12-05T09:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186672384988633",
+      "post_id": "790959357430859_122186672408988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186672384988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931954991_122186672390988633_5612565885056367727_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGCS0Fh2Q50EEzgeq3Q4ANLc8seDR8mtBlzyx4NHya0GdmEZlWw0fimlL-FmRSry1aXep7-5PP-2LTNkyvqjnP2&_nc_ohc=6ZW8KM2OvwgQ7kNvwEFxTgI&_nc_oc=AdrR5_ntrf4-S8dlpO4KrH-IPA-BURu10fSs-OAl3VqJWag50pw3qqbLSXpII-7b1zE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=bZOfkdhodZaUW4QPx5YYyQ&_nc_tpa=Q5bMBQK7NxM33ePccRnq83Kd1o5jsvXyJh4BtRsO12NNJG6WWZ06m-4FhJyxg7OrMzNZzr_GPDA12U10uw&oh=00_AQU6a7i8NyZmbNIZe7o34Bx7ygqVEobwEF1vLWq82jhtJQ&oe=6B197381"
+    },
+    "instagram": {
+      "media_id": "18648572881058567",
+      "permalink": "https://www.instagram.com/p/Dgjsz1kDMfj/"
+    },
+    "story": {
+      "media_id": "18117338612172090"
+    }
+  },
+  "published_at": "2026-12-05T12:04+05:00"
 }
