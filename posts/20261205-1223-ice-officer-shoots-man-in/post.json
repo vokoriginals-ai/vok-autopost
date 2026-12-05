@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "shoots man",
   "caption": "An immigration enforcement agent shot a man during a traffic stop in San Antonio Texas. 🇺🇸\n\nAccording to San Antonio Police Chief Jesus Salame, two ICE agents were pursuing a man on the city north side when an agent fired and hit the man. Police stated the injured man was hospitalised in critical condition and underwent surgery.\n\nICE disputed the police account by claiming the man was struck in the shoulder and is in stable condition. ICE stated in a written statement that agents conducted a vehicle stop on a man in the country illegally who tried to flee on foot and got into a physical altercation with an agent.\n\nSan Antonio police and ICE are both conducting separate investigations into the shooting incident. The event marks the latest in a string of shootings across the US as agents carry out mass deportations.\n\nHow should federal immigration enforcement operations be regulated during routine traffic stops?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ICE #SanAntonio #TexasNews\n\n📸 Kidfly182 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-05T12:23+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 353,
   "decided_at": "2026-12-05T12:34+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186675648988633",
+      "post_id": "790959357430859_122186675672988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186675648988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/925852521_122186675654988633_846062203304511948_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEDW--8EL-hJFb8eEbnPo82Wcoz8uU2GcRZyjPy5TYZxO6vX6PYaJcD4B-1h6u3_xAK2kDIALVGLNqjne5osYsJ&_nc_ohc=xqqbVxV1k_kQ7kNvwGxyyBf&_nc_oc=AdrfdcPmFUoL-KZ_8EK6aSbDBWwNpi-hXb1hRx3-K3_buBL_jmZncy3rbqd1ItMLLig&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=gaefc6ONxjJLuToLhSNW4w&_nc_tpa=Q5bMBQJBwMRuzokft_OZP_T2wI3INkr3uIhKAT0H457wVMrwtSMTf2qUm97bzjxW8Seg-PSGkpCYsllRdA&oh=00_AQVSuVh5T2NudpGPEtzdIEYmj1uEhKn22_kd0ABCYqCxDg&oe=6B197C3E"
+    },
+    "instagram": {
+      "media_id": "18163449292511550",
+      "permalink": "https://www.instagram.com/p/DgjxqisDUTu/"
+    },
+    "story": {
+      "media_id": "18146343193718107"
+    }
+  },
+  "published_at": "2026-12-05T12:46+05:00"
 }

@@ -2,50 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T12:46:54.505338+05:00",
-   "words": [
-    "2027",
-    "among",
-    "batch",
-    "camilla's",
-    "coins",
-    "mint",
-    "portrait",
-    "queen",
-    "royal"
-   ],
-   "headline": "Queen Camilla's portrait among first batch of new Royal Mint coins for 2027"
-  },
-  {
-   "at": "2026-12-01T12:46:55.389073+05:00",
-   "words": [
-    "2026",
-    "baja",
-    "championship",
-    "generation",
-    "qassim",
-    "rally",
-    "rise",
-    "showdown",
-    "toyota"
-   ],
-   "headline": "2026 Qassim Baja Toyota Rally: A championship showdown and the rise of a new generation"
-  },
-  {
-   "at": "2026-12-01T12:46:56.163882+05:00",
-   "words": [
-    "billion",
-    "close",
-    "doubts",
-    "fundraise",
-    "grow",
-    "investor",
-    "openai",
-    "struggles"
-   ],
-   "headline": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports"
-  },
-  {
    "at": "2026-12-01T12:47:17.695426+05:00",
    "words": [
     "accidents",
@@ -24727,7 +24683,8 @@
   "2026-12-05T03:37+05:00",
   "2026-12-05T04:26+05:00",
   "2026-12-05T12:04+05:00",
-  "2026-12-05T12:34+05:00"
+  "2026-12-05T12:34+05:00",
+  "2026-12-05T12:46+05:00"
  ],
  "photos": [
   {
@@ -25847,7 +25804,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_002.jpg"
   }
  ],
- "drip_until": "2026-12-05T12:59:52.052533+05:00",
+ "drip_until": "2026-12-05T13:04:58.958642+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
