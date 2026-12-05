@@ -1,0 +1,36 @@
+{
+  "headline": "Brazil Supreme Court weighs new law that could reduce Jair Bolsonaro prison sentence",
+  "label": "NEWS",
+  "highlight": "reduce Jair Bolsonaro",
+  "caption": "Brazil Supreme Court is considering a law that could reduce prison terms for people convicted of the 2023 attacks on government buildings, according to Al Jazeera.\n\nThe legislation changes how sentences are calculated when someone is convicted of both attempting a coup and crimes against democratic rule. Judges would impose only the sentence for the more serious offence rather than adding the prison terms together.\n\nAccording to Al Jazeera, Jair Bolsonaro was sentenced to 27 years and three months in prison in September 2025 for his role in a plot to remain in power, and he is currently under house arrest due to health problems.\n\nIf the court upholds the law, sentences would not be reduced automatically, and judges would still need to assess individual requests to determine how the new rules apply.\n\nWhat do you think of this potential legal change for former leaders? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Brazil #JairBolsonaro #SupremeCourt\n\n📸 Falcão Alado / Wikimedia Commons (CC BY-SA 4.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-05T20:42+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Falcão Alado / Wikimedia Commons (CC BY-SA 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg",
+  "photo_sharpness": 1410.0,
+  "photo_queries": {
+    "person": "Jair Bolsonaro",
+    "event": [
+      "Brazil Supreme Court",
+      "Brasilia courthouse"
+    ],
+    "ideas": [
+      "Supreme Court building Brasilia",
+      "Brazilian flag government building",
+      "courthouse entrance Brazil"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss"
+  ],
+  "issue": 371
+}
