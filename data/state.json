@@ -2,22 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T08:12:29.259687+05:00",
-   "words": [
-    "caribbean",
-    "killed",
-    "killing",
-    "military",
-    "narco",
-    "six",
-    "strikes",
-    "suspected",
-    "trafficking",
-    "vessel"
-   ],
-   "headline": "6 Killed as US Military Strikes Suspected 'Narco-Trafficking' Vessel in Caribbean"
-  },
-  {
    "at": "2026-12-01T08:35:06.938735+05:00",
    "words": [
     "2026",
@@ -26157,7 +26141,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T08:27:17.330489+05:00",
+ "drip_until": "2026-12-05T08:32:24.388470+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
