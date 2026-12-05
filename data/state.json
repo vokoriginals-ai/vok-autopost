@@ -2,123 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T22:04:00.549113+05:00",
-   "words": [
-    "banknote",
-    "changed",
-    "complaints",
-    "featured",
-    "ghana",
-    "sister",
-    "wrong"
-   ],
-   "headline": "New Ghana banknote to be changed after complaints it featured wrong sister"
-  },
-  {
-   "at": "2026-12-01T22:04:58.993903+05:00",
-   "words": [
-    "arm",
-    "collapse",
-    "interpath",
-    "iranian",
-    "lender's",
-    "lined"
-   ],
-   "headline": "Interpath lined up for collapse of Iranian lender's UK arm"
-  },
-  {
-   "at": "2026-12-01T22:05:00.234944+05:00",
-   "words": [
-    "cover",
-    "drone",
-    "jazeera",
-    "reporter",
-    "russian",
-    "takes"
-   ],
-   "headline": "Al Jazeera reporter takes cover from Russian drone"
-  },
-  {
-   "at": "2026-12-01T22:05:01.908018+05:00",
-   "words": [
-    "assad",
-    "captured",
-    "extradition",
-    "faces",
-    "france",
-    "general",
-    "life",
-    "save"
-   ],
-   "headline": "Captured Assad general faces extradition to France that may save his life"
-  },
-  {
-   "at": "2026-12-01T22:05:23.564789+05:00",
-   "words": [
-    "arrives",
-    "belarusian",
-    "official",
-    "president",
-    "vietnam",
-    "visit"
-   ],
-   "headline": "Belarusian president arrives in Vietnam for 3-day official visit"
-  },
-  {
-   "at": "2026-12-01T22:05:24.787147+05:00",
-   "words": [
-    "data",
-    "jobs",
-    "rebound",
-    "rise",
-    "stocks",
-    "yields"
-   ],
-   "headline": "AI stocks rebound, yields rise ahead of jobs data"
-  },
-  {
-   "at": "2026-12-01T22:05:25.621990+05:00",
-   "words": [
-    "buildings",
-    "cities",
-    "forward",
-    "future",
-    "moving",
-    "people",
-    "uae"
-   ],
-   "headline": "Moving the UAE forward: Why the future of cities is about people, not buildings"
-  },
-  {
-   "at": "2026-12-01T22:05:26.519041+05:00",
-   "words": [
-    "explainer",
-    "foreign",
-    "gaza",
-    "mean",
-    "occupation",
-    "path",
-    "peace",
-    "prolonged",
-    "troops"
-   ],
-   "headline": "EXPLAINER – A path to peace or prolonged occupation? What foreign troops could mean for Gaza"
-  },
-  {
-   "at": "2026-12-01T22:05:27.376000+05:00",
-   "words": [
-    "case",
-    "council",
-    "explosives",
-    "government",
-    "judicial",
-    "lebanese",
-    "refers",
-    "smuggling"
-   ],
-   "headline": "Lebanese government refers explosives smuggling case to judicial council"
-  },
-  {
    "at": "2026-12-01T22:12:45.125836+05:00",
    "words": [
     "burnham's",
@@ -24692,7 +24575,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_and_Grant_Memorial.JPG"
   }
  ],
- "drip_until": "2026-12-05T22:20:50.380750+05:00",
+ "drip_until": "2026-12-05T22:25:58.581811+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
