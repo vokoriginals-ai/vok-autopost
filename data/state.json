@@ -2,21 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T03:37:00.261345+05:00",
-   "words": [
-    "gang",
-    "holds",
-    "hundreds",
-    "mass",
-    "members",
-    "salvador",
-    "second",
-    "suspected",
-    "trial"
-   ],
-   "headline": "El Salvador holds second mass trial for hundreds of suspected gang members"
-  },
-  {
    "at": "2026-12-02T03:45:32.694962+05:00",
    "words": [
     "afghan",
@@ -24136,7 +24121,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg"
   }
  ],
- "drip_until": "2026-12-06T03:54:58.707931+05:00",
+ "drip_until": "2026-12-06T04:00:09.931560+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
