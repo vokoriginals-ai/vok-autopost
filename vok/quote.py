@@ -101,6 +101,8 @@ def render_quote(quote: str, highlight: str, name: str, title: str, photo: str |
     highlight = highlight.strip().strip('"“”')
     if highlight and highlight in quote:
         head, tail = quote.rsplit(highlight, 1)
+        while tail[:1] in (".", ",", ";", ":", "!", "?") and tail:     # keep punctuation on the word
+            highlight += tail[0]; tail = tail[1:]
         tokens = [(w, False) for w in head.split()] + [(w, True) for w in highlight.split()] \
             + [(w, False) for w in tail.split()]
     else:
