@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "100,000 frontline personnel",
   "caption": "The UAE has launched a major new initiative to build skills across the nation. 🇦🇪\n\nAccording to Gulf News, the country has launched the Emirates Giving Alliance to train 100,000 frontline personnel.\n\nThe initiative aims to enhance the capabilities and preparedness of frontline workers in the region.\n\nFurther details on the implementation and timeline of the training program will be released as the alliance rolls out its activities.\n\nWhat other initiatives would you like to see launched in the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #UAE #EmiratesGivingAlliance #FrontlineWorkers\n\n📸 Davide Mauro / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-05T13:32+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 357,
   "decided_at": "2026-12-05T13:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186755520988633",
+      "post_id": "790959357430859_122186755544988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186755520988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935145017_122186755526988633_7138368462806035176_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGX_y7N57cDWQCUnlNxGyfUZZ2UEcYNsDplnZQRxg2wOlgzNh8Ku68UuvEv1faDQmyG9M0lvTLHqkrI_yEMkvTp&_nc_ohc=ABUjBcEcQo4Q7kNvwFcUgw1&_nc_oc=AdprOhZ8bgX6fOfRhoyU4stCKRpkwZjSXk5RNei5XjKVQ1BeIx9cYPiXH38LqPoQ3Tk&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=pSNGe_MBNS07hyl0Gx_eXg&_nc_tpa=Q5bMBQJ8ZAa_rMjST0q68rvRvdzGMKcFhIy8ynz-K8YfyHp5uPzW3mFBvB81P3BTgeMck3QbaxbCqcXeSg&oh=00_AQX0XVlWV0VwNYiWqEMUu2H9PbJr9Qyv-o94pC2UAyXoMw&oe=6B1A845D"
+    },
+    "instagram": {
+      "media_id": "18438711163144971",
+      "permalink": "https://www.instagram.com/p/DgldW8jmkqV/"
+    },
+    "story": {
+      "media_id": "18127012052286602"
+    }
+  },
+  "published_at": "2026-12-06T04:27+05:00"
 }
