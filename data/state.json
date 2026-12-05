@@ -2,68 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T12:47:17.695426+05:00",
-   "words": [
-    "accidents",
-    "better",
-    "driver",
-    "experts",
-    "monitoring",
-    "push",
-    "real",
-    "screening",
-    "time",
-    "truck",
-    "uae"
-   ],
-   "headline": "UAE truck accidents: Experts push for real-time monitoring and better driver screening"
-  },
-  {
-   "at": "2026-12-01T12:47:18.723202+05:00",
-   "words": [
-    "billion",
-    "costing",
-    "food",
-    "israel",
-    "nearly",
-    "some",
-    "wastes"
-   ],
-   "headline": "Israel wastes nearly 40% of its food, costing some $8 billion — report"
-  },
-  {
-   "at": "2026-12-01T12:47:19.778924+05:00",
-   "words": [
-    "babysitting",
-    "bounty",
-    "gig",
-    "gosling",
-    "outlaw",
-    "ryan",
-    "space",
-    "star",
-    "starfighter",
-    "trailer",
-    "wars"
-   ],
-   "headline": "Star Wars Starfighter trailer: Ryan Gosling is a space outlaw with a bounty and a babysitting gig"
-  },
-  {
-   "at": "2026-12-01T12:47:21.018740+05:00",
-   "words": [
-    "canada",
-    "former",
-    "like",
-    "ministers",
-    "never",
-    "prime",
-    "threats",
-    "trump",
-    "united"
-   ],
-   "headline": "Trump’s threats have united Canada like never before, former prime ministers say"
-  },
-  {
    "at": "2026-12-01T13:08:05.420661+05:00",
    "words": [
     "border",
@@ -25802,6 +25740,10 @@
   {
    "at": "2026-12-05T12:23:37.365513+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_002.jpg"
+  },
+  {
+   "at": "2026-12-05T12:50:15.761837+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_004.jpg"
   }
  ],
  "drip_until": "2026-12-05T13:04:58.958642+05:00",
@@ -25849,6 +25791,10 @@
   {
    "at": "2026-12-05T01:32:20.329568+05:00",
    "post": "20261204-1358-japan-court-issues-groundbreaking-ruling"
+  },
+  {
+   "at": "2026-12-05T12:49:04.835246+05:00",
+   "post": "20261205-1223-ice-officer-shoots-man-in"
   }
  ]
 }
