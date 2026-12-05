@@ -17,8 +17,8 @@ from pathlib import Path
 from vok import images
 from vok.state import all_posts, config, load_state, now, save_post, save_state
 
-MAX_PER_CYCLE = 8          # reels reach 5 to 15x more people than photo posts (report, 4 Dec)
-MIN_GAP_H = 1.5
+MAX_PER_CYCLE = 2          # Saad, 5 Dec: only 1 to 2 reels a day for now
+MIN_GAP_H = 4.0
 REPO = os.environ.get("GITHUB_REPOSITORY", "vokoriginals-ai/vok-autopost")
 
 
@@ -98,7 +98,7 @@ def due(st: dict) -> bool:
     done = [r for r in st.get("reels", []) if r.get("at", "") >= start]
     if len(done) >= MAX_PER_CYCLE:
         return False
-    if 2 <= t.hour < 12:                              # reels 12pm to 2am PKT
+    if 0 <= t.hour < 17:                              # reels in the evening only: 5pm to midnight PKT
         return False
     last = max((r["at"] for r in st.get("reels", [])), default="")
     return not last or last <= (t - timedelta(hours=MIN_GAP_H)).isoformat()

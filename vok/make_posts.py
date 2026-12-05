@@ -91,6 +91,24 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
             print(f"skip (daily limit, not breaking): {w['headline'][:70]}")
             continue
 
+        # Breaking is rare on purpose (Saad, 5 Dec): at most 3 a cycle (12pm to 10am), 3 hours apart.
+        # Anything else stays a normal NEWS post (and then never becomes a headline card).
+        if w["label"] == "BREAKING":
+            _t = now()
+            _start = _t.replace(hour=12, minute=0, second=0, microsecond=0)
+            if _t < _start:
+                _start -= timedelta(days=1)
+            _br = [m.get("published_at") or m.get("created_at", "") for _, m in all_posts()
+                   if m.get("label") == "BREAKING" and m.get("status") in ("published", "approved", "pending")
+                   and (m.get("published_at") or m.get("created_at", "")) >= _start.isoformat()[:16]]
+            _recent = [x for x in _br if x >= (_t - timedelta(hours=3)).isoformat()[:16]]
+            if len(_br) >= 3 or _recent or int(w.get("priority") or 1) < 3:
+                print(f"  breaking limit ({len(_br)} this cycle): posting as NEWS")
+                w["label"] = "NEWS"
+        if breaking_only and w["label"] != "BREAKING":
+            print(f"skip (daily limit, not breaking): {w['headline'][:70]}")
+            continue
+
         week_ago = (now() - timedelta(days=7)).isoformat()
         # web photos: never twice. Saad's library photos: not again within 7 days
         used = {u["page"] for u in st.setdefault("photos", [])
