@@ -2,118 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T19:29:28.077096+05:00",
-   "words": [
-    "kremlin",
-    "meets",
-    "president",
-    "putin",
-    "russian",
-    "shehbaz",
-    "vladimir"
-   ],
-   "headline": "PM Shehbaz meets Russian President Vladimir Putin at Kremlin"
-  },
-  {
-   "at": "2026-12-01T19:29:29.089411+05:00",
-   "words": [
-    "limits",
-    "palestine"
-   ],
-   "headline": "How AI limits what we can say about Palestine"
-  },
-  {
-   "at": "2026-12-01T19:29:29.985759+05:00",
-   "words": [
-    "aid",
-    "challenge",
-    "convictions",
-    "greek",
-    "help",
-    "migrants",
-    "volunteers"
-   ],
-   "headline": "4 aid volunteers challenge Greek convictions over help for migrants"
-  },
-  {
-   "at": "2026-12-01T19:29:30.918259+05:00",
-   "words": [
-    "accused",
-    "curriculum",
-    "educational",
-    "labour",
-    "overhaul",
-    "vandalism"
-   ],
-   "headline": "Labour accused of 'educational vandalism' over curriculum overhaul"
-  },
-  {
-   "at": "2026-12-01T19:29:31.888840+05:00",
-   "words": [
-    "000",
-    "buys",
-    "jordan",
-    "tender",
-    "tonnes",
-    "traders",
-    "wheat"
-   ],
-   "headline": "Jordan buys 60,000 tonnes of wheat in tender, traders say"
-  },
-  {
-   "at": "2026-12-01T19:29:32.631781+05:00",
-   "words": [
-    "challenges",
-    "governments",
-    "iran",
-    "israel",
-    "war"
-   ],
-   "headline": "Iran war challenges governments in the US and Israel"
-  },
-  {
-   "at": "2026-12-01T19:29:33.412597+05:00",
-   "words": [
-    "ava",
-    "baby",
-    "death",
-    "investigated",
-    "murder"
-   ],
-   "headline": "Death of baby Ava being investigated as murder"
-  },
-  {
-   "at": "2026-12-01T19:29:34.591821+05:00",
-   "words": [
-    "bargain",
-    "black",
-    "check",
-    "found",
-    "friday",
-    "things",
-    "think",
-    "you've"
-   ],
-   "headline": "Think you've found a Black Friday bargain? Check these things first"
-  },
-  {
-   "at": "2026-12-01T19:29:36.098169+05:00",
-   "words": [
-    "advocacy",
-    "assassinations",
-    "calls",
-    "deter",
-    "hayya",
-    "international",
-    "israeli",
-    "palestinian",
-    "stronger",
-    "struggle",
-    "threats"
-   ],
-   "headline": "Al-Hayya calls for stronger international advocacy, says Israeli threats and assassinations will not deter Palestinian struggle"
-  },
-  {
    "at": "2026-12-01T19:51:42.494496+05:00",
    "words": [
     "calls",
@@ -23885,6 +23773,115 @@
     "venues"
    ],
    "headline": "GITEX 2026: Dubai announces 16,000 parking spaces and Metro, shuttle plans for two venues"
+  },
+  {
+   "at": "2026-12-05T19:30:57.392007+05:00",
+   "words": [
+    "000",
+    "add",
+    "billion",
+    "capacity",
+    "kakkayam",
+    "kerala",
+    "power",
+    "project"
+   ],
+   "headline": "₹71 billion Kakkayam project to add 1,000 MW power capacity in Kerala"
+  },
+  {
+   "at": "2026-12-05T19:31:00.144040+05:00",
+   "words": [
+    "260",
+    "airport",
+    "annually",
+    "dubai",
+    "handle",
+    "international",
+    "maktoum",
+    "million",
+    "passengers"
+   ],
+   "headline": "Dubai’s Al Maktoum International Airport to handle 260 million passengers annually"
+  },
+  {
+   "at": "2026-12-05T19:31:01.162283+05:00",
+   "words": [
+    "2nd",
+    "awaits",
+    "big",
+    "collapse",
+    "dampier",
+    "devon",
+    "left",
+    "likely",
+    "playoff",
+    "prevents",
+    "rally",
+    "seconds",
+    "spot",
+    "straight",
+    "tech",
+    "texas",
+    "title",
+    "utah",
+    "win"
+   ],
+   "headline": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title"
+  },
+  {
+   "at": "2026-12-05T19:31:02.863944+05:00",
+   "words": [
+    "2026",
+    "400km",
+    "abu",
+    "cycling",
+    "dhabi",
+    "end",
+    "expand",
+    "network"
+   ],
+   "headline": "Abu Dhabi to expand cycling network to 2,400km by end of 2026"
+  },
+  {
+   "at": "2026-12-05T19:31:06.402538+05:00",
+   "words": [
+    "abbas",
+    "conditions",
+    "delays",
+    "dialogue",
+    "hamas",
+    "national",
+    "palestinian",
+    "response",
+    "stalls"
+   ],
+   "headline": "Palestinian national dialogue stalls as Hamas delays response to Abbas’ conditions"
+  },
+  {
+   "at": "2026-12-05T19:31:07.383748+05:00",
+   "words": [
+    "hanukah",
+    "hope",
+    "messianic",
+    "mythic",
+    "oil",
+    "reality"
+   ],
+   "headline": "Hanukah Oil: A Mythic Reality With A Messianic Hope"
+  },
+  {
+   "at": "2026-12-05T19:31:13.452788+05:00",
+   "words": [
+    "bbc",
+    "couple's",
+    "deaths",
+    "investigation",
+    "limoncello",
+    "poisoning",
+    "questions",
+    "raised"
+   ],
+   "headline": "New questions raised by BBC investigation into couple's limoncello poisoning deaths"
   }
  ],
  "published": [
@@ -25171,6 +25168,10 @@
   {
    "at": "2026-12-05T19:27:44.454159+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_-_corrected.jpg"
+  },
+  {
+   "at": "2026-12-05T19:32:06.757414+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:%EC%98%A4%ED%94%84%EB%A0%88_%EB%9F%B0%EC%B9%98_%EC%BD%94%EC%8A%A4_01.jpg"
   }
  ],
  "drip_until": "2026-12-05T19:43:49.944689+05:00",
