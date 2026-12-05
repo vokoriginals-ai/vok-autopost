@@ -2,48 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T07:09:49.464901+05:00",
-   "words": [
-    "challenge",
-    "democrats",
-    "faces",
-    "future",
-    "leadership",
-    "rare",
-    "schumer",
-    "weigh"
-   ],
-   "headline": "Schumer faces rare leadership challenge as US Democrats weigh future"
-  },
-  {
-   "at": "2026-12-01T07:09:50.663020+05:00",
-   "words": [
-    "allegedly",
-    "arrested",
-    "assisting",
-    "eight",
-    "fugitive",
-    "gunned",
-    "people",
-    "police"
-   ],
-   "headline": "Eight people arrested for allegedly assisting fugitive who gunned down police"
-  },
-  {
-   "at": "2026-12-01T07:09:51.581305+05:00",
-   "words": [
-    "anthropic",
-    "crack",
-    "encryption",
-    "found",
-    "internet",
-    "protects",
-    "theoretical",
-    "way"
-   ],
-   "headline": "Anthropic says it found a theoretical way to crack encryption that protects the internet"
-  },
-  {
    "at": "2026-12-01T07:30:34.640556+05:00",
    "words": [
     "130",
@@ -26283,7 +26241,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T07:28:13.247962+05:00",
+ "drip_until": "2026-12-05T07:33:21.039222+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
