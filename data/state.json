@@ -2,132 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T13:29:12.968479+05:00",
-   "words": [
-    "2028",
-    "china",
-    "countries",
-    "end",
-    "entry",
-    "extends",
-    "free",
-    "policy",
-    "until",
-    "visa"
-   ],
-   "headline": "China extends visa-free entry for 49 countries until end of 2028"
-  },
-  {
-   "at": "2026-12-01T13:29:14.211434+05:00",
-   "words": [
-    "2026",
-    "generated",
-    "named",
-    "names",
-    "oxford",
-    "propaganda",
-    "slopaganda",
-    "word"
-   ],
-   "headline": "What is ‘slopaganda’? Oxford names AI-generated propaganda its Word of the Year 2026"
-  },
-  {
-   "at": "2026-12-01T13:29:42.350193+05:00",
-   "words": [
-    "800",
-    "advanced",
-    "brahmos",
-    "buy",
-    "exclusive",
-    "india",
-    "million",
-    "missile",
-    "system",
-    "talks",
-    "uae"
-   ],
-   "headline": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India"
-  },
-  {
-   "at": "2026-12-01T13:29:43.793115+05:00",
-   "words": [
-    "abu",
-    "basquiat",
-    "collection",
-    "dhabi",
-    "guggenheim",
-    "hassan",
-    "reveals",
-    "sharif"
-   ],
-   "headline": "Guggenheim Abu Dhabi reveals its collection, from Basquiat to Hassan Sharif"
-  },
-  {
-   "at": "2026-12-01T13:29:44.849947+05:00",
-   "words": [
-    "bad",
-    "best",
-    "making",
-    "situation"
-   ],
-   "headline": "Making the Best of a Bad Situation"
-  },
-  {
-   "at": "2026-12-01T13:29:45.894265+05:00",
-   "words": [
-    "brings",
-    "drama",
-    "family",
-    "global",
-    "intrigue",
-    "netflix",
-    "pakistani",
-    "review",
-    "saga"
-   ],
-   "headline": "Review: Netflix’s first Pakistani drama brings global intrigue to a family saga"
-  },
-  {
-   "at": "2026-12-01T13:29:46.928664+05:00",
-   "words": [
-    "building",
-    "collapse",
-    "death",
-    "ends",
-    "pakistan",
-    "rises",
-    "search",
-    "toll"
-   ],
-   "headline": "Death toll in Pakistan building collapse rises to 16 as search ends"
-  },
-  {
-   "at": "2026-12-01T13:29:47.916440+05:00",
-   "words": [
-    "2027",
-    "arabia",
-    "architecture",
-    "biennale",
-    "domestic",
-    "explore",
-    "saudi",
-    "spaces",
-    "venice"
-   ],
-   "headline": "Saudi Arabia to explore domestic spaces at Venice Architecture Biennale 2027"
-  },
-  {
-   "at": "2026-12-01T13:29:49.009853+05:00",
-   "words": [
-    "children",
-    "families",
-    "reunited",
-    "russia",
-    "ukrainian"
-   ],
-   "headline": "More Ukrainian children reunited with their families: US, Russia"
-  },
-  {
    "at": "2026-12-01T13:50:31.055049+05:00",
    "words": [
     "conflict",
@@ -24517,6 +24391,28 @@
     "spicejet"
    ],
    "headline": "SpiceJet faces major setback as UK court backs aircraft lessors in $104 million dispute"
+  },
+  {
+   "at": "2026-12-05T13:29:53.617782+05:00",
+   "words": [
+    "among",
+    "attack",
+    "beaten",
+    "charged",
+    "chef",
+    "chinese",
+    "custody",
+    "dies",
+    "donate",
+    "family",
+    "immigrant",
+    "nyc",
+    "old",
+    "organs",
+    "subway",
+    "teens"
+   ],
+   "headline": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged"
   }
  ],
  "published": [
@@ -25746,6 +25642,10 @@
   {
    "at": "2026-12-05T13:08:29.323794+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Destruction_of_Gaza_-_3387654489.jpg"
+  },
+  {
+   "at": "2026-12-05T13:30:32.833470+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:135th_Street_Southbound_IND_8th_Avenue_Line_Platform,_November_2026.jpg"
   }
  ],
  "drip_until": "2026-12-05T13:44:32.980489+05:00",
