@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "useless",
   "caption": "Russia views diplomatic talks with Europe as entirely useless following a recent phone call between French President Emmanuel Macron and British Prime Minister Andy Burnham.\n\nAccording to TRT World, Moscow made the assessment regarding future discussions about the ongoing conflict in Ukraine.\n\nTensions between Russia and European leaders continue to escalate as diplomatic channels face increasing strain.\n\nDo you think diplomacy can still resolve the conflict in Ukraine? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Russia #Ukraine #Europe\n\n📸 Юрий Д.К. / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T02:47+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 376,
   "decided_at": "2026-12-06T03:02+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186750828988633",
+      "post_id": "790959357430859_122186750852988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186750828988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/937445519_122186750834988633_5761374904645043371_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFFzBiG952rB9YqUgOqE77ZmYlH9p_kcNmZiUf2n-Rw2frSdtuFeiHLVn_Vt27-NGBrAZ4RlFmaH-bpzP9hO6RY&_nc_ohc=dz9dnUYdZGYQ7kNvwFUZLe7&_nc_oc=AdoXgnFa3RnP39zGZ57mYofnP8vygmdfzfdguZdJZBhcB1Sk9OGCUWGKqOlmB-G_pt8&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=II-n9v-GQ6sY8xvTFQD8Bw&_nc_tpa=Q5bMBQJIRRE6YtPwSU-B6l94cOkMhQXdRPedh4TjwQojm8TX9xB6gucY-At0T-AqROMxMXBW9WJ5BDUiCA&oh=00_AQVKsXH9Nw26SagaVCIs4gfoKFdgnR6MsPX1PTOnvVdMJw&oe=6B1A6AFC"
+    },
+    "instagram": {
+      "media_id": "18137190904738937",
+      "permalink": "https://www.instagram.com/p/DglWElamqs8/"
+    },
+    "story": {
+      "media_id": "18136737361776012"
+    }
+  },
+  "published_at": "2026-12-06T03:23+05:00"
 }
