@@ -2,46 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T07:51:43.254878+05:00",
-   "words": [
-    "cdf",
-    "ice",
-    "look",
-    "melt",
-    "moscow"
-   ],
-   "headline": "In Moscow, PM and CDF look to melt the ice"
-  },
-  {
-   "at": "2026-12-01T07:51:44.273416+05:00",
-   "words": [
-    "eisenkot's",
-    "form",
-    "government",
-    "israeli",
-    "key",
-    "players",
-    "push"
-   ],
-   "headline": "Key players in Eisenkot's push to form new Israeli government this week"
-  },
-  {
-   "at": "2026-12-01T07:51:45.553987+05:00",
-   "words": [
-    "1974",
-    "arriving",
-    "crisps",
-    "dubai",
-    "family",
-    "global",
-    "indian",
-    "made",
-    "taking",
-    "uae"
-   ],
-   "headline": "Arriving in Dubai in 1974, this Indian family is taking UAE-made crisps global"
-  },
-  {
    "at": "2026-12-01T08:12:29.259687+05:00",
    "words": [
     "caribbean",
@@ -26197,7 +26157,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T08:06:46.638843+05:00",
+ "drip_until": "2026-12-05T08:11:54.235561+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
