@@ -1,0 +1,36 @@
+{
+  "headline": "Iranian foreign minister suggests hand of God downed US F 16 jet",
+  "label": "BREAKING",
+  "highlight": "hand of God",
+  "caption": "Iranian Foreign Minister Abbas Araghchi suggested that the hand of God was involved in the crash of a US F 16 fighter jet.\n\nAccording to Middle East Eye, the plane crashed over the Strait of Hormuz on Friday and the pilot escaped uninjured.\n\nIran's Khatam al Anbiya military command stated that the jet was struck by another American F 16, while Mehr news agency claimed Iranian air defences brought it down.\n\nUS President Donald Trump stated that the plane could have been hit or experienced a technical problem.\n\nWhat do you think really happened to the jet? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #US #MiddleEast",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-05T19:02+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Abbas Araghchi",
+    "event": [
+      "Strait of Hormuz",
+      "Doha Forum"
+    ],
+    "ideas": [
+      "military jet in flight",
+      "fighter jet over ocean",
+      "middle east conference hall"
+    ]
+  },
+  "sources_named": [
+    "Middle East Eye"
+  ],
+  "source_links": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-begins-doha-address-says-perhaps-hand-god-downed-us-f-16"
+  ],
+  "issue": 368
+}
