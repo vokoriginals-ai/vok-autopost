@@ -2,101 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-01T08:55:56.333670+05:00",
-   "words": [
-    "costs",
-    "freight",
-    "fully",
-    "hedges",
-    "india's",
-    "iran",
-    "lifts",
-    "locks",
-    "raymond",
-    "war"
-   ],
-   "headline": "India's Raymond locks in freight, fully hedges FX as Iran war lifts costs"
-  },
-  {
-   "at": "2026-12-01T08:55:57.685880+05:00",
-   "words": [
-    "cry",
-    "culture",
-    "don't",
-    "emotional",
-    "finding",
-    "man",
-    "men",
-    "support",
-    "toll",
-    "uae",
-    "up"
-   ],
-   "headline": "'Men don't cry': The emotional toll of 'man up' culture, and how UAE men are finding support"
-  },
-  {
-   "at": "2026-12-01T08:55:58.483670+05:00",
-   "words": [
-    "assisted",
-    "canada",
-    "cyberattack",
-    "detects",
-    "offline",
-    "services",
-    "some",
-    "suspected",
-    "taken",
-    "warns"
-   ],
-   "headline": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline"
-  },
-  {
-   "at": "2026-12-01T08:55:59.515065+05:00",
-   "words": [
-    "election",
-    "french",
-    "interfere",
-    "macron",
-    "not",
-    "tells",
-    "trump"
-   ],
-   "headline": "Macron tells Trump 'not to interfere' in French election"
-  },
-  {
-   "at": "2026-12-01T08:56:00.394465+05:00",
-   "words": [
-    "chapter",
-    "confirmed",
-    "date",
-    "expect",
-    "final",
-    "here's",
-    "movie",
-    "pretty",
-    "release",
-    "summer",
-    "turned"
-   ],
-   "headline": "The Summer I turned Pretty Movie release date confirmed: Here's what to expect from the final chapter"
-  },
-  {
-   "at": "2026-12-01T08:56:01.852622+05:00",
-   "words": [
-    "activity",
-    "china",
-    "expands",
-    "factory",
-    "months",
-    "pace",
-    "pmi",
-    "private",
-    "shows",
-    "slowest"
-   ],
-   "headline": "China factory activity expands at slowest pace in 3 months, private PMI shows"
-  },
-  {
    "at": "2026-12-01T09:16:46.566210+05:00",
    "words": [
     "carries",
@@ -26052,7 +25957,7 @@
    "page": "library:israel-katz-1.png"
   }
  ],
- "drip_until": "2026-12-05T09:13:22.597963+05:00",
+ "drip_until": "2026-12-05T09:18:29.698064+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
