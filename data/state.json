@@ -2,87 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T09:57:00.426513+05:00",
-   "words": [
-    "caine",
-    "dead",
-    "flow",
-    "michael",
-    "pictures",
-    "tributes"
-   ],
-   "headline": "Tributes flow for Michael Caine, dead at 93"
-  },
-  {
-   "at": "2026-12-02T09:57:01.601013+05:00",
-   "words": [
-    "france",
-    "futures",
-    "puts",
-    "spotlight",
-    "strike",
-    "students",
-    "wages"
-   ],
-   "headline": "France strike puts wages and students’ futures in the spotlight"
-  },
-  {
-   "at": "2026-12-02T09:57:02.988067+05:00",
-   "words": [
-    "banning",
-    "britain",
-    "itself",
-    "kingdom",
-    "older",
-    "united",
-    "weapon"
-   ],
-   "headline": "Britain is banning a weapon older than the United Kingdom itself"
-  },
-  {
-   "at": "2026-12-02T09:57:04.588349+05:00",
-   "words": [
-    "defenses",
-    "detect",
-    "drone",
-    "failed",
-    "finds",
-    "iranian",
-    "killed",
-    "military",
-    "troops"
-   ],
-   "headline": "U.S. defenses failed to detect Iranian drone that killed 6 troops, military finds"
-  },
-  {
-   "at": "2026-12-02T09:57:27.450796+05:00",
-   "words": [
-    "enduring",
-    "source",
-    "strategic",
-    "strength",
-    "uae",
-    "unity",
-    "value"
-   ],
-   "headline": "The strategic value of unity: The UAE’s enduring source of strength"
-  },
-  {
-   "at": "2026-12-02T09:57:28.389544+05:00",
-   "words": [
-    "california",
-    "company",
-    "drove",
-    "gas",
-    "pilot",
-    "prices",
-    "state",
-    "stop",
-    "truck"
-   ],
-   "headline": "Truck stop company Pilot drove up California gas prices, state says"
-  },
-  {
    "at": "2026-12-02T12:03:12.281390+05:00",
    "words": [
     "adding",
@@ -22655,6 +22574,86 @@
     "wows"
    ],
    "headline": "Jennifer Hudson wows Vatican at Christmas concert with songs popularized by Aretha Franklin"
+  },
+  {
+   "at": "2026-12-06T09:59:09.011483+05:00",
+   "words": [
+    "california",
+    "chicken",
+    "famed",
+    "house",
+    "operations",
+    "roscoe",
+    "southern",
+    "suspends",
+    "waffles"
+   ],
+   "headline": "Southern California’s famed Roscoe’s House of Chicken and Waffles suspends operations"
+  },
+  {
+   "at": "2026-12-06T09:59:10.238666+05:00",
+   "words": [
+    "africa"
+   ],
+   "headline": "Africa News Reports | Latest News in Africa"
+  },
+  {
+   "at": "2026-12-06T09:59:11.649484+05:00",
+   "words": [
+    "arizona",
+    "delivers",
+    "hall",
+    "john's",
+    "keyshawn",
+    "past",
+    "slips"
+   ],
+   "headline": "Keyshawn Hall delivers as No. 15 St. John's slips past No. 6 Arizona"
+  },
+  {
+   "at": "2026-12-06T09:59:12.796607+05:00",
+   "words": [
+    "dylan",
+    "island",
+    "past",
+    "powers",
+    "providence",
+    "rhode",
+    "williamson"
+   ],
+   "headline": "Dylan Williamson powers Rhode Island past Providence"
+  },
+  {
+   "at": "2026-12-06T09:59:14.029145+05:00",
+   "words": [
+    "desert",
+    "discovers",
+    "expat",
+    "far",
+    "loses",
+    "phone",
+    "something",
+    "spanish",
+    "uae",
+    "valuable"
+   ],
+   "headline": "Spanish expat loses phone in UAE desert, discovers something far more valuable"
+  },
+  {
+   "at": "2026-12-06T09:59:15.253323+05:00",
+   "words": [
+    "bishop",
+    "calls",
+    "chants",
+    "elections",
+    "interrupted",
+    "mass",
+    "patron",
+    "political",
+    "saint",
+    "venezuela"
+   ],
+   "headline": "Mass for Venezuela’s patron saint interrupted by political chants as bishop calls for elections"
   }
  ],
  "published": [
