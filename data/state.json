@@ -2,151 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T15:33:45.172569+05:00",
-   "words": [
-    "2027",
-    "assures",
-    "community",
-    "democracy",
-    "elections",
-    "free",
-    "international",
-    "nigeria",
-    "nigeria's",
-    "president",
-    "survive",
-    "tinubu",
-    "violence"
-   ],
-   "headline": "Nigeria’s president assures international community of violence-free 2027 elections"
-  },
-  {
-   "at": "2026-12-02T15:33:45.879141+05:00",
-   "words": [
-    "asda",
-    "bids",
-    "chief",
-    "food",
-    "leave",
-    "losses",
-    "market",
-    "potts",
-    "reverse",
-    "share"
-   ],
-   "headline": "Asda food chief to leave as Potts bids to reverse market share losses"
-  },
-  {
-   "at": "2026-12-02T15:34:08.852547+05:00",
-   "words": [
-    "allies",
-    "arctic",
-    "considering",
-    "push",
-    "ramp",
-    "security",
-    "spending",
-    "strategy"
-   ],
-   "headline": "US considering new Arctic strategy that would push allies to ramp up security spending"
-  },
-  {
-   "at": "2026-12-02T15:34:49.988650+05:00",
-   "words": [
-    "church",
-    "convicted",
-    "conviction",
-    "court",
-    "face",
-    "former",
-    "murder",
-    "retrial",
-    "rules",
-    "supreme",
-    "unsafe",
-    "warden"
-   ],
-   "headline": "Former church warden convicted of murder to face retrial after Supreme Court rules conviction 'unsafe'"
-  },
-  {
-   "at": "2026-12-02T15:34:51.763217+05:00",
-   "words": [
-    "african",
-    "central",
-    "deported",
-    "facility",
-    "fire",
-    "housing",
-    "injured",
-    "migrants",
-    "republic",
-    "several"
-   ],
-   "headline": "Several injured in fire at Central African Republic facility housing US-deported migrants"
-  },
-  {
-   "at": "2026-12-02T15:35:22.067948+05:00",
-   "words": [
-    "air",
-    "arrow",
-    "completes",
-    "defense",
-    "flight",
-    "israel",
-    "leap",
-    "major",
-    "successful",
-    "system",
-    "technological",
-    "test"
-   ],
-   "headline": "In 'major technological leap,' Israel completes successful flight test for Arrow 4 air defense system"
-  },
-  {
-   "at": "2026-12-02T15:36:24.336722+05:00",
-   "words": [
-    "agreement",
-    "baghdad",
-    "kurdish",
-    "leader",
-    "protect",
-    "reached",
-    "rights"
-   ],
-   "headline": "Kurdish leader says agreement reached with Baghdad to protect Kurdish rights"
-  },
-  {
-   "at": "2026-12-02T15:36:47.142726+05:00",
-   "words": [
-    "abuse",
-    "child",
-    "elon",
-    "grok",
-    "material",
-    "mexico",
-    "musk",
-    "sexual",
-    "sues",
-    "xai"
-   ],
-   "headline": "Mexico sues Elon Musk, xAI over Grok child sexual abuse material"
-  },
-  {
-   "at": "2026-12-02T15:36:48.265117+05:00",
-   "words": [
-    "appointed",
-    "foreign",
-    "indian",
-    "meet",
-    "royal",
-    "scientist",
-    "secretary",
-    "society",
-    "vijayraghavan"
-   ],
-   "headline": "Who is K VijayRaghavan? Meet the scientist appointed first Indian Foreign Secretary of Royal Society"
-  },
-  {
    "at": "2026-12-02T15:57:37.397683+05:00",
    "words": [
     "2027",
@@ -22777,6 +22632,44 @@
     "viral"
    ],
    "headline": "Gun vs sickle? Mother-in-law, daughter-in-law feud goes viral in India"
+  },
+  {
+   "at": "2026-12-06T15:36:31.241228+05:00",
+   "words": [
+    "drones",
+    "dubai",
+    "dubai's",
+    "hatta",
+    "hiker",
+    "losing",
+    "mountains",
+    "police",
+    "rescue",
+    "rescued",
+    "stranded",
+    "using",
+    "way"
+   ],
+   "headline": "Hiker rescued after losing his way in Dubai's Hatta Mountains"
+  },
+  {
+   "at": "2026-12-06T15:36:32.739041+05:00",
+   "words": [
+    "1921",
+    "beijing",
+    "breaking",
+    "climbs",
+    "december",
+    "heat",
+    "hits",
+    "record",
+    "set",
+    "shanghai",
+    "shatters",
+    "snowstorm",
+    "temperature"
+   ],
+   "headline": "Shanghai heat shatters December record as snowstorm hits Beijing"
   }
  ],
  "published": [
@@ -24125,6 +24018,10 @@
   {
    "at": "2026-12-06T15:25:53.078402+05:00",
    "page": "library:netanyahu-2.png"
+  },
+  {
+   "at": "2026-12-06T15:36:50.525597+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg"
   }
  ],
  "drip_until": "2026-12-06T15:51:07.312299+05:00",
