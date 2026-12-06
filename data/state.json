@@ -2,88 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T02:39:53.844863+05:00",
-   "words": [
-    "african",
-    "hakimi",
-    "morocco",
-    "named",
-    "player",
-    "second",
-    "time"
-   ],
-   "headline": "Morocco’s Hakimi named African Player of the Year for second time"
-  },
-  {
-   "at": "2026-12-03T02:39:55.828189+05:00",
-   "words": [
-    "another",
-    "building",
-    "damages",
-    "diplomatic",
-    "european",
-    "kills",
-    "kyiv",
-    "strike"
-   ],
-   "headline": "Strike in Kyiv kills 9, damages another European diplomatic building"
-  },
-  {
-   "at": "2026-12-03T02:40:27.268137+05:00",
-   "words": [
-    "anti",
-    "arab",
-    "escalate",
-    "incitement",
-    "miss",
-    "netanyahu",
-    "now",
-    "rally",
-    "tempted"
-   ],
-   "headline": "Netanyahu’s anti-Arab rally was a miss. Now he’ll be tempted to escalate the incitement"
-  },
-  {
-   "at": "2026-12-03T02:40:28.065971+05:00",
-   "words": [
-    "buffett",
-    "heart",
-    "home",
-    "icon",
-    "kept",
-    "nebraska",
-    "omaha",
-    "street",
-    "wall"
-   ],
-   "headline": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska"
-  },
-  {
-   "at": "2026-12-03T02:40:29.185812+05:00",
-   "words": [
-    "expanded",
-    "israel",
-    "much",
-    "netanyahu",
-    "see"
-   ],
-   "headline": "See how much Israel has expanded under Netanyahu"
-  },
-  {
-   "at": "2026-12-03T02:40:29.880389+05:00",
-   "words": [
-    "chief",
-    "iran",
-    "join",
-    "mossad",
-    "opposing",
-    "strike",
-    "unilateral",
-    "zamir"
-   ],
-   "headline": "Mossad chief said to join Zamir in opposing unilateral strike on Iran"
-  },
-  {
    "at": "2026-12-03T02:47:56.766956+05:00",
    "words": [
     "anzali",
@@ -22743,6 +22661,17 @@
     "win"
    ],
    "headline": "Curry and Army secure 93-86 OT win over Albany (NY)"
+  },
+  {
+   "at": "2026-12-07T02:43:13.869992+05:00",
+   "words": [
+    "destruction",
+    "hit",
+    "southern",
+    "states",
+    "tornadoes"
+   ],
+   "headline": "Watch: Destruction as tornadoes hit southern US states"
   }
  ],
  "published": [
@@ -24129,6 +24058,10 @@
   {
    "at": "2026-12-07T01:18:37.385137+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:247_and_249_Watling_Street,_Radlett,_August_2024.jpg"
+  },
+  {
+   "at": "2026-12-07T02:43:46.531097+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:2020aug10-derecho-damage-AAnsorge-MerleHay-DSM.jpg"
   }
  ],
  "drip_until": "2026-12-07T02:57:40.360160+05:00",
