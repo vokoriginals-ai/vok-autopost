@@ -2,88 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T21:32:38.036850+05:00",
-   "words": [
-    "anniversary",
-    "around",
-    "attack",
-    "independence",
-    "indonesia",
-    "indonesia's",
-    "killed",
-    "papua",
-    "region",
-    "six",
-    "unrest"
-   ],
-   "headline": "17 killed in Indonesia’s Papua region in independence anniversary unrest"
-  },
-  {
-   "at": "2026-12-02T21:33:20.643070+05:00",
-   "words": [
-    "arrivals",
-    "canary",
-    "islands",
-    "migrant",
-    "monthly",
-    "november",
-    "record"
-   ],
-   "headline": "Record monthly migrant arrivals in Canary Islands in November"
-  },
-  {
-   "at": "2026-12-02T21:33:27.664405+05:00",
-   "words": [
-    "aid",
-    "does",
-    "give",
-    "israel",
-    "started",
-    "works"
-   ],
-   "headline": "Why does the US give aid to Israel? How it started and how it works"
-  },
-  {
-   "at": "2026-12-02T21:34:01.336972+05:00",
-   "words": [
-    "gains",
-    "houthi",
-    "opening",
-    "resurgence",
-    "see",
-    "separatists",
-    "southern",
-    "yemen"
-   ],
-   "headline": "Yemen’s southern separatists see opening for resurgence after Houthi gains"
-  },
-  {
-   "at": "2026-12-02T21:34:26.589597+05:00",
-   "words": [
-    "bar",
-    "community",
-    "knesset",
-    "lives",
-    "loud",
-    "police",
-    "protests",
-    "speaker"
-   ],
-   "headline": "Police bar loud protests in community where Knesset speaker lives"
-  },
-  {
-   "at": "2026-12-02T21:34:29.197174+05:00",
-   "words": [
-    "arrested",
-    "bank",
-    "collapse",
-    "lady",
-    "paraguay's",
-    "wake"
-   ],
-   "headline": "Paraguay's ex-first lady arrested in wake of bank collapse"
-  },
-  {
    "at": "2026-12-02T21:56:02.685653+05:00",
    "words": [
     "attacks",
@@ -23596,7 +23514,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Valiasr_Traffic_Jam.jpg"
   }
  ],
- "drip_until": "2026-12-06T21:50:33.982290+05:00",
+ "drip_until": "2026-12-06T21:56:30.242994+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
