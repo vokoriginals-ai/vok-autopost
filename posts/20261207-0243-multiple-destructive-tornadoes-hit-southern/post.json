@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "destructive tornadoes",
   "caption": "Devastating weather hits several communities across the American south. \n\nAccording to the BBC, multiple tornadoes have been reported across Texas, Arkansas, Louisiana and Mississippi. Footage shows widespread destruction as the severe weather system moves through the region.\n\nLocal authorities are assessing the damage and responding to emergency calls as the situation continues to unfold.\n\nWhat safety measures should be prioritized during extreme weather warnings? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Tornado #USWeather #SevereWeather\n\n📸 Andrew Ansorge, NWS Des Moines meteorologist / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-07T02:43+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 396
+  "issue": 396,
+  "decided_at": "2026-12-07T02:55+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186861180988633",
+      "post_id": "790959357430859_122186861204988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186861180988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/931884322_122186861186988633_1942394253207521302_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGut21yEKSg2-GY8RBoENC_pVfIbyG1B4ClV8hvIbUHgO5FiWNHtgTjFdNTErD7bR8diqc8qRqCBZCDEpaFSMag&_nc_ohc=oc4tmu0MQNUQ7kNvwELnPTE&_nc_oc=AdoQSokjQOL0Zs6itXAuANXyUbgGRa0S6rvOnETueLhUSj_jofnQgoTxYFbNw1sLFnM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=D1MKDCsGD1pZ4oH0Kmsr_Q&_nc_tpa=Q5bMBQLWS7XfKQwaCBLgfV3UvUhHhFfVK1Cm2im1EbBuy9ZMS1Oq1NdRmOISLG9a5nDM2EGA45DvQ6ro7w&oh=00_AQWpWDktxOVEoy0yjuk4_cRlzHWVgLRYFEkH18QFuxiTlw&oe=6B1B9DD0"
+    },
+    "instagram": {
+      "media_id": "17942287701122322",
+      "permalink": "https://www.instagram.com/p/Dgn3mVWjA9x/"
+    },
+    "story": {
+      "media_id": "18136160626703422"
+    }
+  },
+  "published_at": "2026-12-07T02:55+05:00"
 }
