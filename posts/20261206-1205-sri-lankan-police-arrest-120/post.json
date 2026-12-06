@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "arrest 120 suspects",
   "caption": "Sri Lankan authorities have arrested 120 individuals during a major crackdown on Chinese backed financial scams operating in the country 🇱🇰\n\nAccording to reports from Gulf News and Arab News, the operation targeted network hubs involved in online fraud and illegal schemes.\n\nPolice forces moved in after tracking financial cyber crimes linked to transnational rings operating across the region.\n\nAuthorities have seized equipment and are continuing investigations to trace other suspects connected to the network.\n\nWhat measures do you think governments should take to stop online financial scams? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #SriLanka #CyberCrime #FraudCrackdown\n\n📸 Daibo Taku / Wikimedia Commons (CC BY 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-06T12:05+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 379,
   "decided_at": "2026-12-06T12:22+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186818454988633",
+      "post_id": "790959357430859_122186818478988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186818454988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938251534_122186818460988633_776130334878373759_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFaqW-k6pPd03t8-mq17RqTJ9WHoURE8xgn1YehRETzGNxLoHjW8pgwQy3aFyQJUIfi4f1SYV4zuGdIzhnGYXhL&_nc_ohc=xRUHxLQWdaIQ7kNvwH7CUe1&_nc_oc=AdpWepXcX5NIeubdLRRk9xR5iK9daqNHzgG9yw28ZRtIC4mbrasClONRNiNAZ3ZFrqc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=32Dr2TNUMhxPCE30bVGmpQ&_nc_tpa=Q5bMBQINB8IBm31lSBN2pj77Rjtc0vHdkwSgIZIQuSlXoDMTuqKNBmPISTa11fD8PdsJhqjiT5YqwAqNfA&oh=00_AQXUkqZIE2-sI3eGwftz0KnthPGBctPSNI1p94KGCr4QkQ&oe=6B1B1CDD"
+    },
+    "instagram": {
+      "media_id": "18103587239094280",
+      "permalink": "https://www.instagram.com/p/Dgm7Pgyjl_Q/"
+    },
+    "story": {
+      "media_id": "18079786109733295"
+    }
+  },
+  "published_at": "2026-12-06T18:07+05:00"
 }
