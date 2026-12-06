@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "troubled times",
   "caption": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war 🎄\n\nAccording to Al Jazeera, the city lit the tree in Manger Square during troubled times.\n\nFestivities were previously suspended due to the ongoing Gaza war.\n\nHow do you feel about holiday celebrations continuing during ongoing conflicts? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Bethlehem #Christmas #Gaza\n\n📸 Alexey Goral / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-06T04:54+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 377,
   "decided_at": "2026-12-06T05:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186788256988633",
+      "post_id": "790959357430859_122186788280988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186788256988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/932008942_122186788262988633_196151263943159522_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHnPQeZAEIcnP4O6xxVYC-qkX05Je_ua-2RfTkl7-5r7ZP22oILKl-SvIdeMzpT4r2r0WhIMxY6MQ1W7kkK2egQ&_nc_ohc=RMJwkOI0hHEQ7kNvwEs9PvG&_nc_oc=Adq25XPrPH3hRdjvhqZ69hs7Io6QFJsHoAVO52wBjl-_TVcedOl8v9l7wbMm5OlD_n0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=XT3QDPVrFK-6-az0Vb_AQg&_nc_tpa=Q5bMBQIZeTE2laAtvEK7HduCMRZIFllcY2b8WNCpFE_1RmKlrfKvWCF2TpDQARmJJt16sIUUMAprtS6YEQ&oh=00_AQVjMqsifIzu-eGpdVjFmAgCN6N3T7Jzy67WnKxQtyJ1PQ&oe=6B1AC20A"
+    },
+    "instagram": {
+      "media_id": "17915008098664158",
+      "permalink": "https://www.instagram.com/p/DgmSMA3DN3R/"
+    },
+    "story": {
+      "media_id": "18137180866790108"
+    }
+  },
+  "published_at": "2026-12-06T12:09+05:00"
 }
