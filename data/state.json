@@ -2,135 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T20:22:52.935359+05:00",
-   "words": [
-    "crew",
-    "grounds",
-    "istanbul",
-    "storm",
-    "stranded",
-    "tanker"
-   ],
-   "headline": "Storm grounds tanker off Istanbul, 10 crew stranded"
-  },
-  {
-   "at": "2026-12-02T20:23:20.251939+05:00",
-   "words": [
-    "bread",
-    "breaking",
-    "burnham",
-    "france",
-    "france's",
-    "pen",
-    "uk's"
-   ],
-   "headline": "UK’s Burnham says no ‘breaking bread’ with France’s Le Pen"
-  },
-  {
-   "at": "2026-12-02T20:23:21.548793+05:00",
-   "words": [
-    "jordan",
-    "move",
-    "regional",
-    "reopen",
-    "rkiye",
-    "routes",
-    "syria",
-    "trade"
-   ],
-   "headline": "Türkiye, Jordan and Syria move to reopen regional trade routes"
-  },
-  {
-   "at": "2026-12-02T20:23:22.357475+05:00",
-   "words": [
-    "disabled",
-    "give",
-    "image",
-    "players",
-    "rugby",
-    "sports",
-    "stronger",
-    "want",
-    "wheelchair",
-    "women's",
-    "worlds"
-   ],
-   "headline": "Women's wheelchair rugby players want to give a 'stronger image of disabled sports' at first worlds"
-  },
-  {
-   "at": "2026-12-02T20:23:23.431874+05:00",
-   "words": [
-    "acute",
-    "ayanna",
-    "hospital",
-    "hypertension",
-    "pressley",
-    "released",
-    "rep",
-    "severe",
-    "treated"
-   ],
-   "headline": "Rep. Ayanna Pressley is released from a hospital after being treated for acute severe hypertension"
-  },
-  {
-   "at": "2026-12-02T20:23:45.997706+05:00",
-   "words": [
-    "000",
-    "704",
-    "cabin",
-    "carbon",
-    "due",
-    "ford",
-    "leak",
-    "monoxide",
-    "potential",
-    "recalling",
-    "vehicles"
-   ],
-   "headline": "Ford recalling more than 704,000 vehicles in US due to potential carbon monoxide leak in the cabin"
-  },
-  {
-   "at": "2026-12-02T20:24:07.701314+05:00",
-   "words": [
-    "claim",
-    "golan",
-    "growing",
-    "heights",
-    "israeli",
-    "occupied",
-    "strengthens",
-    "support",
-    "syria"
-   ],
-   "headline": "Syria says growing UN support strengthens claim to Israeli-occupied Golan Heights"
-  },
-  {
-   "at": "2026-12-02T20:24:08.663728+05:00",
-   "words": [
-    "crossed",
-    "few",
-    "global",
-    "least",
-    "line",
-    "ominous",
-    "warming"
-   ],
-   "headline": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least."
-  },
-  {
-   "at": "2026-12-02T20:24:09.798798+05:00",
-   "words": [
-    "business",
-    "cut",
-    "insider",
-    "reshapes",
-    "staff",
-    "traffic",
-    "web"
-   ],
-   "headline": "Business Insider to cut 25% of staff as AI reshapes web traffic"
-  },
-  {
    "at": "2026-12-02T20:44:57.948435+05:00",
    "words": [
     "alliance",
@@ -22079,6 +21950,138 @@
     "voters"
    ],
    "headline": "In Gambia, marbles cast by voters counted as Barrow seeks third term"
+  },
+  {
+   "at": "2026-12-06T20:22:54.574072+05:00",
+   "words": [
+    "account",
+    "angles",
+    "execution",
+    "eyewitness",
+    "films",
+    "hasan",
+    "multiple",
+    "nidal",
+    "pentagon",
+    "reuters"
+   ],
+   "headline": "The execution of Nidal Hasan: a Reuters eyewitness account"
+  },
+  {
+   "at": "2026-12-06T20:23:16.996147+05:00",
+   "words": [
+    "abu",
+    "dhabi",
+    "ending",
+    "lap",
+    "max",
+    "passes",
+    "penultimate",
+    "piastri",
+    "season",
+    "verstappen",
+    "win",
+    "wins"
+   ],
+   "headline": "Max Verstappen wins season-ending Abu Dhabi GP"
+  },
+  {
+   "at": "2026-12-06T20:23:18.776765+05:00",
+   "words": [
+    "along",
+    "beachfront",
+    "dubai",
+    "geographic",
+    "hundreds",
+    "national",
+    "stingrays",
+    "swim",
+    "viral"
+   ],
+   "headline": "Not National Geographic: Hundreds of stingrays swim along Dubai beachfront in viral video"
+  },
+  {
+   "at": "2026-12-06T20:26:41.280984+05:00",
+   "words": [
+    "9th",
+    "archer",
+    "archery",
+    "armless",
+    "devi",
+    "dubai",
+    "fazza",
+    "india",
+    "opening",
+    "para",
+    "series",
+    "sheetal",
+    "spotlight",
+    "takes"
+   ],
+   "headline": "India’s armless archer Sheetal Devi takes spotlight on opening day of 9th Fazza Para Archery Series in Dubai"
+  },
+  {
+   "at": "2026-12-06T20:27:04.710203+05:00",
+   "words": [
+    "crime",
+    "genocide",
+    "mugabe",
+    "secret",
+    "true"
+   ],
+   "headline": "Mugabe’s Secret Genocide | True Crime Reports"
+  },
+  {
+   "at": "2026-12-06T20:27:06.248196+05:00",
+   "words": [
+    "back",
+    "ducks",
+    "host",
+    "jets",
+    "rare",
+    "try",
+    "win"
+   ],
+   "headline": "Ducks host Jets, try for rare back-to-back win"
+  },
+  {
+   "at": "2026-12-06T20:27:07.771090+05:00",
+   "words": [
+    "expired",
+    "factory",
+    "flavouring",
+    "found",
+    "india",
+    "linked",
+    "muralitharan",
+    "muttiah"
+   ],
+   "headline": "Expired flavouring found at Muttiah Muralitharan-linked factory in India"
+  },
+  {
+   "at": "2026-12-06T20:27:15.292364+05:00",
+   "words": [
+    "assembly",
+    "december",
+    "headlines",
+    "international",
+    "national",
+    "school",
+    "top"
+   ],
+   "headline": "School Assembly News Headlines (December 7): Top National, International News"
+  },
+  {
+   "at": "2026-12-06T20:27:17.330065+05:00",
+   "words": [
+    "bayit",
+    "blogs",
+    "calm",
+    "hanukkah",
+    "inner",
+    "shalom"
+   ],
+   "headline": "The Blogs: Hanukkah: From Inner Calm to Shalom Bayit"
   }
  ],
  "published": [
