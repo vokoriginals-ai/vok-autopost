@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "de escalate regional tensions",
   "caption": "Regional powers call for urgent diplomatic action to calm rising tensions across the Middle East 🌍\n\nAccording to Al Jazeera, top diplomats from Saudi Arabia, Iran, Qatar, Turkiye, Pakistan and Egypt held a meeting in Doha to address the crisis.\n\nRiyadh stated that the officials urged intensified diplomatic efforts to de escalate the situation and prevent further conflict in the region.\n\nThe high level talks bring together key nations as regional tensions continue to cause widespread concern.\n\nDo you think these diplomatic talks can successfully prevent further escalation? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #MiddleEast #Diplomacy #Geopolitics\n\n📸 Zairon / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T13:49+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 383,
   "decided_at": "2026-12-06T14:05+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186806628988633",
+      "post_id": "790959357430859_122186806658988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186806628988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933410635_122186806640988633_3369705644742549821_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGDxyrzHKkjetI6dGHvseYtCucP2oXqyJcK5w_aherIlzFU1pJ2md7hdo-O-lhPn4xVMpJ8sSxVzl4zpX16ItIV&_nc_ohc=99l-loClA2wQ7kNvwHwn6dl&_nc_oc=AdoxC2CIOG1IeNJueuz-qcgSZmj606A6QVxRfn48nD0I0-mciPQUlDPE9De_rq4f38Y&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=ScG3yTzmIp8zNUYunoHWgw&_nc_tpa=Q5bMBQKv81-shlcszfevGdgiy65GXzREUn2FX3JSaoAB1ymzaBIQk-bPNHCiDakUl1e-U7Fq_hfdWOTapw&oh=00_AQVrCrbnNa_IwckCmdWix5Mkj_fqzwUJR8PS4-oGXvt68Q&oe=6B1B08BE"
+    },
+    "instagram": {
+      "media_id": "18096639233208298",
+      "permalink": "https://www.instagram.com/p/DgmtB4mDW0a/"
+    },
+    "story": {
+      "media_id": "18222008857360253"
+    }
+  },
+  "published_at": "2026-12-06T16:03+05:00"
 }
