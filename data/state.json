@@ -2,29 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T18:14:55.583994+05:00",
-   "words": [
-    "arson",
-    "barbed",
-    "becomes",
-    "blame",
-    "border",
-    "closes",
-    "curtain",
-    "dragons",
-    "estonia",
-    "iron",
-    "moscow",
-    "officials",
-    "plots",
-    "russia",
-    "sabotage",
-    "teeth",
-    "wire"
-   ],
-   "headline": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots"
-  },
-  {
    "at": "2026-12-02T18:18:22.181566+05:00",
    "words": [
     "attacked",
@@ -22460,6 +22437,84 @@
     "upgrade"
    ],
    "headline": "The glass skin obsession gets a high-tech upgrade with Medicube Booster Pro X2"
+  },
+  {
+   "at": "2026-12-06T18:15:29.233295+05:00",
+   "words": [
+    "chemical",
+    "drones",
+    "factory",
+    "missiles",
+    "oblast",
+    "plant",
+    "region",
+    "reportedly",
+    "russia's",
+    "russian",
+    "strike",
+    "target",
+    "tver",
+    "ukrainian"
+   ],
+   "headline": "Ukrainian drones strike factory in Russia's Tver region"
+  },
+  {
+   "at": "2026-12-06T18:15:30.061863+05:00",
+   "words": [
+    "abu",
+    "alex",
+    "connection",
+    "dhabi",
+    "dunne",
+    "east",
+    "extra",
+    "hadjar's",
+    "history",
+    "ireland's",
+    "irish",
+    "isack",
+    "maiden",
+    "makes",
+    "middle",
+    "motorsport",
+    "pole",
+    "special",
+    "takes",
+    "title"
+   ],
+   "headline": "Alex Dunne makes Irish motorsport history in Abu Dhabi"
+  },
+  {
+   "at": "2026-12-06T18:15:31.194461+05:00",
+   "words": [
+    "continued",
+    "dar",
+    "dpm",
+    "framework",
+    "german",
+    "gsp",
+    "pakistan's",
+    "seeks",
+    "status",
+    "support"
+   ],
+   "headline": "DPM Dar seeks continued German support for Pakistan's GSP+ status under new EU framework"
+  },
+  {
+   "at": "2026-12-06T18:15:32.776025+05:00",
+   "words": [
+    "1st",
+    "alerts",
+    "all",
+    "bangladesh",
+    "case",
+    "confirmed",
+    "health",
+    "issues",
+    "mpox",
+    "ports"
+   ],
+   "headline": "Bangladesh issues health alerts at all ports after 1st mpox case confirmed"
   }
  ],
  "published": [
@@ -23824,6 +23879,10 @@
   {
    "at": "2026-12-06T17:25:18.848023+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Stars_01_(MK).jpg"
+  },
+  {
+   "at": "2026-12-06T18:15:59.538681+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:CDC_fever_screening_station_at_Taoyuan_Airport_20070401a.jpg"
   }
  ],
  "drip_until": "2026-12-06T18:27:51.927568+05:00",
