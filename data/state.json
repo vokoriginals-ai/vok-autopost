@@ -2,69 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T17:06:18.140534+05:00",
-   "words": [
-    "air",
-    "arabia",
-    "ballistic",
-    "coalition",
-    "defenses",
-    "destroyed",
-    "downs",
-    "drone",
-    "intercept",
-    "launchers",
-    "led",
-    "missile",
-    "saudi",
-    "western",
-    "yemen"
-   ],
-   "headline": "Saudi-led coalition says air defenses intercept drone in western Saudi Arabia"
-  },
-  {
-   "at": "2026-12-02T17:07:17.773028+05:00",
-   "words": [
-    "building",
-    "city",
-    "collapses",
-    "gaza",
-    "heavy",
-    "hospitalised",
-    "rain",
-    "three"
-   ],
-   "headline": "Three hospitalised after building collapses in Gaza City amid heavy rain"
-  },
-  {
-   "at": "2026-12-02T17:08:06.202464+05:00",
-   "words": [
-    "air",
-    "allies",
-    "boost",
-    "defenses",
-    "foreign",
-    "german",
-    "minister",
-    "nato",
-    "ukraine's",
-    "urges"
-   ],
-   "headline": "German foreign minister urges NATO allies to boost Ukraine's air defenses"
-  },
-  {
-   "at": "2026-12-02T17:08:40.550097+05:00",
-   "words": [
-    "algeria",
-    "campaign",
-    "children",
-    "dawn",
-    "dividing",
-    "pray"
-   ],
-   "headline": "Why a campaign for children to pray at dawn is dividing Algeria"
-  },
-  {
    "at": "2026-12-02T17:09:11.498943+05:00",
    "words": [
     "commitment",
@@ -24092,6 +24029,10 @@
   {
    "at": "2026-12-06T17:04:43.137287+05:00",
    "page": "https://pixabay.com/photos/water-pool-turquoise-background-1867636/"
+  },
+  {
+   "at": "2026-12-06T17:08:52.593811+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Rubble_of_houses_in_Gaza_during_Gaza_war_23-25.jpg"
   }
  ],
  "drip_until": "2026-12-06T17:23:10.121026+05:00",
@@ -24160,6 +24101,10 @@
   {
    "at": "2026-12-05T19:26:39.136614+05:00",
    "post": "20261205-1712-us-supreme-court-clears-way"
+  },
+  {
+   "at": "2026-12-06T17:07:37.915736+05:00",
+   "post": "20261206-1254-gaza-girl-in-pulled-nbc"
   }
  ]
 }
