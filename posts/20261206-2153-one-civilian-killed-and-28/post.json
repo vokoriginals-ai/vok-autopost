@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "One civilian k!lled",
   "caption": "One civilian was k!lled and 28 others were wounded during heavy clashes in Somalia. 💥\n\nFighting broke out before dawn in the southern city of Baidoa as state and federal forces confronted fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen, according to local reports. Gunfire and explosions shook the city, leaving mostly civilians injured at Bay Regional Hospital.\n\nMedecins Sans Frontieres reported that the hospital emergency room and a supply warehouse were hit during the crossfire. South West state spokesman Mohamed Abdullahi Hayow stated that government forces repelled the attackers and are currently pursuing them.\n\nBaidoa serves as a temporary home for over half a million displaced people and acts as a major aid hub for the region.\n\nWhat does this mean for stability in the region? Let us know your thoughts below? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Somalia #Baidoa #EastAfrica\n\n📸 AMISOM Public Information / Wikimedia Commons (CC0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-06T21:53+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
   ],
-  "issue": 393
+  "issue": 393,
+  "decided_at": "2026-12-06T22:04+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186840750988633",
+      "post_id": "790959357430859_122186840774988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186840750988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/931787923_122186840756988633_8068327143450876723_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEd2lV6IWtbGRm637SvqvOP0APqCIra4GvQA-oIitrga6Piv3dBCTYK7K5IIVIhv7GQCakGie8x4GICRnCgpvDy&_nc_ohc=jlAMocnogKYQ7kNvwEp0Pcx&_nc_oc=AdqQRLFRzvI4LA9cM3r4ilTKI-TGdOI1xMCUz-MjfRvACv0X-Pf76nki1Gn38PLH2xA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=IU_LgOLatvC_tKTAmXvxGg&_nc_tpa=Q5bMBQLCiGlunyyqnjRt28l5nZxJFUXoZ3hUgWMndbXZezPXmhzSQjbJ1I-qrHF8PX8CaPQ5NFSlcSQAhQ&oh=00_AQXscpIJAfhTBfT6no4D2Lf2nqzuV_QF46z1jxPk_QPVxQ&oe=6B1B7CBF"
+    },
+    "instagram": {
+      "media_id": "17979627099174301",
+      "permalink": "https://www.instagram.com/p/DgnWVfskQoY/"
+    },
+    "story": {
+      "media_id": "17916535398665940"
+    }
+  },
+  "published_at": "2026-12-06T22:04+05:00"
 }
