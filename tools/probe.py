@@ -1,13 +1,33 @@
-import sys, os, tempfile, re
-sys.path.insert(0, os.getcwd())
-from vok import images
-from PIL import Image
-d = tempfile.mkdtemp()
-r = images.mehr("Araghchi")
-m = re.search(r"/d/(\d{4}/\d{2}/\d{2})/\d/(\d+)\.jpg", r[1]["url"])
-for dig in "012356":
-    u = f"https://media.mehrnews.com/d/{m.group(1)}/{dig}/{m.group(2)}.jpg"
+"""Scratch: fetch official pages from the GitHub runner and save their photos for review."""
+import os, re, json, urllib.request, urllib.parse
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+OUT = "samples/probe"; os.makedirs(OUT, exist_ok=True)
+PAGES = ["https://www.barrick.com/English/operations/reko-diq/default.aspx",
+         "https://www.barrick.com/English/news/default.aspx",
+         "https://www.pmo.gov.pk/",
+         "https://www.pmo.gov.pk/press_release.php",
+         "https://pid.gov.pk/site/photo_gallery",
+         "https://ispr.gov.pk/press-release-archive"]
+log = []
+n = 0
+for p in PAGES:
     try:
-        images.download(u, d + "/x.jpg"); print("DIGIT", dig, Image.open(d + "/x.jpg").size)
+        html = urllib.request.urlopen(urllib.request.Request(p, headers=UA), timeout=30).read().decode("utf8", "ignore")
     except Exception as e:
-        print("DIGIT", dig, "ERR", str(e)[:50])
+        log.append(f"{p} FAIL {e}"); continue
+    imgs = re.findall(r'<img[^>]+?(?:src|data-src)="([^"]+\.(?:jpe?g|png|webp)[^"]*)"[^>]*?(?:alt="([^"]*)")?', html, re.I)
+    log.append(f"{p} OK {len(html)} bytes, {len(imgs)} imgs")
+    for src, alt in imgs[:25]:
+        u = urllib.parse.urljoin(p, src)
+        try:
+            b = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30).read()
+        except Exception as e:
+            continue
+        if len(b) < 40000:
+            continue
+        n += 1
+        fn = f"{OUT}/{n:02d}.{u.split('?')[0].rsplit('.',1)[-1][:4]}"
+        open(fn, "wb").write(b)
+        log.append(f"  {fn} {len(b)//1024}KB {u} | {alt[:80]}")
+open(f"{OUT}/log.txt", "w").write("\n".join(log))
+print("\n".join(log))
