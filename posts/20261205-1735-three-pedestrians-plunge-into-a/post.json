@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "five metre deep hole",
   "caption": "A shocking pavement collapse sends three people falling into a deep crater 🚶‍♂️\n\nAccording to Gulf News, three pedestrians plunged into a five metre deep hole when the pavement suddenly collapsed beneath them.\n\nFootage of the sudden incident has been shared widely online, though further details on injuries were not immediately specified in the report.\n\nAuthorities have yet to release a statement regarding the structural failure of the walkway.\n\nWould you walk on this street after seeing this happen? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #PavementCollapse #StreetSafety #Accident\n\n📸 Angelo_Giordano / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-05T17:36+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 365,
   "decided_at": "2026-12-05T17:57+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186764844988633",
+      "post_id": "790959357430859_122186764868988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186764844988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/943522977_122186764850988633_5321278694950393421_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH2KpWaLBuYhVW5eOnSxx2nTuUs4DbjizBO5SzgNuOLMEjBhRHOwGNQM_pRHrI2YdpiCu2ZNlibzF6SIaf7a6TY&_nc_ohc=R7kqwtaDGBcQ7kNvwGHgMcp&_nc_oc=AdpyAwUQcIvMqxTYZxGSYYr69KwvVub49naHR-T95t3b_HZhukkSLAfYDBEGTyZ-zAc&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=RGfnPkCCBvr0M6DOF6YyyQ&_nc_tpa=Q5bMBQJoYQ4GcbS0J43iXXl6gPX5eRcIuZV4Ah83GT7s5b81db6iiYl5CSNUYW9FCUg8XuqL8t1f5ortkg&oh=00_AQUJP-zHDeZP5SZhgRt4aoFUiUqMvEGVG80eJCO9dZQ_aQ&oe=6B1A8917"
+    },
+    "instagram": {
+      "media_id": "18186019522430141",
+      "permalink": "https://www.instagram.com/p/Dglr8QempGX/"
+    },
+    "story": {
+      "media_id": "17919263610499502"
+    }
+  },
+  "published_at": "2026-12-06T06:35+05:00"
 }
