@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "Abu Dhabi auction",
   "caption": "Several of Princess Diana's iconic gowns and pieces of jewellery are heading to an auction in Abu Dhabi. 👑\n\nAccording to Gulf News, the collection includes famous items worn by the late royal.\n\nCollectors and fashion fans from around the region are expected to bid on the pieces.\n\nWill you be bidding on any of these historic items? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #PrincessDiana #AbuDhabi #FashionAuction\n\n📸 Matti Blume / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-06T14:11+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 384,
   "decided_at": "2026-12-06T14:27+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186834708988633",
+      "post_id": "790959357430859_122186834732988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186834708988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937399744_122186834714988633_8005943600168989459_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHzahjOrIKAkc1NWABD9Szee8NoP6mG_Bp7w2g_qYb8Gp-IWnKr0snUfsO07oCIGCyfr_F8rk4jWQqfHlVG8I0c&_nc_ohc=usTmNqXux1YQ7kNvwFAxf7h&_nc_oc=AdoVuKEM5UI-RUjmkGU5QrDQiOB61Jy8E8MJCTZaiN55FTD8Z3MygtlDGuwpaMO4_xs&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=b1y6GlZo2vt-L35vPwTRJA&_nc_tpa=Q5bMBQKXXb_eT6JXENLhIUaDWMYcOA3__j497gHfJ0pZzGU9Mpiy9QWdOkOabN2Kz0TAYfU7Kw8q7X4egQ&oh=00_AQXl5iT7YLpJa8gz5PCIR-4GYIldvKkVeZC3Ffo6RsPRuQ&oe=6B1B6535"
+    },
+    "instagram": {
+      "media_id": "17892205482485304",
+      "permalink": "https://www.instagram.com/p/DgnOL8Tjj83/"
+    },
+    "story": {
+      "media_id": "17914316898576635"
+    }
+  },
+  "published_at": "2026-12-06T20:53+05:00"
 }

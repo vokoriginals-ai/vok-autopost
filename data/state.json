@@ -2,38 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T20:48:28.174768+05:00",
-   "words": [
-    "000",
-    "again",
-    "amazon",
-    "america",
-    "among",
-    "cuts",
-    "firstpost",
-    "hit",
-    "impacted",
-    "jobs",
-    "kindle",
-    "teams",
-    "workers"
-   ],
-   "headline": "Amazon Cuts Jobs Again! Up to 1,000 Workers Impacted, Kindle Among Teams Hit | Firstpost America"
-  },
-  {
-   "at": "2026-12-02T20:48:29.465340+05:00",
-   "words": [
-    "albanian",
-    "behind",
-    "burglary",
-    "crime",
-    "gang",
-    "jailed",
-    "spree"
-   ],
-   "headline": "Albanian crime gang behind £1m burglary spree jailed"
-  },
-  {
    "at": "2026-12-02T21:09:59.056499+05:00",
    "words": [
     "anti",
@@ -22105,7 +22073,6 @@
   }
  ],
  "published": [
-  "2026-12-02T20:53+05:00",
   "2026-12-02T22:02+05:00",
   "2026-12-02T23:01+05:00",
   "2026-12-02T23:58+05:00",
@@ -22198,7 +22165,8 @@
   "2026-12-06T17:05+05:00",
   "2026-12-06T18:07+05:00",
   "2026-12-06T19:18+05:00",
-  "2026-12-06T19:50+05:00"
+  "2026-12-06T19:50+05:00",
+  "2026-12-06T20:53+05:00"
  ],
  "photos": [
   {
@@ -23470,7 +23438,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:CDC_fever_screening_station_at_Taoyuan_Airport_20070401a.jpg"
   }
  ],
- "drip_until": "2026-12-06T21:07:48.441523+05:00",
+ "drip_until": "2026-12-06T21:13:26.163574+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
