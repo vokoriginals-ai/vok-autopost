@@ -2,107 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T20:44:57.948435+05:00",
-   "words": [
-    "alliance",
-    "burned",
-    "christian",
-    "holy",
-    "israel",
-    "land",
-    "nativity",
-    "religious",
-    "scene",
-    "survival",
-    "threatens",
-    "war"
-   ],
-   "headline": "A Burned Nativity Scene Threatens Israel’s Christian Alliance"
-  },
-  {
-   "at": "2026-12-02T20:45:01.628668+05:00",
-   "words": [
-    "arrests",
-    "bahai",
-    "iran",
-    "launches",
-    "media",
-    "minority",
-    "wave"
-   ],
-   "headline": "Iran launches new wave of arrests against Bahai minority: media"
-  },
-  {
-   "at": "2026-12-02T20:45:24.192700+05:00",
-   "words": [
-    "activists",
-    "aid",
-    "damaged",
-    "dropped",
-    "falsely",
-    "gaza",
-    "palestine",
-    "planes",
-    "streeting",
-    "wes"
-   ],
-   "headline": "UK: Wes Streeting falsely says planes damaged by Palestine activists dropped aid into Gaza"
-  },
-  {
-   "at": "2026-12-02T20:45:45.394910+05:00",
-   "words": [
-    "firms",
-    "israel",
-    "lebanon",
-    "monitor",
-    "private",
-    "security",
-    "seeks",
-    "southern",
-    "unifil"
-   ],
-   "headline": "Israel seeks private security firms to monitor southern Lebanon after UNIFIL: Report"
-  },
-  {
-   "at": "2026-12-02T20:45:47.926574+05:00",
-   "words": [
-    "dominoes",
-    "falling",
-    "iranian",
-    "regime",
-    "treasury"
-   ],
-   "headline": "US Treasury says 'dominoes are falling for Iranian regime'"
-  },
-  {
-   "at": "2026-12-02T20:46:25.189148+05:00",
-   "words": [
-    "case",
-    "chicago",
-    "failed",
-    "ice",
-    "prosecutor",
-    "protesters",
-    "puts",
-    "scrutiny",
-    "top",
-    "trump"
-   ],
-   "headline": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny"
-  },
-  {
-   "at": "2026-12-02T20:46:26.870243+05:00",
-   "words": [
-    "detained",
-    "japanese",
-    "journalist",
-    "operating",
-    "reporter",
-    "russia"
-   ],
-   "headline": "Russia says detained Japanese reporter was not operating as a journalist"
-  },
-  {
    "at": "2026-12-02T20:48:28.174768+05:00",
    "words": [
     "000",
@@ -22082,6 +21981,127 @@
     "shalom"
    ],
    "headline": "The Blogs: Hanukkah: From Inner Calm to Shalom Bayit"
+  },
+  {
+   "at": "2026-12-06T20:47:59.027706+05:00",
+   "words": [
+    "100th",
+    "barca",
+    "celta",
+    "goal",
+    "raphinha",
+    "scores",
+    "victory",
+    "vigo"
+   ],
+   "headline": "Raphinha scores his 100th Barca goal in 4-1 victory over Celta Vigo"
+  },
+  {
+   "at": "2026-12-06T20:48:01.277047+05:00",
+   "words": [
+    "democrats",
+    "gulf",
+    "iran",
+    "let",
+    "lifting",
+    "mediators",
+    "pressure",
+    "think",
+    "urge"
+   ],
+   "headline": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting"
+  },
+  {
+   "at": "2026-12-06T20:48:04.793918+05:00",
+   "words": [
+    "agents",
+    "app",
+    "apple",
+    "apps",
+    "bundle",
+    "explores",
+    "model",
+    "store"
+   ],
+   "headline": "Apple explores new App Store model that could bundle AI agents with apps: Report"
+  },
+  {
+   "at": "2026-12-06T20:48:07.059942+05:00",
+   "words": [
+    "army",
+    "attends",
+    "kyiv",
+    "ukraine",
+    "zelenskyy"
+   ],
+   "headline": "Zelenskyy attends Ukraine’s Army Day in Kyiv"
+  },
+  {
+   "at": "2026-12-06T20:48:08.623697+05:00",
+   "words": [
+    "baltic",
+    "deeper",
+    "defence",
+    "estonia",
+    "gulf",
+    "leads",
+    "nordic",
+    "operation",
+    "push"
+   ],
+   "headline": "Estonia leads Nordic-Baltic push for deeper defence co-operation with Gulf"
+  },
+  {
+   "at": "2026-12-06T20:48:11.866942+05:00",
+   "words": [
+    "archaeological",
+    "complex",
+    "finds",
+    "hanukkah",
+    "history",
+    "illuminates",
+    "trio"
+   ],
+   "headline": "Trio of new archaeological finds illuminates Hanukkah’s complex history"
+  },
+  {
+   "at": "2026-12-06T20:48:14.649885+05:00",
+   "words": [
+    "change",
+    "russia",
+    "tactics",
+    "ukraine's",
+    "urges",
+    "zelenskiy"
+   ],
+   "headline": "Ukraine's Zelenskiy urges US to change tactics on Russia"
+  },
+  {
+   "at": "2026-12-06T20:48:15.678420+05:00",
+   "words": [
+    "age",
+    "antisemitism",
+    "blogs",
+    "writing"
+   ],
+   "headline": "The Blogs: Writing in an Age of Antisemitism"
+  },
+  {
+   "at": "2026-12-06T20:48:17.220381+05:00",
+   "words": [
+    "claude",
+    "code",
+    "company",
+    "copy",
+    "cto",
+    "float's",
+    "helped",
+    "leaving",
+    "source",
+    "trace",
+    "without"
+   ],
+   "headline": "How Claude helped Float's ex-CTO copy years of company source code without leaving a trace: Report"
   }
  ],
  "published": [
