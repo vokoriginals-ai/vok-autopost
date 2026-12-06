@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "d!es after being punched",
   "caption": "An Israeli restaurant owner has tragically d!ed after being attacked outside his business north of London 🕊️\n\nAccording to reports from outlets including Ynetnews and the BBC, the victim was punched during an altercation in a car park near his restaurant in Radlett, England.\n\nPolice stated that there is currently no indication of an antisemitic motive behind the fatal attack, and a suspect has been released on bail while investigations continue.\n\nWhat more needs to be done to protect business owners from sudden street violence? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #LondonNews #UKCrime #IsraeliNews\n\n📸 No Swan So Fine / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T01:18+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 395,
   "decided_at": "2026-12-07T01:34+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186858696988633",
+      "post_id": "790959357430859_122186858720988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186858696988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/932477110_122186858702988633_6841699331957810785_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEdfcwvxAD0i2bnqliY5faLrzJoER6z3iuvMmgRHrPeKypguYgvOpscTWsx5X-ocg8xJIAuuxc8Xh9_9LAFs0LO&_nc_ohc=CSjKZat4go0Q7kNvwEIQiKz&_nc_oc=Adpz9Zw54NKh2KpFBAFGmBzUh6Zfrs9uAWNe46NSVutfM8ofE2XoKbNET0UGEJ5r9t0&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=JD2Uf5tqEjEjUSCECy1qeg&_nc_tpa=Q5bMBQJb6xOF3LlX1XWQOdCZMsCV0kMhS-uHxJGr-qYrAnNXPDxmbex_AYLuVlG-f3cG7I-DAzIR3L87bA&oh=00_AQWyFr_25WAJbuJOxbSxTWbT394FJ6A1yQmmbQVgW4Mh4w&oe=6B1B916B"
+    },
+    "instagram": {
+      "media_id": "18097511618188091",
+      "permalink": "https://www.instagram.com/p/DgnzHd6DKFg/"
+    },
+    "story": {
+      "media_id": "18016923854764074"
+    }
+  },
+  "published_at": "2026-12-07T02:16+05:00"
 }
