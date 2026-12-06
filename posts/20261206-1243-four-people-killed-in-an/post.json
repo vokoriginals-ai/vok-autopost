@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "four people k!lled",
   "caption": "An Israeli airstrike hit a residential building in Gaza resulting in four de@ths 🕊️\n\nAccording to Anadolu Agency, the strike targeted a residential building in the area and caused four fatalities.\n\nFurther details about the ongoing situation and the identities of the victims have not yet been fully released by local authorities.\n\nWhat are your thoughts on the ongoing developments in Gaza? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Israel #MiddleEast\n\n📸 Jaber Jehad Badwan / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-06T12:43+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWlISmdzb3ZYaTlXZTJhVTZ1ckxIZVJETWNsR1JnckRQcTN5cjJOUlNGZTFQZjluc2JmcDJXeFg2M0ZLVjcwLUJReU9HMVJDZzNFZXBUSDM3cG9YNFBKRGZRbWlkTElaOVotdDZDN2hDODA1Tk5HV1B5WFkwWmdranRRRWJGQ3J0bGwwUE02U0RRQVVBM0xoa1lELTRmLW5HdEE?oc=5"
   ],
-  "issue": 381
+  "issue": 381,
+  "decided_at": "2026-12-06T12:55+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186792006988633",
+      "post_id": "790959357430859_122186792036988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186792006988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/944552208_122186792012988633_8027354690747850297_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHnaLOMrON622-8ECmOmujqhtPy2NQOr3CG0_LY1A6vcOZ3TuRyf6wWckgHfbco4n_CGjZ9vftBiDBhYDnEuGhB&_nc_ohc=baPrwQDyz4cQ7kNvwEGzlLI&_nc_oc=AdpMp9bTSVCS7hp9yVpV70WwnN2K5U4K6DR5wnXOr_1I9RAw-dMvG_LBf0Ly__FJyeU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Urs0N3dZ83IjBiqwV1WnLg&_nc_tpa=Q5bMBQLaLd2xRTFrLAUgIaqlD6En81f2fBMxdqSlcU-Av0l2woR2v1vvnNietfAdX5UvxTEwi3zDzomHlA&oh=00_AQX9KPfvcPf91K_YZgWVB-_h9Q97F-JTg6OChI49OaRuDQ&oe=6B1AE2B6"
+    },
+    "instagram": {
+      "media_id": "17931614049438891",
+      "permalink": "https://www.instagram.com/p/DgmXbgiGujI/"
+    },
+    "story": {
+      "media_id": "18096208355225002"
+    }
+  },
+  "published_at": "2026-12-06T12:55+05:00"
 }
