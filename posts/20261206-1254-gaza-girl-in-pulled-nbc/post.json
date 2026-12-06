@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "lost her leg",
   "caption": "A young girl from Gaza featured in a pulled NBC advertisement has spoken out about claims surrounding her story. \n\n According to TRT World, the girl stated that she lost her leg and questioned how people could claim it is not real. \n\n She maintained that the footage shown in the video completely matches her actual experience on the ground. \n\n The advertisement was reportedly pulled, sparking widespread discussion on social media platforms. \n\n Do you think media networks should face more accountability when removing sensitive content like this? 👇\n\n Follow Vok for more stories like this.\n\n #Vok #VokOriginals #Gaza #NBC #MediaControversy\n\n📸 Jaber Jehad Badwan / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T12:55+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 382,
   "decided_at": "2026-12-06T13:11+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186802680988633",
+      "post_id": "790959357430859_122186802704988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186802680988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/936468416_122186802686988633_7088680662114889157_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEy4YsIMm3aud-AExYCSQ-gaIIVueJ8n3JoghW54nyfcusj1WRxiZNB3krMaaRSgvN23gmlEMppw2Zo2X4ZuByv&_nc_ohc=WIy3jG9mTvIQ7kNvwHpedan&_nc_oc=AdrA0kOQN9MecScDE4HbWHog-xlhlxTvkDfhwGPzP9WdlHFZVuUbfwfEb8RyFPeyZfs&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=F0O9O5Gx85C4SEQFpQdYwA&_nc_tpa=Q5bMBQJHOM7jhJ0nbfMA7Acj5XxYPVJuxHqzz1FddwjOKI0GcJmy4258W3QYP1Ll8fI1yLWo2MlKiuERrw&oh=00_AQVtQWr1EOIcF2x0Hxg_LpeSSdpDNzWz1V7lAAomvuaYDw&oe=6B1AF9F5"
+    },
+    "instagram": {
+      "media_id": "18007454226031942",
+      "permalink": "https://www.instagram.com/p/DgmmLIsGnpB/"
+    },
+    "story": {
+      "media_id": "17970101196213998"
+    }
+  },
+  "published_at": "2026-12-06T15:03+05:00"
 }
