@@ -2,94 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T03:01:50.813107+05:00",
-   "words": [
-    "2013",
-    "accused",
-    "attacks",
-    "chemical",
-    "extradites",
-    "france",
-    "general",
-    "held",
-    "lebanon",
-    "syrian",
-    "use",
-    "weapons"
-   ],
-   "headline": "Lebanon extradites Syrian general to France over 2013 chemical attacks"
-  },
-  {
-   "at": "2026-12-03T03:01:52.435742+05:00",
-   "words": [
-    "action",
-    "bernie",
-    "bold",
-    "calls",
-    "emergency",
-    "national",
-    "sanders",
-    "urges"
-   ],
-   "headline": "Bernie Sanders calls AI a national emergency, urges bold action"
-  },
-  {
-   "at": "2026-12-03T03:01:53.329879+05:00",
-   "words": [
-    "alive",
-    "comes",
-    "drone",
-    "parades",
-    "performances",
-    "shows",
-    "spectacle",
-    "unity",
-    "wathba"
-   ],
-   "headline": "A spectacle of unity: Al Wathba comes alive with parades, performances, and drone shows"
-  },
-  {
-   "at": "2026-12-03T03:01:54.129014+05:00",
-   "words": [
-    "creatives",
-    "cultural",
-    "emirati",
-    "give",
-    "heritage",
-    "uae's",
-    "voice"
-   ],
-   "headline": "Emirati creatives give voice to the UAE's cultural heritage"
-  },
-  {
-   "at": "2026-12-03T03:01:54.976153+05:00",
-   "words": [
-    "brazil's",
-    "costa",
-    "energy",
-    "lula",
-    "mines",
-    "minister",
-    "name",
-    "set",
-    "sources"
-   ],
-   "headline": "Brazil's Lula set to name Costa as mines and energy minister, sources say"
-  },
-  {
-   "at": "2026-12-03T03:01:56.054162+05:00",
-   "words": [
-    "changer",
-    "drop",
-    "ecb",
-    "game",
-    "inflation",
-    "kocher",
-    "november"
-   ],
-   "headline": "November inflation drop not a game changer for ECB, Kocher says"
-  },
-  {
    "at": "2026-12-03T03:22:36.659479+05:00",
    "words": [
     "2026",
@@ -22651,6 +22563,98 @@
     "war"
    ],
    "headline": "Tehran is still bustling, but the cost of war is everywhere"
+  },
+  {
+   "at": "2026-12-07T03:06:15.304240+05:00",
+   "words": [
+    "braathen",
+    "discipline",
+    "earns",
+    "lucas",
+    "marco",
+    "odermatt",
+    "pinheiro",
+    "race",
+    "snaps",
+    "streak",
+    "win"
+   ],
+   "headline": "Marco Odermatt earns GS win, snaps Lucas Pinheiro Braathen’s 5-race streak in discipline"
+  },
+  {
+   "at": "2026-12-07T03:06:16.448910+05:00",
+   "words": [
+    "battle",
+    "damaged",
+    "eisenkot",
+    "faces",
+    "gadi",
+    "israel",
+    "relationship",
+    "reset",
+    "uphill"
+   ],
+   "headline": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US"
+  },
+  {
+   "at": "2026-12-07T03:06:17.411581+05:00",
+   "words": [
+    "adam",
+    "arena",
+    "parsons",
+    "poisonous",
+    "political",
+    "pretty",
+    "this"
+   ],
+   "headline": "Adam Parsons: 'This is a pretty poisonous political arena'"
+  },
+  {
+   "at": "2026-12-07T03:06:18.269519+05:00",
+   "words": [
+    "accuses",
+    "cling",
+    "democracy",
+    "eisenkot",
+    "exploiting",
+    "leadership",
+    "national",
+    "outgoing",
+    "power",
+    "security",
+    "undermining"
+   ],
+   "headline": "Eisenkot accuses outgoing leadership of undermining democracy, exploiting national security to cling to power"
+  },
+  {
+   "at": "2026-12-07T03:06:19.566295+05:00",
+   "words": [
+    "army",
+    "battlefield",
+    "changes",
+    "chief",
+    "fell",
+    "losses",
+    "reinforcement",
+    "ukraine"
+   ],
+   "headline": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes"
+  },
+  {
+   "at": "2026-12-07T03:06:54.813271+05:00",
+   "words": [],
+   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
+  },
+  {
+   "at": "2026-12-07T03:06:55.812287+05:00",
+   "words": [
+    "emerge",
+    "grief",
+    "mathematicians",
+    "must",
+    "stages"
+   ],
+   "headline": "Mathematicians must emerge from the stages of AI grief"
   }
  ],
  "published": [
