@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "shatters December temperature record",
   "caption": "Shanghai just broke its December temperature record for a second consecutive day. 🌡️\n\nAccording to the Shanghai Meteorological Bureau, temperatures in the eastern Chinese metropolis climbed to 26.6°C on Sunday. This followed a record breaking Saturday when the city logged 25.2°C, surpassing the previous record of 24.1°C set in 1921.\n\nMeteorological authorities explained that warm southerly winds meeting weak cold air from the north pushed temperatures higher. Meanwhile, nearly 1,100 kilometres to the north, Beijing experienced its first snowstorm of the season on Sunday.\n\nHow has the unusual winter weather affected your city recently? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Shanghai #ChinaWeather #ClimateRecords\n\n📸 King of Hearts / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-06T15:36+05:00",
@@ -34,5 +34,7 @@
     "https://www.dawn.com/news/2049426/shanghai-heat-shatters-december-record-as-snowstorm-hits-beijing",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPaVVDbFlCLTRXa0k0Vm5kbDN5bUJKS2lZMlBvY1NyYmtYcklfX2ZvRnBNanpNTkJOLTZGMW15cl9RNkp6d2V4b3dDOGFNNXdZMDAzeEFmeEtBQWphYU5OV1J2QjkwYlJYOE02SDNXVUtJMkQ1YXc5WG5KdTdkN1RrLWRES1lJWThEdUxjVW1qSEZseDF2NzA2bE5rWlNVUQ?oc=5"
   ],
-  "issue": 386
+  "issue": 386,
+  "decided_at": "2026-12-06T15:53+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
