@@ -2,87 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T05:32:18.083639+05:00",
-   "words": [
-    "already",
-    "buffett's",
-    "children",
-    "decades",
-    "experience",
-    "family's",
-    "foundations",
-    "running",
-    "warren"
-   ],
-   "headline": "Warren Buffett's children already have decades of experience running their family's foundations"
-  },
-  {
-   "at": "2026-12-02T05:32:19.213145+05:00",
-   "words": [
-    "campaign",
-    "cyber",
-    "cybersecurity",
-    "defenses",
-    "fbi",
-    "launches",
-    "strengthen",
-    "threats"
-   ],
-   "headline": "FBI launches 90-day cybersecurity campaign to strengthen US defenses against cyber threats"
-  },
-  {
-   "at": "2026-12-02T05:32:20.276564+05:00",
-   "words": [
-    "1956",
-    "america",
-    "buffett's",
-    "now",
-    "warren"
-   ],
-   "headline": "Then and now: Warren Buffett's America in 1956"
-  },
-  {
-   "at": "2026-12-02T05:32:21.345383+05:00",
-   "words": [
-    "2026",
-    "billion",
-    "burn",
-    "cash",
-    "expects",
-    "information",
-    "openai",
-    "surge"
-   ],
-   "headline": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports"
-  },
-  {
-   "at": "2026-12-02T05:32:22.755204+05:00",
-   "words": [
-    "archaeological",
-    "arrests",
-    "athletes",
-    "chile",
-    "desecrating",
-    "french",
-    "site"
-   ],
-   "headline": "Chile arrests French athletes for desecrating archaeological site"
-  },
-  {
-   "at": "2026-12-02T05:32:23.757892+05:00",
-   "words": [
-    "club",
-    "drop",
-    "leaves",
-    "man",
-    "struggling",
-    "united",
-    "wilcox",
-    "zone"
-   ],
-   "headline": "Wilcox leaves Man United with club struggling in drop zone"
-  },
-  {
    "at": "2026-12-02T05:53:14.880847+05:00",
    "words": [
     "federation",
@@ -22646,6 +22565,92 @@
     "women"
    ],
    "headline": "Gretchen Dolan’s 17 points push No. 20 Illinois women past Wisconsin 76-62"
+  },
+  {
+   "at": "2026-12-06T05:37:13.001426+05:00",
+   "words": [
+    "army",
+    "bank",
+    "beit",
+    "fajar",
+    "forces",
+    "israeli",
+    "kill",
+    "kills",
+    "palestinian",
+    "raid",
+    "teen",
+    "teenager",
+    "west"
+   ],
+   "headline": "Israeli army kills Palestinian teen during West Bank raid"
+  },
+  {
+   "at": "2026-12-06T05:37:13.916560+05:00",
+   "words": [
+    "boost",
+    "chief",
+    "defense",
+    "massive",
+    "pentagon",
+    "presses",
+    "spending"
+   ],
+   "headline": "US defense chief presses for massive Pentagon spending boost"
+  },
+  {
+   "at": "2026-12-06T05:37:15.118520+05:00",
+   "words": [
+    "basilica",
+    "convoy",
+    "machado",
+    "pelted",
+    "pilgrimage",
+    "stone",
+    "venezuela"
+   ],
+   "headline": "Stone pelted at Machado convoy during Venezuela pilgrimage to basilica"
+  },
+  {
+   "at": "2026-12-06T05:37:16.060832+05:00",
+   "words": [
+    "beckford",
+    "bowling",
+    "ends",
+    "game",
+    "green",
+    "michigan's",
+    "points",
+    "streak",
+    "tristan",
+    "western",
+    "win"
+   ],
+   "headline": "Tristan Beckford has 23 points and Bowling Green ends Western Michigan's 7-game win streak, 84-64"
+  },
+  {
+   "at": "2026-12-06T05:37:17.109135+05:00",
+   "words": [
+    "abdul",
+    "agrees",
+    "book",
+    "deal",
+    "incoming",
+    "michigan",
+    "sayed",
+    "senator"
+   ],
+   "headline": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal"
+  },
+  {
+   "at": "2026-12-06T05:37:18.074544+05:00",
+   "words": [
+    "apprentice",
+    "lesson",
+    "safety",
+    "sorcerer"
+   ],
+   "headline": "The Sorcerer’s Apprentice: A Lesson in AI Safety"
   }
  ],
  "published": [
