@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "strict health alerts",
   "caption": "Bangladesh has taken emergency measures to contain the virus 🦠\n\nAccording to Anadolu Agency, health alerts have been issued at all ports across Bangladesh following the confirmation of the countrys first mpox case.\n\nAuthorities have not yet released detailed information regarding the identity of the patient or their travel history, but surveillance has been stepped up nationwide.\n\nGlobal health organizations continue to monitor the spread of the virus closely as new regions report cases.\n\nWhat steps should governments take to stop the spread of new health threats? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Bangladesh #Mpox #GlobalHealth\n\n📸 Patrick Nosker / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T18:15+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 389,
   "decided_at": "2026-12-06T18:32+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186825744988633",
+      "post_id": "790959357430859_122186825792988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186825744988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934330306_122186825750988633_5681091762047839840_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFyo0f0zINODdnrU1pYphLa1rsKCnlyolLWuwoKeXKiUmtJgntPlsqgLATymV_p59JG4_nivSGAKtqnU99_oVC4&_nc_ohc=1XmjoUbMHaAQ7kNvwEE6HuO&_nc_oc=AdrwcwZeQCjVdNrjAbBUHcwxgTVcHksvOzZg33QzbMDP2n64m1gjYcSkOcGehFjl5WU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=M6TWCDsP7BBcIoFgf1crKA&_nc_tpa=Q5bMBQL-9r0WxltfcAsYMoVnh0BbGNFa4pRAU3Zt1D-szVPji5DTrG50y-j0eiodCUmpXxbcN36dC-v3nw&oh=00_AQWZHWsr3v7JFFHSgciQWaKPVW94Oww6CwazqhfhPHf6qw&oe=6B1B3D17"
+    },
+    "instagram": {
+      "media_id": "18111838340253249",
+      "permalink": "https://www.instagram.com/p/DgnDRxGDihr/"
+    },
+    "story": {
+      "media_id": "17956826619346615"
+    }
+  },
+  "published_at": "2026-12-06T19:18+05:00"
 }

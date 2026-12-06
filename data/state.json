@@ -2,140 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T19:18:15.660912+05:00",
-   "words": [
-    "authorities",
-    "blast",
-    "children",
-    "ied",
-    "killed",
-    "northwestern",
-    "pakistan",
-    "three"
-   ],
-   "headline": "3 children killed in IED blast in northwestern Pakistan"
-  },
-  {
-   "at": "2026-12-02T19:18:16.790405+05:00",
-   "words": [
-    "arabia",
-    "bangladeshis",
-    "demand",
-    "executed",
-    "rising",
-    "saudi",
-    "wheat"
-   ],
-   "headline": "Saudi Arabia’s demand for wheat rising"
-  },
-  {
-   "at": "2026-12-02T19:18:17.504944+05:00",
-   "words": [
-    "eyes",
-    "joumblatt",
-    "lebanon",
-    "man",
-    "memoir",
-    "modern",
-    "paradoxes",
-    "political",
-    "through"
-   ],
-   "headline": "Modern Lebanon through Joumblatt’s eyes: Paradoxes of the man in his political memoir"
-  },
-  {
-   "at": "2026-12-02T19:18:19.412356+05:00",
-   "words": [
-    "117",
-    "175",
-    "aide",
-    "exchange",
-    "kremlin",
-    "list",
-    "only",
-    "prisoners",
-    "selected",
-    "ukraine",
-    "war"
-   ],
-   "headline": "Kremlin aide says Ukraine selected only 117 prisoners of war out of 1,175 on exchange list"
-  },
-  {
-   "at": "2026-12-02T19:18:28.499445+05:00",
-   "words": [
-    "across",
-    "emergency",
-    "fuel",
-    "gaza's",
-    "health",
-    "hospitals",
-    "imposes",
-    "ministry",
-    "rationing",
-    "remaining"
-   ],
-   "headline": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals"
-  },
-  {
-   "at": "2026-12-02T19:18:29.413253+05:00",
-   "words": [
-    "card",
-    "creating",
-    "crisis",
-    "cuts",
-    "emergency",
-    "explained",
-    "green",
-    "population",
-    "spotlight",
-    "trump's"
-   ],
-   "headline": "US Population Crisis Explained: Trump's H-1B, Green Card Cuts Creating New Emergency? | Spotlight"
-  },
-  {
-   "at": "2026-12-02T19:18:30.329202+05:00",
-   "words": [
-    "appearance",
-    "congress",
-    "counsel",
-    "falls",
-    "futures",
-    "general",
-    "mixed",
-    "nvidia's",
-    "sector",
-    "tech"
-   ],
-   "headline": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress"
-  },
-  {
-   "at": "2026-12-02T19:18:30.897065+05:00",
-   "words": [
-    "anti",
-    "killed",
-    "militants",
-    "narcotics",
-    "officers",
-    "pakistan",
-    "six"
-   ],
-   "headline": "Six anti-narcotics officers, 16 militants killed in Pakistan"
-  },
-  {
-   "at": "2026-12-02T19:18:31.680640+05:00",
-   "words": [
-    "divided",
-    "missiles",
-    "nato",
-    "plan",
-    "poland's",
-    "russian",
-    "shoot",
-    "ukraine"
-   ],
-   "headline": "Nato divided over Poland's plan to shoot down Russian missiles over Ukraine"
-  },
-  {
    "at": "2026-12-02T19:40:10.058129+05:00",
    "words": [
     "2026",
@@ -22314,7 +22180,8 @@
   "2026-12-06T15:03+05:00",
   "2026-12-06T16:03+05:00",
   "2026-12-06T17:05+05:00",
-  "2026-12-06T18:07+05:00"
+  "2026-12-06T18:07+05:00",
+  "2026-12-06T19:18+05:00"
  ],
  "photos": [
   {
@@ -23586,7 +23453,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:CDC_fever_screening_station_at_Taoyuan_Airport_20070401a.jpg"
   }
  ],
- "drip_until": "2026-12-06T19:32:58.855727+05:00",
+ "drip_until": "2026-12-06T19:38:06.388994+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
