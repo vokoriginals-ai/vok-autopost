@@ -2,93 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T06:15:18.419343+05:00",
-   "words": [
-    "photojournalists",
-    "photos",
-    "see",
-    "top",
-    "vertical",
-    "world"
-   ],
-   "headline": "See the world in vertical: Top photos by AP photojournalists"
-  },
-  {
-   "at": "2026-12-02T06:15:19.446635+05:00",
-   "words": [
-    "bills",
-    "buffett's",
-    "death",
-    "delimitation",
-    "glance",
-    "globe",
-    "historic",
-    "lok",
-    "passage",
-    "sabha's",
-    "warren"
-   ],
-   "headline": "Globe at a glance: From Warren Buffett's death at 96 to Lok Sabha's historic passage of delimitation bills"
-  },
-  {
-   "at": "2026-12-02T06:15:20.380971+05:00",
-   "words": [
-    "agreement",
-    "disputes",
-    "ease",
-    "iraq",
-    "issues",
-    "key",
-    "kurdistan",
-    "longstanding",
-    "reach"
-   ],
-   "headline": "Iraq, Kurdistan reach agreement on 3 key issues to ease longstanding disputes"
-  },
-  {
-   "at": "2026-12-02T06:15:22.099562+05:00",
-   "words": [
-    "announces",
-    "interim",
-    "jailed",
-    "pardons",
-    "president",
-    "protesters",
-    "venezuela"
-   ],
-   "headline": "Venezuela’s interim president announces pardons for jailed protesters"
-  },
-  {
-   "at": "2026-12-02T06:15:22.997397+05:00",
-   "words": [
-    "blockages",
-    "despite",
-    "hardens",
-    "hezbollah",
-    "lebanon",
-    "road",
-    "stance",
-    "threats"
-   ],
-   "headline": "Lebanon hardens stance on Hezbollah despite threats, road blockages"
-  },
-  {
-   "at": "2026-12-02T06:15:24.228498+05:00",
-   "words": [
-    "2027",
-    "calls",
-    "dollar",
-    "forecasters",
-    "further",
-    "poll",
-    "pushes",
-    "resurgent",
-    "reuters",
-    "weakness"
-   ],
-   "headline": "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027: Reuters poll"
-  },
-  {
    "at": "2026-12-02T06:36:08.156917+05:00",
    "words": [
     "agit",
@@ -22649,6 +22562,85 @@
     "worries"
    ],
    "headline": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law"
+  },
+  {
+   "at": "2026-12-06T06:19:15.298147+05:00",
+   "words": [
+    "army",
+    "committed",
+    "facilities",
+    "humanitarian",
+    "respecting",
+    "sudan"
+   ],
+   "headline": "Sudan says army committed to respecting UN, humanitarian facilities"
+  },
+  {
+   "at": "2026-12-06T06:19:16.184816+05:00",
+   "words": [
+    "celebrates",
+    "london",
+    "medical",
+    "sacrifices",
+    "syrian",
+    "tribute",
+    "wartime",
+    "workers"
+   ],
+   "headline": "Tribute in London celebrates sacrifices of Syrian wartime medical workers"
+  },
+  {
+   "at": "2026-12-06T06:19:17.590586+05:00",
+   "words": [
+    "all",
+    "chief",
+    "cia",
+    "end",
+    "iran",
+    "lose",
+    "oil",
+    "revenue"
+   ],
+   "headline": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says"
+  },
+  {
+   "at": "2026-12-06T06:19:18.487310+05:00",
+   "words": [
+    "activate",
+    "bills",
+    "doubs",
+    "injury",
+    "meeting",
+    "patriots",
+    "receiver",
+    "romeo",
+    "shoulder"
+   ],
+   "headline": "Patriots activate receiver Romeo Doubs for meeting with Bills 7 weeks after shoulder injury"
+  },
+  {
+   "at": "2026-12-06T06:19:19.339334+05:00",
+   "words": [
+    "alfred",
+    "binghamton",
+    "help",
+    "lilley",
+    "state",
+    "take"
+   ],
+   "headline": "Lilley’s 25 help Binghamton take down Alfred State 81-76 in OT"
+  },
+  {
+   "at": "2026-12-06T06:19:20.101879+05:00",
+   "words": [
+    "defeats",
+    "lemelman",
+    "mercyhurst",
+    "morgan",
+    "scores",
+    "state"
+   ],
+   "headline": "Lemelman scores 32 as Mercyhurst defeats Morgan State 71-69"
   }
  ],
  "published": [
