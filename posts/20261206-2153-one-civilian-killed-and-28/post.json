@@ -1,0 +1,36 @@
+{
+  "headline": "One civilian k!lled and 28 wounded as fighters clash in Somalia",
+  "label": "NEWS",
+  "highlight": "One civilian k!lled",
+  "caption": "One civilian was k!lled and 28 others were wounded during heavy clashes in Somalia. 💥\n\nFighting broke out before dawn in the southern city of Baidoa as state and federal forces confronted fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen, according to local reports. Gunfire and explosions shook the city, leaving mostly civilians injured at Bay Regional Hospital.\n\nMedecins Sans Frontieres reported that the hospital emergency room and a supply warehouse were hit during the crossfire. South West state spokesman Mohamed Abdullahi Hayow stated that government forces repelled the attackers and are currently pursuing them.\n\nBaidoa serves as a temporary home for over half a million displaced people and acts as a major aid hub for the region.\n\nWhat does this mean for stability in the region? Let us know your thoughts below? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Somalia #Baidoa #EastAfrica\n\n📸 AMISOM Public Information / Wikimedia Commons (CC0)",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-06T21:53+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "AMISOM Public Information / Wikimedia Commons (CC0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:An_Ethiopian_soldier,_as_part_of_the_African_Union_Mission_in_Somalia,_walks_through_Baidoa,_Somalia,_on_June_22_during_a_night_patrol_in_the_city._AMISOM_Photo_-_Tobin_Jones_(14332233820).jpg",
+  "photo_sharpness": 126.8,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Baidoa Somalia",
+      "Somali military"
+    ],
+    "ideas": [
+      "smoke rising over city buildings",
+      "military vehicle on empty street",
+      "hospital emergency room corridor"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
+  ],
+  "issue": 393
+}
