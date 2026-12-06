@@ -2,123 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T12:46:54.882492+05:00",
-   "words": [
-    "bloc",
-    "committed",
-    "general",
-    "iraq",
-    "opec",
-    "secretary",
-    "selection",
-    "turmoil"
-   ],
-   "headline": "U.N. in turmoil over selection of new secretary general"
-  },
-  {
-   "at": "2026-12-02T12:46:56.869930+05:00",
-   "words": [
-    "bara",
-    "front",
-    "lines",
-    "obeid",
-    "ruins",
-    "shifting",
-    "sudan"
-   ],
-   "headline": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines"
-  },
-  {
-   "at": "2026-12-02T12:47:37.347268+05:00",
-   "words": [
-    "business",
-    "features",
-    "focus",
-    "gulf",
-    "leaders",
-    "special"
-   ],
-   "headline": "GN Focus by Gulf News | Business, Leaders & Special Features"
-  },
-  {
-   "at": "2026-12-02T12:47:38.636357+05:00",
-   "words": [
-    "confidence",
-    "continues",
-    "inspire",
-    "nation"
-   ],
-   "headline": "A nation that continues to inspire confidence"
-  },
-  {
-   "at": "2026-12-02T12:47:40.205476+05:00",
-   "words": [
-    "bill",
-    "bjp",
-    "blueprint",
-    "delimitation",
-    "india",
-    "permanent",
-    "rule"
-   ],
-   "headline": "India’s delimitation bill is a blueprint for permanent BJP rule"
-  },
-  {
-   "at": "2026-12-02T12:47:41.466248+05:00",
-   "words": [
-    "comptroller",
-    "elron",
-    "expected",
-    "justice",
-    "knesset",
-    "months",
-    "role",
-    "state",
-    "tap",
-    "today",
-    "without"
-   ],
-   "headline": "After 5 months without a state comptroller, Knesset expected to tap ex-justice Elron to the role today"
-  },
-  {
-   "at": "2026-12-02T12:47:42.646515+05:00",
-   "words": [
-    "collapse",
-    "poundland's",
-    "poundstretcher",
-    "sale"
-   ],
-   "headline": "Poundstretcher up for sale after Poundland's collapse"
-  },
-  {
-   "at": "2026-12-02T12:47:43.748301+05:00",
-   "words": [
-    "cabinet",
-    "deadline",
-    "eisenkot",
-    "lineup",
-    "mandate",
-    "set",
-    "unveil"
-   ],
-   "headline": "Eisenkot set to unveil Cabinet lineup before mandate deadline, report says"
-  },
-  {
-   "at": "2026-12-02T12:48:06.415348+05:00",
-   "words": [
-    "building",
-    "bulldozer",
-    "glacial",
-    "himalayan",
-    "india",
-    "kashmiris",
-    "lake",
-    "protest",
-    "road"
-   ],
-   "headline": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road"
-  },
-  {
    "at": "2026-12-02T13:09:06.690033+05:00",
    "words": [
     "35s",
@@ -24107,7 +23990,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_large_plume_of_smoke_rises_between_civilian_buildings_in_Gaza_during_Israeli_airstrikes_in_the_morning.jpg"
   }
  ],
- "drip_until": "2026-12-06T13:03:28.998541+05:00",
+ "drip_until": "2026-12-06T13:09:21.337975+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
