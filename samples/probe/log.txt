@@ -1,0 +1,8 @@
+https://www.barrick.com/English/operations/reko-diq/default.aspx OK 107114 bytes, 3 imgs
+  samples/probe/01.jpg 592KB https://s25.q4cdn.com/322814910/files/images/reko_diq/10_reko_diq_transformative_impact.jpg | 
+  samples/probe/02.jpg 417KB https://s25.q4cdn.com/322814910/files/images/reko_diq/11_reko_diq_water_management.jpg | 
+https://www.barrick.com/English/news/default.aspx OK 86282 bytes, 0 imgs
+https://www.pmo.gov.pk/ FAIL <urlopen error _ssl.c:994: The handshake operation timed out>
+https://www.pmo.gov.pk/press_release.php FAIL <urlopen error _ssl.c:994: The handshake operation timed out>
+https://pid.gov.pk/site/photo_gallery FAIL <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
+https://ispr.gov.pk/press-release-archive FAIL HTTP Error 403: Forbidden
