@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Magnitude 6.0 earthquake",
   "caption": "A strong earthquake shakes a major region.\n\nAn earthquake with a magnitude of 6.0 has hit Russia in the Irkutsk region according to Anadolu.\n\nAuthorities have confirmed that there are no immediate reports of casualties or damage following the tremor.\n\nWhat would you do if a major earthquake struck your city today? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Russia #Earthquake #Irkutsk\n\n📸 Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T14:53+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 385,
   "decided_at": "2026-12-06T15:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186813012988633",
+      "post_id": "790959357430859_122186813036988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186813012988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/936468431_122186813018988633_3790599846180313602_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE-U-5dzfO4wQwDiEugEqyMEhqQHXbzgZ8SGpAddvOBn9Y0tFmOqtuEaiUqZzQmGFQo07ByEFeyPhPeS4yHg4rF&_nc_ohc=ooQl_j95y9YQ7kNvwFCzk4A&_nc_oc=Adp09F2D0Usa85hXbbFTqfxQl8MAtFC1z0IaQk28pG0zjPzF0w4MFxqYwNIKCJvaYxs&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Ta6F_VKmozRo0gF_RObF-w&_nc_tpa=Q5bMBQJv8kSZq5_Ot86AYSiyuzqjxmk5NhHunDnM3OqhYEqVxjdtBngHD5meaKm7Q_tZlkuPa273BJV2Vg&oh=00_AQV6HZG8fQFL1wYmbjTtn95yuLQzlW2h98ntA-OpCeZ_NQ&oe=6B1B223D"
+    },
+    "instagram": {
+      "media_id": "17880116829636167",
+      "permalink": "https://www.instagram.com/p/Dgm0GU2ml-Y/"
+    },
+    "story": {
+      "media_id": "17919081858508474"
+    }
+  },
+  "published_at": "2026-12-06T17:05+05:00"
 }
