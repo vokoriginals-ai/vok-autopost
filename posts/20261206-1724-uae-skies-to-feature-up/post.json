@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "120 meteors",
   "caption": "Stargazers in the UAE are in for a stunning celestial show with a high rate of meteors and visible planets. 🌠\n\nAccording to Gulf News, the skies will offer a spectacle featuring up to 120 meteors an hour alongside four bright planets.\n\nAstronomical events like this draw wide public interest across the region for night sky viewing.\n\nWhat is your favorite celestial event to watch out for in the night sky? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UAESkies #Meteors #Astronomy\n\n📸 Mathias Krumbholz / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-06T17:25+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 388,
   "decided_at": "2026-12-06T17:41+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186865194988633",
+      "post_id": "790959357430859_122186865218988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186865194988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934180531_122186865200988633_5849580889592663384_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEWnDM510Os4VOBxIk2jSQZyihDzRdfqA3KKEPNF1-oDZ_VfB54ZSA5Dph-V474bMwop09O0xC8pX0f6VVngKPS&_nc_ohc=zaoxwlnkdloQ7kNvwElifsB&_nc_oc=Adq4S_IA1rrgm9oZqvGm99Dw1GXS8hn3R7Ay2LSwvd-s-k1Ofp4A_B497SeQu5WIacM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=pkY7ZEDpIpIEDLLvSrSoDA&_nc_tpa=Q5bMBQJCA1eEA_rlkYSbvT-QYuV2QNrbJf9r_RVeHemLLa2MqtdlRF-2tgzOo8u_0ufoyYlPEzSThb2eKQ&oh=00_AQWujh0M8MRXNw1i0jFvCyp22L-vjcAosmaYBqYACdQK7A&oe=6B1BA2BE"
+    },
+    "instagram": {
+      "media_id": "17899769739684151",
+      "permalink": "https://www.instagram.com/p/Dgn-3q1DHZ2/"
+    },
+    "story": {
+      "media_id": "18138990910776053"
+    }
+  },
+  "published_at": "2026-12-07T03:58+05:00"
 }
