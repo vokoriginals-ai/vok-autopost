@@ -2,92 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T05:53:14.880847+05:00",
-   "words": [
-    "federation",
-    "highlights",
-    "jewish",
-    "legacy",
-    "lia",
-    "parnes",
-    "paulo"
-   ],
-   "headline": "Célia Parnes highlights São Paulo Jewish Federation’s legacy at 80 years"
-  },
-  {
-   "at": "2026-12-02T05:53:23.598958+05:00",
-   "words": [
-    "caribbean",
-    "coast",
-    "drug",
-    "face",
-    "guard",
-    "operations",
-    "presence",
-    "puerto",
-    "ramps",
-    "rico",
-    "scrutiny"
-   ],
-   "headline": "US Coast Guard ramps up presence in Puerto Rico as drug operations in the Caribbean face scrutiny"
-  },
-  {
-   "at": "2026-12-02T05:53:32.205054+05:00",
-   "words": [
-    "area",
-    "bangor",
-    "ground",
-    "homes",
-    "housing",
-    "maine",
-    "market",
-    "nine",
-    "printed",
-    "proving"
-   ],
-   "headline": "Nine homes in the Bangor area could be a proving ground for the 3D-printed housing market in Maine"
-  },
-  {
-   "at": "2026-12-02T05:53:43.151746+05:00",
-   "words": [
-    "content",
-    "death",
-    "family",
-    "haloti",
-    "ngata",
-    "spending",
-    "time"
-   ],
-   "headline": "Haloti Ngata had been content spending time with family before his death at 42"
-  },
-  {
-   "at": "2026-12-02T05:53:50.608792+05:00",
-   "words": [
-    "airspace",
-    "objects",
-    "polish",
-    "premier",
-    "shooting",
-    "supports",
-    "violating"
-   ],
-   "headline": "Polish premier supports shooting down objects violating airspace"
-  },
-  {
-   "at": "2026-12-02T05:53:59.302908+05:00",
-   "words": [
-    "ahu",
-    "bring",
-    "cavalry",
-    "deployed",
-    "fight",
-    "frog",
-    "guard",
-    "national"
-   ],
-   "headline": "Bring In The Cavalry: National Guard Deployed in Oʻahu Frog Fight"
-  },
-  {
    "at": "2026-12-02T06:15:18.419343+05:00",
    "words": [
     "photojournalists",
@@ -22651,6 +22565,90 @@
     "sorcerer"
    ],
    "headline": "The Sorcerer’s Apprentice: A Lesson in AI Safety"
+  },
+  {
+   "at": "2026-12-06T05:58:13.491178+05:00",
+   "words": [
+    "deepens",
+    "downed",
+    "fire",
+    "friendly",
+    "iranian",
+    "missile",
+    "mystery"
+   ],
+   "headline": "Iranian missile or friendly fire? Mystery deepens over downed US F-16"
+  },
+  {
+   "at": "2026-12-06T05:58:14.416832+05:00",
+   "words": [
+    "big",
+    "encryption",
+    "fast",
+    "nsa",
+    "pushing",
+    "tech"
+   ],
+   "headline": "Why the NSA and Big Tech are pushing for new encryption, and fast"
+  },
+  {
+   "at": "2026-12-06T05:58:15.952096+05:00",
+   "words": [
+    "away",
+    "azores",
+    "cars",
+    "devastate",
+    "floods",
+    "portugal",
+    "swept"
+   ],
+   "headline": "Cars swept away as floods devastate Portugal’s Azores"
+  },
+  {
+   "at": "2026-12-06T05:58:16.929237+05:00",
+   "words": [
+    "avisar",
+    "ben",
+    "eisenkot",
+    "finance",
+    "government",
+    "horin",
+    "led",
+    "liran",
+    "minister",
+    "yachad"
+   ],
+   "headline": "B’Yachad’s Liran Avisar Ben Horin to be finance minister in Eisenkot-led government"
+  },
+  {
+   "at": "2026-12-06T05:58:18.182209+05:00",
+   "words": [
+    "colombia",
+    "gustavo",
+    "healthcare",
+    "medicine",
+    "petro",
+    "president",
+    "preventive",
+    "reform",
+    "vision"
+   ],
+   "headline": "Colombia, Medicine and Reform – President Gustavo Petro’s Vision of Preventive Healthcare"
+  },
+  {
+   "at": "2026-12-06T05:58:20.000743+05:00",
+   "words": [
+    "anti",
+    "law",
+    "marchers",
+    "palestine",
+    "pro",
+    "rally",
+    "rome",
+    "semitism",
+    "worries"
+   ],
+   "headline": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law"
   }
  ],
  "published": [
