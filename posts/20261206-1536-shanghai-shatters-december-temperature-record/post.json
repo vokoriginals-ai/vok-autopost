@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "shatters December temperature record",
   "caption": "Shanghai just broke its December temperature record for a second consecutive day. 🌡️\n\nAccording to the Shanghai Meteorological Bureau, temperatures in the eastern Chinese metropolis climbed to 26.6°C on Sunday. This followed a record breaking Saturday when the city logged 25.2°C, surpassing the previous record of 24.1°C set in 1921.\n\nMeteorological authorities explained that warm southerly winds meeting weak cold air from the north pushed temperatures higher. Meanwhile, nearly 1,100 kilometres to the north, Beijing experienced its first snowstorm of the season on Sunday.\n\nHow has the unusual winter weather affected your city recently? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Shanghai #ChinaWeather #ClimateRecords\n\n📸 King of Hearts / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-06T15:36+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 386,
   "decided_at": "2026-12-06T15:53+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186850140988633",
+      "post_id": "790959357430859_122186850164988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186850140988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/932959236_122186850146988633_7691062857281176972_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFu7-kn54FyyvmvznZp1wFgh6wPgVkXuFKHrA-BWRe4UpjohGCsn37mEfWi-jLOLYmzgi_sMoLBGmvpzO0EnlHH&_nc_ohc=zYb_twWXrfYQ7kNvwHFUXC4&_nc_oc=AdrMs0bVUraOX0NvrRkrMiGuabZMdOAQSvABzrlzHYS1Bir_f944Y6wBU2q6UVjA-Og&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=46C3N5Ycqsf9VG4R1QXQlQ&_nc_tpa=Q5bMBQJsbYB-drUFcTLV_LoDR4dKGZKPsKmTsiIMNxctjal8WJsFMl532AmNm0F_kJ-xmz6aoBwMWSDB4w&oh=00_AQUHM-w9i9I3ET13yldjypgJ16SPtUrnDpi4nNOy4UZRCg&oe=6B1B9AA7"
+    },
+    "instagram": {
+      "media_id": "17947255713381223",
+      "permalink": "https://www.instagram.com/p/DgnkiSyjEKU/"
+    },
+    "story": {
+      "media_id": "18150044740716548"
+    }
+  },
+  "published_at": "2026-12-07T00:08+05:00"
 }
