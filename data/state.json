@@ -2,96 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T01:07:54.393302+05:00",
-   "words": [
-    "can't",
-    "change",
-    "dynamic",
-    "fight",
-    "helping",
-    "iran",
-    "rubio",
-    "russia"
-   ],
-   "headline": "Rubio says Russia helping Iran can’t ‘change the dynamic of the fight’"
-  },
-  {
-   "at": "2026-12-03T01:07:55.288138+05:00",
-   "words": [
-    "central",
-    "dramatic",
-    "hits",
-    "kyiv",
-    "moment",
-    "projectile",
-    "ukraine",
-    "war"
-   ],
-   "headline": "Dramatic moment projectile hits central Kyiv in Ukraine war"
-  },
-  {
-   "at": "2026-12-03T01:07:56.303637+05:00",
-   "words": [
-    "armenia",
-    "both",
-    "cannot",
-    "economic",
-    "eurasian",
-    "pashinyan",
-    "putin",
-    "tells",
-    "union"
-   ],
-   "headline": "Armenia cannot be in both EU and Eurasian Economic Union, Putin tells Pashinyan"
-  },
-  {
-   "at": "2026-12-03T01:07:57.200639+05:00",
-   "words": [
-    "ceo",
-    "clancy",
-    "dan",
-    "four",
-    "nearly",
-    "role",
-    "step",
-    "top",
-    "twitch"
-   ],
-   "headline": "Twitch CEO Dan Clancy to step down after nearly four years in top role"
-  },
-  {
-   "at": "2026-12-03T01:07:58.012910+05:00",
-   "words": [
-    "accused",
-    "anti",
-    "embrace",
-    "group",
-    "jews",
-    "michigan",
-    "school",
-    "spree",
-    "vandalism",
-    "zionists"
-   ],
-   "headline": "Anti-Zionists embrace Michigan group accused of vandalism spree against school, Jews"
-  },
-  {
-   "at": "2026-12-03T01:07:58.924521+05:00",
-   "words": [
-    "above",
-    "ceo",
-    "early",
-    "forecasts",
-    "holiday",
-    "package",
-    "retailer",
-    "shipment",
-    "ups",
-    "volume"
-   ],
-   "headline": "UPS CEO says early holiday package shipment volume at or above retailer forecasts"
-  },
-  {
    "at": "2026-12-03T01:29:13.932720+05:00",
    "words": [
     "consciousness",
@@ -22703,7 +22613,6 @@
   }
  ],
  "published": [
-  "2026-12-03T01:08+05:00",
   "2026-12-03T02:02+05:00",
   "2026-12-03T02:56+05:00",
   "2026-12-03T03:53+05:00",
@@ -22796,7 +22705,8 @@
   "2026-12-06T21:53+05:00",
   "2026-12-06T22:04+05:00",
   "2026-12-06T23:05+05:00",
-  "2026-12-07T00:08+05:00"
+  "2026-12-07T00:08+05:00",
+  "2026-12-07T01:12+05:00"
  ],
  "photos": [
   {
@@ -24084,7 +23994,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Yaylada%C4%9F%C4%B1_S%C4%B1n%C4%B1r_Kap%C4%B1s%C4%B1.jpg"
   }
  ],
- "drip_until": "2026-12-07T01:27:16.908485+05:00",
+ "drip_until": "2026-12-07T01:32:26.318208+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
