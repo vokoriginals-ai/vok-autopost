@@ -2,7 +2,7 @@
   "headline": "Barrick suspends all operations at Reko Diq after Balochistan attack k!lls 8",
   "label": "NEWS",
   "caption": "Canadian mining giant Barrick has suspended all operations at the Reko Diq copper and gold project in Balochistan after a deadly attack on its camp.\n\nBarrick confirmed that four employees and four contractors were k!lled when armed fighters stormed the camp in Chagai district late on Friday. Those k!lled include an Australian and two South Africans, according to Reuters.\n\nThe Balochistan Liberation Front claimed the attack. Pakistani officials say security forces k!lled all seven attackers and rescued more than 1,000 workers, while one soldier lost his life.\n\n\"We condemn this horrific attack and are devastated by the loss of our colleagues,\" said Barrick CEO Mark Hill.\n\nOn Sunday, Prime Minister Shehbaz Sharif assured the Balochistan government of full federal support, as authorities consider tighter security around the project. Australia and the US have also condemned the attack.\n\nReko Diq is one of the world's largest undeveloped copper and gold deposits and a key part of Pakistan's plans to attract foreign investment.\n\nWhat should Pakistan do to protect projects like Reko Diq? 👇\n\nFollow Vok for more stories like this.\n\n📸 Barrick Mining Corporation (Reko Diq project area)\n\n#Vok #VokOriginals #Balochistan #RekoDiq #Pakistan",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "created_at": "2026-12-06T18:16+05:00",
   "decided_at": "2026-12-06T18:16+05:00",
@@ -25,5 +25,21 @@
     "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
   ],
   "note": "made on Saad's request; photo from Barrick's official Reko Diq page",
-  "force": true
+  "force": true,
+  "result": {
+    "facebook": {
+      "photo_id": "122186819630988633",
+      "post_id": "790959357430859_122186819660988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186819630988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935180075_122186819642988633_5805181424627314953_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeErO5713OS0HoR2SAH7v2DMDr63KCRoVU8OvrcoJGhVT2hWkI9eS5BAww9zmoyqki1XmyxSHZJ-jcZEEoXMvmF5&_nc_ohc=IeoI6h9ZxlcQ7kNvwGqPxB6&_nc_oc=AdrVonVEnjCaquXLNm1YSlwx_7MIJaZo58gteBQdJpe-W-M_ymlFWLuwedAxEaaROvI&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=aL9k6kXwpNh3VzTGmcgKwQ&_nc_tpa=Q5bMBQLR4XhpA6IKqght4z1Zo1vijlEY4p-rZ1hC3ELu1mrsY90p5cGU9HtSHU2iB8WoXWGBEyUCASLx3g&oh=00_AQXc1DbBWToiVi7YT8aEB_hNdk8wYKxBGnAnCMi50fR_Ng&oe=6B1B4D69"
+    },
+    "instagram": {
+      "media_id": "18115337273186374",
+      "permalink": "https://www.instagram.com/p/Dgm8VbjjI0T/"
+    },
+    "story": {
+      "media_id": "18494229373116146"
+    }
+  },
+  "published_at": "2026-12-06T18:18+05:00"
 }
