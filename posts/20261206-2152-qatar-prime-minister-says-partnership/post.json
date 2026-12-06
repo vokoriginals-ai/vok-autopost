@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "justify Iranian attacks",
   "caption": "Qatars Prime Minister stated that having a partnership with the US cannot justify Iranian attacks.\n\nThe remarks from the Qatars Prime Minister and Foreign Minister highlighted growing regional tensions involving foreign alliances.\n\nAccording to Al Jazeera, the official addressed the impact of international partnerships on national security.\n\nHow do you think regional alliances affect local security in the Middle East? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Qatar #US #Iran\n\n📸 Zairon / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T21:53+05:00",
@@ -35,5 +35,21 @@
   ],
   "issue": 392,
   "decided_at": "2026-12-06T22:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186844764988633",
+      "post_id": "790959357430859_122186844788988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186844764988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932879248_122186844770988633_8227516078129803306_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG0FyKWDip8Y7xTpebgTMueDDtwK56jEPUMO3ArnqMQ9SwpqegtIbx3VnyBSzPsaj0JdXz2tn0fR89QBGNVkF1B&_nc_ohc=y1vbAEdUeLYQ7kNvwHjhyfY&_nc_oc=Adr4W636NqCMthu6QRNFUfqm6SJeQlCFpW2aGJoxfgBkpJmWsecvElRVpsRo3R7xuV4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=vX2vmgdO8N3nNwgzoPaNPQ&_nc_tpa=Q5bMBQIcEf9nvyN__fxxv07GE8XnMp2v0q9nG1cH3Jd0hQ2yn9gSJgQBwaBLFKXB2tG5Pj2pT63jNq7JAg&oh=00_AQVZ0boTVx0tckdWpSqqnp2tbM0oLUiFmAwEGdtH7CKPMA&oe=6B1B9066"
+    },
+    "instagram": {
+      "media_id": "18077820620596930",
+      "permalink": "https://www.instagram.com/p/DgndRfqDNzv/"
+    },
+    "story": {
+      "media_id": "18156975052552306"
+    }
+  },
+  "published_at": "2026-12-06T23:05+05:00"
 }

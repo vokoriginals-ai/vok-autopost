@@ -2,55 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T23:00:54.603970+05:00",
-   "words": [
-    "election",
-    "france",
-    "levels",
-    "millions",
-    "poverty",
-    "presidential",
-    "reaches",
-    "record",
-    "struggle"
-   ],
-   "headline": "Poverty in France reaches record levels as millions struggle ahead of presidential election"
-  },
-  {
-   "at": "2026-12-02T23:00:55.583634+05:00",
-   "words": [
-    "based",
-    "bidding",
-    "bros",
-    "held",
-    "mercenary",
-    "officials",
-    "paramount",
-    "russia",
-    "secret",
-    "talks",
-    "top",
-    "war",
-    "warner"
-   ],
-   "headline": "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war"
-  },
-  {
-   "at": "2026-12-02T23:00:56.716881+05:00",
-   "words": [
-    "art",
-    "heal",
-    "iraq",
-    "lebanon",
-    "survivors",
-    "through",
-    "war",
-    "witnessing",
-    "wounds"
-   ],
-   "headline": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art"
-  },
-  {
    "at": "2026-12-02T23:22:05.166371+05:00",
    "words": [
     "activities",
@@ -22419,7 +22370,6 @@
   }
  ],
  "published": [
-  "2026-12-02T23:01+05:00",
   "2026-12-02T23:58+05:00",
   "2026-12-03T00:15+05:00",
   "2026-12-03T01:08+05:00",
@@ -22513,7 +22463,8 @@
   "2026-12-06T19:50+05:00",
   "2026-12-06T20:53+05:00",
   "2026-12-06T21:53+05:00",
-  "2026-12-06T22:04+05:00"
+  "2026-12-06T22:04+05:00",
+  "2026-12-06T23:05+05:00"
  ],
  "photos": [
   {
@@ -23801,7 +23752,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Yaylada%C4%9F%C4%B1_S%C4%B1n%C4%B1r_Kap%C4%B1s%C4%B1.jpg"
   }
  ],
- "drip_until": "2026-12-06T23:19:06.915487+05:00",
+ "drip_until": "2026-12-06T23:25:16.245208+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
