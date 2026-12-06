@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "de escalate regional tensions",
   "caption": "Regional powers call for urgent diplomatic action to calm rising tensions across the Middle East 🌍\n\nAccording to Al Jazeera, top diplomats from Saudi Arabia, Iran, Qatar, Turkiye, Pakistan and Egypt held a meeting in Doha to address the crisis.\n\nRiyadh stated that the officials urged intensified diplomatic efforts to de escalate the situation and prevent further conflict in the region.\n\nThe high level talks bring together key nations as regional tensions continue to cause widespread concern.\n\nDo you think these diplomatic talks can successfully prevent further escalation? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #MiddleEast #Diplomacy #Geopolitics\n\n📸 Zairon / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T13:49+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
   ],
-  "issue": 383
+  "issue": 383,
+  "decided_at": "2026-12-06T14:05+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
