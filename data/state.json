@@ -2,134 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T14:50:20.195416+05:00",
-   "words": [
-    "california",
-    "flooding",
-    "massive",
-    "mudslides",
-    "rivers",
-    "roads",
-    "sees",
-    "southern",
-    "storm",
-    "turn",
-    "unleashes",
-    "widespread"
-   ],
-   "headline": "California flooding sees mudslides roads turn to rivers"
-  },
-  {
-   "at": "2026-12-02T14:50:56.064689+05:00",
-   "words": [
-    "demand",
-    "fidelity",
-    "fund",
-    "giant",
-    "management",
-    "oil",
-    "overhaul",
-    "producer",
-    "rebuffs"
-   ],
-   "headline": "Fund management giant Fidelity rebuffs demand for overhaul at oil producer"
-  },
-  {
-   "at": "2026-12-02T14:50:57.047141+05:00",
-   "words": [
-    "among",
-    "downfall",
-    "even",
-    "humanity",
-    "israel",
-    "people"
-   ],
-   "headline": "The Downfall of Humanity, Even Among the People of Israel"
-  },
-  {
-   "at": "2026-12-02T14:50:57.925027+05:00",
-   "words": [
-    "aviation",
-    "dubai's",
-    "global",
-    "hub",
-    "leading",
-    "position",
-    "reinforces",
-    "resilience",
-    "uae's"
-   ],
-   "headline": "Dubai's Aviation resilience reinforces UAE's position as a leading global hub"
-  },
-  {
-   "at": "2026-12-02T14:50:58.751848+05:00",
-   "words": [
-    "announces",
-    "between",
-    "ecb",
-    "long",
-    "mohsin",
-    "naqvi",
-    "partnership",
-    "pcb",
-    "strategic",
-    "term"
-   ],
-   "headline": "Mohsin Naqvi announces long-term strategic partnership between PCB and ECB"
-  },
-  {
-   "at": "2026-12-02T14:50:59.714784+05:00",
-   "words": [
-    "2026",
-    "cinemas",
-    "dates",
-    "december",
-    "movies",
-    "release",
-    "uae"
-   ],
-   "headline": "New movies in UAE cinemas in December 2026: Release dates and where to watch"
-  },
-  {
-   "at": "2026-12-02T14:51:00.743282+05:00",
-   "words": [
-    "charges",
-    "chief",
-    "despite",
-    "former",
-    "indonesia's",
-    "letter",
-    "police",
-    "shows",
-    "traitor",
-    "treason"
-   ],
-   "headline": "Indonesia's former police chief says he is not a traitor despite treason charges, letter shows"
-  },
-  {
-   "at": "2026-12-02T14:51:01.680578+05:00",
-   "words": [
-    "goes",
-    "made",
-    "mars",
-    "space",
-    "thuraya",
-    "uae"
-   ],
-   "headline": "UAE at 55: From Thuraya to Mars, space goes made-in-UAE"
-  },
-  {
-   "at": "2026-12-02T14:51:02.486969+05:00",
-   "words": [
-    "friendship",
-    "innovation",
-    "testament",
-    "uae",
-    "unity"
-   ],
-   "headline": "UAE at 55: A testament to unity, innovation, and friendship"
-  },
-  {
    "at": "2026-12-02T15:11:52.310942+05:00",
    "words": [
     "date",
@@ -22809,6 +22681,20 @@
     "zaidi"
    ],
    "headline": "Al-Zaidi launches a program to return displaced people from Saddam Hussein’s village"
+  },
+  {
+   "at": "2026-12-06T14:52:54.992882+05:00",
+   "words": [
+    "casualties",
+    "hits",
+    "irkutsk",
+    "magnitude",
+    "quake",
+    "region",
+    "reported",
+    "russia"
+   ],
+   "headline": "Magnitude 6.0 quake hits Russia’s Irkutsk region, no casualties reported"
   }
  ],
  "published": [
@@ -24150,6 +24036,10 @@
   {
    "at": "2026-12-06T14:11:10.765334+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100960).jpg"
+  },
+  {
+   "at": "2026-12-06T14:53:20.063836+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Drewniana_architektura_w_Irkucku_04.JPG"
   }
  ],
  "drip_until": "2026-12-06T15:07:31.089392+05:00",
