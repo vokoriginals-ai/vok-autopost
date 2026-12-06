@@ -2,79 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T14:36:36.554864+05:00",
-   "words": [
-    "abroad",
-    "attacks",
-    "bondi",
-    "celebrations",
-    "events",
-    "hanukkah",
-    "israel",
-    "massacre",
-    "potential",
-    "targets",
-    "terror",
-    "warns",
-    "worldwide"
-   ],
-   "headline": "Israel warns that Hanukkah events abroad may be terror targets, a year after Bondi massacre"
-  },
-  {
-   "at": "2026-12-02T14:36:55.792336+05:00",
-   "words": [
-    "abu",
-    "berlin",
-    "best",
-    "christmas",
-    "december",
-    "dhabi",
-    "eid",
-    "etihad",
-    "fireworks",
-    "light",
-    "mark",
-    "market",
-    "photos",
-    "sky"
-   ],
-   "headline": "Best photos of December 2: Eid Al Etihad fireworks to Berlin Christmas market"
-  },
-  {
-   "at": "2026-12-02T14:36:56.861840+05:00",
-   "words": [
-    "600",
-    "francis",
-    "gather",
-    "old",
-    "people",
-    "rediscover",
-    "spirit",
-    "thousand",
-    "uae",
-    "young"
-   ],
-   "headline": "600 young people gather in UAE to rediscover Spirit of St. Francis"
-  },
-  {
-   "at": "2026-12-02T14:36:59.167622+05:00",
-   "words": [
-    "bigger",
-    "boundaries",
-    "india",
-    "loses",
-    "mean",
-    "modi",
-    "parliament",
-    "plan",
-    "redrawn",
-    "voting",
-    "wants",
-    "wins"
-   ],
-   "headline": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India"
-  },
-  {
    "at": "2026-12-02T14:37:33.204122+05:00",
    "words": [
     "ally",
@@ -22833,6 +22760,126 @@
     "upgrades"
    ],
    "headline": "Belgian supermarket upgrades freezer security after cyberattacks"
+  },
+  {
+   "at": "2026-12-06T14:32:22.934664+05:00",
+   "words": [
+    "attacks",
+    "australia",
+    "eastern",
+    "found",
+    "human",
+    "remains",
+    "shark",
+    "surfer"
+   ],
+   "headline": "Shark attacks surfer in eastern Australia, remains found"
+  },
+  {
+   "at": "2026-12-06T14:32:24.107900+05:00",
+   "words": [
+    "canada",
+    "champions",
+    "concacaf",
+    "crowned",
+    "jamaica",
+    "win",
+    "women"
+   ],
+   "headline": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica"
+  },
+  {
+   "at": "2026-12-06T14:32:25.074027+05:00",
+   "words": [
+    "america",
+    "away",
+    "bank",
+    "banking",
+    "chair",
+    "executive",
+    "former",
+    "india",
+    "kaku",
+    "nakhate",
+    "passes",
+    "veteran"
+   ],
+   "headline": "Kaku Nakhate, former Bank of America India Chair and veteran banking executive, passes away"
+  },
+  {
+   "at": "2026-12-06T14:36:23.110458+05:00",
+   "words": [
+    "boat",
+    "china",
+    "coast",
+    "disputed",
+    "expels",
+    "fishing",
+    "guard",
+    "japanese",
+    "waters",
+    "xinhua"
+   ],
+   "headline": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua"
+  },
+  {
+   "at": "2026-12-06T14:37:00.815753+05:00",
+   "words": [
+    "choosing",
+    "control",
+    "life",
+    "perpetual",
+    "resilience",
+    "take",
+    "victimhood"
+   ],
+   "headline": "Take Control of Your Life: Choosing Resilience Over Perpetual Victimhood"
+  },
+  {
+   "at": "2026-12-06T14:37:02.136541+05:00",
+   "words": [
+    "800",
+    "abu",
+    "dhabi",
+    "dialogue",
+    "focus",
+    "gap",
+    "jobs",
+    "million",
+    "puts"
+   ],
+   "headline": "Abu Dhabi dialogue puts 800 million jobs gap in focus"
+  },
+  {
+   "at": "2026-12-06T14:37:03.758574+05:00",
+   "words": [
+    "bennett",
+    "cost",
+    "him",
+    "inexplicable",
+    "led",
+    "maneuvers",
+    "netanyahu",
+    "nowhere",
+    "own",
+    "party"
+   ],
+   "headline": "Bennett on his own after inexplicable maneuvers that led nowhere with Netanyahu and cost him his party"
+  },
+  {
+   "at": "2026-12-06T14:37:04.858449+05:00",
+   "words": [
+    "displaced",
+    "hussein",
+    "launches",
+    "people",
+    "program",
+    "return",
+    "saddam",
+    "village",
+    "zaidi"
+   ],
+   "headline": "Al-Zaidi launches a program to return displaced people from Saddam Hussein’s village"
   }
  ],
  "published": [
