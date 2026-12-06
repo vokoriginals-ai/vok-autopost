@@ -2,77 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-02T14:37:33.204122+05:00",
-   "words": [
-    "ally",
-    "electoral",
-    "losing",
-    "major",
-    "palestine",
-    "right",
-    "risks",
-    "spain",
-    "victory",
-    "wing"
-   ],
-   "headline": "Why Palestine risks losing a major ally after Spain’s right-wing electoral victory"
-  },
-  {
-   "at": "2026-12-02T14:37:34.688470+05:00",
-   "words": [
-    "algorithm",
-    "cartoonist",
-    "dehumanises",
-    "i'm",
-    "muslims",
-    "political",
-    "shocked"
-   ],
-   "headline": "As a political cartoonist, I'm shocked by how the algorithm dehumanises Muslims"
-  },
-  {
-   "at": "2026-12-02T14:37:35.715240+05:00",
-   "words": [
-    "arrested",
-    "man",
-    "officer",
-    "police",
-    "skegness",
-    "stabbed"
-   ],
-   "headline": "Man arrested after police officer stabbed in Skegness"
-  },
-  {
-   "at": "2026-12-02T14:37:36.618347+05:00",
-   "words": [
-    "billions",
-    "gaia",
-    "map",
-    "milky",
-    "revealed",
-    "space",
-    "stars",
-    "telescope",
-    "way"
-   ],
-   "headline": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope"
-  },
-  {
-   "at": "2026-12-02T14:37:37.641636+05:00",
-   "words": [
-    "alabama",
-    "cfp",
-    "iowa",
-    "nudges",
-    "playoff",
-    "position",
-    "rankings",
-    "top",
-    "tumbles"
-   ],
-   "headline": "Alabama tumbles out of playoff position in the CFP rankings, while Iowa nudges into the top 10"
-  },
-  {
    "at": "2026-12-02T14:50:20.195416+05:00",
    "words": [
     "california",
@@ -24223,7 +24152,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Qasr_Al_Watan,_Abu_Dhabi_(P1100960).jpg"
   }
  ],
- "drip_until": "2026-12-06T14:52:12.531544+05:00",
+ "drip_until": "2026-12-06T15:02:19.241731+05:00",
  "quotes_used": [
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
   "benjamin netanyahu the magnitude of the existential danger and the possibility that a government will be formed that doe",
