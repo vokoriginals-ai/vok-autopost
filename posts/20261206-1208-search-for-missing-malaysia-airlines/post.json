@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "resumes",
   "caption": "Families say the search for the missing MH370 plane has resumed ✈️\n\nAccording to Reuters, the search operations for the missing Malaysia Airlines flight have started up again.\n\nFamilies of those on board confirmed that the search effort is back underway.\n\nMore details on the renewed search are expected as operations continue.\n\nWould you ever want to travel on a plane again after such a mystery? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #MH370 #Aviation #MalaysiaAirlines\n\n📸 Shocksingularity / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-06T12:08+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 380,
   "decided_at": "2026-12-06T12:27+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186797190988633",
+      "post_id": "790959357430859_122186797214988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186797190988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937258204_122186797196988633_4207698106305847362_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGwrh1eiJRt3weBOZLrLtt54rHqyOzKGITiserI7MoYhFWsQmIqXgrLmj6z4p_8-2JNSCm-GvZfhEq7YxdR6jYY&_nc_ohc=bgH2Elva-K8Q7kNvwH8svsj&_nc_oc=AdpVTTt25_U6PtwznOY-wO0qGGLRIPdNApJkrYpTmITloCWuDuD-csS-MEeqltqwVkc&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=1lvqyqVfTf-sA9qa4tXUMA&_nc_tpa=Q5bMBQJCDpceZkOVNv7N-2D6p0LngNdG51tjMhDeSSX1JMbPrKVi5SbgVCtyD7Ckj2khAn2AcpmuTxLsjw&oh=00_AQVRmxdIGWlBTdQHKk9DZ6WO_k7399waS0hNrB6ZauUu4w&oe=6B1AFA5C"
+    },
+    "instagram": {
+      "media_id": "17992695633000939",
+      "permalink": "https://www.instagram.com/p/Dgme2YpmvJC/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,919,6"
+    }
+  },
+  "published_at": "2026-12-06T13:59+05:00"
 }
