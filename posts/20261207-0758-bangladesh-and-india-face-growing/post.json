@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "growing diplomatic tensions",
   "caption": "Diplomatic ties between Bangladesh and New Delhi are facing severe strain over an expiring water treaty and a disputed return plan. 🌊\n\nAccording to Dawn, Bangladesh and India are locked in diplomatic disputes over the possible return of ousted prime minister Sheikh Hasina and uncertainty surrounding the 30 year Ganges water sharing treaty due to expire on December 12.\n\nHasina, who fled to India in August 2024 after a student led uprising ended her rule, vowed to return home despite being sentenced to de@th in absentia in November 2025 for crimes against humanity. Bangladesh rejected her request for an aircraft and insisted on formal extradition procedures, while India stated the extradition request and a separate passport application were being examined under legal procedures.\n\nMeanwhile, the 1996 Ganges water sharing treaty governing freshwater flows at the Farakka Barrage is expiring with no formal negotiations yet begun. Bangladesh junior foreign minister Humaiun Kobir said Dhaka had repeatedly approached New Delhi through diplomatic channels as the deal renewal remains vital for dry season irrigation and water security.\n\nHow will this impact regional stability between the two nations? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #BangladeshIndia #SheikhHasina #GangesTreaty\n\n📸 Debmalyap / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T07:58+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.dawn.com/news/2049518/dhaka-delhi-tensions-deepen-over-ganges-treaty-hasinas-return"
   ],
-  "issue": 400
+  "issue": 400,
+  "decided_at": "2026-12-07T08:14+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
