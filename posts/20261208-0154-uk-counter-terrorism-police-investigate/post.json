@@ -1,0 +1,47 @@
+{
+  "headline": "UK counter terrorism police investigate suspicious package sent to Oxfordshire military barracks",
+  "label": "NEWS",
+  "highlight": "suspicious package",
+  "caption": "British counter terrorism police have launched an investigation after a suspicious package was discovered at an army barracks in southern England. 🚨\n\nHomes near Vauxhall Barracks in Didcot, Oxfordshire, were evacuated on Sunday morning as security teams placed a cordon around the site, according to local authorities.\n\nPolice confirmed that forensic experts are examining the item and counter terrorism specialists are leading the inquiry, though no arrests have been made.\n\nReports indicate the package shares similarities with postal explosive devices recently found in Northern Ireland, which authorities linked to dissident Irish republican groups.\n\nWhat do you think about the latest security alerts at British military bases? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UK #Security #Military\n\n📸 Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-08T01:56+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:(20260726)_Tiergarten_101816.jpg",
+  "photo_sharpness": 2179.0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "British military barracks",
+      "police cordon UK"
+    ],
+    "ideas": [
+      "police cordon tape",
+      "military base entrance gate",
+      "bomb disposal unit vehicle"
+    ]
+  },
+  "sources_named": [
+    "ABC News - Breaking News, Latest News and Videos",
+    "AP News",
+    "Anadolu",
+    "Arab News",
+    "Dawn",
+    "Sky News"
+  ],
+  "source_links": [
+    "https://www.dawn.com/news/2049673/uk-counter-terrorism-police-investigate-package-found-at-army-barracks",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR0xxQUJVT0pacFF2RWxVRlp5eFNzTmZGNzlvWE8xa2U3Um1COV9FQTZfVmc2SXFEVHBZVl9pTmlaZUV5UWJVNDRXbzROSDlHN05CMTBCcjR2ZTlENC0zbFZlOF9NNkVSMVJPUVBncTJmcEE3RmI1RURRbjJTMXI2M3dfeU8zdmhmTml2Y0RvTVg1VTJGUHpGQVpHVHJxZ1hiSU5wd3NFNHM4ODJCV1ZIZ2lBQ1U0X003WlZfRkdXWF8zVmVKeUlxUDBQbFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95WGt3bFk4R3lQS1FIOFd4anFmWDVjMjJfUUJySm1SQlk3eGVuVDhuenVpOWtvTUlKcHNfVWtqejVNN0pQOFN6djFzSjNVRDdRaWprTWRSVkpGZ2Q0Y3ZNQTB0aEVFOFlPUDllcjZsWXd5STJrRUlYdXRabXJmQ19GVU9rMUpNNEZpNGt2RUd0VWpES0xnejFlRUR0VHBvRXJVZXU2ZzZ2Q0owNmlEQzVN0gHAAUFVX3lxTE9lU3NoQ0szWklpTWVNSGlkTTBxSm42c1AxenM2T0xjTG9RN0p5MFRBUThxZGEzOXRkcURYZ0VFNDVULUtGV1ROTGdEWXBhWFh5bTRLMUp2RnFEOGE2SXllelAwMFNGMXFWNkVnRTFDZVo5UlRVQmNneHNTVVJ2aTJfUmYyR3hVX1RfdnotNkU4YTAtMDZXeHZydXVRelk4bDZGQzlnb3pZWUFUelRLdXZfZUpJQjVkWkt0RllNZWduYg?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmxHMWVHa1N1OWhVbjRoeEZkYnFTUjlnUU51d25pREJqVHA1anhCeERWY25NS0M3ZHpYNEJjX1o5aFpFX1lCb2VuQlBNcmROT0FLanZBdklUZFJSR0tFMmFKeEFLcEoyYnBoRVFDQm5xZEI4blU0cjhGODdsQmZyYkw3TktISDRhZTV6enNYLWN6LVBIZjlpeUJ1dkhMSDBZbEc0TWduV3VOTF9wUWV6V2Q5ekN1cXh6YXc?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeFFrbTZCajFxeGI2blVHSWYyc25DQ0NEMnMzZFFxMHM2ZU1ETE9kNVI5M0I2V2dsdUdmM215XzVKUWlrdlB0Q0pwQUhFbXVJUXEzenNMZjd3Vi1JRGUyMFpvdTBNZk9HLWNIT2VESnBxS25WUlpvY1YwQnNhNWJyZTBxSUlXZjYxVjZZRzFrc2NxZGlhOEptYVZZdndpR3l0aGNqTHRaUVZkcnhxOU10ZU9VTzkweW9Cd0JHcE84UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjNCOFlnZDRZbUJobHlJTUxScnEzdFFjTGE4Vl9MWW9XNGxJTjF5UlhPMWZRNTgwOGt0Z081eTJrNmxCSHJuLU90RzUwcXBTODRLVVprOGxqNWZHMHdKYjF6dTR2MVAtdThZbkVkc3E1dVdKQlJiRmItSFNlWW91VjgxTEo2MnBLN2diWjNoQU5scUdfenQwbUNVWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGxpZ0M1cjRXR083NjBmZlVfUUl6ZS1RdnJfUFIwaXAxbjhBdmlYSGlPWHRqWmJGYWEtUE9ja2lsV0pzOFdzUWdVWVVCdXRuU0JNbkV2SzRURXFYbkZQY1JVbnNEMVA5U3pJVHBTakVpMFVxbEI1dVd5UnVjelZjWk1ORENmTVEwemhtRjZMaUFfd1dRNkRieFczOWJEc09SN0xreWp0dThqTTFQcEF4bjRkM2k?oc=5"
+  ],
+  "issue": 415
+}
