@@ -2,90 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T15:19:05.479398+05:00",
-   "words": [
-    "beirut",
-    "dozens",
-    "fresh",
-    "gov",
-    "hezbollah",
-    "protests",
-    "stage",
-    "supporters"
-   ],
-   "headline": "Hezbollah supporters stage fresh protests in Beirut"
-  },
-  {
-   "at": "2026-12-03T15:19:25.745041+05:00",
-   "words": [
-    "among",
-    "henna",
-    "india",
-    "nations",
-    "oman",
-    "recognised",
-    "shared",
-    "traditions",
-    "uae",
-    "unesco"
-   ],
-   "headline": "UAE, Oman and India among 17 nations recognised by UNESCO for shared henna traditions"
-  },
-  {
-   "at": "2026-12-03T15:19:49.301279+05:00",
-   "words": [
-    "appear",
-    "documents",
-    "exclusive",
-    "illusory",
-    "iraq's",
-    "jurf",
-    "sakhar",
-    "show",
-    "takeover"
-   ],
-   "headline": "Exclusive: Iraq's Jurf al-Sakhar takeover was 'illusory', documents appear to show"
-  },
-  {
-   "at": "2026-12-03T15:20:17.019231+05:00",
-   "words": [
-    "aanchal",
-    "books",
-    "conversations",
-    "full",
-    "house",
-    "long",
-    "malhotra",
-    "slow",
-    "work"
-   ],
-   "headline": "Aanchal Malhotra on slow work, long conversations and a house full of books"
-  },
-  {
-   "at": "2026-12-03T15:20:22.815507+05:00",
-   "words": [
-    "eyes",
-    "fans",
-    "harry",
-    "launch",
-    "nears",
-    "potter",
-    "series"
-   ],
-   "headline": "Harry Potter eyes new fans as TV series nears launch"
-  },
-  {
-   "at": "2026-12-03T15:20:30.360415+05:00",
-   "words": [
-    "2026",
-    "france",
-    "hottest",
-    "logs",
-    "record"
-   ],
-   "headline": "France logs its hottest year on record in 2026"
-  },
-  {
    "at": "2026-12-03T15:24:49.338492+05:00",
    "words": [
     "betfred",
@@ -22624,10 +22540,163 @@
     "project"
    ],
    "headline": "Arabian Dyar celebrates inauguration of Phase 1 of Dyar Al-Haram project in Makkah"
+  },
+  {
+   "at": "2026-12-07T15:20:15.050570+05:00",
+   "words": [
+    "2027",
+    "averting",
+    "averts",
+    "backing",
+    "budget",
+    "collapse",
+    "crisis",
+    "deal",
+    "government",
+    "last",
+    "media",
+    "minute",
+    "norway",
+    "norwegian",
+    "secures"
+   ],
+   "headline": "Norway averts government crisis with last-minute 2027 budget deal: Report"
+  },
+  {
+   "at": "2026-12-07T15:20:16.031927+05:00",
+   "words": [
+    "abdullah",
+    "calls",
+    "china",
+    "double",
+    "end",
+    "germany",
+    "influence",
+    "jordan's",
+    "king",
+    "rules",
+    "russia",
+    "standards",
+    "ukraine",
+    "use",
+    "war"
+   ],
+   "headline": "Germany calls on China to use influence over Russia to end Ukraine war"
+  },
+  {
+   "at": "2026-12-07T15:21:19.845063+05:00",
+   "words": [
+    "bias",
+    "cried",
+    "denies",
+    "dig",
+    "dropped",
+    "future",
+    "india",
+    "means",
+    "never",
+    "non",
+    "ramani",
+    "regional",
+    "rupha",
+    "samson",
+    "sanju",
+    "selection",
+    "snub",
+    "sports",
+    "sreesanth",
+    "takes"
+   ],
+   "headline": "Why India Dropped Sanju Samson and What It Means for His Future | First Sports With Rupha Ramani"
+  },
+  {
+   "at": "2026-12-07T15:21:20.864813+05:00",
+   "words": [
+    "airstrikes",
+    "hit",
+    "houthis",
+    "important",
+    "taiz",
+    "telecoms",
+    "yemen"
+   ],
+   "headline": "Why telecoms are so important to the Houthis in Yemen"
+  },
+  {
+   "at": "2026-12-07T15:21:45.556850+05:00",
+   "words": [
+    "aba",
+    "basketball",
+    "close",
+    "dubai",
+    "fought",
+    "hard",
+    "hold",
+    "league",
+    "perfect",
+    "spartak",
+    "stay",
+    "subotica",
+    "top",
+    "win"
+   ],
+   "headline": "Dubai Basketball close perfect week with hard-fought win over Spartak Subotica"
+  },
+  {
+   "at": "2026-12-07T15:21:47.183888+05:00",
+   "words": [
+    "confidence",
+    "diplomacy",
+    "hopes",
+    "leadership",
+    "multilateral",
+    "pakistan",
+    "restore"
+   ],
+   "headline": "Pakistan hopes new UN leadership will restore confidence in multilateral diplomacy"
+  },
+  {
+   "at": "2026-12-07T15:21:48.049883+05:00",
+   "words": [
+    "ancient",
+    "exhibition",
+    "hall",
+    "rkiye",
+    "roman",
+    "served",
+    "structure"
+   ],
+   "headline": "Ancient Roman structure in Türkiye may have served as exhibition hall"
+  },
+  {
+   "at": "2026-12-07T15:21:48.984803+05:00",
+   "words": [
+    "diplomatic",
+    "iran",
+    "leverage",
+    "raise",
+    "sanctions",
+    "won"
+   ],
+   "headline": "Iran says US sanctions won’t raise diplomatic leverage"
+  },
+  {
+   "at": "2026-12-07T15:21:50.439517+05:00",
+   "words": [
+    "100",
+    "aselsan",
+    "countries",
+    "defense",
+    "expands",
+    "export",
+    "giant",
+    "reach",
+    "turkish"
+   ],
+   "headline": "Turkish defense giant Aselsan expands export reach to 100 countries"
   }
  ],
  "published": [
-  "2026-12-03T15:20+05:00",
   "2026-12-03T16:21+05:00",
   "2026-12-03T17:22+05:00",
   "2026-12-03T18:28+05:00",
