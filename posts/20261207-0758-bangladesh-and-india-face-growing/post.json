@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "growing diplomatic tensions",
   "caption": "Diplomatic ties between Bangladesh and New Delhi are facing severe strain over an expiring water treaty and a disputed return plan. 🌊\n\nAccording to Dawn, Bangladesh and India are locked in diplomatic disputes over the possible return of ousted prime minister Sheikh Hasina and uncertainty surrounding the 30 year Ganges water sharing treaty due to expire on December 12.\n\nHasina, who fled to India in August 2024 after a student led uprising ended her rule, vowed to return home despite being sentenced to de@th in absentia in November 2025 for crimes against humanity. Bangladesh rejected her request for an aircraft and insisted on formal extradition procedures, while India stated the extradition request and a separate passport application were being examined under legal procedures.\n\nMeanwhile, the 1996 Ganges water sharing treaty governing freshwater flows at the Farakka Barrage is expiring with no formal negotiations yet begun. Bangladesh junior foreign minister Humaiun Kobir said Dhaka had repeatedly approached New Delhi through diplomatic channels as the deal renewal remains vital for dry season irrigation and water security.\n\nHow will this impact regional stability between the two nations? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #BangladeshIndia #SheikhHasina #GangesTreaty\n\n📸 Debmalyap / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T07:58+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 400,
   "decided_at": "2026-12-07T08:14+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186900240988633",
+      "post_id": "790959357430859_122186900264988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186900240988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933409919_122186900246988633_5684508751506647985_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHWZ8BHYp93c96iMcGKkBtza-_a8iR2iZhr79ryJHaJmA9BZHiAr1B2_I4dA61VLLEdE0w7k_ytmhIT3v_oV5vH&_nc_ohc=RGiyhazlvUIQ7kNvwElx9Bz&_nc_oc=AdruaVSV5gE-kL6X2R6WeF0b80F56rDT82LUW8eSN9UsGfjk5Ln_0sbwoWRCMhySC0k&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=c6Fqbebr9kjNLkSUUfQCiQ&_nc_tpa=Q5bMBQJUXNzYA0nMvnWeFkbbNsu3g5r9Tqp9ESBLwuOQrPSyGWxI_HfB59zJgryQDxdoM39Sp_gqsoNoVw&oh=00_AQX28O5yI2W7g7xQL5_BWZX-MVFE2wao_IlYY2oCfq0aCw&oe=6B1C17CD"
+    },
+    "instagram": {
+      "media_id": "17976432188965333",
+      "permalink": "https://www.instagram.com/p/DgofzHsDFQr/"
+    },
+    "story": {
+      "media_id": "18001094375832737"
+    }
+  },
+  "published_at": "2026-12-07T08:46+05:00"
 }
