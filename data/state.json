@@ -20479,10 +20479,52 @@
     "stocks"
    ],
    "headline": "Stocks fall before Nvidia earnings, Fed meeting"
+  },
+  {
+   "at": "2026-12-08T01:11:44.961951+05:00",
+   "words": [
+    "200",
+    "210",
+    "advanced",
+    "air",
+    "bags",
+    "biggest",
+    "c919",
+    "capabilities",
+    "capability",
+    "china",
+    "chinese",
+    "comac",
+    "deals",
+    "displays",
+    "domestic",
+    "drones",
+    "era",
+    "featuring",
+    "fighters",
+    "growing",
+    "jets",
+    "largest",
+    "look",
+    "military",
+    "officers",
+    "opens",
+    "orders",
+    "planemaker",
+    "plus",
+    "rivalry",
+    "show",
+    "showcases",
+    "stealth",
+    "strikes",
+    "touts",
+    "warships",
+    "zhuhai"
+   ],
+   "headline": "China showcases military might at Zhuhai air show amid US rivalry, COMAC bags orders for 200-plus jets"
   }
  ],
  "published": [
-  "2026-12-04T01:05+05:00",
   "2026-12-04T01:31+05:00",
   "2026-12-04T01:54+05:00",
   "2026-12-04T02:08+05:00",
@@ -21947,6 +21989,10 @@
   {
    "at": "2026-12-07T18:38:57.083023+05:00",
    "page": "library:person-01-iran-flag.png"
+  },
+  {
+   "at": "2026-12-08T01:12:10.893762+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Z-10_at_ZhuHai_Air_Show_2018.jpg"
   }
  ],
  "drip_until": "2026-12-08T01:24:45.732402+05:00",
