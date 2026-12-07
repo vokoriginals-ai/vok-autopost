@@ -2,106 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T14:13:26.793399+05:00",
-   "words": [
-    "baghdad",
-    "erbil",
-    "escalates",
-    "exchange",
-    "heated",
-    "iraq",
-    "power",
-    "struggle",
-    "words"
-   ],
-   "headline": "Iraq power struggle escalates as Baghdad and Erbil exchange heated words"
-  },
-  {
-   "at": "2026-12-03T14:13:48.450665+05:00",
-   "words": [
-    "death",
-    "dogs",
-    "egyptian",
-    "louisiana",
-    "mauled",
-    "three",
-    "woman"
-   ],
-   "headline": "Egyptian woman mauled to death by her three dogs in Louisiana"
-  },
-  {
-   "at": "2026-12-03T14:14:09.925893+05:00",
-   "words": [
-    "auto",
-    "china",
-    "distributor",
-    "motors",
-    "naghi",
-    "named",
-    "saudi"
-   ],
-   "headline": "Naghi Motors named Saudi distributor for China’s Li Auto"
-  },
-  {
-   "at": "2026-12-03T14:14:10.843813+05:00",
-   "words": [
-    "do",
-    "encryption",
-    "firms",
-    "guard",
-    "ignore",
-    "online",
-    "this",
-    "threats",
-    "told",
-    "upgrade",
-    "urgently"
-   ],
-   "headline": "'Do not ignore this': Firms told to urgently upgrade encryption to guard against online threats"
-  },
-  {
-   "at": "2026-12-03T14:14:11.565016+05:00",
-   "words": [
-    "deal",
-    "delhi",
-    "india",
-    "momentum",
-    "negotiations",
-    "positive",
-    "sight",
-    "signals",
-    "trade"
-   ],
-   "headline": "India-US trade deal in sight? New Delhi signals positive momentum in negotiations"
-  },
-  {
-   "at": "2026-12-03T14:14:12.830747+05:00",
-   "words": [
-    "exit",
-    "maduro",
-    "opponents",
-    "president's",
-    "react",
-    "supporters",
-    "venezuelan"
-   ],
-   "headline": "Supporters and opponents of Maduro react to Venezuelan president's exit"
-  },
-  {
-   "at": "2026-12-03T14:14:13.922753+05:00",
-   "words": [
-    "amazon",
-    "brazil",
-    "deadly",
-    "fight",
-    "inside",
-    "jazeera",
-    "originals",
-    "save"
-   ],
-   "headline": "Inside the Deadly Fight to Save Brazil’s Amazon | Al Jazeera Originals"
-  },
-  {
    "at": "2026-12-03T14:35:56.614937+05:00",
    "words": [
     "across",
@@ -22606,10 +22506,131 @@
     "visas"
    ],
    "headline": "India visa update: Free 30-day tourist e-visas extended to six ASEAN nations"
+  },
+  {
+   "at": "2026-12-07T14:16:34.984138+05:00",
+   "words": [
+    "asia",
+    "era",
+    "hour",
+    "kicks",
+    "pressure",
+    "ramps",
+    "rivals",
+    "street",
+    "street's",
+    "trading",
+    "wall"
+   ],
+   "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals"
+  },
+  {
+   "at": "2026-12-07T14:16:36.123699+05:00",
+   "words": [
+    "failing",
+    "generated",
+    "label",
+    "major",
+    "music",
+    "platforms",
+    "streaming"
+   ],
+   "headline": "Major streaming platforms failing to label AI-generated music: Report"
+  },
+  {
+   "at": "2026-12-07T14:16:37.290273+05:00",
+   "words": [
+    "2027",
+    "boost",
+    "china",
+    "decline",
+    "demand",
+    "investment",
+    "pledges",
+    "policy",
+    "stem",
+    "support"
+   ],
+   "headline": "China pledges policy support to boost demand, stem investment decline in 2027"
+  },
+  {
+   "at": "2026-12-07T14:16:38.711544+05:00",
+   "words": [
+    "africa"
+   ],
+   "headline": "Africa News Reports | Latest News in Africa"
+  },
+  {
+   "at": "2026-12-07T14:16:39.471351+05:00",
+   "words": [
+    "helping",
+    "keep",
+    "lights",
+    "rkiye",
+    "syria"
+   ],
+   "headline": "How Türkiye is helping to keep the lights on in Syria"
+  },
+  {
+   "at": "2026-12-07T14:16:40.164191+05:00",
+   "words": [
+    "affect",
+    "destabilising",
+    "israel",
+    "region",
+    "repercussions",
+    "syria",
+    "turkish",
+    "warns"
+   ],
+   "headline": "Turkish FM warns Israel against destabilising Syria, says repercussions will affect region"
+  },
+  {
+   "at": "2026-12-07T14:16:41.861132+05:00",
+   "words": [
+    "africa's",
+    "cyber",
+    "disruption",
+    "face",
+    "fresh",
+    "ports",
+    "south",
+    "threat"
+   ],
+   "headline": "South Africa's ports face fresh disruption after cyber threat"
+  },
+  {
+   "at": "2026-12-07T14:16:42.935816+05:00",
+   "words": [
+    "events",
+    "global",
+    "mohammed",
+    "one",
+    "reach",
+    "seven",
+    "sheikh",
+    "uae"
+   ],
+   "headline": "Seven global events in one week: Sheikh Mohammed on the UAE’s global reach"
+  },
+  {
+   "at": "2026-12-07T14:16:43.853331+05:00",
+   "words": [
+    "calling",
+    "chief",
+    "cia",
+    "corps",
+    "country",
+    "guard",
+    "iran's",
+    "islamic",
+    "revolutionary",
+    "shots"
+   ],
+   "headline": "Iran's Islamic Revolutionary Guard Corps 'calling the shots' in country: CIA chief"
   }
  ],
  "published": [
-  "2026-12-03T14:14+05:00",
   "2026-12-03T15:20+05:00",
   "2026-12-03T16:21+05:00",
   "2026-12-03T17:22+05:00",
