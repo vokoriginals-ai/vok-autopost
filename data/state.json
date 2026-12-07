@@ -2,56 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T12:04:27.358309+05:00",
-   "words": [
-    "army",
-    "deaths",
-    "drone",
-    "effort",
-    "every",
-    "iranian",
-    "kuwait",
-    "made",
-    "obtained",
-    "prevent"
-   ],
-   "headline": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait: report"
-  },
-  {
-   "at": "2026-12-03T12:04:28.063361+05:00",
-   "words": [
-    "around",
-    "became",
-    "here",
-    "oil",
-    "route",
-    "top",
-    "war",
-    "way",
-    "world",
-    "zone"
-   ],
-   "headline": "The World’s Top Oil Route Became A War Zone. Here’s The Way Around"
-  },
-  {
-   "at": "2026-12-03T12:04:29.696607+05:00",
-   "words": [
-    "assassinate",
-    "cabinet",
-    "employee",
-    "fbi",
-    "identifies",
-    "indian",
-    "leader",
-    "plot",
-    "secretariat",
-    "sikh",
-    "vikash",
-    "yadav"
-   ],
-   "headline": "FBI identifies Vikash Yadav as Indian Cabinet Secretariat employee in plot to assassinate Sikh leader"
-  },
-  {
    "at": "2026-12-03T12:04:55.753716+05:00",
    "words": [
     "drones",
@@ -22391,6 +22341,68 @@
     "war"
    ],
    "headline": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says"
+  },
+  {
+   "at": "2026-12-07T12:03:41.152399+05:00",
+   "words": [
+    "begay",
+    "code",
+    "died",
+    "last",
+    "navajo",
+    "one",
+    "surviving",
+    "talkers",
+    "thomas",
+    "two",
+    "war",
+    "world"
+   ],
+   "headline": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died"
+  },
+  {
+   "at": "2026-12-07T12:03:42.110937+05:00",
+   "words": [
+    "araghchi",
+    "foreign",
+    "iran",
+    "iraq",
+    "isna",
+    "minister",
+    "tuesday",
+    "visit"
+   ],
+   "headline": "Iran’s foreign minister to visit Iraq on Tuesday, ISNA says"
+  },
+  {
+   "at": "2026-12-07T12:03:44.156114+05:00",
+   "words": [
+    "2027",
+    "aid",
+    "appeal",
+    "billion",
+    "ebola",
+    "fuel",
+    "needs",
+    "palestinian",
+    "raises",
+    "territories",
+    "top"
+   ],
+   "headline": "Palestinian territories top UN’s $37 billion aid appeal for 2027"
+  },
+  {
+   "at": "2026-12-07T12:04:12.658093+05:00",
+   "words": [
+    "eyed",
+    "images",
+    "nasa",
+    "space",
+    "telescope",
+    "unveil",
+    "wide"
+   ],
+   "headline": "Nasa to unveil first images from new wide-eyed space telescope"
   }
  ],
  "published": [
@@ -23807,6 +23819,10 @@
   {
    "at": "2026-12-07T12:03:37.067348+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Screengrab_of_refugee_camp_from_Number_of_Refugees_Who_Fled_Sudan_for_Chad_Double_in_Week.jpg"
+  },
+  {
+   "at": "2026-12-07T12:04:30.672998+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:A_starry_night,_in_another_galaxy_(potw2637b).jpg"
   }
  ],
  "drip_until": "2026-12-07T10:56:38.712106+05:00",
