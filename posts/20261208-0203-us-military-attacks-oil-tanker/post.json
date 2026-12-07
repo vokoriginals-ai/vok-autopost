@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "attacks oil tanker",
   "caption": "Oil prices jumped after a major naval escalation in the Middle East 🛢️\n\nAccording to the Defense Post and Sky News, the US military disabled and attacked an oil tanker in the Gulf of Oman.\n\nThe vessel was targeted over allegations that it was trying to break a US led blockade on Iran.\n\nArab News reported that oil prices rose over 1 dollar a barrel following the tanker attacks and growing supply concerns.\n\nHow will this escalation affect global fuel prices next month? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #GulfOfOman #OilPrices #USMilitary\n\n📸 Germash19 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-08T02:03+05:00",
@@ -38,5 +38,23 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVU0xb2xHNnJOV1h4U3NZdE1rUm9ZdUxrRVFvM0ZYdXRRT3Z5NllRYXVtN3Z5VGxQYVBiTEYwakxWcWVRSnhWNVlEV0U2bzJ5X1ZRQWhKeGhxZm1wcmdJYVhLdUxzVXBPV0dWOXRaUmpmcW13bjFDZElreF9kOHB3emRuWENNaEY4RkxtcUFPRC1qci1SeVBJTXplRmNaTE9s?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkNXZjduVWdxWkd4NHd1alZjbGRnYUFsWXZOOHFzenpROXpsSHZkRlNJczVCSFBjWTRqQmtTMDlIaEFZZEc0N3J1YjJrc0RxSUlXTXhScXNKalVMTktqX0U5RkJnWFp0M3NvV2J0ZF9LS0dncE1samhiQk5CY09PUS0yOXN5dw?oc=5"
   ],
-  "issue": 416
+  "issue": 416,
+  "decided_at": "2026-12-08T02:16+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187006770988633",
+      "post_id": "790959357430859_122187006794988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187006770988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932835118_122187006776988633_21263190053719071_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEds9e_5eIxjz5UR-XZVHlMp-RU9Ac0-V2n5FT0BzT5XWp9a9_D-vwa20-3moJlGdiCk59mpVVgGQGh_z6TAksr&_nc_ohc=MhoJKqGnDxsQ7kNvwFsrGLa&_nc_oc=AdoZlCwXD9GLZZezg_ySF-w0CtKTw4l3P0FYIsZPi3nDYk3Go5aJ-ETaUzTbPFSTaSA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=wSRMMi8HD8YjJG5krSKY5A&_nc_tpa=Q5bMBQIqIlJNx2Nd36zIAkQzeB7sfetTRAu5w1JJIE3lwKb2Xu-0fJEF2CrdUolU8HtkezUHrovh2HMoug&oh=00_AQUfY59pbaRkDLUZIAy0_6cm5vzi2zDOLik_P_E2JsdEAA&oe=6B1CFC35"
+    },
+    "instagram": {
+      "media_id": "18112520443945863",
+      "permalink": "https://www.instagram.com/p/DgqX7S0mgJ9/"
+    },
+    "story": {
+      "media_id": "18139225933668272"
+    }
+  },
+  "published_at": "2026-12-08T02:16+05:00"
 }
