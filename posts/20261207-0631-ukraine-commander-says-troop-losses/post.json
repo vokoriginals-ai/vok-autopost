@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "cut by a quarter",
   "caption": "Ukraine managed to cut its troop losses by a quarter while successfully holding back Russian forces, according to a Ukrainian commander.\n\nAccording to Reuters, the commander stated that these defensive efforts have slowed down the adversary on the frontline.\n\nFurther official details regarding the specific timeframe of these reduced casualties have not been fully detailed.\n\nHow do you think this will impact the ongoing conflict moving forward? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ukraine #Russia #Military\n\n📸 DemieK07 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T06:32+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 399,
   "decided_at": "2026-12-07T06:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186893430988633",
+      "post_id": "790959357430859_122186893454988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186893430988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/934424514_122186893436988633_658856472143359214_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHyJnkACo0WW085FWvQ0y_PLJXguq_klZEsleC6r-SVkRK45ePC9-yC2RxEbO6C4fiSwywrya5VHgwcWlux8iic&_nc_ohc=RaRFeLtxwWYQ7kNvwEjqFx3&_nc_oc=AdpLOm4jBP0Sw2lc06FLjMwnyBlLQaoRiiyNMp2EIOCoWPy3wxdzBFRCt_dzJOu_qKI&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=M8DvOnTn1P0nWz-KyBrfdg&_nc_tpa=Q5bMBQIAVZHJ0x1iJS7_7E1biyEYQzk4XL5Zth5iYR2wkwzGudbDbpWwWtuW8njOnxLvhsLBad7qLjFJQQ&oh=00_AQUU5ZD_BbiwOPXX7-lGhvbjHdl9Hppw3IyX34QC9TvuiA&oe=6B1BE4AE"
+    },
+    "instagram": {
+      "media_id": "18124224226985007",
+      "permalink": "https://www.instagram.com/p/DgoUFaHjNrv/"
+    },
+    "story": {
+      "media_id": "17889883956625072"
+    }
+  },
+  "published_at": "2026-12-07T07:04+05:00"
 }
