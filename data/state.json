@@ -2,151 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T14:35:56.614937+05:00",
-   "words": [
-    "across",
-    "africa",
-    "debate",
-    "digital",
-    "fuels",
-    "sovereignty",
-    "spread",
-    "starlink's"
-   ],
-   "headline": "Starlink's spread across Africa fuels 'digital sovereignty' debate"
-  },
-  {
-   "at": "2026-12-03T14:35:57.314505+05:00",
-   "words": [
-    "adoption",
-    "advanced",
-    "as",
-    "call",
-    "companies",
-    "encryption",
-    "possible",
-    "soon",
-    "tech"
-   ],
-   "headline": "US tech companies call for adoption of advanced encryption 'as soon as possible'"
-  },
-  {
-   "at": "2026-12-03T14:35:59.013563+05:00",
-   "words": [
-    "abuse",
-    "australia",
-    "board",
-    "child",
-    "comments",
-    "murdoch",
-    "nephew",
-    "resigns",
-    "roles",
-    "sex",
-    "survivor"
-   ],
-   "headline": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments"
-  },
-  {
-   "at": "2026-12-03T14:36:22.369578+05:00",
-   "words": [
-    "deal",
-    "displays",
-    "firstpost",
-    "iran",
-    "military",
-    "no",
-    "rejects",
-    "talks",
-    "tehran",
-    "trump",
-    "wreckage"
-   ],
-   "headline": "'No Deal': Trump Rejects Iran Talks as Tehran Displays US Military Wreckage | Firstpost Live | 4K"
-  },
-  {
-   "at": "2026-12-03T14:36:23.198831+05:00",
-   "words": [
-    "borrowers",
-    "exclusive",
-    "gold",
-    "indian",
-    "lenders",
-    "price",
-    "rbi",
-    "relief",
-    "seek",
-    "slump",
-    "sources",
-    "strains"
-   ],
-   "headline": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say"
-  },
-  {
-   "at": "2026-12-03T14:36:24.082565+05:00",
-   "words": [
-    "abu",
-    "afford",
-    "back",
-    "cannot",
-    "civil",
-    "dhabi",
-    "ferrari",
-    "hamilton",
-    "leclerc",
-    "war"
-   ],
-   "headline": "Ferrari civil war: Why Hamilton and Leclerc cannot afford to back down at Abu Dhabi GP"
-  },
-  {
-   "at": "2026-12-03T14:36:24.907609+05:00",
-   "words": [
-    "banking",
-    "bow",
-    "cowskin",
-    "dons",
-    "dress",
-    "hawk",
-    "job",
-    "losing",
-    "nigerian",
-    "shirt",
-    "spicy",
-    "tie"
-   ],
-   "headline": "After losing his banking job, a Nigerian dons a dress shirt and bow tie to hawk spicy cowskin"
-  },
-  {
-   "at": "2026-12-03T14:36:25.907146+05:00",
-   "words": [
-    "block",
-    "hezbollah",
-    "highway",
-    "lebanese",
-    "night",
-    "second",
-    "supporters",
-    "target",
-    "troops",
-    "unrest"
-   ],
-   "headline": "Hezbollah supporters target Lebanese troops, block highway in second night of unrest"
-  },
-  {
-   "at": "2026-12-03T14:36:26.880683+05:00",
-   "words": [
-    "clouded",
-    "deadlock",
-    "future",
-    "meets",
-    "osce",
-    "switzerland",
-    "ukraine",
-    "war"
-   ],
-   "headline": "OSCE meets in Switzerland with future clouded by Ukraine war deadlock"
-  },
-  {
    "at": "2026-12-03T14:57:07.227184+05:00",
    "words": [
     "britain's",
@@ -22628,6 +22483,32 @@
     "shots"
    ],
    "headline": "Iran's Islamic Revolutionary Guard Corps 'calling the shots' in country: CIA chief"
+  },
+  {
+   "at": "2026-12-07T14:37:37.152400+05:00",
+   "words": [
+    "300",
+    "300m",
+    "admin",
+    "administration",
+    "arch",
+    "construction",
+    "directs",
+    "fund",
+    "makeover",
+    "million",
+    "money",
+    "plans",
+    "president's",
+    "projects",
+    "redirects",
+    "settlement",
+    "tiktok",
+    "trump",
+    "use",
+    "washington"
+   ],
+   "headline": "Trump administration directs TikTok settlement money to Washington construction projects: Reports"
   }
  ],
  "published": [
@@ -24052,6 +23933,10 @@
   {
    "at": "2026-12-07T12:49:21.282845+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Heel_Stone.jpg"
+  },
+  {
+   "at": "2026-12-07T14:38:03.834810+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_after_sunset.jpg"
   }
  ],
  "drip_until": "2026-12-07T14:52:15.424422+05:00",
