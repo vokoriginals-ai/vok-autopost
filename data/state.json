@@ -2,144 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T17:11:16.622538+05:00",
-   "words": [
-    "accident",
-    "accidental",
-    "arabia",
-    "error",
-    "exercise",
-    "injured",
-    "killed",
-    "military",
-    "officers",
-    "others",
-    "saudi",
-    "several",
-    "syrian",
-    "training"
-   ],
-   "headline": "Several Syrian military officers killed, others injured in 'accidental error’ during training in Saudi Arabia"
-  },
-  {
-   "at": "2026-12-03T17:11:18.577190+05:00",
-   "words": [
-    "agency",
-    "drought",
-    "effects",
-    "floods",
-    "forecasts",
-    "last",
-    "march",
-    "spur",
-    "through",
-    "weather"
-   ],
-   "headline": "UN weather agency forecasts El Niño to last through March as effects spur drought and floods"
-  },
-  {
-   "at": "2026-12-03T17:11:22.628473+05:00",
-   "words": [
-    "america",
-    "art",
-    "collaboration",
-    "great",
-    "inside",
-    "loro",
-    "museums",
-    "one",
-    "piana",
-    "unexpected"
-   ],
-   "headline": "Inside Loro Piana’s unexpected collaboration with one of America’s great art museums"
-  },
-  {
-   "at": "2026-12-03T17:11:28.478204+05:00",
-   "words": [
-    "europe's",
-    "further",
-    "mainstream",
-    "politics",
-    "right",
-    "shifting"
-   ],
-   "headline": "Why Europe's mainstream politics is shifting further to the right"
-  },
-  {
-   "at": "2026-12-03T17:11:32.667182+05:00",
-   "words": [
-    "arrested",
-    "child",
-    "diplomat",
-    "iraqi",
-    "solicitation",
-    "sting",
-    "texas"
-   ],
-   "headline": "Iraqi diplomat arrested in child solicitation sting in Texas"
-  },
-  {
-   "at": "2026-12-03T17:11:33.628011+05:00",
-   "words": [
-    "bitcoin",
-    "call",
-    "encryption",
-    "hits",
-    "low",
-    "month"
-   ],
-   "headline": "Bitcoin hits 34-month low after AI encryption call"
-  },
-  {
-   "at": "2026-12-03T17:11:38.285346+05:00",
-   "words": [
-    "7bn",
-    "announcing",
-    "bought",
-    "chief",
-    "cyber",
-    "deal",
-    "oracle",
-    "pick",
-    "shares",
-    "trump"
-   ],
-   "headline": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal"
-  },
-  {
-   "at": "2026-12-03T17:12:11.259045+05:00",
-   "words": [
-    "500",
-    "chief",
-    "demilitarization",
-    "deploy",
-    "eventually",
-    "facilitate",
-    "force",
-    "gaza",
-    "rafah",
-    "troops"
-   ],
-   "headline": "Gaza force chief says 500 troops to deploy to Rafah, will eventually 'facilitate demilitarization'"
-  },
-  {
-   "at": "2026-12-03T17:12:15.040286+05:00",
-   "words": [
-    "300",
-    "arabia",
-    "banknote",
-    "coin",
-    "commemorative",
-    "gold",
-    "issue",
-    "purple",
-    "riyal",
-    "saudi",
-    "world"
-   ],
-   "headline": "Saudi Arabia to issue world’s first purple gold coin, commemorative 300-riyal banknote"
-  },
-  {
    "at": "2026-12-03T17:33:30.957478+05:00",
    "words": [
     "allowing",
@@ -23937,6 +23799,14 @@
   {
    "at": "2026-12-07T16:11:11.643576+05:00",
    "page": "library:baghaei-1.png"
+  },
+  {
+   "at": "2026-12-07T17:13:56.960253+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Capitol_Christmas_Tree_with_Lights_(55688254965).jpg"
+  },
+  {
+   "at": "2026-12-07T17:13:56.960275+05:00",
+   "page": "https://www.whitehouse.gov/gallery/president-donald-j-trump-tours-the-peoples-house-december-2-2026/#P20261202JB-0561.jpg"
   }
  ],
  "drip_until": "2026-12-07T17:16:41.240656+05:00",
@@ -24014,6 +23884,10 @@
   {
    "at": "2026-12-06T21:14:03.006970+05:00",
    "post": "20261206-1410-princess-diana-iconic-gowns-and"
+  },
+  {
+   "at": "2026-12-07T17:12:04.066201+05:00",
+   "post": "20261207-1437-trump-administration-redirects-300-million"
   }
  ]
 }
