@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "possible Ebola infection",
   "caption": "A traveller returning to Australia from the Democratic Republic of the Congo is being tested for a possible Ebola infection after showing non specific symptoms.\n\nAccording to New South Wales health authorities, the person is in a stable condition and isolated at home while awaiting full test results. Officials stated that the individual was not infectious upon returning to Australia and the risk to the general community remains negligible.\n\nNSW chief health officer Kerry Chant said authorities are also monitoring the household contacts of the person. If confirmed, this would be Australia's first ever case of Ebola.\n\nMeanwhile, the ongoing Ebola outbreak in the DRC is the worst in the country's history with over 12000 confirmed infections and more than 6000 de@ths according to government data.\n\nDo you think international travel restrictions should be tightened during major disease outbreaks? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ebola #Australia #HealthNews\n\n📸 Frankincense Diala / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T05:27+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 398,
   "decided_at": "2026-12-07T05:43+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186886626988633",
+      "post_id": "790959357430859_122186886650988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186886626988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/932451852_122186886632988633_8608341277362396570_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF6JtJdfvMJgVLNHl8JnpfeD5xjuyGyqrYPnGO7IbKqtut4rakyuZJAJx1yteAV6X1GIJ4fXAdGwzxa7KgCsVfl&_nc_ohc=jTiaePlzGN0Q7kNvwF-02bU&_nc_oc=AdrZPCr9B9uql8UVsu3NxdeHSYjecJW649tYTxb_2eOWQY3ew18lMf8N0ozvWHgcp2o&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=3kmMnmplT0ha3-Pur2Wgnw&_nc_tpa=Q5bMBQIpxsekjuFCeHC3GIWiYa7rS55F_mPOinb6EHLi31l3NUiucXluHNKmKAYR_PY30t7TZC1yPq32oQ&oh=00_AQWzEnd5dS1w4RYMJCHUkpNvQyCw4CIUyUKHyyT1NmpTcg&oe=6B1BE9C6"
+    },
+    "instagram": {
+      "media_id": "18224173873342414",
+      "permalink": "https://www.instagram.com/p/DgoNL-CjNod/"
+    },
+    "story": {
+      "media_id": "18651602674002914"
+    }
+  },
+  "published_at": "2026-12-07T06:04+05:00"
 }
