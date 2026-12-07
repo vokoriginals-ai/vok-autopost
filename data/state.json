@@ -2,50 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T16:28:07.630550+05:00",
-   "words": [
-    "bursts",
-    "crashes",
-    "dallas",
-    "flames",
-    "home",
-    "plane",
-    "small",
-    "southeast"
-   ],
-   "headline": "Small plane crashes into home and bursts into flames southeast of Dallas"
-  },
-  {
-   "at": "2026-12-03T16:28:08.656576+05:00",
-   "words": [
-    "history",
-    "israel",
-    "marred",
-    "mend",
-    "nazi",
-    "neo",
-    "spain",
-    "ties",
-    "vox"
-   ],
-   "headline": "Vox could mend Spain’s ties with Israel, but its history is marred by neo-Nazi ties"
-  },
-  {
-   "at": "2026-12-03T16:28:10.282255+05:00",
-   "words": [
-    "290",
-    "draft",
-    "files",
-    "india's",
-    "ipo",
-    "million",
-    "papers",
-    "razorpay",
-    "updated"
-   ],
-   "headline": "India's Razorpay files updated draft papers for $290.4 million IPO"
-  },
-  {
    "at": "2026-12-03T16:48:54.172004+05:00",
    "words": [
     "buy",
@@ -22419,6 +22375,139 @@
     "record"
    ],
    "headline": "GCC banks’ lending hits record $2.6tn in Q3"
+  },
+  {
+   "at": "2026-12-07T16:33:06.229285+05:00",
+   "words": [
+    "attacks",
+    "europe",
+    "financial",
+    "hybrid",
+    "increase",
+    "markets",
+    "plans",
+    "preparing",
+    "russia",
+    "visit",
+    "zelenskyy"
+   ],
+   "headline": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit"
+  },
+  {
+   "at": "2026-12-07T16:33:27.929222+05:00",
+   "words": [
+    "2026",
+    "baroudi",
+    "crowned",
+    "entrepreneur",
+    "lebanon",
+    "meet",
+    "miss",
+    "nour",
+    "old"
+   ],
+   "headline": "Nour Baroudi crowned Miss Lebanon 2026"
+  },
+  {
+   "at": "2026-12-07T16:33:29.294993+05:00",
+   "words": [
+    "call",
+    "capita",
+    "cash",
+    "consulting",
+    "emergency",
+    "fti",
+    "hire",
+    "lenders",
+    "looms"
+   ],
+   "headline": "Capita lenders hire FTI Consulting as emergency cash call looms"
+  },
+  {
+   "at": "2026-12-07T16:33:30.609763+05:00",
+   "words": [
+    "as",
+    "compensated",
+    "embezzlement",
+    "murrell",
+    "peter",
+    "possible",
+    "soon",
+    "victims",
+    "wants"
+   ],
+   "headline": "Peter Murrell wants embezzlement victims to be compensated 'as soon as possible'"
+  },
+  {
+   "at": "2026-12-07T16:33:31.523436+05:00",
+   "words": [
+    "cities",
+    "economic",
+    "explore",
+    "free",
+    "industrial",
+    "investment",
+    "korea",
+    "oman",
+    "prospects",
+    "south",
+    "zones"
+   ],
+   "headline": "Oman, South Korea explore investment prospects in economic, free zones, industrial cities"
+  },
+  {
+   "at": "2026-12-07T16:33:32.964251+05:00",
+   "words": [
+    "000",
+    "2026",
+    "deploys",
+    "evacuates",
+    "firstpost",
+    "flee",
+    "homes",
+    "indonesia",
+    "papua",
+    "riots",
+    "troops"
+   ],
+   "headline": "Papua Riots 2026: 11,000 Flee Homes as Indonesia Deploys Troops & Evacuates | Firstpost Live"
+  },
+  {
+   "at": "2026-12-07T16:34:47.408042+05:00",
+   "words": [
+    "arms",
+    "european",
+    "faster",
+    "firms",
+    "grow",
+    "peers",
+    "shift",
+    "trump",
+    "ukraine"
+   ],
+   "headline": "European arms firms grow faster than US peers after Trump’s Ukraine shift"
+  },
+  {
+   "at": "2026-12-07T16:35:10.422270+05:00",
+   "words": [
+    "africa"
+   ],
+   "headline": "Africa News Reports | Latest News in Africa"
+  },
+  {
+   "at": "2026-12-07T16:35:12.153166+05:00",
+   "words": [
+    "boss",
+    "closer",
+    "firms",
+    "government",
+    "openai",
+    "risks",
+    "security",
+    "ties",
+    "wants"
+   ],
+   "headline": "OpenAI boss says US government wants closer ties with AI firms over security risks"
   }
  ],
  "published": [
