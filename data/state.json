@@ -2,137 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T16:03:36.508216+05:00",
-   "words": [
-    "authorities",
-    "brave",
-    "cargo",
-    "cubans",
-    "goods",
-    "scavenge",
-    "sea",
-    "ship",
-    "sunken"
-   ],
-   "headline": "Cubans brave the sea to scavenge goods from a sunken cargo ship"
-  },
-  {
-   "at": "2026-12-03T16:03:39.720576+05:00",
-   "words": [
-    "assembly",
-    "author",
-    "breaking",
-    "dec",
-    "headlines",
-    "international",
-    "national",
-    "school",
-    "sports",
-    "thought",
-    "today",
-    "top",
-    "world"
-   ],
-   "headline": "Author | World News, Latest and Breaking News, Top International News Today"
-  },
-  {
-   "at": "2026-12-03T16:03:40.589431+05:00",
-   "words": [
-    "between",
-    "human",
-    "humanity",
-    "iran",
-    "saudi",
-    "waves"
-   ],
-   "headline": "Between Saudi humanity and Iran’s human waves"
-  },
-  {
-   "at": "2026-12-03T16:03:42.246480+05:00",
-   "words": [
-    "bulks",
-    "funding",
-    "injection",
-    "loss",
-    "maker",
-    "pill",
-    "weight"
-   ],
-   "headline": "Weight loss pill-maker bulks up with $18.5m funding injection"
-  },
-  {
-   "at": "2026-12-03T16:03:43.273372+05:00",
-   "words": [
-    "aircraft",
-    "bomber",
-    "china",
-    "chinese",
-    "firstpost",
-    "japan",
-    "provokes",
-    "sends"
-   ],
-   "headline": "China 'Provokes' Japan, sends Chinese H-6 Bomber, Y-9 Aircraft Near Japan | Firstpost Live"
-  },
-  {
-   "at": "2026-12-03T16:04:05.801893+05:00",
-   "words": [
-    "architect's",
-    "crystal",
-    "desert",
-    "museum",
-    "shaped",
-    "sun",
-    "vision",
-    "water",
-    "wind",
-    "young"
-   ],
-   "headline": "Desert Crystal: A young architect's vision for a museum shaped by sun, wind and water"
-  },
-  {
-   "at": "2026-12-03T16:04:30.451942+05:00",
-   "words": [
-    "attempt",
-    "build",
-    "country",
-    "dream",
-    "inside",
-    "liber",
-    "liberland"
-   ],
-   "headline": "Liberland or Liber-dream: Inside the attempt to build a new country"
-  },
-  {
-   "at": "2026-12-03T16:04:34.068030+05:00",
-   "words": [
-    "abortions",
-    "carried",
-    "england",
-    "high",
-    "hits",
-    "number",
-    "record",
-    "single",
-    "wales"
-   ],
-   "headline": "Number of abortions carried out in England and Wales in a single year hits record high"
-  },
-  {
-   "at": "2026-12-03T16:04:38.253233+05:00",
-   "words": [
-    "biggest",
-    "decade",
-    "earnings",
-    "seeing",
-    "street",
-    "upgrade",
-    "wall",
-    "wave"
-   ],
-   "headline": "Why Wall Street is seeing its biggest earnings upgrade wave in a decade"
-  },
-  {
    "at": "2026-12-03T16:27:05.049843+05:00",
    "words": [
     "attack",
@@ -22518,6 +22387,75 @@
     "tents"
    ],
    "headline": "Gaza storms damage more than 103,000 tents as hospitals run short of fuel"
+  },
+  {
+   "at": "2026-12-07T16:10:00.743533+05:00",
+   "words": [
+    "accelerate",
+    "climbs",
+    "economy",
+    "growth",
+    "high",
+    "month",
+    "months",
+    "non",
+    "oil",
+    "orders",
+    "pmi",
+    "records",
+    "strongest",
+    "surge",
+    "uae"
+   ],
+   "headline": "UAE non-oil PMI climbs to 32-month high as new orders accelerate"
+  },
+  {
+   "at": "2026-12-07T16:10:01.635967+05:00",
+   "words": [
+    "africa"
+   ],
+   "headline": "Africa News Reports | Latest News in Africa"
+  },
+  {
+   "at": "2026-12-07T16:10:03.227121+05:00",
+   "words": [
+    "300",
+    "abu",
+    "adgm",
+    "assets",
+    "climb",
+    "dhabi's",
+    "funds",
+    "management",
+    "passes"
+   ],
+   "headline": "Abu Dhabi's ADGM passes 300 funds as assets under management climb 50%"
+  },
+  {
+   "at": "2026-12-07T16:10:04.069521+05:00",
+   "words": [
+    "act",
+    "atrocities",
+    "council",
+    "france",
+    "powers",
+    "security",
+    "urges",
+    "wartime"
+   ],
+   "headline": "France urges UN Security Council powers to act against wartime atrocities"
+  },
+  {
+   "at": "2026-12-07T16:11:06.716324+05:00",
+   "words": [
+    "change",
+    "difference",
+    "iran",
+    "israeli",
+    "leadership",
+    "make"
+   ],
+   "headline": "Iran says change in Israeli leadership would make no difference"
   }
  ],
  "published": [
@@ -23958,9 +23896,13 @@
   {
    "at": "2026-12-07T15:43:14.074778+05:00",
    "page": "https://pixabay.com/photos/network-connection-pc-web-address-197299/"
+  },
+  {
+   "at": "2026-12-07T16:11:11.643576+05:00",
+   "page": "library:baghaei-1.png"
   }
  ],
- "drip_until": "2026-12-07T16:22:17.446925+05:00",
+ "drip_until": "2026-12-07T16:28:40.224255+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
