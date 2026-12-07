@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "largest air show",
   "caption": "China opened its biggest air show ever in Zhuhai, showing off advanced military tech like stealth fighters and drones while US Air Force officials looked on. ✈️\n\nAccording to Dawn, Chinese Air Force Commander Wang Gang stated that the air force has entered a new era of capability with more complete weapons and equipment systems.\n\nUS Air Force officials attended the biennial event, marking a rare moment of working level engagement as both nations manage ongoing tensions.\n\nThe massive exhibition also featured robotics, armored vehicles, and aerospace tech alongside major domestic aircraft deals by planemaker COMAC.\n\nAre military displays like this a step toward deterrence or escalation? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ChinaAirShow #MilitaryTech #USChina\n\n📸 乘号同学 / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T01:12+05:00",
@@ -46,5 +46,21 @@
   ],
   "issue": 412,
   "decided_at": "2026-12-08T01:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187012398988633",
+      "post_id": "790959357430859_122187012422988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187012398988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934773147_122187012404988633_4658315381093204051_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFS4CUqKbej7TJF_Y5OpyPFoQcLwbVF1UmhBwvBtUXVSfeaO2UD288gXvKA1wHIm2LtcMOv2wyNvdg-_AWxGrjv&_nc_ohc=VkSTant3fOcQ7kNvwH8_xuh&_nc_oc=AdpU7mOF31cO0bI_uKBoEy-hRLA2H5XDeWIfIOj5FJ6Kgw0DOn6PnUk-qv2An7dGP0U&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=x-2h6bcORc7uF7EQQ-acrQ&_nc_tpa=Q5bMBQImYCosJV3Ji5RxqyczIfSKYNMsZ24-QyeJ7Nx_LNqm_xCFJrclpWyocbAeAbyKq4ptEhze0mL8FA&oh=00_AQWI3gYvDM7uL7oG44aLrnXSMvHxrpaCQeo2KByeyNjIcg&oe=6B1D010A"
+    },
+    "instagram": {
+      "media_id": "18122219624042867",
+      "permalink": "https://www.instagram.com/p/Dgqip4emGh5/"
+    },
+    "story": {
+      "media_id": "17914798863595726"
+    }
+  },
+  "published_at": "2026-12-08T03:50+05:00"
 }
