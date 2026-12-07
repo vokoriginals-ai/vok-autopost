@@ -2,90 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T07:32:04.788009+05:00",
-   "words": [
-    "advice",
-    "hegseth",
-    "museum",
-    "post",
-    "replacing",
-    "seeks",
-    "speak",
-    "trump",
-    "washington"
-   ],
-   "headline": "Trump seeks advice on replacing Hegseth – Washington Post"
-  },
-  {
-   "at": "2026-12-03T07:32:05.650122+05:00",
-   "words": [
-    "cooking",
-    "culture",
-    "life",
-    "plate",
-    "third",
-    "thriving",
-    "uae"
-   ],
-   "headline": "UAE life on a plate: Why third-culture cooking is thriving"
-  },
-  {
-   "at": "2026-12-03T07:32:06.704570+05:00",
-   "words": [
-    "allow",
-    "bills",
-    "classrooms",
-    "commandments",
-    "ohio",
-    "proposed",
-    "religion",
-    "talk",
-    "ten"
-   ],
-   "headline": "Proposed Ohio bills would allow Ten Commandments and more religion talk in classrooms"
-  },
-  {
-   "at": "2026-12-03T07:32:07.638696+05:00",
-   "words": [
-    "daytona",
-    "hours",
-    "january",
-    "race",
-    "verstappen"
-   ],
-   "headline": "Verstappen to race at 24 Hours of Daytona in January"
-  },
-  {
-   "at": "2026-12-03T07:32:08.448646+05:00",
-   "words": [
-    "activated",
-    "alerts",
-    "arabia",
-    "briefly",
-    "danger",
-    "potential",
-    "saudi",
-    "southwestern",
-    "warning"
-   ],
-   "headline": "Warning alerts of potential danger briefly activated in southwestern Saudi Arabia"
-  },
-  {
-   "at": "2026-12-03T07:32:09.637998+05:00",
-   "words": [
-    "flood",
-    "gaza's",
-    "hospital",
-    "khan",
-    "nasser",
-    "parts",
-    "rainwater",
-    "sewage",
-    "younis"
-   ],
-   "headline": "Rainwater, sewage flood parts of Gaza's Nasser Hospital in Khan Younis"
-  },
-  {
    "at": "2026-12-03T07:52:56.731293+05:00",
    "words": [
     "bans",
@@ -22572,6 +22488,91 @@
     "syria"
    ],
    "headline": "Syria steps up camp closures as more displaced families return to homes in Idlib"
+  },
+  {
+   "at": "2026-12-07T07:35:58.372803+05:00",
+   "words": [
+    "decade",
+    "dialogue",
+    "nearly",
+    "pakistan",
+    "political",
+    "resume"
+   ],
+   "headline": "US, Pakistan to resume political dialogue after nearly a decade"
+  },
+  {
+   "at": "2026-12-07T07:36:47.777553+05:00",
+   "words": [
+    "aragchi",
+    "demand",
+    "fall",
+    "government",
+    "iranian",
+    "netanyahu",
+    "small",
+    "too"
+   ],
+   "headline": "Aragchi says Netanyahu 'too small' to demand fall of Iranian government"
+  },
+  {
+   "at": "2026-12-07T07:37:12.593411+05:00",
+   "words": [
+    "agent",
+    "alice",
+    "allegations",
+    "blanche",
+    "chit",
+    "clean",
+    "doj",
+    "foreign",
+    "gives",
+    "huang",
+    "jensen",
+    "probes"
+   ],
+   "headline": "DoJ probes Alice Huang over foreign agent allegations as Blanche gives 'clean-chit' to Jensen"
+  },
+  {
+   "at": "2026-12-07T07:37:13.571459+05:00",
+   "words": [
+    "decision",
+    "fed",
+    "focus",
+    "gold",
+    "high",
+    "retreats",
+    "two"
+   ],
+   "headline": "Gold retreats from over two-week high; Fed decision in focus"
+  },
+  {
+   "at": "2026-12-07T07:37:14.501941+05:00",
+   "words": [
+    "begins",
+    "confidence",
+    "debate",
+    "ministers",
+    "parliament",
+    "thai"
+   ],
+   "headline": "Thai parliament begins no-confidence debate against PM and 17 ministers"
+  },
+  {
+   "at": "2026-12-07T07:37:15.676319+05:00",
+   "words": [
+    "280",
+    "bills",
+    "court",
+    "customer",
+    "dh56",
+    "dubai",
+    "orders",
+    "pay",
+    "phone",
+    "unpaid"
+   ],
+   "headline": "Dubai court orders customer to pay Dh56,280 in unpaid phone bills"
   }
  ],
  "published": [
