@@ -2,7 +2,7 @@
   "headline": "US says F-16 that went down near Hormuz was hit by another US aircraft",
   "label": "NEWS",
   "caption": "The US military says an F-16 fighter jet that went down near the Strait of Hormuz on 4 December was brought down by another American aircraft.\n\nUS Central Command said its preliminary assessment found the pilot had to eject \"due to incorrect targeting by another U.S. aircraft.\" It added that the incident followed multiple drone and missile threats launched by Iran's Revolutionary Guard toward shipping and US forces in the area.\n\nThe pilot was rescued by an unmanned surface vessel and remains in good condition. A full investigation is ongoing. The Pentagon also said it will now use the term \"incorrect targeting\" instead of \"friendly fire.\"\n\nFollow Vok for more stories like this.\n\n📸 U.S. Air Force photo by Richard Gonzales / Wikimedia Commons (Public domain) (file photo)\n\n#Vok #VokOriginals #US #Iran #Hormuz",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "created_at": "2026-12-07T18:38+05:00",
   "decided_at": "2026-12-07T19:00+05:00",
@@ -12,5 +12,21 @@
   ],
   "photo_page": "https://commons.wikimedia.org/wiki/File:Edwards_AFB_provides_aerial_refueling_to_F-16_Block_70_aircrafts_(8332372).jpg",
   "force": true,
-  "note": "missed big story, posted on Saad's request"
+  "note": "missed big story, posted on Saad's request",
+  "result": {
+    "facebook": {
+      "photo_id": "122187009182988633",
+      "post_id": "790959357430859_122187009212988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187009182988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/932400557_122187009194988633_1012565389983213250_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFFp0wxSDyIVICcAJ4gtv-MyHlXdI7SxNjIeVd0jtLE2OQL1NnJcIHTVuoY6FwHpzSeHk_Suxkfi-rV2C12Djm_&_nc_ohc=T-i84jjU5D0Q7kNvwHWiinG&_nc_oc=Adp6Fz_UpfstjL0Gqiz3ShWAK4fGyFEsKkj9NuWnNLGBVh9rSRoCDi2VGE89D-jfr6A&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=t7MaDFjhpG2ZZq_VTZoL1w&_nc_tpa=Q5bMBQLPlGu3LG3EcbVVQMtCJzHy8KRcahNfLc4p_KUaWsy4q0hbfNKMQFVEjObAp-Jd0fxNwnf-VxzYVQ&oh=00_AQXQ4Qd3EmYeyQdi9hOKVGcFFen3j0rTN5k3LQUcGrdX3g&oe=6B1D023B"
+    },
+    "instagram": {
+      "media_id": "18472454494140019",
+      "permalink": "https://www.instagram.com/p/DgqdTCcDhnC/"
+    },
+    "story": {
+      "media_id": "18041044502908286"
+    }
+  },
+  "published_at": "2026-12-08T03:03+05:00"
 }
