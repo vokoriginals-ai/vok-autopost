@@ -2,127 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T13:05:04.634882+05:00",
-   "words": [
-    "last",
-    "march",
-    "nino",
-    "supersized",
-    "until"
-   ],
-   "headline": "Supersized El Nino to last until March"
-  },
-  {
-   "at": "2026-12-03T13:05:05.603995+05:00",
-   "words": [
-    "american",
-    "filmmaker",
-    "legendary",
-    "meeting",
-    "nyc",
-    "spielberg",
-    "steven"
-   ],
-   "headline": "Meeting Legendary American Filmmaker Steven Spielberg in NYC"
-  },
-  {
-   "at": "2026-12-03T13:05:06.719970+05:00",
-   "words": [
-    "breakup",
-    "confirms",
-    "corrects",
-    "ended",
-    "johar",
-    "kapoor",
-    "karan",
-    "khushi",
-    "kwk",
-    "raina",
-    "things",
-    "vedang",
-    "we"
-   ],
-   "headline": "Vedang Raina confirms breakup with Khushi Kapoor, corrects Karan Johar on KWK: 'We ended things'"
-  },
-  {
-   "at": "2026-12-03T13:05:07.502319+05:00",
-   "words": [
-    "boy",
-    "drowns",
-    "five",
-    "gaza",
-    "old",
-    "pool",
-    "southern",
-    "water"
-   ],
-   "headline": "Five-year-old boy drowns in water pool in southern Gaza"
-  },
-  {
-   "at": "2026-12-03T13:05:08.190032+05:00",
-   "words": [
-    "arrived",
-    "championship",
-    "finally",
-    "test",
-    "twenty",
-    "youth"
-   ],
-   "headline": "The youth Test Twenty Championship has finally arrived"
-  },
-  {
-   "at": "2026-12-03T13:05:09.101336+05:00",
-   "words": [
-    "anthropic's",
-    "crack",
-    "encryption",
-    "findings",
-    "maths",
-    "mean"
-   ],
-   "headline": "Can AI crack encryption? What Anthropic's maths findings mean"
-  },
-  {
-   "at": "2026-12-03T13:05:09.983086+05:00",
-   "words": [
-    "christmas",
-    "elf",
-    "films",
-    "indulgence",
-    "long",
-    "old",
-    "weekend"
-   ],
-   "headline": "Elf-indulgence: 13 Christmas films, old and new to watch on the long weekend"
-  },
-  {
-   "at": "2026-12-03T13:05:11.349546+05:00",
-   "words": [
-    "cairo",
-    "countries",
-    "diplomats",
-    "meet",
-    "peace",
-    "push",
-    "sudan"
-   ],
-   "headline": "Diplomats from over 20 countries meet in Cairo to push for peace in Sudan"
-  },
-  {
-   "at": "2026-12-03T13:05:31.049152+05:00",
-   "words": [
-    "authorities",
-    "civil",
-    "danger",
-    "defence",
-    "jazan",
-    "passed",
-    "province",
-    "saudi"
-   ],
-   "headline": "Saudi civil defence authorities say danger has passed in Jazan province"
-  },
-  {
    "at": "2026-12-03T13:26:49.822230+05:00",
    "words": [
     "business",
@@ -22546,7 +22425,8 @@
   "2026-12-07T08:04+05:00",
   "2026-12-07T08:46+05:00",
   "2026-12-07T09:18+05:00",
-  "2026-12-07T12:05+05:00"
+  "2026-12-07T12:05+05:00",
+  "2026-12-07T13:05+05:00"
  ],
  "photos": [
   {
@@ -23874,7 +23754,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Heel_Stone.jpg"
   }
  ],
- "drip_until": "2026-12-07T13:19:46.454914+05:00",
+ "drip_until": "2026-12-07T13:24:57.354954+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",

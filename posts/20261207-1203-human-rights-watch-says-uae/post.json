@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "trained Colombian mercenaries",
   "caption": "New findings reveal the scale of foreign involvement in the ongoing conflict in Sudan. 🌍\n\nAccording to Human Rights Watch, the United Arab Emirates trained and instructed Colombian mercenaries alongside members of the Rapid Support Forces during the civil war in Sudan.\n\nThe report highlights how foreign fighters and external backing have further intensified the devastating conflict and humanitarian crisis in the country.\n\nThe UAE has previously denied allegations of military involvement and weapon supplies to the Rapid Support Forces.\n\nWhat does this mean for international accountability in Sudan and the wider region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #SudanWar #UAE #HumanRightsWatch\n\n📸 Henry Wilkins/VOA / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T12:03+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 403,
   "decided_at": "2026-12-07T12:21+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186922626988633",
+      "post_id": "790959357430859_122186922656988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186922626988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932531804_122186922638988633_4943514933443330774_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE73gNXeFnrVprg2wZrSB9YsXKDYJo6V3OxcoNgmjpXc5Tl1XkijBryZgfjZbkOLqUge_kvM003CRuLXJqid8dt&_nc_ohc=xcMhNAgehI8Q7kNvwFnDa_U&_nc_oc=AdpBatY-kj9J0Hle3spCo1nO8zHCF3sfTHVRkaiOa0RE6CHoSECB560cjJGpEoSD7sY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=1oaIA7rPbYVezKVedbJAkw&_nc_tpa=Q5bMBQIb1Zhljg9T2Z2NjGvV4L0aUokA4_iONxa5GqGj_dCSRBCu1snJoETWqsJ6pR1xjFH9ZJOEyGho5w&oh=00_AQX3BazEIb9P33K_x289FrhwnsCdpAvxc0AMLIA0q0h68A&oe=6B1C4916"
+    },
+    "instagram": {
+      "media_id": "17886059016534402",
+      "permalink": "https://www.instagram.com/p/Dgo9YHlDDRI/"
+    },
+    "story": {
+      "media_id": "18129526168927291"
+    }
+  },
+  "published_at": "2026-12-07T13:05+05:00"
 }
