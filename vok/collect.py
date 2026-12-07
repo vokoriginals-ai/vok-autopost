@@ -167,7 +167,10 @@ def is_sports(text: str) -> bool:
     return bool(SPORTS_STRONG.search(text)) or len(set(m.lower() for m in SPORTS_WEAK.findall(text))) >= 2
 
 
-def top_stories(cfg: dict, seen: list[list[str]], limit: int) -> list[dict]:
+def top_stories(cfg: dict, seen: list[list[str]], limit: int, soft_seen: list[list[str]] | None = None) -> list[dict]:
+    """seen: always blocks (last 12 h + VOK's own posts). soft_seen (12 to 48 h old) blocks only
+    smaller stories: a new development carried by 4+ outlets gets through (missed: Eisenkot, 7 Dec)."""
+    soft_seen = soft_seen or []
     groups = cluster(fetch(cfg["feeds"], cfg["story_max_age_hours"]))
     picked = []
     trusted = set(cfg.get("trusted_sources", []))
@@ -178,7 +181,7 @@ def top_stories(cfg: dict, seen: list[list[str]], limit: int) -> list[dict]:
             title = g["items"][0]["title"]
             if cfg.get("allow_single_trusted", True) and trusted & set(g["sources"]) \
                     and len(title.split()) >= 7 and not re.search(r"^(opinion|analysis|comment|the news feed)|\?$|\u2018|'.*'\.", title, re.I) \
-                    and not overlaps(g["words"], seen) \
+                    and not overlaps(g["words"], seen) and not overlaps(g["words"], soft_seen) \
                     and not any(is_sports(it["title"]) for it in g["items"][:3]):
                 g["trusted"] = sorted(trusted & set(g["sources"]))
                 singles.append(g)
@@ -188,6 +191,8 @@ def top_stories(cfg: dict, seen: list[list[str]], limit: int) -> list[dict]:
         g["trusted"] = sorted(trusted & set(g["sources"]))
         g["score"] += 2 * len(g["trusted"])
         if overlaps(g["words"], seen):
+            continue
+        if overlaps(g["words"], soft_seen) and len(g["sources"]) < 4:
             continue
         if any(is_sports(it["title"]) for it in g["items"][:3]):
             print(f"skip sports: {g['items'][0]['title'][:70]}")

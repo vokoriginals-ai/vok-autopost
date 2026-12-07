@@ -46,14 +46,16 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
         breaking_only, room = True, 2
 
     recent = (now() - timedelta(days=2)).isoformat()
-    seen = [s["words"] for s in st["seen"] if s.get("at", "") >= recent]
+    last12 = (now() - timedelta(hours=12)).isoformat()
+    seen = [s["words"] for s in st["seen"] if s.get("at", "") >= last12]
+    soft_seen = [s["words"] for s in st["seen"] if recent <= s.get("at", "") < last12]
     # stories VOK already posted (by anyone on the team) count as seen
     try:
         from vok.publish import recent_vok_posts
         seen += recent_vok_posts()
     except Exception as e:
         print(f"couldn't read VOK's recent posts: {str(e)[:100]}")
-    stories = collect.top_stories(cfg, seen, limit=room * 3)
+    stories = collect.top_stories(cfg, seen, limit=room * 3, soft_seen=soft_seen)
     print(f"{len(stories)} candidate stories, room for {room}")
 
     if gh.enabled():
