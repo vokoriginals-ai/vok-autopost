@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "eve of the",
   "caption": "OpenAI CEO Sam Altman says humanity is on the eve of the singularity. 🤖\n\nAccording to Al Jazeera, Altman said in a podcast interview that technology is accelerating so rapidly that it will soon exceed human control or comprehension.\n\nHe predicted that future generations will enjoy a dramatically improved quality of life and invent things like nanobots and space elevators.\n\nAltman also addressed security concerns after OpenAI and Anthropic disclosed weaknesses in cryptography standards that underpin internet security.\n\nAccording to Al Jazeera, the US government will be involved in regulating cryptography research at frontier labs to manage the risks.\n\nWould you trust artificial intelligence with your life choices? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #OpenAI #SamAltman #ArtificialIntelligence\n\n📸 LoboStudioHamburg / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T15:43+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 409,
   "decided_at": "2026-12-07T16:02+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186941460988633",
+      "post_id": "790959357430859_122186941484988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186941460988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/933121725_122186941466988633_3493464819791679915_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGI1s5SR-AwidLbLye47ICc_cBNf7TbpMr9wE1_tNukyvEhLR6KxnzKW6r1hwDHjx5-7infEimCnNa7WSNIWUkK&_nc_ohc=RW--sN4LFoAQ7kNvwEdQhDf&_nc_oc=Adq3HSM891jdX7s-UUht1XkmRTjbmQEYeqJwSTxrd396aANiKdmHrZqvfXHmE0yz6Tc&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=nCTDxk2gfk9-I8I-G5USng&_nc_tpa=Q5bMBQLl4c0FF2WS2HILOgCRdClhTTU1SQ78oBUsTFdv8OjD2fzwIhK1rPY0a0QmTHFUJ56ItjxIQ1gXJw&oh=00_AQUNvcrvvB6ZCo395ES1oDT9SKy8307zaRBJIvagKBGfvg&oe=6B1C8922"
+    },
+    "instagram": {
+      "media_id": "18100249067663616",
+      "permalink": "https://www.instagram.com/p/Dgpa4XxpQPZ/"
+    },
+    "story": {
+      "media_id": "18098604887163305"
+    }
+  },
+  "published_at": "2026-12-07T17:22+05:00"
 }
