@@ -2,7 +2,7 @@
   "headline": "Houthis hit Riyadh's Al Faisaliah Tower and a power plant on Farasan Island",
   "label": "NEWS",
   "caption": "Yemen's Houthis struck the landmark Al Faisaliah Tower in the heart of Riyadh on Sunday, followed by an attack on a power plant on Saudi Arabia's Farasan Island in the Red Sea.\n\nSaudi officials and the Saudi led coalition said no one was injured in either attack. The blast at the tower was heard across the city centre, and police cordoned off the area, according to Reuters.\n\nHouthi military spokesman Yahya Saree said the attack was a response to Saudi strikes in Yemen. It was the second strike on a Riyadh high rise in a matter of days.\n\nDo you think the Houthi attacks on Saudi cities will escalate further? 👇\n\nFollow Vok for more stories like this.\n\n📸 Hamza A. Durrani / Wikimedia Commons (CC BY-SA 4.0)\n\n#Vok #VokOriginals #SaudiArabia #Riyadh #Houthis",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "created_at": "2026-12-07T18:38+05:00",
   "decided_at": "2026-12-07T19:00+05:00",
@@ -12,5 +12,21 @@
   ],
   "photo_page": "https://commons.wikimedia.org/wiki/File:Al_Faisaliah_Hotel_Riyadh,_2023.jpeg",
   "force": true,
-  "note": "missed big story, posted on Saad's request"
+  "note": "missed big story, posted on Saad's request",
+  "result": {
+    "facebook": {
+      "photo_id": "122187004478988633",
+      "post_id": "790959357430859_122187004502988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187004478988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934379787_122187004484988633_8579447098863832896_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFFZrDjOIdiKRjJi-0bhbhd1WMc2aq0b_rVYxzZqrRv-vkliTcK7O6XbUqch3srWFRaSQq88cFWk2_dv5E9keUJ&_nc_ohc=BmVbGLX5eYAQ7kNvwHu8uFK&_nc_oc=AdpuQJZtl2N3G1ZwtWHZEP2Hd4IClW9pAEb_BHu5XydHzo6VTKOH6Ll-FRWcA-wNYzk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=DbABxrSV-gQbBoGUPjJ_iA&_nc_tpa=Q5bMBQIxSSUoAbHFtfvV6Cqu3uol9OCj4bfz3X_y_y9WN4JN2oSGfBo5jNxiarb73v4M4tpK1zUMH7T_xg&oh=00_AQX9P6KqI_eoJVg4MuMzj7tgq-Tmy0u-RGEqehPNkiDH1g&oe=6B1CD311"
+    },
+    "instagram": {
+      "media_id": "18139365203509050",
+      "permalink": "https://www.instagram.com/p/DgqU5NhD9v0/"
+    },
+    "story": {
+      "media_id": "18132828718911853"
+    }
+  },
+  "published_at": "2026-12-08T01:49+05:00"
 }
