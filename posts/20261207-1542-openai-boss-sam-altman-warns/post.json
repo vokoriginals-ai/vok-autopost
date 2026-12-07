@@ -1,0 +1,38 @@
+{
+  "headline": "OpenAI boss Sam Altman warns humanity is on the eve of the technological singularity",
+  "label": "NEWS",
+  "highlight": "eve of the",
+  "caption": "OpenAI CEO Sam Altman says humanity is on the eve of the singularity. 🤖\n\nAccording to Al Jazeera, Altman said in a podcast interview that technology is accelerating so rapidly that it will soon exceed human control or comprehension.\n\nHe predicted that future generations will enjoy a dramatically improved quality of life and invent things like nanobots and space elevators.\n\nAltman also addressed security concerns after OpenAI and Anthropic disclosed weaknesses in cryptography standards that underpin internet security.\n\nAccording to Al Jazeera, the US government will be involved in regulating cryptography research at frontier labs to manage the risks.\n\nWould you trust artificial intelligence with your life choices? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #OpenAI #SamAltman #ArtificialIntelligence\n\n📸 LoboStudioHamburg / Pixabay",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-07T15:43+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "LoboStudioHamburg / Pixabay",
+  "photo_page": "https://pixabay.com/photos/network-connection-pc-web-address-197299/",
+  "photo_sharpness": 399.6,
+  "photo_queries": {
+    "person": "Sam Altman",
+    "event": [
+      "Sam Altman OpenAI",
+      "artificial intelligence technology"
+    ],
+    "ideas": [
+      "server room digital data",
+      "futuristic glowing network code",
+      "futuristic city skyline at night"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "Anadolu"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUZCT3dEb25peXVacnZRcW9LeVZJcUFmZlIwWGg3aWRVNGVOZmtOY3dQSVM2QV9UZDFndm0yNjFWZ0VMeTFoS281UlduMFZtckt0aURHR0dqQXFJcTNQZU92bUhtRVdWVklCQWZ2cnNMVC1ERDNOT0JTSmxOYmlXM09oZTlyTTlCVnpXbzR4YnNKLWlYd01XOENOU2pVLXFjQjBzaG92MmhuemkyNEhYbDhOZWRDMVZYd0pJUjl0RXVva2dEZUQtVDR2WlI?oc=5",
+    "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss"
+  ],
+  "issue": 409
+}

@@ -2,135 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T15:42:05.253450+05:00",
-   "words": [
-    "deeper",
-    "defence",
-    "growth",
-    "india",
-    "indonesia",
-    "medicine",
-    "seeks",
-    "space",
-    "ties"
-   ],
-   "headline": "Indonesia seeks deeper ties with India in Defence AI, space and medicine for growth"
-  },
-  {
-   "at": "2026-12-03T15:42:12.119404+05:00",
-   "words": [
-    "armenia",
-    "borders",
-    "guards",
-    "iran",
-    "rkiye",
-    "russian",
-    "security",
-    "take"
-   ],
-   "headline": "Armenia to take over security on borders with Türkiye, Iran from Russian guards"
-  },
-  {
-   "at": "2026-12-03T15:42:31.439995+05:00",
-   "words": [
-    "attacks",
-    "crisis",
-    "growing",
-    "highlight",
-    "houthi",
-    "legitimacy"
-   ],
-   "headline": "Houthi attacks highlight UN’s growing legitimacy crisis"
-  },
-  {
-   "at": "2026-12-03T15:42:33.457204+05:00",
-   "words": [
-    "000",
-    "500",
-    "abuse",
-    "cases",
-    "cctv",
-    "government",
-    "launches",
-    "nurseries",
-    "trial"
-   ],
-   "headline": "Government launches £500,000 CCTV trial in nurseries after abuse cases"
-  },
-  {
-   "at": "2026-12-03T15:42:36.301502+05:00",
-   "words": [
-    "100",
-    "across",
-    "budapest's",
-    "city",
-    "dancers",
-    "glide",
-    "ice",
-    "love",
-    "marks",
-    "old",
-    "park",
-    "rink"
-   ],
-   "headline": "Ice Love: 80-year-old ice dancers glide across Budapest's City Park rink as it marks 100 years"
-  },
-  {
-   "at": "2026-12-03T15:42:37.839666+05:00",
-   "words": [
-    "gallery",
-    "india",
-    "page"
-   ],
-   "headline": "More From India Gallery - Page 22"
-  },
-  {
-   "at": "2026-12-03T15:42:39.622432+05:00",
-   "words": [
-    "brought",
-    "indians",
-    "love",
-    "pakistani",
-    "pakistanis",
-    "song",
-    "together"
-   ],
-   "headline": "How a Pakistani love song brought Indians and Pakistanis together"
-  },
-  {
-   "at": "2026-12-03T15:42:45.867763+05:00",
-   "words": [
-    "accuses",
-    "back",
-    "baghaei",
-    "bessent",
-    "bunkers",
-    "comparison",
-    "hiding",
-    "hits",
-    "iran",
-    "leaders",
-    "nazi"
-   ],
-   "headline": "Bessent hits back at Baghaei over Nazi comparison, accuses Iran’s leaders of hiding in 'bunkers'"
-  },
-  {
-   "at": "2026-12-03T15:42:46.680680+05:00",
-   "words": [
-    "avengers",
-    "changing",
-    "don't",
-    "doomsday",
-    "ending",
-    "keeps",
-    "know",
-    "pascal",
-    "pedro",
-    "we"
-   ],
-   "headline": "Avengers Doomsday ending keeps changing, says Pedro Pascal: 'We don't know'"
-  },
-  {
    "at": "2026-12-03T16:03:36.508216+05:00",
    "words": [
     "authorities",
@@ -22524,6 +22395,23 @@
     "turkish"
    ],
    "headline": "Turkish defense giant Aselsan expands export reach to 100 countries"
+  },
+  {
+   "at": "2026-12-07T15:42:45.168230+05:00",
+   "words": [
+    "advances",
+    "altman",
+    "ceo",
+    "eve",
+    "humanity",
+    "openai",
+    "rapid",
+    "risks",
+    "sam",
+    "singularity",
+    "warns"
+   ],
+   "headline": "OpenAI CEO says humanity on 'eve of singularity,' warns of risks from rapid AI advances"
   }
  ],
  "published": [
@@ -23960,6 +23848,10 @@
   {
    "at": "2026-12-07T14:38:48.912573+05:00",
    "page": "library:pezeshkian-2.png"
+  },
+  {
+   "at": "2026-12-07T15:43:14.074778+05:00",
+   "page": "https://pixabay.com/photos/network-connection-pc-web-address-197299/"
   }
  ],
  "drip_until": "2026-12-07T15:57:22.356775+05:00",
