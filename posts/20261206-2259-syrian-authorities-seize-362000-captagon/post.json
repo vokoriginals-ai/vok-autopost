@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "362000 captagon pills",
   "caption": "Syrian authorities intercepted a major dr*g smuggling operation at the border. \n\nAccording to Arab News, security forces seized 362000 captagon pills that were being smuggled into the country from Lebanon. \n\nThe illegal shipment adds to ongoing regional concerns regarding dr*g trafficking networks operating across the border. Further investigations are underway to identify those responsible for the transport.\n\nHow should governments tackle the cross border dr*g trade in the region? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Lebanon #Captagon\n\n📸 Vikiçizer / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-06T22:59+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 394,
   "decided_at": "2026-12-06T23:16+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186897462988633",
+      "post_id": "790959357430859_122186897486988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186897462988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/934750335_122186897468988633_2446178956950942336_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFJVwoaaWViiu4EbDMJSbv-0hJm1SSd1yHSEmbVJJ3XIROQxQOgWXvy0usviRVqm2uU-b7nwIoUprqi7mtLjyZz&_nc_ohc=x73s1cAG3bUQ7kNvwEtjoSk&_nc_oc=AdpIENMnpTZVPyC_bHVxsXP5KZskS3clS5okMZl3QVbLHtjWazPwtYi3R2Hemz9MPCw&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=_LzgIfUOdkGCs4hInD7jvg&_nc_tpa=Q5bMBQJvXl2ZhsA64swohUpSh8hbNrJ-yaPAP_79dqjxMPiTU-hwB_2OSYcdmZ_SqcQmS2wXL3KuvHb2aQ&oh=00_AQVb9Hl5KcTVsBW88bFxKhV3q658wH-XWg783S0dkRfBHQ&oe=6B1BE552"
+    },
+    "instagram": {
+      "media_id": "17979393024152915",
+      "permalink": "https://www.instagram.com/p/Dgoa7U4jPGF/"
+    },
+    "story": {
+      "media_id": "17929805637199938"
+    }
+  },
+  "published_at": "2026-12-07T08:04+05:00"
 }
