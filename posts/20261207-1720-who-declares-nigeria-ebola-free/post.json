@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "free of Ebola",
   "caption": "Nigeria is officially free of Ebola after completing a 42 day monitoring period with zero new secondary infections 🦠\n\nAccording to the World Health Organization, the country successfully contained the virus following a swift public health response and contact tracing.\n\nWHO chief Dr Tedros Adhanom Ghebreyesus congratulated the government and frontline health workers during a global ministerial conference in Abuja.\n\nHealth Minister Muhammad Ali Pate announced the end of the outbreak, noting that the single confirmed case was a 42 year old Ugandan woman who arrived in October and was later evacuated to Switzerland.\n\nAll 62 identified contacts successfully completed their monitoring period without any further infections.\n\nWould you travel internationally during a regional health scare? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Nigeria #Ebola #WHO\n\n📸 CDC Global / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T17:21+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 411,
   "decided_at": "2026-12-07T17:38+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186999456988633",
+      "post_id": "790959357430859_122186999480988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186999456988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937569025_122186999462988633_4844505670458068138_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHsbc2Gb6h03Kn7j60lFFZe4MP8_9FoGwfgw_z_0WgbB2gD6wwkeV9RAA1eXu_Ia3qtpZC_booY2uI1qAHdrnwZ&_nc_ohc=YdNtxAzOQhwQ7kNvwGYxald&_nc_oc=AdppDXbLCk4rp0HlF4GXQ2PhtIUevgQeL8rS2T-uFUgAPoP1oILbtkIzBKAaHgu9yd0&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=S-BORliOGcVhyXF0xutwXA&_nc_tpa=Q5bMBQKtIlS-tWtWvaw39QVBzZfSx5dRRFIDoeBV0_LALu96CbAvr_-mSZtAyL1HreXjYiVos29-1ZBHSQ&oh=00_AQWDqgB6xTfmYs_X9eqWzzJghCujBYoI7s0nWjz3Gs1r6w&oe=6B1CCE49"
+    },
+    "instagram": {
+      "media_id": "18112518416193742",
+      "permalink": "https://www.instagram.com/p/DgqN7PqDVw-/"
+    },
+    "story": {
+      "media_id": "18016890168002385"
+    }
+  },
+  "published_at": "2026-12-08T00:48+05:00"
 }
