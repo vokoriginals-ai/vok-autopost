@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demanding justice",
   "caption": "Thousands of New Yorkers marched across the Brooklyn Bridge demanding justice for Liang Jie Cai.\n\nThe 42 year old Chinese immigrant chef d!ed in hospital after being attacked by three young people on a New York subway train and platform in November according to the BBC.\n\nTwo teenagers and a 12 year old have been arrested and face charges including attempted m*rder and ass@ult following the incident.\n\nLocal leaders and the Chinese consulate have urged authorities to punish the perpetrators and investigate the attack as a hate crime.\n\nWould hate crime laws help protect vulnerable workers more effectively today? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #NewYork #SubwayAttack #JusticeForLiang\n\n📸 Robert Hösle / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T14:38+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 408
+  "issue": 408,
+  "decided_at": "2026-12-07T14:54+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
