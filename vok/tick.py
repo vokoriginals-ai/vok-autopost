@@ -109,6 +109,12 @@ def auto_approve(cfg: dict) -> None:
                 gh.close(meta["issue"], f"⏱️ No reply in {wait} min, so it was approved automatically.")
 
 
+def _dt(v: str) -> datetime:
+    """Read a stored time; times saved without a zone are PKT."""
+    d = datetime.fromisoformat(v)
+    return d if d.tzinfo else d.replace(tzinfo=now().tzinfo)
+
+
 def expire_old() -> None:
     t = now()
     for folder, meta in all_posts():
@@ -116,7 +122,7 @@ def expire_old() -> None:
         stamp = meta.get("decided_at") or meta.get("created_at")
         if status not in ("pending", "approved", "needs_photo") or not stamp:
             continue
-        age_h = (t - datetime.fromisoformat(stamp)).total_seconds() / 3600
+        age_h = (t - _dt(stamp)).total_seconds() / 3600
         if (status in ("pending", "needs_photo") and age_h > PENDING_MAX_H) or \
            (status == "approved" and age_h > APPROVED_MAX_H):
             meta["status"] = "expired"
@@ -143,7 +149,7 @@ def publish_next(cfg: dict, st: dict) -> bool:
         return True
     breaking = any(int(m.get("priority", 1)) >= 3 for _, m in all_posts() if m.get("status") == "approved")
     if times:
-        last = datetime.fromisoformat(max(times))
+        last = _dt(max(times))
         gap = 10 if breaking else cfg["min_minutes_between_posts"]
         if (t - last) < timedelta(minutes=gap):
             print("too soon after the last post")
@@ -151,7 +157,7 @@ def publish_next(cfg: dict, st: dict) -> bool:
 
     queue = [(f, m) for f, m in all_posts()
              if m.get("status") == "approved" and (f / "render.jpg").exists()
-             and (not m.get("publish_at") or datetime.fromisoformat(m["publish_at"]) <= t)]
+             and (not m.get("publish_at") or _dt(m["publish_at"]) <= t)]
     if not queue:
         print("nothing approved to publish")
         return True
