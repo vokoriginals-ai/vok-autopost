@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "first images",
   "caption": "Nasa is ready to reveal the first panoramic views of the universe from its new space telescope. 🔭\n\nAccording to Dawn, the Nancy Grace Roman Space Telescope launched in August to create an unprecedented map of the cosmos and help scientists explore dark energy and dark matter.\n\nThe observatory surveys vast swaths of the sky from a vantage point 1.5 million kilometres from Earth and works in tandem with other observatories like the James Webb Space Telescope.\n\nNasa is inviting the public to go online and claim a corner of the universe by selecting a pixel from one of the first images to receive a digital trading card.\n\nThe telescope aims to discover thousands of exoplanets and tens of thousands of supernovae while looking back in time to study the distant past of the universe.\n\nWould you claim a pixel of the universe to get a digital trading card? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Nasa #SpaceTelescope #ScienceNews\n\n📸 ESO/M.-R. Cioni et al. / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-07T12:04+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.dawn.com/news/2049626/nasa-to-unveil-first-images-from-new-wide-eyed-space-telescope"
   ],
-  "issue": 404
+  "issue": 404,
+  "decided_at": "2026-12-07T12:21+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
