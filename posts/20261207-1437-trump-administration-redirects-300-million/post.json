@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "300 million dollars",
   "caption": "The US administration is redirecting settlement money for local projects. 🏗️\n\nAccording to reports from Anadolu, Firstpost and i24NEWS, the Trump administration plans to use 300 million dollars from a TikTok settlement to fund Washington construction projects and a presidential arch.\n\nThe funds are reportedly being directed toward a complete Washington makeover.\n\nWhat do you think about using tech settlement funds for city construction projects? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #TikTok #Washington #DonaldTrump\n\n📸 Jackson Lanier / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T14:38+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 407,
   "decided_at": "2026-12-07T14:54+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186932208988633",
+      "post_id": "790959357430859_122186932232988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186932208988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/933473664_122186932214988633_1073211328292934295_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeENv5VVjEK-cc457PwkkgFpzTLfgARuiN_NMt-ABG6I39LlK8kCXXm7uA_10b5XXnhj670h-8FTI1Qiwgx1ABBU&_nc_ohc=JFEsS2ILCusQ7kNvwHk-n39&_nc_oc=Adpqpgm--6WGpH2NxnDNUgf9WgsKNyAnxB_dpmB5_Rmrxie2cZisA-6uCAbtVwi2jZo&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=UPZ9gkWgmG5Cj_5XBp7sew&_nc_tpa=Q5bMBQJHmtJjOIrTlobPOXBlyYVnDM67ZkM0KzEIHs29udduV7d8SrumwKP-xiULg2Sa7LOf2yG65qMe7w&oh=00_AQWgwEPf5V9A0HATSkfB-BXbZhEd29gLmkJuYklqrAr6cA&oe=6B1C5DA6"
+    },
+    "instagram": {
+      "media_id": "18116293970238234",
+      "permalink": "https://www.instagram.com/p/DgpLAfclF7i/"
+    },
+    "story": {
+      "media_id": "17947445478379760"
+    }
+  },
+  "published_at": "2026-12-07T15:04+05:00"
 }
