@@ -2,50 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T01:39:00.308151+05:00",
-   "words": [
-    "author",
-    "book",
-    "claiming",
-    "claims",
-    "controlled",
-    "fund",
-    "jared",
-    "kushner",
-    "publisher",
-    "saudi",
-    "slush",
-    "sues"
-   ],
-   "headline": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’"
-  },
-  {
-   "at": "2026-12-04T01:39:01.277207+05:00",
-   "words": [
-    "alarmed",
-    "chief",
-    "flooding",
-    "gaza",
-    "israel",
-    "let",
-    "supplies",
-    "urges"
-   ],
-   "headline": "UN chief ‘alarmed’ by Gaza flooding, urges Israel to let in supplies"
-  },
-  {
-   "at": "2026-12-04T01:39:02.481570+05:00",
-   "words": [
-    "accident",
-    "jordan",
-    "killed",
-    "soldiers",
-    "two",
-    "vehicle"
-   ],
-   "headline": "Two US soldiers killed in vehicle accident in Jordan"
-  },
-  {
    "at": "2026-12-04T01:39:44.455006+05:00",
    "words": [
     "attacks",
@@ -22045,7 +22001,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_gate_to_freedom,_inside_the_Breendonk_concentration_camp,_a_former_nazi_prison_in_Belgium.jpg"
   }
  ],
- "drip_until": "2026-12-08T01:54:18.710370+05:00",
+ "drip_until": "2026-12-08T01:59:28.529445+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
