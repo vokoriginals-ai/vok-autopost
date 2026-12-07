@@ -2,36 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T04:37:44.249776+05:00",
-   "words": [
-    "bomb",
-    "carolina",
-    "central",
-    "closed",
-    "islamic",
-    "mosques",
-    "north",
-    "schools",
-    "statewide",
-    "threat"
-   ],
-   "headline": "Mosques, Islamic schools in central North Carolina closed after statewide bomb threat"
-  },
-  {
-   "at": "2026-12-04T04:37:46.186168+05:00",
-   "words": [
-    "comments",
-    "grace",
-    "murdoch",
-    "nephew's",
-    "rape",
-    "resignation",
-    "tame",
-    "vindication"
-   ],
-   "headline": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'"
-  },
-  {
    "at": "2026-12-04T04:59:33.021355+05:00",
    "words": [
     "bitcoin",
@@ -21636,7 +21606,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:New_HQ_NATO_7.jpg"
   }
  ],
- "drip_until": "2026-12-08T04:57:08.767908+05:00",
+ "drip_until": "2026-12-08T05:02:47.270736+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
