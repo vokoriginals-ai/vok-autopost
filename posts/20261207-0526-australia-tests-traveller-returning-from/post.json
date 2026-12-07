@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "possible Ebola infection",
   "caption": "A traveller returning to Australia from the Democratic Republic of the Congo is being tested for a possible Ebola infection after showing non specific symptoms.\n\nAccording to New South Wales health authorities, the person is in a stable condition and isolated at home while awaiting full test results. Officials stated that the individual was not infectious upon returning to Australia and the risk to the general community remains negligible.\n\nNSW chief health officer Kerry Chant said authorities are also monitoring the household contacts of the person. If confirmed, this would be Australia's first ever case of Ebola.\n\nMeanwhile, the ongoing Ebola outbreak in the DRC is the worst in the country's history with over 12000 confirmed infections and more than 6000 de@ths according to government data.\n\nDo you think international travel restrictions should be tightened during major disease outbreaks? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ebola #Australia #HealthNews\n\n📸 Frankincense Diala / Wikimedia Commons (CC0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T05:27+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"
   ],
-  "issue": 398
+  "issue": 398,
+  "decided_at": "2026-12-07T05:43+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
