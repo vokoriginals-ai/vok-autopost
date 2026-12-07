@@ -2,125 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T14:57:07.227184+05:00",
-   "words": [
-    "britain's",
-    "cover",
-    "greatest",
-    "i'd",
-    "never",
-    "photographer",
-    "today",
-    "war"
-   ],
-   "headline": "Britain's greatest war photographer: Why I'd never cover a war today"
-  },
-  {
-   "at": "2026-12-03T14:57:08.153645+05:00",
-   "words": [
-    "around",
-    "fighting",
-    "highest",
-    "hormuz",
-    "intensity",
-    "iran",
-    "reach",
-    "since",
-    "summer"
-   ],
-   "headline": "US-Iran fighting around Hormuz said to reach highest intensity since summer"
-  },
-  {
-   "at": "2026-12-03T14:57:29.846494+05:00",
-   "words": [
-    "higher",
-    "inquiry",
-    "mostly",
-    "nvidia",
-    "stocks",
-    "widens",
-    "world"
-   ],
-   "headline": "World stocks are mostly higher as the Nvidia inquiry widens in the US"
-  },
-  {
-   "at": "2026-12-03T14:57:30.855468+05:00",
-   "words": [
-    "court",
-    "five",
-    "jail",
-    "korea",
-    "lady",
-    "south",
-    "term",
-    "upholds"
-   ],
-   "headline": "South Korea court upholds five-year jail term for ex-first lady"
-  },
-  {
-   "at": "2026-12-03T14:57:52.877515+05:00",
-   "words": [
-    "denmark",
-    "deterrence",
-    "france",
-    "nuclear",
-    "plan",
-    "sign"
-   ],
-   "headline": "Denmark says it will sign nuclear deterrence plan with France"
-  },
-  {
-   "at": "2026-12-03T14:57:53.824270+05:00",
-   "words": [
-    "arjun",
-    "cafe",
-    "hyderabad",
-    "love",
-    "niloufer",
-    "shares",
-    "tendulkar"
-   ],
-   "headline": "Arjun Tendulkar shares love for Cafe Niloufer in Hyderabad"
-  },
-  {
-   "at": "2026-12-03T14:57:54.649248+05:00",
-   "words": [
-    "another",
-    "battle",
-    "captivity",
-    "coming",
-    "father",
-    "home",
-    "survived",
-    "ukrainian"
-   ],
-   "headline": "A Ukrainian father survived 3 years in captivity. Coming home was another battle"
-  },
-  {
-   "at": "2026-12-03T14:57:56.765415+05:00",
-   "words": [
-    "india",
-    "northeast",
-    "places",
-    "visiting",
-    "winter",
-    "worth"
-   ],
-   "headline": "7 places in Northeast India worth visiting during winter"
-  },
-  {
-   "at": "2026-12-03T14:57:57.645746+05:00",
-   "words": [
-    "big",
-    "catch",
-    "create",
-    "jobs",
-    "millions",
-    "there's"
-   ],
-   "headline": "AI to create millions of jobs - but there's a big catch"
-  },
-  {
    "at": "2026-12-03T15:19:05.479398+05:00",
    "words": [
     "beirut",
@@ -22640,6 +22521,109 @@
     "wrong"
    ],
    "headline": "Shoes on the Wrong Feet: Israel Insists on Doing It “Myself”"
+  },
+  {
+   "at": "2026-12-07T15:03:55.763096+05:00",
+   "words": [
+    "africa"
+   ],
+   "headline": "Africa News Reports | Latest News in Africa"
+  },
+  {
+   "at": "2026-12-07T15:03:56.900172+05:00",
+   "words": [
+    "beyond",
+    "chip",
+    "conflict",
+    "core",
+    "crisis",
+    "drama",
+    "focuses",
+    "nvidia",
+    "sridhar",
+    "vembu"
+   ],
+   "headline": "Nvidia crisis: Beyond the drama, Sridhar Vembu focuses on the core chip conflict"
+  },
+  {
+   "at": "2026-12-07T15:03:57.882347+05:00",
+   "words": [
+    "ambitions",
+    "china",
+    "fault",
+    "gambling",
+    "lines",
+    "power",
+    "tibet's"
+   ],
+   "headline": "China is gambling with Tibet's fault lines to power its AI ambitions"
+  },
+  {
+   "at": "2026-12-07T15:03:58.957219+05:00",
+   "words": [
+    "ambassador",
+    "france's",
+    "mayor",
+    "meet",
+    "policies",
+    "refuses",
+    "toulouse",
+    "trump"
+   ],
+   "headline": "France's Toulouse mayor refuses to meet US ambassador over Trump policies"
+  },
+  {
+   "at": "2026-12-07T15:04:00.454682+05:00",
+   "words": [
+    "2027",
+    "aims",
+    "chip",
+    "complete",
+    "infrastructure",
+    "minister",
+    "production",
+    "rkiye"
+   ],
+   "headline": "Türkiye aims to complete new chip production infrastructure by 2027, minister says"
+  },
+  {
+   "at": "2026-12-07T15:04:01.970149+05:00",
+   "words": [
+    "expand",
+    "german",
+    "intelligence",
+    "prepares",
+    "role",
+    "ukraine"
+   ],
+   "headline": "German intelligence prepares to expand role in Ukraine: Report"
+  },
+  {
+   "at": "2026-12-07T15:04:02.917549+05:00",
+   "words": [
+    "conjecture",
+    "decades",
+    "disproved",
+    "math",
+    "model",
+    "old",
+    "openai"
+   ],
+   "headline": "OpenAI says its AI model disproved decades-old math conjecture"
+  },
+  {
+   "at": "2026-12-07T15:04:03.830135+05:00",
+   "words": [
+    "arabian",
+    "celebrates",
+    "dyar",
+    "haram",
+    "inauguration",
+    "makkah",
+    "phase",
+    "project"
+   ],
+   "headline": "Arabian Dyar celebrates inauguration of Phase 1 of Dyar Al-Haram project in Makkah"
   }
  ],
  "published": [
