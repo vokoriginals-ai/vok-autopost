@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "suspicious package",
   "caption": "British counter terrorism police have launched an investigation after a suspicious package was discovered at an army barracks in southern England. 🚨\n\nHomes near Vauxhall Barracks in Didcot, Oxfordshire, were evacuated on Sunday morning as security teams placed a cordon around the site, according to local authorities.\n\nPolice confirmed that forensic experts are examining the item and counter terrorism specialists are leading the inquiry, though no arrests have been made.\n\nReports indicate the package shares similarities with postal explosive devices recently found in Northern Ireland, which authorities linked to dissident Irish republican groups.\n\nWhat do you think about the latest security alerts at British military bases? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UK #Security #Military\n\n📸 Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T01:56+05:00",
@@ -43,5 +43,7 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjNCOFlnZDRZbUJobHlJTUxScnEzdFFjTGE4Vl9MWW9XNGxJTjF5UlhPMWZRNTgwOGt0Z081eTJrNmxCSHJuLU90RzUwcXBTODRLVVprOGxqNWZHMHdKYjF6dTR2MVAtdThZbkVkc3E1dVdKQlJiRmItSFNlWW91VjgxTEo2MnBLN2diWjNoQU5scUdfenQwbUNVWQ?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGxpZ0M1cjRXR083NjBmZlVfUUl6ZS1RdnJfUFIwaXAxbjhBdmlYSGlPWHRqWmJGYWEtUE9ja2lsV0pzOFdzUWdVWVVCdXRuU0JNbkV2SzRURXFYbkZQY1JVbnNEMVA5U3pJVHBTakVpMFVxbEI1dVd5UnVjelZjWk1ORENmTVEwemhtRjZMaUFfd1dRNkRieFczOWJEc09SN0xreWp0dThqTTFQcEF4bjRkM2k?oc=5"
   ],
-  "issue": 415
+  "issue": 415,
+  "decided_at": "2026-12-08T02:11+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
