@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "free of Ebola",
   "caption": "Nigeria is officially free of Ebola after completing a 42 day monitoring period with zero new secondary infections 🦠\n\nAccording to the World Health Organization, the country successfully contained the virus following a swift public health response and contact tracing.\n\nWHO chief Dr Tedros Adhanom Ghebreyesus congratulated the government and frontline health workers during a global ministerial conference in Abuja.\n\nHealth Minister Muhammad Ali Pate announced the end of the outbreak, noting that the single confirmed case was a 42 year old Ugandan woman who arrived in October and was later evacuated to Switzerland.\n\nAll 62 identified contacts successfully completed their monitoring period without any further infections.\n\nWould you travel internationally during a regional health scare? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Nigeria #Ebola #WHO\n\n📸 CDC Global / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T17:21+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 411
+  "issue": 411,
+  "decided_at": "2026-12-07T17:38+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

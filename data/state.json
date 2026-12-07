@@ -2,61 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T17:33:47.902099+05:00",
-   "words": [
-    "condolences",
-    "death",
-    "harran",
-    "ketbi",
-    "offers",
-    "president",
-    "saeed",
-    "uae"
-   ],
-   "headline": "UAE President offers condolences on death of Harran Saeed Al Ketbi"
-  },
-  {
-   "at": "2026-12-03T17:33:51.181986+05:00",
-   "words": [
-    "dynasty",
-    "exhibition",
-    "florence",
-    "medici",
-    "prized",
-    "reunites",
-    "triptych"
-   ],
-   "headline": "Florence exhibition reunites a prized triptych from the Medici dynasty"
-  },
-  {
-   "at": "2026-12-03T17:34:13.226938+05:00",
-   "words": [
-    "blizzard",
-    "encryption",
-    "immediate",
-    "nsa",
-    "progress",
-    "upgrade",
-    "urges"
-   ],
-   "headline": "NSA urges immediate encryption upgrade amid 'blizzard' of AI progress"
-  },
-  {
-   "at": "2026-12-03T17:34:14.047255+05:00",
-   "words": [
-    "car",
-    "collision",
-    "egypt",
-    "fiery",
-    "four",
-    "injured",
-    "killed",
-    "seven",
-    "two"
-   ],
-   "headline": "Four killed, seven injured in fiery two-car collision in Egypt"
-  },
-  {
    "at": "2026-12-03T17:54:56.744322+05:00",
    "words": [
     "air",
@@ -23861,7 +23806,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:WHO_in_PPE.jpg"
   }
  ],
- "drip_until": "2026-12-07T17:53:38.306853+05:00",
+ "drip_until": "2026-12-07T17:58:49.555962+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
