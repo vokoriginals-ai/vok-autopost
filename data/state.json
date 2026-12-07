@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T00:53:27.816508+05:00",
-   "words": [
-    "000",
-    "aims",
-    "asylum",
-    "ease",
-    "member",
-    "pressure",
-    "relocate",
-    "seekers",
-    "states"
-   ],
-   "headline": "EU aims to relocate 30,000 asylum seekers to ease pressure on member states"
-  },
-  {
-   "at": "2026-12-04T00:53:34.026451+05:00",
-   "words": [
-    "commissioner",
-    "israel",
-    "lift",
-    "operations",
-    "palestinian",
-    "restrictions",
-    "territories",
-    "unrwa",
-    "urges"
-   ],
-   "headline": "EU commissioner urges Israel to lift restrictions on UNRWA operations in Palestinian territories"
-  },
-  {
-   "at": "2026-12-04T00:53:55.861413+05:00",
-   "words": [
-    "concessions",
-    "here",
-    "iran",
-    "nuclear",
-    "program"
-   ],
-   "headline": "No Concessions on Iran’s Nuclear Program. Here’s Why"
-  },
-  {
    "at": "2026-12-04T01:16:44.640101+05:00",
    "words": [
     "boss",
@@ -21990,7 +21949,7 @@
    "page": "library:person-01-iran-flag.png"
   }
  ],
- "drip_until": "2026-12-08T01:08:50.779727+05:00",
+ "drip_until": "2026-12-08T01:14:26.596970+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
