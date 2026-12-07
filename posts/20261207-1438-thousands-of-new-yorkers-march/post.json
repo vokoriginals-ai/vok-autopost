@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demanding justice",
   "caption": "Thousands of New Yorkers marched across the Brooklyn Bridge demanding justice for Liang Jie Cai.\n\nThe 42 year old Chinese immigrant chef d!ed in hospital after being attacked by three young people on a New York subway train and platform in November according to the BBC.\n\nTwo teenagers and a 12 year old have been arrested and face charges including attempted m*rder and ass@ult following the incident.\n\nLocal leaders and the Chinese consulate have urged authorities to punish the perpetrators and investigate the attack as a hate crime.\n\nWould hate crime laws help protect vulnerable workers more effectively today? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #NewYork #SubwayAttack #JusticeForLiang\n\n📸 Robert Hösle / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-07T14:38+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 408,
   "decided_at": "2026-12-07T14:54+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186936378988633",
+      "post_id": "790959357430859_122186936402988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186936378988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/933410733_122186936384988633_3586810228990976136_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeElS_713P6JCblHSiy7TBMWcTDopF4CgdNxMOikXgKB03nYVybrZy0rWOMMqKJKCgBEYtlremI9f5Ar4l8FHLIt&_nc_ohc=N_EZoheWwWIQ7kNvwE6biFw&_nc_oc=Adpu1hs4WZctmVHYvPNDMYLkiO-MGQxwCaECuZm0MVkLi3ZzIXO-mil6EWuNsKqdkWI&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=CqeZvEEoiukoQSWnpo4mpw&_nc_tpa=Q5bMBQLvsPhrF2fOGGBaTcb3fO4PtVGtozlwn5lRvh7Cj3PLGO8qmyjvAYXIx9ssRp8zWq2Ml0xXrTvo6g&oh=00_AQWiV1a68whTdvl0-w-Xd2O0vTaTJV4VhtjfukKk_ApUuQ&oe=6B1C677D"
+    },
+    "instagram": {
+      "media_id": "18474068893139388",
+      "permalink": "https://www.instagram.com/p/DgpSvhfmriS/"
+    },
+    "story": {
+      "media_id": "18126113372319581"
+    }
+  },
+  "published_at": "2026-12-07T16:11+05:00"
 }
