@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "not authorized nuclear talks",
   "caption": "Iran's atomic energy chief stated that the country has not received permission to negotiate with the US. 🏛️\n\nAccording to reports from Arab News and The Times of Israel, Iran's Supreme Leader Ayatollah Mojtaba Khamenei has not authorized any nuclear talks with Washington.\n\nThe statement highlights the ongoing diplomatic standoff and the strict control held by the supreme leadership over foreign policy matters.\n\nObservers note that this stance keeps tensions high as international powers seek a breakthrough on the nuclear issue.\n\nDo you think diplomacy between the two countries is still possible this year? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Iran #NuclearTalks #US\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T01:12+05:00",
@@ -44,5 +44,21 @@
   ],
   "issue": 413,
   "decided_at": "2026-12-08T01:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187017624988633",
+      "post_id": "790959357430859_122187017648988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187017624988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/934604766_122187017630988633_8704829062688637937_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH39j84U6ftXTjFDa1L3GO0iQ3pwnH6-daJDenCcfr51vVRi-He7mxxyFagoB2cVVJsfp3EJAzFPO19heFHRs5X&_nc_ohc=83XNG9A9TqEQ7kNvwHaABfh&_nc_oc=Adqoif85EpM3WvxxOb3AzdsDijnhG4IIJPBy85uavIvp9JdIMUGx81XZGTOpzwmbTvI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=1q5VuDJ5sEgUtnqYCIu2zQ&_nc_tpa=Q5bMBQIflCDDUGRaRJA4FP6-Ii-_hCNXO5Jp--z22gAipK3EFaOGhTEJHh6vz746tGEZwf1AJp_Sz49wkw&oh=00_AQWn2OFadlXdXQ41NfL1nRCFcEwrnzLiGy3Qac1JO1Q_Zw&oe=6B1D250F"
+    },
+    "instagram": {
+      "media_id": "18428892658158151",
+      "permalink": "https://www.instagram.com/p/DgqoDP6DZH_/"
+    },
+    "story": {
+      "media_id": "18502022608111024"
+    }
+  },
+  "published_at": "2026-12-08T04:37+05:00"
 }

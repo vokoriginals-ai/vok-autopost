@@ -2,70 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T04:37:17.977505+05:00",
-   "words": [
-    "blog",
-    "chief",
-    "conflicts",
-    "crisis",
-    "disruptions",
-    "east",
-    "lead",
-    "middle",
-    "shipping",
-    "warns"
-   ],
-   "headline": "UN chief warns Middle East shipping disruptions could lead to new conflicts"
-  },
-  {
-   "at": "2026-12-04T04:37:40.320834+05:00",
-   "words": [
-    "billion",
-    "expired",
-    "global",
-    "lawsuit",
-    "refunds",
-    "seeks",
-    "tariffs",
-    "trade"
-   ],
-   "headline": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs"
-  },
-  {
-   "at": "2026-12-04T04:37:42.611616+05:00",
-   "words": [
-    "400",
-    "beijing",
-    "capped",
-    "course",
-    "free",
-    "men's",
-    "records",
-    "set",
-    "short",
-    "swim",
-    "world",
-    "worlds",
-    "zhang"
-   ],
-   "headline": "6 more world records set at short-course swim worlds in Beijing capped by Zhang in men's 400 free"
-  },
-  {
-   "at": "2026-12-04T04:37:43.421385+05:00",
-   "words": [
-    "duterte",
-    "impeachment",
-    "philippine",
-    "president",
-    "set",
-    "stand",
-    "take",
-    "trial",
-    "vice"
-   ],
-   "headline": "Philippine Vice President Duterte set to take the stand at impeachment trial"
-  },
-  {
    "at": "2026-12-04T04:37:44.249776+05:00",
    "words": [
     "bomb",
@@ -20299,7 +20235,8 @@
   "2026-12-08T01:49+05:00",
   "2026-12-08T02:16+05:00",
   "2026-12-08T03:03+05:00",
-  "2026-12-08T03:50+05:00"
+  "2026-12-08T03:50+05:00",
+  "2026-12-08T04:37+05:00"
  ],
  "photos": [
   {
@@ -21699,7 +21636,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:New_HQ_NATO_7.jpg"
   }
  ],
- "drip_until": "2026-12-08T04:51:59.036089+05:00",
+ "drip_until": "2026-12-08T04:57:08.767908+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
