@@ -2,96 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T06:30:59.068203+05:00",
-   "words": [
-    "children",
-    "displaced",
-    "drone",
-    "family's",
-    "four",
-    "houthi",
-    "killed",
-    "strikes",
-    "tent",
-    "yemen"
-   ],
-   "headline": "Four children killed as Houthi drone strikes Yemen displaced family's tent"
-  },
-  {
-   "at": "2026-12-03T06:31:26.200437+05:00",
-   "words": [
-    "2027",
-    "beyond",
-    "businesses",
-    "chief",
-    "firm",
-    "hold",
-    "hype",
-    "move",
-    "regional",
-    "spending",
-    "tcs's",
-    "tech",
-    "uae"
-   ],
-   "headline": "UAE tech spending to hold firm in 2027 as businesses move beyond AI hype, says TCS's new regional chief"
-  },
-  {
-   "at": "2026-12-03T06:31:26.956886+05:00",
-   "words": [
-    "crash",
-    "everywhere",
-    "heard",
-    "luggage",
-    "people",
-    "saw",
-    "screaming",
-    "spain",
-    "survivor"
-   ],
-   "headline": "Spain crash survivor heard 'people screaming' and saw 'luggage everywhere'"
-  },
-  {
-   "at": "2026-12-03T06:31:27.861627+05:00",
-   "words": [
-    "growth",
-    "honda",
-    "india",
-    "plans",
-    "scrapping",
-    "turns"
-   ],
-   "headline": "Honda turns to India for EV growth after scrapping US plans"
-  },
-  {
-   "at": "2026-12-03T06:31:28.826117+05:00",
-   "words": [
-    "extended",
-    "israeli",
-    "lebanese",
-    "lull",
-    "meet",
-    "military",
-    "next",
-    "officials",
-    "talks"
-   ],
-   "headline": "Israeli, Lebanese military officials to meet next week amid extended lull in talks"
-  },
-  {
-   "at": "2026-12-03T06:31:29.641944+05:00",
-   "words": [
-    "debt",
-    "france's",
-    "issue",
-    "joint",
-    "moulin",
-    "needs",
-    "treasury"
-   ],
-   "headline": "EU needs joint Treasury to issue debt, France's Moulin says"
-  },
-  {
    "at": "2026-12-03T06:53:27.029315+05:00",
    "words": [
     "bethlehem",
@@ -22592,10 +22502,88 @@
     "tigers"
    ],
    "headline": "Missouri Tigers play the No. 10 Kansas Jayhawks"
+  },
+  {
+   "at": "2026-12-07T06:30:58.663599+05:00",
+   "words": [
+    "bus",
+    "injured",
+    "killed",
+    "morocco",
+    "overturns",
+    "passenger",
+    "southwestern"
+   ],
+   "headline": "10 killed, 45 injured as passenger bus overturns in southwestern Morocco"
+  },
+  {
+   "at": "2026-12-07T06:31:30.332370+05:00",
+   "words": [
+    "chip",
+    "elevates",
+    "fill",
+    "jerry",
+    "kelly's",
+    "neuheisel",
+    "northwestern",
+    "role"
+   ],
+   "headline": "Northwestern elevates Jerry Neuheisel to fill Chip Kelly's OC role"
+  },
+  {
+   "at": "2026-12-07T06:31:31.430591+05:00",
+   "words": [
+    "asia",
+    "edge",
+    "eye",
+    "nvidia",
+    "shares",
+    "wary"
+   ],
+   "headline": "Asia shares edge down, with wary eye on Nvidia"
+  },
+  {
+   "at": "2026-12-07T06:31:32.386539+05:00",
+   "words": [
+    "alive",
+    "city",
+    "exhausted",
+    "inside",
+    "nation",
+    "tehran",
+    "wartime"
+   ],
+   "headline": "Inside wartime Tehran: A city still alive, but a nation exhausted"
+  },
+  {
+   "at": "2026-12-07T06:31:33.437351+05:00",
+   "words": [
+    "dollar",
+    "fed",
+    "stands",
+    "tall",
+    "traders",
+    "turn"
+   ],
+   "headline": "Dollar stands tall as traders turn to the Fed"
+  },
+  {
+   "at": "2026-12-07T06:31:34.942607+05:00",
+   "words": [
+    "back",
+    "commander",
+    "cut",
+    "holding",
+    "losses",
+    "quarter",
+    "russia",
+    "troop",
+    "ukraine"
+   ],
+   "headline": "Ukraine cut troop losses by a quarter while holding back Russia, commander says"
   }
  ],
  "published": [
-  "2026-12-03T06:31+05:00",
   "2026-12-03T06:42+05:00",
   "2026-12-03T12:07+05:00",
   "2026-12-03T13:10+05:00",
@@ -23990,6 +23978,10 @@
   {
    "at": "2026-12-07T05:27:22.321512+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Laboratory_Test_Tubes;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg"
+  },
+  {
+   "at": "2026-12-07T06:32:20.870827+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Lviv_-_Adam_Mickiewicz_Monument_with_Missile_protection_-_2026-8_-_01.jpg"
   }
  ],
  "drip_until": "2026-12-07T06:45:40.930193+05:00",
