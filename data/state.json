@@ -2,83 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-03T12:04:55.753716+05:00",
-   "words": [
-    "drones",
-    "hits",
-    "hundreds",
-    "russia",
-    "ukraine"
-   ],
-   "headline": "Ukraine hits Russia with hundreds of drones"
-  },
-  {
-   "at": "2026-12-03T12:04:56.902136+05:00",
-   "words": [
-    "already",
-    "democratic",
-    "failing",
-    "hakeem",
-    "israel",
-    "jeffries",
-    "voters"
-   ],
-   "headline": "Hakeem Jeffries is already failing Democratic voters on Israel"
-  },
-  {
-   "at": "2026-12-03T12:04:58.084272+05:00",
-   "words": [
-    "demand",
-    "domestic",
-    "economist",
-    "export",
-    "offsets",
-    "pmi",
-    "resilient",
-    "saudi",
-    "stays",
-    "weakness"
-   ],
-   "headline": "Saudi PMI stays resilient as domestic demand offsets export weakness: Economist"
-  },
-  {
-   "at": "2026-12-03T12:04:58.951264+05:00",
-   "words": [
-    "900",
-    "drones",
-    "russia",
-    "shot",
-    "ukrainian"
-   ],
-   "headline": "Russia says shot down more than 900 Ukrainian drones"
-  },
-  {
-   "at": "2026-12-03T12:04:59.737197+05:00",
-   "words": [
-    "braces",
-    "cases",
-    "flu",
-    "nhs",
-    "pressure",
-    "soar"
-   ],
-   "headline": "Flu cases soar as NHS braces for weeks of pressure"
-  },
-  {
-   "at": "2026-12-03T12:05:05.131336+05:00",
-   "words": [
-    "bangladesh's",
-    "delays",
-    "fuelling",
-    "hasina",
-    "ousted",
-    "questions",
-    "return",
-    "strategy"
-   ],
-   "headline": "Bangladesh's ousted ex-PM Hasina delays return, fuelling questions over her strategy"
-  },
-  {
    "at": "2026-12-03T12:28:25.799944+05:00",
    "words": [
     "attack",
@@ -22546,7 +22469,8 @@
   "2026-12-07T07:04+05:00",
   "2026-12-07T08:04+05:00",
   "2026-12-07T08:46+05:00",
-  "2026-12-07T09:18+05:00"
+  "2026-12-07T09:18+05:00",
+  "2026-12-07T12:05+05:00"
  ],
  "photos": [
   {
@@ -23870,7 +23794,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:A_starry_night,_in_another_galaxy_(potw2637b).jpg"
   }
  ],
- "drip_until": "2026-12-07T10:56:38.712106+05:00",
+ "drip_until": "2026-12-07T12:21:38.787124+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",

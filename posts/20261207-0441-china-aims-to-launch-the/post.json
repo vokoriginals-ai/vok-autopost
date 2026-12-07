@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "400 kilometres",
   "caption": "China is pushing ahead with ambitious plans to revolutionize rail travel with a brand new high speed train model 🚆\n\nAccording to Gulf News, China is developing the CR450 train which targets a staggering operational speed of 400 kilometres per hour.\n\nThis upcoming project aims to set new global benchmarks for railway speed and passenger transport efficiency.\n\nWould you travel on a train moving at this speed? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #China #Train #Technology\n\n📸 N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-07T04:41+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 397,
   "decided_at": "2026-12-07T04:56+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122186916254988633",
+      "post_id": "790959357430859_122186916278988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122186916254988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/923665514_122186916260988633_2369075518593962346_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHLJu4Nw-7nFjeIqC_UVMCrTUjtK-BaZglNSO0r4FpmCRWdgW9slgq15akkC33uXDlBJhTkFImzivy3LMnH3BZi&_nc_ohc=sAA19D-pmrgQ7kNvwHXSPR_&_nc_oc=AdrgpPMe95ZI6HbFmXZCwpNHGj4Q11MKksbr-ak2BYko0_HBpoIELQ7UUG3CdLGwJ54&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=KPuGekM3Ms3AEGoq3hGDBw&_nc_tpa=Q5bMBQIrUb-QSjdXZuPLuOMPFgQEeoQkU5-0eZPl8zpBY5R8EIcc53ukIowAJPv_C_LfxSCfb1PYUuW7yQ&oh=00_AQW_QVw1wL_Aqi4aMdPXcIIKhxNVa7dSiRgCVAM0Chgr9w&oe=6B1C2314"
+    },
+    "instagram": {
+      "media_id": "17999039943077504",
+      "permalink": "https://www.instagram.com/p/Dgo2ig-ICYx/"
+    },
+    "story": {
+      "media_id": "18128511751972436"
+    }
+  },
+  "published_at": "2026-12-07T12:05+05:00"
 }
