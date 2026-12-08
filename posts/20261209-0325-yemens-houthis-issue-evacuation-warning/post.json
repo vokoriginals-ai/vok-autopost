@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "evacuation warning",
   "caption": "Yemens Houthis have warned people to evacuate a major landmark in Saudi Arabia after coalition strikes 🚨\n\nAccording to Middle East Eye, the Houthis issued an evacuation warning for the Kingdom Tower in Riyadh. This warning follows statements from the Saudi led coalition spokesman Turki al Maliki, who said coalition forces destroyed a ballistic missile launch platform in northwest Yemens Saada city.\n\nThe platform was reportedly used to attack the Jazan region earlier on Tuesday.\n\nWhat do you think will happen next in the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Yemen #SaudiArabia #Houthis",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-09T03:26+05:00",
@@ -35,5 +35,23 @@
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTZWcnc4em4zSFk3SjkzUjBWQmtsUFpReGREX1l4MmszOEUxaUtqRWxzbHh4UEdmSVR4NEg1UTd0dlVDblFNeDlHTDlDQXRlRktsa0NmZGdLNFhHUGhmRUNOVUZnZ08tNUNLMmpoSHdJbHNTa1JzWVprWTJ4cURSTEJsSHIyTFJjeG5hak5hM1hweFotUDVrbXlmMlFacnRwcE5PaHNINDc3RzhBbWNyS1BNbGhMdS1taDFWajlqT0hNQQ?oc=5",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXA1aTY1NW9pTGcza094R0tOZWlMbEt3Vlo1Z0UwX2c2YkJnT0x0eHZqelR5M0wzRmtBeGluMGVMS0xGS0FOcEh4bG1tWE1weld2VmhBTTU3ckNMZEtPT1lOT3lHbF9LTm5LenJaWVBrbkhYZ1o4Q2M2N0lPOUE4S09wRTVPQ3dsR0s4RE9nR2xqdHFheC1ESWVqTzEyd2o2dktvbkxsM2E0ZHgzai1MOFIxdC1TX1VEdWI2RHhncTV3TUZkdDRJTjFsU0I2c2lt0gHWAUFVX3lxTE04QzU0RzlhdmlOcGRHcHZUM2ZYUks1WDdzWHMxV0djekYyajJpZ3k0TGtQWkJTTXVSWlhmSWdKdE9jaVJqQTRMTjVLTjNvUWN5M2tiMG5SeE5YQlhVcE03WUVxa3ZTZHh6a3JuLVFFdlh5V1Q5bGoteTYtYjByTTBjeG03UTNUNTNZQ0YzYjlqQzI3Mm40WlRBaERvTWlTenFHVlFyQ2p6UzV2bWJYUnIxT3hDcDVUSDdSZHRERzFORVBhbE5xRTlSdlBUNEk2XzJBRWREOWc?oc=5"
   ],
-  "issue": 447
+  "issue": 447,
+  "decided_at": "2026-12-09T03:38+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187143582988633",
+      "post_id": "790959357430859_122187143606988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187143582988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936174767_122187143588988633_3152659257355979014_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGbmKPv7qMxPqOJltbtIVzvE_-rc_eT_CUT_6tz95P8JSBpbpW4fGb7G9rx54fywSOV1SPrsXqynrO1cJsvBtWB&_nc_ohc=VqAKtNeOwvIQ7kNvwFZZp0t&_nc_oc=AdoyvplD83dj2HV3Mlxt8Pv-TV5AEv_O7O7ZpSOodUT_sHCmnIlgqa93togr1cBSBXM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=bapivZDyW08qsFVw_BCohw&_nc_tpa=Q5bMBQJ1eZ1EefkvLBKVeWquPcLjB2iJJP8DLCD6mryaiqoNIlZKNzvLJPkobaGuH76Bt4xzdPRbcWzYcg&oh=00_AQWhTKjtilJ3YZJgndHoMLVeZ2MRFek-z76fEfWM44vF0w&oe=6B1E5903"
+    },
+    "instagram": {
+      "media_id": "17889112566512633",
+      "permalink": "https://www.instagram.com/p/DgtGKDjl6Yw/"
+    },
+    "story": {
+      "media_id": "18492328420115389"
+    }
+  },
+  "published_at": "2026-12-09T03:38+05:00"
 }
