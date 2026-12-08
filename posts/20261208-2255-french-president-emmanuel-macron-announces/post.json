@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "eight new nuclear reactors",
   "caption": "France is pushing for energy sovereignty with a massive new nuclear expansion plan. ⚡\n\nAccording to Al Jazeera, French President Emmanuel Macron announced plans to build eight new nuclear generators across four sites in France. Macron stated on X that state energy company EDF has also been asked to examine the possibility of building six more new reactors by 2030.\n\nThese projects come in addition to previously announced plans to build six next generation reactors with construction expected to run between 2038 and 2043. Macron described the combined projects as a real revolution that the country has not seen since the 1960s or 1970s.\n\nFrance currently relies on its existing fleet of 57 nuclear reactors to supply roughly 70 percent of its electricity, remaining the world largest net exporter of electricity.\n\nWould you support nuclear energy as the main power source for the future? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #France #NuclearEnergy #EmmanuelMacron\n\n📸 Trougnouf / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T22:55+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 443,
   "decided_at": "2026-12-08T23:13+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187140774988633",
+      "post_id": "790959357430859_122187140798988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187140774988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935564277_122187140780988633_9206323820914790082_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFNtKICEkcQl7kZRDqKwPFce5IKZunpDM57kgpm6ekMzmWx6ZXtBfQwDTNj1PFwWeIdGuJJ7zFmAU-PicgZgsij&_nc_ohc=t_459ZTseHQQ7kNvwGjCxkd&_nc_oc=Ado7l9Dprj05VUMF2qWNr_BwKgj-9CMkIJB1KwFJJATtRtJA7rp6e60k4zBKU0Y9ZGk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=67FezS7fm_9S9XAmdelqGA&_nc_tpa=Q5bMBQJiK4zfEnWuxf_lN4tNIIispZTs2ZV4DIOLzh-ceEtlsY4L-2yEoOJXJL6dYTez12t-j0oCARI7Ew&oh=00_AQXaEnM1lbNOChGX8lwOedWoVGKE7rjD8cu4gBDGU4q9ag&oe=6B1E4C69"
+    },
+    "instagram": {
+      "media_id": "18142972132653633",
+      "permalink": "https://www.instagram.com/p/DgtCKgGF8Ma/"
+    },
+    "story": {
+      "media_id": "18031752398928522"
+    }
+  },
+  "published_at": "2026-12-09T03:03+05:00"
 }
