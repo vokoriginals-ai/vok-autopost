@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "severe economic hardship",
   "caption": "Two years after the fall of Bashar al Assad, many Syrians say life has become harder due to a worsening economic crisis. 📉\n\nAccording to BBC reports, while the guns have fallen silent and security has improved in some areas, citizens are struggling with a severe lack of money, jobs, and subsidies.\n\nThe post Assad transition is being headed by President Ahmed al Sharaa, who has been embraced internationally, though many locals still face daily hardships like eating only one meal a day.\n\nSecurity remains volatile with armed cells carrying out attacks, and concerns persist regarding minority safety, women rights, and the immense challenge of rebuilding a devastated nation.\n\nAre you surprised by how difficult the transition has been for ordinary Syrians? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Assad #MiddleEast\n\n📸 James Gordon from Los Angeles, California, USA / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T16:10+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 438,
   "decided_at": "2026-12-08T16:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187123620988633",
+      "post_id": "790959357430859_122187123644988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187123620988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/933949787_122187123626988633_6562863597719061740_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGn9Y4DEJzC1d0oaAeU3ST9HBO9L-yWtukcE70v7Ja26bw0d6rYbmHOFxm7gWBflaYLs1Og-UlLeyl0Q1GguEWS&_nc_ohc=FkERQAAZ_jsQ7kNvwFG4l_a&_nc_oc=AdqqpyMIqX20qXcOmdHuTC6e0hnaipw3hfx8mMoeNyeklZh0sQkxurnyOsVM-GQCCvs&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=uDEP9jdevh4a_QtUfOGoYw&_nc_tpa=Q5bMBQJQiw1tK3NEVX5chChhLlpDkYPYVOuD4bMQEiqFd4kxeuIFJkznM51BW-4elJmaStBLt1dXRu6iAA&oh=00_AQU1_0mZ3OKi_x43Bf91zZMqjb-gRVQSih-1QEa_-lECjw&oe=6B1E0902"
+    },
+    "instagram": {
+      "media_id": "18026304011723804",
+      "permalink": "https://www.instagram.com/p/DgssRbPF5-8/"
+    },
+    "story": {
+      "media_id": "17928282465451622"
+    }
+  },
+  "published_at": "2026-12-08T23:52+05:00"
 }
