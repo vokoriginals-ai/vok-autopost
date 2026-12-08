@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "100 states pledge",
   "caption": "More than 100 countries signed a major declaration in Jordan to uphold international humanitarian law amidst rising global conflicts 🌍\n\nRepresentatives from 133 states declared that the human cost and destruction in contemporary armed conflicts have become intolerable, adopting the Declaration on Preserving Humanity in War during a summit in Jordan.\n\nJordan King Abdullah II chaired the opening session and warned that a world accepting civilian atrocities places everyone in the line of fire. United Nations Secretary General Antonio Guterres also warned that the world is facing a full scale ass@ult on international humanitarian law.\n\nSignatories committed to protecting civilians, aid workers, and medical personnel, while reviewing support for warring parties based on their compliance. However, Israel and Myanmar were not among the 133 signatories of the declaration.\n\nShould international laws apply equally to every nation without exceptions? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Jordan #HumanRights #Gaza\n\n📸 Faris El-Gwely / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T07:29+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 423,
   "decided_at": "2026-12-08T07:45+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187040544988633",
+      "post_id": "790959357430859_122187040568988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187040544988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935544466_122187040550988633_817533065352454416_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGbV5ObLLm4Rg3oPHMJ5W3XNzEGKQsmjxI3MQYpCyaPEo8ZMgj7GFVZnL3x3WDNkV4Ad_SUr9ilAL7aRfvLjerd&_nc_ohc=pSWH-d1BK1oQ7kNvwHCSkma&_nc_oc=Adpn2uRBdfsa5HoFWxEt6wcZhrJOsDjOoQJKuxHtiirqEaC1gO1f5yhiLalh8QAHKi4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=3k35EhFiUEsqnyKwJwoMAA&_nc_tpa=Q5bMBQLH29TDYiXaJpEDaho8KuPHXkqx1iChdMiI6_jFEBao60FOz8VQQrlKe35vxk4QVJb5jw-CpF0BKQ&oh=00_AQVX05hr-Ifu2CMKcYjIrYK98a740E-qqApHsDrTBW6B4Q&oe=6B1D48A7"
+    },
+    "instagram": {
+      "media_id": "18133370896692076",
+      "permalink": "https://www.instagram.com/p/DgrIdauIOdZ/"
+    },
+    "story": {
+      "media_id": "18419485141091657"
+    }
+  },
+  "published_at": "2026-12-08T09:20+05:00"
 }
