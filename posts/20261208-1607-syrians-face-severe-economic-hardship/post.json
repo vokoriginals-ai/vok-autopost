@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "severe economic hardship",
   "caption": "Two years after the fall of Bashar al Assad, many Syrians say life has become harder due to a worsening economic crisis. 📉\n\nAccording to BBC reports, while the guns have fallen silent and security has improved in some areas, citizens are struggling with a severe lack of money, jobs, and subsidies.\n\nThe post Assad transition is being headed by President Ahmed al Sharaa, who has been embraced internationally, though many locals still face daily hardships like eating only one meal a day.\n\nSecurity remains volatile with armed cells carrying out attacks, and concerns persist regarding minority safety, women rights, and the immense challenge of rebuilding a devastated nation.\n\nAre you surprised by how difficult the transition has been for ordinary Syrians? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Assad #MiddleEast\n\n📸 James Gordon from Los Angeles, California, USA / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T16:10+05:00",
@@ -35,5 +35,7 @@
     "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 438
+  "issue": 438,
+  "decided_at": "2026-12-08T16:25+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

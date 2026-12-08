@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "woman k!lled",
   "caption": "Tragic winter storms in Gaza claim a life as displacement camps face severe flooding 🌧️\n\nAccording to the Palestinian Civil Defence, a Palestinian woman was k!lled and at least four others were injured after a wall collapsed onto tents sheltering displaced people in eastern Gaza City on Monday. Severe winter storms have battered the besieged Strip with torrential rain and strong winds, flooding more than 103,000 tents and damaging thousands of homes.\n\nThe Palestinian news agency Wafa reported that care at field hospitals and clinics has been disrupted, and around 2,000 damaged structures are currently at risk of collapse. The floods have severely worsened the humanitarian crisis caused by the ongoing siege, with Israeli authorities blocking the entry of life saving shelter supplies.\n\nThe United Nations Office for the Coordination of Humanitarian Affairs stated that heavy rainfall over the weekend led to continued flooding and growing needs, while the Union of Municipalities warned that sewage networks can no longer cope. Thousands of Palestinians remain exposed to freezing temperatures, disease and a lack of clean water and fuel.\n\nHow can the international community better protect displaced families in Gaza right now? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Palestine #WinterStorms\n\n📸 Jaber Jehad Badwan / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-08T16:13+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/news/wall-collapses-gaza-tents-amid-heavy-storms-killing-palestinian-woman"
   ],
-  "issue": 439
+  "issue": 439,
+  "decided_at": "2026-12-08T16:25+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
