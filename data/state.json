@@ -2,55 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T23:00:19.418203+05:00",
-   "words": [
-    "america",
-    "america's",
-    "bloc",
-    "brazil",
-    "breaks",
-    "disputes",
-    "gather",
-    "leaders",
-    "lula",
-    "mercosur",
-    "milei",
-    "rules",
-    "south",
-    "tensions",
-    "trade",
-    "unraveling",
-    "warning"
-   ],
-   "headline": "Brazil’s Lula breaks with Mercosur rules, warning South America’s trade bloc is unraveling"
-  },
-  {
-   "at": "2026-12-04T23:00:20.756385+05:00",
-   "words": [
-    "brand",
-    "bring",
-    "defense",
-    "forum",
-    "friday",
-    "library",
-    "make",
-    "peace",
-    "presidential",
-    "rare",
-    "reagan",
-    "ronald",
-    "simi",
-    "socal",
-    "speech",
-    "strength",
-    "through",
-    "trump",
-    "valley",
-    "visit"
-   ],
-   "headline": "Trump to make a rare SoCal visit Friday for speech at Ronald Reagan Presidential Library in Simi Valley"
-  },
-  {
    "at": "2026-12-04T23:01:22.842268+05:00",
    "words": [
     "along",
@@ -17910,6 +17861,108 @@
     "sovereignty"
    ],
    "headline": "France’s Macron announces major nuclear energy expansion"
+  },
+  {
+   "at": "2026-12-08T22:56:00.918947+05:00",
+   "words": [
+    "asks",
+    "commander",
+    "conflict",
+    "define",
+    "iran",
+    "like",
+    "looks",
+    "months",
+    "nearly",
+    "seeks",
+    "top",
+    "victory",
+    "war"
+   ],
+   "headline": "Top US commander asks what ‘victory’ in Iran looks like"
+  },
+  {
+   "at": "2026-12-08T22:56:10.785084+05:00",
+   "words": [
+    "center",
+    "end",
+    "europe",
+    "france",
+    "france's",
+    "mark",
+    "point",
+    "political",
+    "presidential",
+    "turning",
+    "vote"
+   ],
+   "headline": "France’s presidential vote may mark an end to its political center and a turning point for Europe"
+  },
+  {
+   "at": "2026-12-08T23:00:27.567578+05:00",
+   "words": [
+    "boat",
+    "cargo",
+    "comes",
+    "fire",
+    "opens",
+    "ship",
+    "ukmto",
+    "yemen"
+   ],
+   "headline": "Cargo ship comes under fire near Yemen, UKMTO says"
+  },
+  {
+   "at": "2026-12-08T23:00:49.080352+05:00",
+   "words": [
+    "above",
+    "big",
+    "cent",
+    "christmas",
+    "grocery",
+    "households",
+    "inflation",
+    "looms",
+    "per",
+    "pressure",
+    "putting",
+    "rises",
+    "shop",
+    "surges"
+   ],
+   "headline": "Grocery inflation surges above 3% as big Christmas shop looms"
+  },
+  {
+   "at": "2026-12-08T23:00:54.610065+05:00",
+   "words": [
+    "150",
+    "a321neo",
+    "airbus",
+    "aircraft",
+    "billion",
+    "confirms",
+    "deal",
+    "flydubai",
+    "order",
+    "seals"
+   ],
+   "headline": "Flydubai confirms $24 billion order for 150 Airbus aircraft"
+  },
+  {
+   "at": "2026-12-08T23:01:13.208245+05:00",
+   "words": [
+    "decree",
+    "entities",
+    "federal",
+    "government",
+    "issues",
+    "law",
+    "regulating",
+    "rules",
+    "uae",
+    "use"
+   ],
+   "headline": "UAE issues new rules for AI use in federal government"
   }
  ],
  "published": [
