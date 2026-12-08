@@ -2,107 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T05:22:30.365376+05:00",
-   "words": [
-    "000",
-    "307",
-    "attacks",
-    "bank",
-    "calls",
-    "churches",
-    "designation",
-    "fund",
-    "israeli",
-    "lawmaker",
-    "occupier",
-    "occupiers",
-    "offer",
-    "reject",
-    "repairs",
-    "terror",
-    "terrorism",
-    "urges",
-    "west"
-   ],
-   "headline": "Churches in West Bank reject Israeli $307,000 offer to fund repairs after occupiers’ attacks"
-  },
-  {
-   "at": "2026-12-04T05:22:53.256284+05:00",
-   "words": [
-    "attacks",
-    "intensify",
-    "interceptors",
-    "pushes",
-    "russian",
-    "zelenskyy"
-   ],
-   "headline": "Zelenskyy pushes for interceptors as Russian attacks intensify"
-  },
-  {
-   "at": "2026-12-04T05:23:18.739289+05:00",
-   "words": [
-    "avert",
-    "deal",
-    "dispute",
-    "eligibility",
-    "expulsion",
-    "lsu",
-    "player",
-    "sec",
-    "strike",
-    "threat"
-   ],
-   "headline": "SEC and LSU strike deal to avert expulsion threat after player eligibility dispute"
-  },
-  {
-   "at": "2026-12-04T05:23:20.207271+05:00",
-   "words": [
-    "angeles",
-    "county",
-    "criminal",
-    "department",
-    "election",
-    "justice",
-    "los",
-    "officials",
-    "probe",
-    "subpoenas",
-    "withdraws"
-   ],
-   "headline": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe"
-  },
-  {
-   "at": "2026-12-04T05:23:21.077589+05:00",
-   "words": [
-    "2026",
-    "december",
-    "friday",
-    "matter",
-    "others",
-    "sermon",
-    "serving",
-    "volunteering"
-   ],
-   "headline": "Friday sermon, December 4, 2026: Why volunteering and serving others matter"
-  },
-  {
-   "at": "2026-12-04T05:23:43.371427+05:00",
-   "words": [
-    "arrest",
-    "citizens",
-    "crypto",
-    "laundering",
-    "massive",
-    "police",
-    "running",
-    "russian",
-    "scheme",
-    "serbian",
-    "suspected"
-   ],
-   "headline": "Serbian police arrest 2 Russian citizens suspected of running a massive crypto laundering scheme"
-  },
-  {
    "at": "2026-12-04T05:49:59.987360+05:00",
    "words": [
     "africa",
@@ -20120,7 +20019,8 @@
   "2026-12-08T02:16+05:00",
   "2026-12-08T03:03+05:00",
   "2026-12-08T03:50+05:00",
-  "2026-12-08T04:37+05:00"
+  "2026-12-08T04:37+05:00",
+  "2026-12-08T05:24+05:00"
  ],
  "photos": [
   {
@@ -21520,7 +21420,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:New_HQ_NATO_7.jpg"
   }
  ],
- "drip_until": "2026-12-08T05:38:52.748451+05:00",
+ "drip_until": "2026-12-08T05:44:02.266045+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
