@@ -1,0 +1,48 @@
+{
+  "headline": "Torrential rain turns 1,000 Gaza displacement camps into disaster areas amid winter storms",
+  "label": "BREAKING",
+  "highlight": "disaster areas",
+  "caption": "Heavy winter storms have turned displacement camps in Gaza into disaster areas after torrential rain flooded thousands of tents 🌧️\n\nAccording to reports from Arab News, BreakingNews.ie, The National, Anadolu, Middle East Monitor and TRT World, heavy rain has flooded around 1,000 displacement camps in Gaza.\n\nGaza officials have warned that the flooded tents have become like graves and cautioned about the spread of disease and further de@ths.\n\nAuthorities stated that repeated flooding has made conditions unbearable for displaced Palestinians.\n\nHow can the international community better protect displaced families during winter storms? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #HumanitarianCrisis #MiddleEast",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-08T05:46+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Gaza displacement camp flooded",
+      "flooded tents Gaza"
+    ],
+    "ideas": [
+      "flooded refugee camp tents",
+      "winter storm aftermath in camp",
+      "muddy displacement camp in rain"
+    ]
+  },
+  "sources_named": [
+    "Anadolu",
+    "Arab News",
+    "BreakingNews.ie",
+    "Middle East Monitor",
+    "TRT World",
+    "The National"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDF5WXNBei1ReUt2Ukpjb3VQVkI0V0Y5eXUyanVwSF9UUmo1bTRLTDJLMnQxLUQ2c01Cb3M0RVM3RW9BZ01vaWctWXVYd19XTzdDdjZmRjFkX1hpb25XN0RfaUxEVFQ4d1MybnJFU0Nka3NCcVAxQXhSbmYxN0x3UGhPOWJrNl9WMEE1NHo5QUlXeFp2ZFRUbS13YXA5VzZ1aWdvUlgzOVFDZ1k0Mjh4TTNyXzdmUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFF6MENZek9ZcmpVdjkxWG01bkdxN2tJUDJDOWNtLTZDa2dTLVl4WVRZbkY4c3ZBYVVEdF9VcW9od1pwTDhjLXpJSHJUN0tsUF9BRUhsa0Y4cTJxamd4aW80c3o1MjhRUmhTQkFsdno2b0ZVX3ExakxJQ0lOYVFvTHh3MkU2V29oc3Z0ckJnOUdOWXJGbGxrdkVTRk4xb2RHSjZ1WUlPVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHV0R2VXY01UVjZ1MmpzbkdHXzBmVFZDd3NWZ2J1cUNwUndVRHozMDI3SUZ1eUhfRDFxYm4zcGFfa2dkWjJVVXo5aHpzTWlrM2NibVJvQWdiUjlOZTNlY2FVcjVrTjJpSVUxNWFQYXBEa1Jxcm9PUjBBX282Wjk2X0swQkJoWEtraWZxMmtzODFNTGtCREQtaVVualVmU1Ntbm1lVjBBbnFfUl9vSFlzVmxqZ2FpcjZjN0ZWRV9YUWtLdE40aHRUVURjQdIB0AFBVV95cUxPcjB6WklneUc2Q0ZfcUxuR01tZmlMTTI5TFJyRVUyTHRrdXR2aE1aYXg1VGxOa0FwSFRSWms5WHpKVVVUUGI1YzEtMERBVkRzTTJLU0xvblNuaG01eUJnT01vZ0RtTGx3TkFuZzVlaF90TDl1aTQ4SC1mbGxueFYySjFLbUtoN0NJSjhKZklJV2thME01a05XTXUxWmNEd1pjZldUelQzRFNXTlU2TUJKd2thbW1hVHN0SEFhOVR0RFdmZGxtY2RtWTk3V2ZjV1Ex?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXFZN2xWLTZlVDQ1bWNvSnVINkhOYVZRelFZRjFKcEtYbURYN3c3ZENNeURobzR6cU5mampHM0RmVUdzWTY2SEYtQWplYkdOZzZIQk5CYlcwRm1vUXFZODI4SlhubWw0U1hOZEFSakFETXBTYW4zdWJROE93NXZkU0tPNjBELU12RVlUd2U4akFzQkNNQW9qbVFpUGVwa0ZHczBuakhpai1HTlhzS2ZLNUJkdUszdnV3c21tZ1d0b1B3Sm8?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeEM2eWVvTGdnWFlFZ0d4SWpHR0dXQ0xubTI1dTBwc1lMakZMN3N3bFdnZl9lb1BMZHVTTi01N3drLVBiVlJjdjE2ZlY2XzZOVlJOdmdZNzczQlExakdzNW1XcXIxYjEtbGFoQVh6NVRCcHpOSjB5cl81SENNZmFVakF0dk5xQ3VwUGNIZjIwQzM4dnZQTGhyWnprN2JYYU03djFsc0NwRVdOYXJkVWhCVkNMNVd0YXBfZnlrNjJkUFZHVmZzZUVFaDVrQ1BBZHho0gHWAUFVX3lxTE5xMlhJTUNVTHdUZnp6RzdrbThQZ2RST2F5YnFwb0ltdVZqR3lLN0FQR1Y1Q3Z2WVpNellNWUEycTFIWjBHVGc2bGl4TF9ORUFyeUNBWEhfUTJ3MGhlQV9yVXpqY0FvRGhyaHFFTFp3M0ZwVnpOd2Q4aTY2VmZZSGtLa2NfOXV1M2p6QUUtMENDLVFodld1dHZIWFVyQmlmakpQTDlMbUZCRUxUX253bUJqeGF6bEI4OE1UdUJTWUVWWFFJNlVZUEJ0ODVadzhkQWU1b05rRUE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmFxeldELU9OUjdGaC1xT1I1ckxnNmdMNUxiR29vLURpQmx3eWhocTRNV1BxUURfX0RRQTlJLS0wYXYxUExpcldJYzRtUVQySTNkdnRfeTU0QW1KME5PMElvbUswWjJNVnBScWZJMElxMm9RS0hhRmJHb0tCNUFieHh6LXBMeW9Uem1SbkRjM01YVDdsSUFwcVNMYXBxRXJDdnNJVS02QzF0Znh5NnhUSzNlRHRKS1JkSkp1SERJVXVsYzc0cW01cTFjcU5GdG5RS1E?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDlkUEYyQTNnNHZjdnhZNy1DMHFlZFJkNlZYOG11LTY0WVdUc24zV1FzNEg3Ty1zWFc0NkZoUDVlUW5Pbi1HWlJ4UVY5WHpId21USEhmWlBRWmRZbnl4TGxYQUl5Z25GdGtZWGsxMXVJUDE4TWRFb3ktVnhNeTQwVjhmZmRVLXNfaTV2S2l2ZlZSWklEaU53TllmT1J2aHdvVlpYdm0wV3hCb3o1TWhKVjc2VU8tY2dHbEdET0J3?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TRnZlTzdqazZPYUZJLWstSTUwWUY5VXItWjkzTEZaWTdSamJzWWhUa1hLSFdYMmxOMU1JWXdFbEhxVFhCbk40d0NZa0E4LUpndnhlTUtmVWQ?oc=5"
+  ],
+  "issue": 419
+}
