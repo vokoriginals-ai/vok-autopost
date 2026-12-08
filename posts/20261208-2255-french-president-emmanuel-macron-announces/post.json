@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "eight new nuclear reactors",
   "caption": "France is pushing for energy sovereignty with a massive new nuclear expansion plan. ⚡\n\nAccording to Al Jazeera, French President Emmanuel Macron announced plans to build eight new nuclear generators across four sites in France. Macron stated on X that state energy company EDF has also been asked to examine the possibility of building six more new reactors by 2030.\n\nThese projects come in addition to previously announced plans to build six next generation reactors with construction expected to run between 2038 and 2043. Macron described the combined projects as a real revolution that the country has not seen since the 1960s or 1970s.\n\nFrance currently relies on its existing fleet of 57 nuclear reactors to supply roughly 70 percent of its electricity, remaining the world largest net exporter of electricity.\n\nWould you support nuclear energy as the main power source for the future? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #France #NuclearEnergy #EmmanuelMacron\n\n📸 Trougnouf / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T22:55+05:00",
@@ -34,5 +34,7 @@
     "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNamlTT1lpekkyOVNqeDB6WU5jSG8yczl6cWNidGdhTkF2RkplMk14T2lia19OaXBJV0NkZkNvb3JkQVZrSUpzU3JIMklJUkVXbWQxNHpxeDNDM2pxTWN4b1hyOEcwcXVac0VOZHRJVVVDRDRDTjJvT3A0cnZ6YXpxLWM0eFZiNWNTalp6dnRVd0hHVFFBazMtLXdwWlFjdllYcFJsdS0tZVBaWnplMFJKSF9NVDVvZjdrTWxBUA?oc=5"
   ],
-  "issue": 443
+  "issue": 443,
+  "decided_at": "2026-12-08T23:13+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
