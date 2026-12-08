@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "d!es at 69",
   "caption": "Legendary comic book writer Frank Miller passes away at the age of 69 🕊️\n\nAccording to his family, the creator of Sin City and 300 d!ed from atherosclerotic cardiovascular disease, a condition affecting the heart and blood vessels. Miller left a massive mark on the industry through his iconic work on Batman and Daredevil series for DC and Marvel.\n\nTributes poured in from creators across the globe, with his brother Steve Miller sharing a heartfelt statement about his journey in storytelling. Fellow comic book writer Rob Liefeld wrote on social media that the modern versions of Daredevil and Batman belong to him.\n\nSilenn Thomas, CEO of his company Frank Miller Ink, said he possessed a singular artistic vision that left an indelible mark on artists and filmmakers worldwide.\n\nWhat is your favorite work by Frank Miller? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #FrankMiller #SinCity #Batman\n\n📸 jareed from London, UK / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T00:16+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 444,
   "decided_at": "2026-12-09T00:33+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187147062988633",
+      "post_id": "790959357430859_122187147086988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187147062988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935564320_122187147068988633_7924532268604487442_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGdZpSSfilLbY1eZgRVlMyOg1sGwQUgdteDWwbBBSB210EhFzgGyLG_So56i7wFIDsARsIukENxlQo1UmZmyBP-&_nc_ohc=0QdJlEPIuncQ7kNvwFCL-_L&_nc_oc=AdpMOxknxtV9ZH-GnvCvVElllpyeC9y9giR_OaHmHQ7smtbclgOsqm-zlKnc_DIMDXw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=BLCMmK7txIi1DMnYQbdXaA&_nc_tpa=Q5bMBQIM3uw7bjDYQSgo-8-aet1IopxwSBxSaRH7OAOaFtLP7OJgAIzMjnjKDYYhNOGm18SkcXjdCbQFWw&oh=00_AQX3vt7eXnr_UNiy_seJK6pTASZKTXd36NNle_glv_us1w&oe=6B1E5E2B"
+    },
+    "instagram": {
+      "media_id": "18153281881565623",
+      "permalink": "https://www.instagram.com/p/DgtLhTsF36h/"
+    },
+    "story": {
+      "media_id": "18031511441872613"
+    }
+  },
+  "published_at": "2026-12-09T04:25+05:00"
 }
