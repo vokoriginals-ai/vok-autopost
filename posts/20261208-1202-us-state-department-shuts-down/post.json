@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "cybersecurity breach",
   "caption": "US authorities have taken down a major global payment platform following a security breach 💻\n\nAccording to Reuters and TRT World, the US State Department confirmed that a cybersecurity breach occurred in its overseas payment system known as SHIFTS.\n\nFirstpost reports that the global payment platform was shut down immediately after officials discovered the security breach.\n\nNBC News first reported the hack on the critical government tool used for international financial transactions.\n\nWhat security steps should governments take to protect critical payment systems from foreign hackers? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USStateDepartment #CyberSecurity #TechNews\n\n📸 12019 / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T12:04+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 427,
   "decided_at": "2026-12-08T12:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187054050988633",
+      "post_id": "790959357430859_122187054074988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187054050988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934144332_122187054056988633_5981123184288333221_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF839fDYOlgj1pkKECdDrx3rJeyVBNICB-sl7JUE0gIH0YZgaBzdpuzfKrqDgDmwGXBXYV8CXdnttySMXqPAaq1&_nc_ohc=CEFEQOA4L98Q7kNvwG_Rnl6&_nc_oc=AdpRWz41U4rjrFHmbduFDhNluine-RRqFLNQt9-7qJo-WobPVpSTPFDA4Yb2gKH9uAM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=JfiYdFFCWkncNN3o8xdj5Q&_nc_tpa=Q5bMBQIG-s4rerKnMmDtF4ukL21o3jjO9WWoUduAE5zGsLMHMf3OHMMyeFcrJd7VhFuKJBoD_wRaeimz1Q&oh=00_AQV_JACYqrW97yR-PUkaulyJQKqbYUmb8jDIx2E7UXZa2Q&oe=6B1D83A8"
+    },
+    "instagram": {
+      "media_id": "17914473147592480",
+      "permalink": "https://www.instagram.com/p/Dgri5tIHH5e/"
+    },
+    "story": {
+      "media_id": "18129323926681548"
+    }
+  },
+  "published_at": "2026-12-08T13:11+05:00"
 }
