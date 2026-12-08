@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "tax on Big Tech",
   "caption": "Brazil has announced a new tax proposal targeting major technology companies operating in the country as part of a wider financial package.\n\nAccording to AFP and Reuters, Planning and Budget Minister Bruno Moretti stated that the issue is currently under discussion worldwide.\n\nThe government aims to secure revenue from economic activities within its market and address rising public debt exceeding 80 percent of GDP.\n\nThe proposed financial package also includes higher taxes on banks and changes to agricultural income taxation to generate billions in savings.\n\nWould you support similar tech taxes in your country? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Brazil #BigTech #TechNews\n\n📸 Supremo Tribunal Federal STF / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T13:54+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 432,
   "decided_at": "2026-12-08T14:11+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187087290988633",
+      "post_id": "790959357430859_122187087314988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187087290988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935793988_122187087296988633_5169040850654748953_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGm5YjZ1XavuEtmeIWZKiMPnaJBwvnaF-qdokHC-doX6lV2EzCEzowuSUSKw-7jCAwLGgSCQ28uSwyeoUyDQ1qh&_nc_ohc=OVUrGCyT6nYQ7kNvwGk9mWq&_nc_oc=AdqgxRCZJwamuwFVPZkzZDYAj5sSKzkfBaVmDD0OFVx1zdwx0W6USgWFO43r5RCsQUM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=m7EiTrhKmrWnr8qF0eexOw&_nc_tpa=Q5bMBQLgGnebn1Lv8biVUkL9ihZH_5A3xCLWDzAd-JJKo-UgkMV06LWoRpr4vVDHfvG9J3570XXqwVuULw&oh=00_AQVHkLjNruaSG4uTE6tfniMtBOGaDSu92-_qrqvLqtzVpA&oe=6B1DE0A6"
+    },
+    "instagram": {
+      "media_id": "18117808316146399",
+      "permalink": "https://www.instagram.com/p/DgsIGYeFwn-/"
+    },
+    "story": {
+      "media_id": "18123823246769935"
+    }
+  },
+  "published_at": "2026-12-08T18:36+05:00"
 }
