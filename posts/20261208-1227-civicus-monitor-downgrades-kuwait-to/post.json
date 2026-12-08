@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "downgrades Kuwait to Closed",
   "caption": "Kuwait falls to the lowest global civic rights rating following a heavy crackdown on dissent and free expression. 🌍\n\nAccording to Civicus Monitor, Kuwait was downgraded from Repressed to Closed after authorities stripped citizenship from tens of thousands of people. Campaigners suggest that as many as two hundred thousand individuals have been affected by the measure.\n\nThe monitor stated that the downgrade reflects a crackdown on free expression, with authorities using online speech laws and revocations targeting critics and their relatives. Kuwait now joins Saudi Arabia, Egypt and Afghanistan among the thirty five countries rated as Closed.\n\nLegislation passed in December 2024 allowed citizenship to be removed for reasons including state security threats and criticism of the emir or religious figures. Researchers urged Kuwait to restore citizenship to everyone arbitrarily deprived of it and end the persecution of the Bidoon.\n\nWhat are your thoughts on these sweeping citizenship revocations? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Kuwait #MiddleEast #CivicRights\n\n📸 Zairon / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T12:27+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 431,
   "decided_at": "2026-12-08T12:45+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187081620988633",
+      "post_id": "790959357430859_122187081644988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187081620988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933181987_122187081626988633_7253499891775988502_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGEuHETmasEPPK8nTUYaDgTrTlW4wYRb_utOVbjBhFv-2x6WbJy6wyIF0Vk1Y1XkqL3PdItDxMEQ8Y2KFR8oEDE&_nc_ohc=NE0aeqpfhmwQ7kNvwF8uAQl&_nc_oc=AdplFfLeskkOlYtCVLtt69qPUstS9do43dk_i_BJEnWicHu4C8RUDrPIqRvHcyULsOU&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=YUBmt6s1u82Vl_Zf7OLPgA&_nc_tpa=Q5bMBQK4RISafrBYdVtT3S28Rz7PVz3QDrtU99jJjEnI2lK07bs6lmljiR32Ai2zyNWkGsI-kkmWplIMqQ&oh=00_AQVwldSTwEbWEhh9k9X4QERSNayENE9Kp7k0CUQJE6z0Ww&oe=6B1DD87D"
+    },
+    "instagram": {
+      "media_id": "17917254192474677",
+      "permalink": "https://www.instagram.com/p/DgsBIIAD414/"
+    },
+    "story": {
+      "media_id": "17939968200407870"
+    }
+  },
+  "published_at": "2026-12-08T17:35+05:00"
 }
