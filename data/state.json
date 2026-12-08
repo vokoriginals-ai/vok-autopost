@@ -2,66 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T16:18:40.231936+05:00",
-   "words": [
-    "area",
-    "burnout",
-    "car",
-    "dangerous",
-    "driver",
-    "dubai",
-    "impound",
-    "impounds",
-    "performs",
-    "police",
-    "residential"
-   ],
-   "headline": "Dubai Police impounds car after driver performs burnout in residential area"
-  },
-  {
-   "at": "2026-12-04T16:18:45.458720+05:00",
-   "words": [
-    "army",
-    "drone",
-    "israeli",
-    "lebanon",
-    "shells",
-    "southern",
-    "strikes",
-    "truck"
-   ],
-   "headline": "Israeli drone strikes truck, army shells southern Lebanon"
-  },
-  {
-   "at": "2026-12-04T16:19:16.494444+05:00",
-   "words": [
-    "christians",
-    "christmas",
-    "government",
-    "hometown",
-    "hope",
-    "israeli",
-    "jesus",
-    "nazareth",
-    "prepare"
-   ],
-   "headline": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government"
-  },
-  {
-   "at": "2026-12-04T16:19:39.502603+05:00",
-   "words": [
-    "bbc",
-    "boss",
-    "debate",
-    "funding",
-    "jeopardy",
-    "media",
-    "real",
-    "warns"
-   ],
-   "headline": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate"
-  },
-  {
    "at": "2026-12-04T16:20:04.147578+05:00",
    "words": [
     "alive",
@@ -19327,7 +19267,8 @@
   "2026-12-08T12:08+05:00",
   "2026-12-08T13:11+05:00",
   "2026-12-08T14:11+05:00",
-  "2026-12-08T15:15+05:00"
+  "2026-12-08T15:15+05:00",
+  "2026-12-08T16:19+05:00"
  ],
  "photos": [
   {
@@ -20807,7 +20748,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Displacement_camps_for_people_from_northern_Gaza_during_the_Gaza_war_23-25.jpg"
   }
  ],
- "drip_until": "2026-12-08T16:34:04.158753+05:00",
+ "drip_until": "2026-12-08T16:39:17.347461+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
