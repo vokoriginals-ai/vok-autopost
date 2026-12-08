@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Fourteen US sailors",
   "caption": "A devastating mental health toll is hitting US forces serving at sea. 💔\n\nAccording to reports from CBS News and the Military Times, Navy records reveal that 14 US sailors d!ed by su!cide across carrier strike groups since the Iran war began.\n\nThe disclosures highlight the growing strain on military personnel deployed during active conflict zones.\n\nOfficials and advocates continue to face questions regarding support systems for troops on active duty.\n\nHow can military authorities better protect the mental health of deployed service members?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USNavy #MentalHealth #MilitaryNews\n\n📸 U.S. Navy photo by Photographer's Mate 3rd Class Jonathan Ch / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T08:34+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 424,
   "decided_at": "2026-12-08T08:50+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187042824988633",
+      "post_id": "790959357430859_122187042848988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187042824988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935413920_122187042830988633_23809683703509853_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH7jcXhiBUGwPnFltIaVgvIHQke5-H6Bm8dCR7n4foGb4sqzLQLsVB8a1t-wPEcJT-ayyt_rkPlgl5AOylkbv_X&_nc_ohc=ZT3uIaz9wwoQ7kNvwE1d7D6&_nc_oc=Adpx5ApZa4EGgDf8NBgkU0wZ7G6J_yIfH0R2B8dxO07g983F8loeCKY4AgYK45vuk7s&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=OUGD-r7MW2g9GjXe9OzGog&_nc_tpa=Q5bMBQKqSq63Ro_Z1RMu_7AKXZojG9aRszrBLSbSZHzQnNp-y1PUi-y_PbdA5MurT9lGEKyW2xmVAYllvA&oh=00_AQXd95L9O9VoApR4hXRp-lUQucP_adY5Gmf4JOzc_BgrtQ&oe=6B1D5165"
+    },
+    "instagram": {
+      "media_id": "18132094141889256",
+      "permalink": "https://www.instagram.com/p/DgrMT6ajPPS/"
+    },
+    "story": {
+      "media_id": "18135369301836840"
+    }
+  },
+  "published_at": "2026-12-08T09:54+05:00"
 }

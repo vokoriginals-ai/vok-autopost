@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T09:52:45.466319+05:00",
-   "words": [
-    "calls",
-    "defamation",
-    "fiction",
-    "jared",
-    "kushner",
-    "princes",
-    "schuster",
-    "simon",
-    "suit",
-    "thieves"
-   ],
-   "headline": "Jared Kushner calls 'Princes and Thieves' 'fiction' in a defamation suit against Simon & Schuster"
-  },
-  {
-   "at": "2026-12-04T09:52:46.924117+05:00",
-   "words": [
-    "advanced",
-    "deepseek",
-    "models",
-    "public",
-    "release",
-    "rise",
-    "risks",
-    "safety",
-    "stop"
-   ],
-   "headline": "DeepSeek may stop public release of advanced AI models amid rise of safety risks"
-  },
-  {
-   "at": "2026-12-04T09:52:48.803743+05:00",
-   "words": [
-    "family",
-    "going",
-    "hinduja",
-    "inside",
-    "invitation",
-    "it's",
-    "viral",
-    "wedding"
-   ],
-   "headline": "Inside the Hinduja family’s wedding invitation and why it's going viral"
-  },
-  {
-   "at": "2026-12-04T09:52:52.034608+05:00",
-   "words": [
-    "bps",
-    "inflation",
-    "mount",
-    "pressures",
-    "raises",
-    "rate",
-    "rbi",
-    "repo"
-   ],
-   "headline": "RBI raises repo rate by 50 bps to 6% as inflation pressures mount"
-  },
-  {
-   "at": "2026-12-04T09:52:54.255195+05:00",
-   "words": [
-    "dances",
-    "dubai",
-    "hits",
-    "jailer",
-    "joins",
-    "manju",
-    "mohanlal",
-    "paradise",
-    "show",
-    "stage",
-    "warrier"
-   ],
-   "headline": "Mohanlal dances to Jailer 2, Paradise hits; joins Manju Warrier on stage at Dubai show"
-  },
-  {
-   "at": "2026-12-04T09:52:56.907570+05:00",
-   "words": [
-    "enables",
-    "mass",
-    "profiling",
-    "public",
-    "study",
-    "surveillance",
-    "warns"
-   ],
-   "headline": "AI enables mass surveillance and profiling of the public, study warns"
-  },
-  {
    "at": "2026-12-04T12:02:00.489379+05:00",
    "words": [
     "blockade",
@@ -19627,7 +19538,8 @@
   "2026-12-08T07:39+05:00",
   "2026-12-08T08:11+05:00",
   "2026-12-08T08:45+05:00",
-  "2026-12-08T09:20+05:00"
+  "2026-12-08T09:20+05:00",
+  "2026-12-08T09:54+05:00"
  ],
  "photos": [
   {
@@ -21055,7 +20967,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Kelp_forest_at_Taranga_pinnacles_Hen_and_Chicken_Islands_PA232359.JPG"
   }
  ],
- "drip_until": "2026-12-08T10:08:53.606652+05:00",
+ "drip_until": "2026-12-08T10:14:01.212587+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
