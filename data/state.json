@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T00:13:10.901771+05:00",
-   "words": [
-    "committee",
-    "get",
-    "global",
-    "head",
-    "implications",
-    "move",
-    "nobel",
-    "peace",
-    "prize",
-    "rare",
-    "second",
-    "term",
-    "won't"
-   ],
-   "headline": "Head of Nobel Peace Prize committee won't get second term in rare move with global implications"
-  },
-  {
-   "at": "2026-12-05T00:13:15.090201+05:00",
-   "words": [
-    "arizona",
-    "boom",
-    "bruising",
-    "headlines",
-    "heads",
-    "highlight",
-    "jobs",
-    "nvidia",
-    "tied",
-    "trump"
-   ],
-   "headline": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines"
-  },
-  {
-   "at": "2026-12-05T00:13:43.815576+05:00",
-   "words": [
-    "108",
-    "billion",
-    "businesses",
-    "costing",
-    "cyberattacks",
-    "german",
-    "official",
-    "top"
-   ],
-   "headline": "Cyberattacks on German businesses costing over $108 billion, says top official"
-  },
-  {
-   "at": "2026-12-05T00:14:07.013959+05:00",
-   "words": [
-    "berbera",
-    "hundreds",
-    "military",
-    "port",
-    "rsf",
-    "somaliland's",
-    "supply",
-    "uae",
-    "used",
-    "vehicles"
-   ],
-   "headline": "UAE used Somaliland's Berbera port to supply RSF with hundreds of military vehicles: Report"
-  },
-  {
-   "at": "2026-12-05T00:14:33.086172+05:00",
-   "words": [
-    "260",
-    "democrats",
-    "house",
-    "seats",
-    "secure"
-   ],
-   "headline": "Democrats secure 260 seats in US House – the most in more than 30 years"
-  },
-  {
-   "at": "2026-12-05T00:14:36.880029+05:00",
-   "words": [
-    "agency",
-    "cancer",
-    "cannabis",
-    "causes",
-    "probably",
-    "research",
-    "smoking"
-   ],
-   "headline": "Cannabis smoking probably causes cancer, WHO research agency says"
-  },
-  {
    "at": "2026-12-05T00:35:49.233295+05:00",
    "words": [
     "arizona",
@@ -17748,6 +17659,90 @@
     "use"
    ],
    "headline": "UAE issues new rules for AI use in federal government"
+  },
+  {
+   "at": "2026-12-09T00:14:56.231191+05:00",
+   "words": [
+    "actions",
+    "amnesty",
+    "award",
+    "backtracks",
+    "behind",
+    "calling",
+    "congressman",
+    "conscience",
+    "decision",
+    "definition",
+    "denouncing",
+    "documentary",
+    "exposes",
+    "figures",
+    "gaza",
+    "genocide",
+    "gives",
+    "international",
+    "israel",
+    "israel's",
+    "jewish",
+    "means",
+    "meet",
+    "myanmar",
+    "naza",
+    "niall",
+    "rising",
+    "shocking",
+    "stanage",
+    "truth",
+    "war"
+   ],
+   "headline": "What the Myanmar genocide decision means for Israel and Gaza"
+  },
+  {
+   "at": "2026-12-09T00:16:02.507163+05:00",
+   "words": [
+    "bank",
+    "conflict",
+    "costs",
+    "cuts",
+    "downgrades",
+    "drag",
+    "economy",
+    "exports",
+    "forecast",
+    "fragile",
+    "fuel",
+    "growth",
+    "inflation",
+    "inventories",
+    "japan",
+    "myanmar",
+    "myanmar's",
+    "shrinks",
+    "war",
+    "weaker",
+    "weigh",
+    "world"
+   ],
+   "headline": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy"
+  },
+  {
+   "at": "2026-12-09T00:16:11.387660+05:00",
+   "words": [
+    "300",
+    "author",
+    "batman",
+    "book",
+    "city",
+    "comic",
+    "creator",
+    "daredevil",
+    "dies",
+    "frank",
+    "icon",
+    "miller",
+    "sin"
+   ],
+   "headline": "Batman and Daredevil comic book author Frank Miller dies at 69"
   }
  ],
  "published": [
@@ -19341,6 +19336,10 @@
   {
    "at": "2026-12-08T22:55:56.382930+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:De_Molen_(windmill)_and_the_nuclear_power_plant_cooling_tower_in_Doel,_Belgium_(DSCF3859).jpg"
+  },
+  {
+   "at": "2026-12-09T00:16:59.553773+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Fan_Expo_2014_-_Stacks_(9669608946).jpg"
   }
  ],
  "drip_until": "2026-12-09T00:28:30.967259+05:00",
