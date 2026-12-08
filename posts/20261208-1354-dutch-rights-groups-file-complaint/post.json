@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "file complaint",
   "caption": "Dutch rights groups have filed a formal complaint against Microsoft over its role in monitoring Palestinians through a military permit app. 📱\n\nAccording to Middle East Monitor, the legal action accuses Microsoft of facilitating Israeli apartheid via the technology used in the permit system.\n\nRights organizations argue that tech companies must be held accountable for their involvement in military surveillance operations affecting the Palestinian population.\n\nMicrosoft has not yet released a public response addressing the specific allegations brought forward by the Dutch groups.\n\nHow should tech companies be regulated when their services are used in conflict zones? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Microsoft #MiddleEast #HumanRights\n\n📸 geralt / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T13:59+05:00",
@@ -33,5 +33,7 @@
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjVSYXpGZlhheEtUNzZLTjFlMDJ1bjJzQmM2VjYzbURCQzAxNktISUNuckR0bGxXVG0zSTcwSWhpd09ZTm83NlRCY2N2RnR2Mmx4QVBjMG00Y01MZzlUUXFMWElKTXlGUG8yM1lhYm1ZazQ0OGxlWjBHUWdJMjlaTDhjYmdnWlRSTzJWTWtGN2lLamNlWXJ6T1FTUlJVNEthZUtNUlZCNWY0TnEyalp3Vm5OZWFta0Z0Q0UwVTE5V2d5aTJZOXNWZUp3bkJId9IB0wFBVV95cUxOWkhtSVVJak1PdTA2a1ZiUDNiSlhONWYwRWg5MEN2THJYU3lBWERMZFJkZGkwSlp4cmNTelgwLUxMU3VOa28wd0Z0UWZDWU90TnlLOG9FWjl6dWlFbmJDaFppeVlOaUZrRF9lc0dtYnhLRHZWNFhDM0FCNVFQenFTeVU2UG9xRkdhUmZpanQ4NlBLbFBOV3p1MFhDZDQyN3V6blQxVThYVnYtRXpuV05fUEVDNzJJSWNuRnJsOXIxQ0VMSjROWEN0Nk5VTWthYThXQXcw?oc=5",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmRuT0VYZkNIVnJ1R3pvTHNoZmJHbjFqUFV2M0dhZFN1ZG1wZzF3b21NbXVST1dNclRncm1IRF9USEs0RTVuWDkycU1vVldTaGY1UXB2YWVsR3NDWVpmUUNvaXZuUzBXMzFHZlk1YVNBU29WamN3UlNsQXh5S3JtQ0o1MXZPbldZNnpnYklrblRvT0wzNFZOelN6dkRjbmYzcFcwS2VZWEtFY3pnVkczb21STXVBX25Nc3hLNWMxOERYLWpBZkF2N19nU2nSAdIBQVVfeXFMUC1XZWgtZl83T29tR0kwUFctU2FzYUl0UEdKSUJ1WDkwRVM5M3RTRFlpQWdLNnRvZEcxRnNxWUp1UDlrQm9UQmNubjVaeVhzY1FxRlQtSlpOV2hEV2RYemM5a0t3Mk03SWNzekVrRUs1ZzJhbkk5Slc5dnJpZGVwQjU3R1NXLV9TZWtURjhWVFAtdGVmNmNCS0J0VTFhSEZYYXpzc05rOHVVeW1VMjhFeURyWjhRSzl6bWp0Z1dBb0t4X1gxc1MwaWxQUE50bHZwM2RR?oc=5"
   ],
-  "issue": 433
+  "issue": 433,
+  "decided_at": "2026-12-08T14:16+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
