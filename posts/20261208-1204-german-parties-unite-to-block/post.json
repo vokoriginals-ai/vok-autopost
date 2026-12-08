@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "block far right",
   "caption": "German mainstream parties unite to block far right AfD candidate Ulrich Siegmund from taking power in Saxony Anhalt.\n\nAccording to Al Jazeera, three mainstream parties in the eastern German state have united behind a single candidate to prevent the anti immigration AfD from leading the regional government for the first time since the Nazi era.\n\nThe AfD won 44 percent of the vote in September, becoming the largest faction in parliament, but fell short of an absolute majority and needs additional votes to secure the premier post.\n\nParties are backing caretaker Interior Minister Tamara Zieschang as a joint candidate to maintain the long standing political firewall against the far right.\n\nIf no candidate wins an absolute majority in the first two rounds of voting, lawmakers will decide whether to dissolve parliament and call fresh elections.\n\nCan mainstream parties successfully hold the line against the rise of the far right in Europe? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Germany #AfD #Politics\n\n📸 Jörg Braukmann / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T12:06+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 428,
   "decided_at": "2026-12-08T12:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187060674988633",
+      "post_id": "790959357430859_122187060698988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187060674988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934356153_122187060680988633_6175397720023181378_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGB1gsiBiWVs4lziNCfRSqaEvRm2aDHi_IS9GbZoMeL8vGmGLVI-uoTyd2Yjmz8Ovc6Q1VQmPWLWw3nJScbPhKn&_nc_ohc=ENCaRfyFdq8Q7kNvwEJ4fnq&_nc_oc=Adq4F6itixrfU3vn2LYLBGkPXRyFObW0Ux6UTYobLNn5C4fQS_t6z_vWQKm9eQA_JgA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=NUgLhL060wUm0HktKjY9Nw&_nc_tpa=Q5bMBQKK_70-k5V2pGg85ko-meUjLuwSMMwBCJ6rgS5mi5K1g20FBHL4MFbTx-vkQ_9XnBXRgefsh7MhrA&oh=00_AQVoT2Zfz0mUAPqMBrDdKRTDYWKt1rO8GOTwUyvqF0FlDA&oe=6B1DA772"
+    },
+    "instagram": {
+      "media_id": "18102795257402846",
+      "permalink": "https://www.instagram.com/p/Dgrpu9mHAsv/"
+    },
+    "story": {
+      "media_id": "17998267835846852"
+    }
+  },
+  "published_at": "2026-12-08T14:11+05:00"
 }
