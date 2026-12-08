@@ -2,71 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T21:18:59.043488+05:00",
-   "words": [
-    "cases",
-    "conditions",
-    "gaza",
-    "meningitis",
-    "quadruple",
-    "suspected",
-    "winter",
-    "worsening"
-   ],
-   "headline": "Suspected meningitis cases in Gaza quadruple amid worsening winter conditions: WHO"
-  },
-  {
-   "at": "2026-12-04T21:19:06.867128+05:00",
-   "words": [
-    "250",
-    "america",
-    "chanukah",
-    "kindle",
-    "liberty",
-    "light",
-    "proclaim",
-    "tribute"
-   ],
-   "headline": "Proclaim Liberty, Kindle Light: A Chanukah Tribute to America at 250"
-  },
-  {
-   "at": "2026-12-04T21:19:18.600106+05:00",
-   "words": [
-    "criminal",
-    "huang",
-    "nothing",
-    "nvidia's",
-    "sees",
-    "trump"
-   ],
-   "headline": "Trump sees 'nothing criminal' in Nvidia's Huang"
-  },
-  {
-   "at": "2026-12-04T21:19:20.285145+05:00",
-   "words": [
-    "attractions",
-    "jais",
-    "jebel",
-    "nearly",
-    "reopen"
-   ],
-   "headline": "Jebel Jais attractions to reopen after nearly a year"
-  },
-  {
-   "at": "2026-12-04T21:19:28.948132+05:00",
-   "words": [
-    "boat",
-    "channel",
-    "child",
-    "dies",
-    "english",
-    "incident",
-    "migrant",
-    "small"
-   ],
-   "headline": "Migrant child dies after incident on small boat in English Channel"
-  },
-  {
    "at": "2026-12-04T21:42:15.465339+05:00",
    "words": [
     "climate",
@@ -19867,6 +19802,10 @@
   {
    "at": "2026-12-08T21:13:17.582402+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg"
+  },
+  {
+   "at": "2026-12-08T21:20:41.298494+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Fachada_do_STF_com_ilumina%C3%A7%C3%A3o_azul_(53314988799).jpg"
   }
  ],
  "drip_until": "2026-12-08T21:29:10.806775+05:00",
@@ -19952,6 +19891,10 @@
   {
    "at": "2026-12-08T17:04:38.954058+05:00",
    "post": "20261208-1605-qatar-and-the-gcc-condemn"
+  },
+  {
+   "at": "2026-12-08T21:18:35.567569+05:00",
+   "post": "20261208-1350-brazil-proposes-new-tax-on"
   }
  ]
 }
