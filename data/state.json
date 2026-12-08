@@ -2,49 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T17:04:53.397149+05:00",
-   "words": [
-    "anger",
-    "calls",
-    "case",
-    "enter",
-    "explosives",
-    "fourth",
-    "hezbollah",
-    "protests"
-   ],
-   "headline": "Hezbollah calls for ‘day of anger’ as protests over explosives case enter fourth day"
-  },
-  {
-   "at": "2026-12-04T17:05:19.218582+05:00",
-   "words": [
-    "all",
-    "base",
-    "drinking",
-    "imposes",
-    "japan",
-    "military",
-    "overnight",
-    "restrictions",
-    "troops"
-   ],
-   "headline": "US military imposes off-base overnight drinking restrictions on all troops in Japan"
-  },
-  {
-   "at": "2026-12-04T17:05:20.024403+05:00",
-   "words": [
-    "000",
-    "100",
-    "bleeding",
-    "ftse",
-    "hits",
-    "milestone",
-    "resumes",
-    "tech"
-   ],
-   "headline": "FTSE 100 hits 11,000 milestone as tech bleeding resumes"
-  },
-  {
    "at": "2026-12-04T17:06:24.445473+05:00",
    "words": [
     "ally",
@@ -20560,6 +20517,10 @@
   {
    "at": "2026-12-08T16:13:13.047757+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Displacement_camps_for_people_from_northern_Gaza_during_the_Gaza_war_23-25.jpg"
+  },
+  {
+   "at": "2026-12-08T17:05:52.930798+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Protest_against_LNG_on_Sellin_S%C3%BCdstrand_with_LNG_tanker_behind_2023-05-28_10.jpg"
   }
  ],
  "drip_until": "2026-12-08T17:22:03.935308+05:00",
@@ -20641,6 +20602,10 @@
   {
    "at": "2026-12-07T17:12:04.066201+05:00",
    "post": "20261207-1437-trump-administration-redirects-300-million"
+  },
+  {
+   "at": "2026-12-08T17:04:38.954058+05:00",
+   "post": "20261208-1605-qatar-and-the-gcc-condemn"
   }
  ]
 }
