@@ -2,62 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T15:32:05.810111+05:00",
-   "words": [
-    "genocide",
-    "myanmar",
-    "protest",
-    "rohingya",
-    "ruling",
-    "thousands"
-   ],
-   "headline": "Thousands protest in Myanmar against Rohingya genocide ruling"
-  },
-  {
-   "at": "2026-12-04T15:32:57.613308+05:00",
-   "words": [
-    "560",
-    "accidentally",
-    "box",
-    "cat",
-    "mailed",
-    "miles",
-    "travels"
-   ],
-   "headline": "Cat accidentally mailed in box travels 560 miles"
-  },
-  {
-   "at": "2026-12-04T15:32:58.688651+05:00",
-   "words": [
-    "16bn",
-    "broad",
-    "climbs",
-    "consumer",
-    "rebound",
-    "saudi",
-    "spending"
-   ],
-   "headline": "Saudi consumer spending climbs 16% to $4.16bn amid broad rebound"
-  },
-  {
-   "at": "2026-12-04T15:33:07.286718+05:00",
-   "words": [
-    "approval",
-    "aviation",
-    "cargo",
-    "closer",
-    "drone",
-    "homegrown",
-    "key",
-    "lodd",
-    "moves",
-    "secures",
-    "take",
-    "uae"
-   ],
-   "headline": "UAE’s homegrown cargo drone moves closer to take-off as LODD secures key aviation approval"
-  },
-  {
    "at": "2026-12-04T15:57:19.025245+05:00",
    "words": [
     "anniversary",
@@ -19054,6 +18998,65 @@
     "water"
    ],
    "headline": "UAE 'chose to deliver' solutions to water scarcity, Emirati official says"
+  },
+  {
+   "at": "2026-12-08T15:36:33.205632+05:00",
+   "words": [
+    "appeal",
+    "asia's",
+    "eat",
+    "explained",
+    "extends",
+    "faces",
+    "hour",
+    "hours",
+    "international",
+    "investors",
+    "liquidity",
+    "markets",
+    "nearly",
+    "open",
+    "overnight",
+    "staying",
+    "stock",
+    "street",
+    "test",
+    "trading",
+    "vantage",
+    "wall"
+   ],
+   "headline": "Wall Street extends trading hours in appeal to international investors"
+  },
+  {
+   "at": "2026-12-08T15:36:35.445048+05:00",
+   "words": [
+    "100",
+    "2025",
+    "766b",
+    "anduril",
+    "arms",
+    "break",
+    "enter",
+    "europe",
+    "firms",
+    "giants",
+    "global",
+    "growth",
+    "join",
+    "leads",
+    "makers",
+    "palantir",
+    "post",
+    "reach",
+    "record",
+    "revenue",
+    "sales",
+    "sipri",
+    "top",
+    "turkish",
+    "two"
+   ],
+   "headline": "US AI giants join top arms makers amid record sales: SIPRI"
   }
  ],
  "published": [
@@ -20605,6 +20608,10 @@
   {
    "at": "2026-12-08T13:59:42.469684+05:00",
    "page": "https://pixabay.com/photos/screen-smartphone-mobile-phone-569515/"
+  },
+  {
+   "at": "2026-12-08T15:40:55.489079+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_Technology_Demonstration_During_Reserve_Readiness_Exchange_(10056905).jpg"
   }
  ],
  "drip_until": "2026-12-08T15:51:08.409662+05:00",
