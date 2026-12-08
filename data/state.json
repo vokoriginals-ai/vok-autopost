@@ -2,99 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T13:56:47.497062+05:00",
-   "words": [
-    "000",
-    "bank",
-    "billionaires",
-    "finds",
-    "global",
-    "hits",
-    "nearly",
-    "number",
-    "passes",
-    "past",
-    "surges",
-    "swiss",
-    "time",
-    "trillion",
-    "wealth"
-   ],
-   "headline": "Global number of billionaires passes 3,000 for first time, Swiss bank finds"
-  },
-  {
-   "at": "2026-12-04T13:57:22.461266+05:00",
-   "words": [
-    "announces",
-    "barrels",
-    "billion",
-    "border",
-    "discovery",
-    "estimated",
-    "iraq",
-    "oil",
-    "reserves",
-    "saudi"
-   ],
-   "headline": "Iraq announces oil discovery near Saudi border with up to 4 billion barrels in estimated reserves"
-  },
-  {
-   "at": "2026-12-04T13:57:43.910255+05:00",
-   "words": [
-    "chief",
-    "china",
-    "competence",
-    "election",
-    "fairness",
-    "integrity",
-    "supports"
-   ],
-   "headline": "China supports election of new UN chief with competence, fairness and integrity"
-  },
-  {
-   "at": "2026-12-04T13:57:45.461087+05:00",
-   "words": [
-    "america",
-    "diplomacy",
-    "latin",
-    "palestine",
-    "renews",
-    "streets",
-    "support"
-   ],
-   "headline": "From the streets to diplomacy: Latin America renews its support for Palestine"
-  },
-  {
-   "at": "2026-12-04T13:58:07.574620+05:00",
-   "words": [
-    "consuming",
-    "dead",
-    "fake",
-    "india's",
-    "least",
-    "liquor",
-    "odisha",
-    "state",
-    "suspected"
-   ],
-   "headline": "At least 25 dead in India's Odisha state after consuming suspected fake liquor"
-  },
-  {
-   "at": "2026-12-04T13:58:13.073884+05:00",
-   "words": [
-    "court",
-    "groundbreaking",
-    "japan",
-    "marriage",
-    "overseas",
-    "recognises",
-    "ruling",
-    "same",
-    "sex"
-   ],
-   "headline": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage"
-  },
-  {
    "at": "2026-12-04T14:19:29.532209+05:00",
    "words": [
     "friend",
@@ -19511,6 +19418,58 @@
     "tech"
    ],
    "headline": "Brazil proposes tax on Big Tech companies"
+  },
+  {
+   "at": "2026-12-08T13:54:38.775790+05:00",
+   "words": [
+    "charts",
+    "countries",
+    "despite",
+    "drama",
+    "exclusion",
+    "five",
+    "india",
+    "netflix",
+    "pakistani",
+    "tops"
+   ],
+   "headline": "Pakistani drama tops Netflix charts in five countries despite India exclusion"
+  },
+  {
+   "at": "2026-12-08T13:54:39.756393+05:00",
+   "words": [
+    "200",
+    "buildings",
+    "campus",
+    "completes",
+    "megawatts",
+    "two",
+    "uae"
+   ],
+   "headline": "UAE–US AI Campus completes two buildings for first 200 megawatts"
+  },
+  {
+   "at": "2026-12-08T13:54:41.545662+05:00",
+   "words": [
+    "accuse",
+    "apartheid",
+    "app",
+    "complaint",
+    "dutch",
+    "facilitating",
+    "file",
+    "groups",
+    "israeli",
+    "microsoft",
+    "military",
+    "monitoring",
+    "palestinians",
+    "permit",
+    "rights",
+    "role",
+    "via"
+   ],
+   "headline": "Dutch rights groups file complaint against Microsoft over role in monitoring Palestinians"
   }
  ],
  "published": [
@@ -21057,6 +21016,10 @@
   {
    "at": "2026-12-08T13:54:35.072855+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Fachada_do_STF_com_ilumina%C3%A7%C3%A3o_azul_(53314633271).jpg"
+  },
+  {
+   "at": "2026-12-08T13:59:42.469684+05:00",
+   "page": "https://pixabay.com/photos/screen-smartphone-mobile-phone-569515/"
   }
  ],
  "drip_until": "2026-12-08T14:05:04.190866+05:00",
