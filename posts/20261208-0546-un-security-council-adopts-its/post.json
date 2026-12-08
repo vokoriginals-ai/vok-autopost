@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "first resolution",
   "caption": "The United Nations Security Council has officially adopted its first resolution aimed at protecting hospitals and medical care from attacks involving artificial intelligence, drones, and cyber threats.\n\nAccording to reports from Arab News and Anadolu, the new resolution addresses growing concerns over how modern warfare and technology impact medical facilities in armed conflicts.\n\nMember states gathered to tackle the rising danger of drone and cyber warfare targeting healthcare infrastructure around the world.\n\nHow can the international community better enforce the protection of medical workers in conflict zones? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UNSecurityCouncil #Healthcare #TechNews\n\n📸 Jdforrester / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T05:47+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 420,
   "decided_at": "2026-12-08T06:03+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187033614988633",
+      "post_id": "790959357430859_122187033638988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187033614988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934485337_122187033620988633_7309347021591443639_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE_84RJK0mWKz6NNahKjkDDnhKEht7G_NyeEoSG3sb83HxLeGegF7CoAUEJd3cFOwgVidiax2hmEyN2tssHp7T3&_nc_ohc=s8Pjp4PDSgAQ7kNvwF694bm&_nc_oc=AdqBhdbeZ0hdWmcmiS5uuiljjSZeL3IanXSYjIa2ga1LCRPgKE3IpbqXT_w3A_P4_1E&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=5LabJ8bQcxIk8q1j-BZBPA&_nc_tpa=Q5bMBQL-YUX09mqvUkhGeefHxhPWVrauw8fQAfpGa2hxpjjQW_YePkUugExYhT7UpjZ_IYiJaLfh6nF5Ng&oh=00_AQV9CX846h4Y77LvCMCtaqCNlAnuSHEkYMfx0oDrz-33xQ&oe=6B1D50A0"
+    },
+    "instagram": {
+      "media_id": "17924337075243033",
+      "permalink": "https://www.instagram.com/p/Dgq89YpDEaQ/"
+    },
+    "story": {
+      "media_id": "18115249307220255"
+    }
+  },
+  "published_at": "2026-12-08T07:39+05:00"
 }
