@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "blocking vital shelter",
   "caption": "Heavy rains are hitting Gaza while basic support remains restricted 🌧️\n\nAccording to the United Nations, Israel is still blocking durable shelter materials from entering the Gaza Strip.\n\nThe restrictions continue as heavy rains batter the region and leave displaced residents vulnerable.\n\nInternational organizations have repeatedly warned about the dire humanitarian conditions inside the enclave.\n\nWhat can be done to help families surviving these harsh conditions? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #UnitedNations #MiddleEast\n\n📸 majabechert / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T12:14+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 429,
   "decided_at": "2026-12-08T12:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187068132988633",
+      "post_id": "790959357430859_122187068156988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187068132988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938056779_122187068138988633_7485183534565276200_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH10h7shIMhJOcWLXK_anvLnwL6n8Fxz8KfAvqfwXHPwjKfWzSjCASDAi20yqN_ilGPHyG56vr8zP4V2yKoj0q1&_nc_ohc=awAVbQ4qe-gQ7kNvwE0l5o0&_nc_oc=AdrPM3XoZkAriTSpAGGRVBdFpmEajYaflY02e4B3EhDaAq_Hig1KtRvii7KXQDssRKc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=mhUXjm6xoDuODZz2ZBCxjQ&_nc_tpa=Q5bMBQIPMdvnw4XVdu3r0a0NlxE036GSApeCGC6InlGOKKxY4JdGcDWA-pUTg_GPsRuV91s6ZsM6JOthyA&oh=00_AQWNH3QCOh0fC9nSGBeJjWBMjwFsfg-Qwe7t--OQegdeOA&oe=6B1DB85D"
+    },
+    "instagram": {
+      "media_id": "17998802139096928",
+      "permalink": "https://www.instagram.com/p/DgrxD8gHOhw/"
+    },
+    "story": {
+      "media_id": "18145953694616213"
+    }
+  },
+  "published_at": "2026-12-08T15:15+05:00"
 }
