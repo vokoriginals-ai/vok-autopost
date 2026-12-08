@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "breathtaking first images",
   "caption": "NASA has released the first stunning images from the Nancy Grace Roman Space Telescope, showing the heart of the Milky Way and distant galaxies 🌌\n\nAccording to Al Jazeera, the images were unveiled during a live broadcast in San Francisco and include a view of the Milky Way containing 300 million stars.\n\nNASA Administrator Jared Isaacman described the visual milestone as nothing short of magical during a news briefing in California.\n\nLaunched in August aboard a SpaceX Falcon Heavy rocket, the telescope is designed to probe dark energy, dark matter and search for planets beyond our solar system.\n\nWhat are you most excited for science to discover next in space 🤔\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #NASA #Space #Science\n\n📸 NASA and the European Space Agency. / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T07:28+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 421,
   "decided_at": "2026-12-08T07:45+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187036098988633",
+      "post_id": "790959357430859_122187036122988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187036098988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937047678_122187036104988633_6776128718549663319_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGiGKwiT_pk_0bc6NokHR05gEIkZiuO2OKAQiRmK47Y4n-wfUikGDhHhHu5ePe1f1RFFwDwaHPFqpi9P7eCTrvv&_nc_ohc=OpwpfQaUw3EQ7kNvwG5iBsX&_nc_oc=Ado2QaPE_yM9TREwJQBIZo2KKERVID5B5UgKjiAdKI4M7NLfdtmgvEpu63eeZMyKwAg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=wAW3YKTaq9CC4RFLq3XFXg&_nc_tpa=Q5bMBQLd_XK2540WGDbFzVyqz0wMcmvMEUn_s0524X8UWIX7HguRku3wvKbkaw5YqLHFvfBj_WUVj41qow&oh=00_AQUrGAPGVLbpRnA00C0U8AMcewBbJRmLPk1aWlWqMOcH4w&oe=6B1D3198"
+    },
+    "instagram": {
+      "media_id": "18122911454083406",
+      "permalink": "https://www.instagram.com/p/DgrAkhfCcSb/"
+    },
+    "story": {
+      "media_id": "17954617269054460"
+    }
+  },
+  "published_at": "2026-12-08T08:11+05:00"
 }
