@@ -2,137 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T18:16:04.911299+05:00",
-   "words": [
-    "deputy",
-    "foreign",
-    "minister",
-    "rkiye's",
-    "russia",
-    "there",
-    "ukraine",
-    "war",
-    "winner"
-   ],
-   "headline": "No winner in Russia-Ukraine war, says Türkiye's deputy foreign minister"
-  },
-  {
-   "at": "2026-12-04T18:16:33.029373+05:00",
-   "words": [
-    "country",
-    "exclusive",
-    "family",
-    "firms",
-    "heat",
-    "investing",
-    "journalist",
-    "killed",
-    "syria",
-    "turns"
-   ],
-   "headline": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country"
-  },
-  {
-   "at": "2026-12-04T18:17:02.385044+05:00",
-   "words": [
-    "alone",
-    "bennett",
-    "ends",
-    "gambles",
-    "israel",
-    "power"
-   ],
-   "headline": "Israel’s Bennett gambles for power and ends up alone"
-  },
-  {
-   "at": "2026-12-04T18:19:07.652609+05:00",
-   "words": [
-    "bus",
-    "cousin",
-    "crash",
-    "death",
-    "expat",
-    "indian",
-    "khaimah",
-    "ras",
-    "silent",
-    "struggle",
-    "truck"
-   ],
-   "headline": "Ras Al Khaimah bus-truck crash: Indian expat’s days of silent struggle after cousin’s death"
-  },
-  {
-   "at": "2026-12-04T18:19:34.896788+05:00",
-   "words": [
-    "central",
-    "declares",
-    "emergency",
-    "floods",
-    "landslides",
-    "ngai",
-    "province",
-    "quang",
-    "vietnam"
-   ],
-   "headline": "Vietnam’s central Quang Ngai province declares emergency over floods, landslides"
-  },
-  {
-   "at": "2026-12-04T18:19:43.001373+05:00",
-   "words": [
-    "108",
-    "biennale",
-    "delhi",
-    "heritage",
-    "india",
-    "monuments",
-    "redraw",
-    "route",
-    "take",
-    "three",
-    "visitors"
-   ],
-   "headline": "Three monuments take most of Delhi’s heritage visitors. The India Biennale has 108 days to redraw the route"
-  },
-  {
-   "at": "2026-12-04T18:19:43.787083+05:00",
-   "words": [
-    "bank",
-    "change",
-    "chief",
-    "countering",
-    "creation",
-    "efforts",
-    "emerging",
-    "employment",
-    "focus",
-    "gap",
-    "job",
-    "large",
-    "markets",
-    "projected",
-    "projections",
-    "world",
-    "youth"
-   ],
-   "headline": "World Bank chief says focus is on countering projected youth employment gap in emerging markets"
-  },
-  {
-   "at": "2026-12-04T18:20:12.285927+05:00",
-   "words": [
-    "chip",
-    "cloud",
-    "falls",
-    "openai",
-    "reportedly",
-    "revenue",
-    "short",
-    "slide",
-    "stocks",
-    "target"
-   ],
-   "headline": "Chip, AI cloud stocks slide as OpenAI reportedly falls short of revenue target"
-  },
-  {
    "at": "2026-12-04T18:38:40.854137+05:00",
    "words": [
     "calls",
@@ -18587,7 +18456,6 @@
   }
  ],
  "published": [
-  "2026-12-04T18:20+05:00",
   "2026-12-04T18:31+05:00",
   "2026-12-04T18:45+05:00",
   "2026-12-04T18:56+05:00",
@@ -20165,7 +20033,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Protest_against_LNG_on_Sellin_S%C3%BCdstrand_with_LNG_tanker_behind_2023-05-28_10.jpg"
   }
  ],
- "drip_until": "2026-12-08T18:35:49.819666+05:00",
+ "drip_until": "2026-12-08T18:40:58.023690+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
