@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "file complaint",
   "caption": "Dutch rights groups have filed a formal complaint against Microsoft over its role in monitoring Palestinians through a military permit app. 📱\n\nAccording to Middle East Monitor, the legal action accuses Microsoft of facilitating Israeli apartheid via the technology used in the permit system.\n\nRights organizations argue that tech companies must be held accountable for their involvement in military surveillance operations affecting the Palestinian population.\n\nMicrosoft has not yet released a public response addressing the specific allegations brought forward by the Dutch groups.\n\nHow should tech companies be regulated when their services are used in conflict zones? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Microsoft #MiddleEast #HumanRights\n\n📸 geralt / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T13:59+05:00",
@@ -35,5 +35,21 @@
   ],
   "issue": 433,
   "decided_at": "2026-12-08T14:16+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187101060988633",
+      "post_id": "790959357430859_122187101084988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187101060988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937206892_122187101066988633_2229326089292713931_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGrksA9HavyPtUKCyTiFQaMmK-5Ro6_K3SYr7lGjr8rdD5B43G1ANuoQ0ypFUCpmAKxGy2R8teu0kTxluEkzyrh&_nc_ohc=83o9pxwvzvsQ7kNvwGi6qZO&_nc_oc=AdoenvQW3Vr6uMBxGn6uZ6NWfnIg1_TSFNoelBL8RNuesmomJu4V5lf7ttkUGcFxPaY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=MLMjQUVzi2n8haWxTEDkGw&_nc_tpa=Q5bMBQK1SLlHUAv63oA1orDMYC7TsLw0jlk3FyJxqO1mXY7hecbovD0fKYc_KvBaIjthLuR5JIZxBbPV9Q&oh=00_AQWE41WKlz-4KJqmlV_h0togB7riAR6Bt6s5lJiL6X0vMA&oe=6B1DFF79"
+    },
+    "instagram": {
+      "media_id": "18105226658542471",
+      "permalink": "https://www.instagram.com/p/DgsPOwaGuYD/"
+    },
+    "story": {
+      "media_id": "17914822908305080"
+    }
+  },
+  "published_at": "2026-12-08T19:38+05:00"
 }
