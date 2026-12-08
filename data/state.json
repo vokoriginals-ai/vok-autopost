@@ -2,94 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T06:37:15.991361+05:00",
-   "words": [
-    "artificial",
-    "breaking",
-    "encryption",
-    "intelligence",
-    "scared",
-    "you"
-   ],
-   "headline": "Artificial intelligence"
-  },
-  {
-   "at": "2026-12-04T06:37:17.957132+05:00",
-   "words": [
-    "allies",
-    "celebrations",
-    "deaths",
-    "express",
-    "liberation",
-    "officers",
-    "solidarity",
-    "suspends",
-    "syria"
-   ],
-   "headline": "Syria suspends Liberation Day celebrations as allies express solidarity over officers’ deaths"
-  },
-  {
-   "at": "2026-12-04T06:37:23.384313+05:00",
-   "words": [
-    "admitted",
-    "custody",
-    "demands",
-    "dhs",
-    "ice",
-    "journalist's",
-    "moscow",
-    "release",
-    "shouldn't"
-   ],
-   "headline": "Moscow demands journalist's release from ICE custody. DHS says he shouldn't have been admitted to US"
-  },
-  {
-   "at": "2026-12-04T06:37:26.645925+05:00",
-   "words": [
-    "australian",
-    "court",
-    "customers",
-    "discounts",
-    "fake",
-    "giant",
-    "grocery",
-    "misled",
-    "rules",
-    "woolworths"
-   ],
-   "headline": "Australian grocery giant Woolworths misled customers with fake discounts, court rules"
-  },
-  {
-   "at": "2026-12-04T06:37:28.496704+05:00",
-   "words": [
-    "ban",
-    "bikes",
-    "city",
-    "crashes",
-    "fast",
-    "fatal",
-    "york"
-   ],
-   "headline": "New York City to ban fast e-bikes after fatal crashes"
-  },
-  {
-   "at": "2026-12-04T06:37:32.130521+05:00",
-   "words": [
-    "africa",
-    "country's",
-    "embassy",
-    "estonia",
-    "foreign",
-    "kenya",
-    "minister",
-    "opens",
-    "saharan",
-    "sub",
-    "visits"
-   ],
-   "headline": "Estonia’s foreign minister visits Kenya, opens country's first embassy in sub-Saharan Africa"
-  },
-  {
    "at": "2026-12-04T06:58:52.452378+05:00",
    "words": [
     "200",
@@ -19812,7 +19724,6 @@
   }
  ],
  "published": [
-  "2026-12-04T06:37+05:00",
   "2026-12-04T13:00+05:00",
   "2026-12-04T13:45+05:00",
   "2026-12-04T14:47+05:00",
@@ -21308,7 +21219,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg"
   }
  ],
- "drip_until": "2026-12-08T06:56:10.805493+05:00",
+ "drip_until": "2026-12-08T07:01:18.871515+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
