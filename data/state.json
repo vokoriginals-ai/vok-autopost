@@ -2,158 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T12:02:00.489379+05:00",
-   "words": [
-    "blockade",
-    "courts",
-    "iran",
-    "neighbors",
-    "relief",
-    "sanctions",
-    "seeks"
-   ],
-   "headline": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions"
-  },
-  {
-   "at": "2026-12-04T12:02:02.401247+05:00",
-   "words": [
-    "2018",
-    "adults",
-    "ally",
-    "americans",
-    "arming",
-    "enemy",
-    "finds",
-    "half",
-    "israel",
-    "oppose",
-    "see",
-    "survey",
-    "view",
-    "young"
-   ],
-   "headline": "Half of young Americans see Israel as an enemy, 60% oppose arming it"
-  },
-  {
-   "at": "2026-12-04T12:03:04.250333+05:00",
-   "words": [
-    "2024",
-    "challenge",
-    "comeback",
-    "early",
-    "finishes",
-    "fitzpatrick",
-    "grabs",
-    "hero",
-    "last",
-    "lead",
-    "matt",
-    "opening",
-    "pga",
-    "professional",
-    "round",
-    "since",
-    "tiger",
-    "tour",
-    "woods",
-    "world"
-   ],
-   "headline": "Tiger Woods finishes last in first professional round since 2024"
-  },
-  {
-   "at": "2026-12-04T12:03:05.943172+05:00",
-   "words": [
-    "china",
-    "diplomat",
-    "germany",
-    "germany's",
-    "guided",
-    "interests",
-    "national",
-    "taipei",
-    "taiwan",
-    "ties",
-    "top"
-   ],
-   "headline": "‘Not up to China’: Germany says Taiwan ties will be guided by its national interests"
-  },
-  {
-   "at": "2026-12-04T12:03:08.801448+05:00",
-   "words": [
-    "adviser",
-    "bolton",
-    "classified",
-    "former",
-    "john",
-    "material",
-    "prison",
-    "relatives",
-    "sending",
-    "sentenced",
-    "sentencing",
-    "trump"
-   ],
-   "headline": "Ex-Trump adviser John Bolton to be sentenced for sending classified material to relatives"
-  },
-  {
-   "at": "2026-12-04T12:03:32.943683+05:00",
-   "words": [
-    "basic",
-    "capital",
-    "food",
-    "price",
-    "puts",
-    "reach",
-    "shock",
-    "staples",
-    "sudan",
-    "sudan's"
-   ],
-   "headline": "In Sudan's capital, food price shock puts basic staples out of reach"
-  },
-  {
-   "at": "2026-12-04T12:03:40.078170+05:00",
-   "words": [
-    "august",
-    "dna",
-    "flood",
-    "makes",
-    "matches",
-    "nepal",
-    "victims"
-   ],
-   "headline": "Nepal makes first DNA matches of August flood victims"
-  },
-  {
-   "at": "2026-12-04T12:03:41.236897+05:00",
-   "words": [
-    "bombs",
-    "cities",
-    "deadlier",
-    "devastating",
-    "drones",
-    "far",
-    "frontline",
-    "glide",
-    "ukraine's"
-   ],
-   "headline": "'Far deadlier than drones': The glide bombs devastating Ukraine's frontline cities"
-  },
-  {
-   "at": "2026-12-04T12:03:42.252766+05:00",
-   "words": [
-    "code",
-    "delhi's",
-    "galleries",
-    "get",
-    "job",
-    "monuments",
-    "need",
-    "you'll"
-   ],
-   "headline": "Delhi's monuments have a new job as galleries, and you'll need a QR code to get in"
-  },
-  {
    "at": "2026-12-04T12:22:03.334877+05:00",
    "words": [
     "allegedly",
@@ -19443,6 +19291,62 @@
     "windows"
    ],
    "headline": "Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled"
+  },
+  {
+   "at": "2026-12-08T12:02:39.521439+05:00",
+   "words": [
+    "2027",
+    "author",
+    "blue",
+    "breaking",
+    "canada",
+    "canada's",
+    "canadian",
+    "college",
+    "columbus",
+    "current",
+    "defence",
+    "international",
+    "jackets",
+    "junior",
+    "juniors",
+    "named",
+    "pair",
+    "prospects",
+    "roster",
+    "snubbed",
+    "takeaways",
+    "team",
+    "teammates",
+    "today",
+    "top",
+    "whlers",
+    "world"
+   ],
+   "headline": "Canadian world junior roster takeaways: College teammates could pair up on defence"
+  },
+  {
+   "at": "2026-12-08T12:02:46.849011+05:00",
+   "words": [
+    "breach",
+    "breached",
+    "confirms",
+    "cybersecurity",
+    "department",
+    "global",
+    "hack",
+    "nbc",
+    "overseas",
+    "payment",
+    "platform",
+    "security",
+    "shifts",
+    "shuts",
+    "state",
+    "system",
+    "tool"
+   ],
+   "headline": "US State Department confirms cybersecurity breach in overseas payment system"
   }
  ],
  "published": [
@@ -20965,9 +20869,13 @@
   {
    "at": "2026-12-08T09:20:20.144048+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Kelp_forest_at_Taranga_pinnacles_Hen_and_Chicken_Islands_PA232359.JPG"
+  },
+  {
+   "at": "2026-12-08T12:04:12.877515+05:00",
+   "page": "https://pixabay.com/photos/padlock-door-lock-key-hole-macro-172770/"
   }
  ],
- "drip_until": "2026-12-08T10:19:49.134542+05:00",
+ "drip_until": "2026-12-08T12:16:38.219828+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
