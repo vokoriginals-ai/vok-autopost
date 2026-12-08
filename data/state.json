@@ -2,91 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T23:25:42.479701+05:00",
-   "words": [
-    "allies",
-    "clampdown",
-    "diplomats",
-    "european",
-    "fleet",
-    "russia",
-    "shadow",
-    "tougher",
-    "ukraine",
-    "vow",
-    "western"
-   ],
-   "headline": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’"
-  },
-  {
-   "at": "2026-12-04T23:26:04.455689+05:00",
-   "words": [
-    "cold",
-    "daily",
-    "dies",
-    "gaza",
-    "jerusalem",
-    "newborn"
-   ],
-   "headline": "Jerusalem Daily: Newborn dies of cold in Gaza"
-  },
-  {
-   "at": "2026-12-04T23:26:06.344687+05:00",
-   "words": [
-    "attempting",
-    "drone",
-    "hits",
-    "hormuz",
-    "iranian",
-    "mine",
-    "sea",
-    "second"
-   ],
-   "headline": "US hits second Iranian sea drone this week attempting to mine Hormuz"
-  },
-  {
-   "at": "2026-12-04T23:26:45.716998+05:00",
-   "words": [
-    "agency",
-    "cameroon",
-    "deportees",
-    "extend",
-    "migration",
-    "support"
-   ],
-   "headline": "UN migration agency to extend support for US deportees in Cameroon"
-  },
-  {
-   "at": "2026-12-04T23:26:47.025269+05:00",
-   "words": [
-    "expires",
-    "france",
-    "keep",
-    "lebanon",
-    "mandate",
-    "peacekeepers",
-    "plan",
-    "proposes",
-    "unifil's"
-   ],
-   "headline": "France proposes plan to keep peacekeepers in Lebanon, days before Unifil's mandate expires"
-  },
-  {
-   "at": "2026-12-04T23:26:47.979684+05:00",
-   "words": [
-    "defend",
-    "efforts",
-    "iran",
-    "itself",
-    "peace",
-    "pezeshkian",
-    "ready",
-    "stalled",
-    "talks"
-   ],
-   "headline": "Iran ready for US talks but will defend itself, Pezeshkian says amid stalled peace efforts"
-  },
-  {
    "at": "2026-12-04T23:49:25.820544+05:00",
    "words": [
     "companies",
@@ -19514,7 +19429,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:De_Molen_(windmill)_and_the_nuclear_power_plant_cooling_tower_in_Doel,_Belgium_(DSCF3859).jpg"
   }
  ],
- "drip_until": "2026-12-08T23:43:58.382409+05:00",
+ "drip_until": "2026-12-08T23:49:06.204681+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
