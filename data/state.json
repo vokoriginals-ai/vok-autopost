@@ -2,91 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-04T08:46:40.760226+05:00",
-   "words": [
-    "bond",
-    "global",
-    "high",
-    "stocks",
-    "threat",
-    "yields"
-   ],
-   "headline": "Why high global bond yields are not a threat to stocks"
-  },
-  {
-   "at": "2026-12-04T08:46:45.188791+05:00",
-   "words": [
-    "dubai",
-    "global",
-    "heat",
-    "lab",
-    "living",
-    "reduce",
-    "rise",
-    "temperatures",
-    "turning",
-    "urban"
-   ],
-   "headline": "How Dubai is turning into a living lab to reduce urban heat as global temperatures rise"
-  },
-  {
-   "at": "2026-12-04T08:46:49.927741+05:00",
-   "words": [
-    "eight",
-    "hanukkah",
-    "idf",
-    "lesson",
-    "medic",
-    "minutes",
-    "nights"
-   ],
-   "headline": "37 Minutes and Eight Nights: Hanukkah’s Lesson from an IDF Medic"
-  },
-  {
-   "at": "2026-12-04T08:46:54.078578+05:00",
-   "words": [
-    "airport",
-    "along",
-    "confrontation",
-    "details",
-    "detained",
-    "father",
-    "ice",
-    "seattle",
-    "woman"
-   ],
-   "headline": "Woman detained along with her father by ICE at Seattle airport details the confrontation"
-  },
-  {
-   "at": "2026-12-04T08:46:58.756144+05:00",
-   "words": [
-    "bets",
-    "dollar",
-    "fed",
-    "gain",
-    "grow",
-    "heads",
-    "sixth",
-    "tightening",
-    "weekly"
-   ],
-   "headline": "Dollar heads for sixth weekly gain as bets on Fed tightening grow"
-  },
-  {
-   "at": "2026-12-04T08:47:05.198439+05:00",
-   "words": [
-    "delay",
-    "khan",
-    "maatrubhumi",
-    "rumours",
-    "salman",
-    "silences",
-    "storms",
-    "theatres"
-   ],
-   "headline": "Salman Khan silences delay rumours as Maatrubhumi storms into theatres"
-  },
-  {
    "at": "2026-12-04T09:09:16.793108+05:00",
    "words": [
     "change",
@@ -21003,7 +20918,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:An_F-A-18C_Hornet_launches_from_the_flight_deck_of_the_conventionally_powered_aircraft_carrier.jpg"
   }
  ],
- "drip_until": "2026-12-08T09:05:04.134410+05:00",
+ "drip_until": "2026-12-08T09:10:49.397925+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
