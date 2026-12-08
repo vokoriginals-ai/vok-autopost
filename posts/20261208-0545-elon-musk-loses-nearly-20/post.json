@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "nearly 20 billion",
   "caption": "Tesla and SpaceX have officially abandoned plans for a massive mega merger after failing to reach an agreement on valuation and key terms 📉\n\nAccording to AP News and BBC reports, the two companies led by Elon Musk could not agree on a price, leading to a sudden collapse of the potential deal.\n\nFollowing the announcement, Tesla share prices dropped sharply by 11.8 percent, causing Elon Musk to lose nearly 20 billion dollars.\n\nFinancial analysts noted that while the strategic combination made sense on paper for artificial intelligence and technology projects, agreeing on moonshot valuations proved to be too difficult.\n\nWould you have wanted to see these two tech giants combine into one company? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ElonMusk #Tesla #SpaceX\n\n📸 Gage Skidmore / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T05:46+05:00",
@@ -48,5 +48,21 @@
   ],
   "issue": 418,
   "decided_at": "2026-12-08T06:03+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187030806988633",
+      "post_id": "790959357430859_122187030830988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187030806988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/944415654_122187030812988633_4517544544536982596_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFzpUpBqvDBd_F9ODx_YuaxVUxY0XNslkVVTFjRc2yWRRyarGrlDf2kiswvumCjODPaDGSoJDXimcDMGYo2TFtz&_nc_ohc=IBA9fh1OEAkQ7kNvwERCv16&_nc_oc=Adr9ef-BhNNRdYYLz5XOZ5vsHNKsqY0ZyGNhC97oCO80cAWzdbUGRaTz1HdP5L6503g&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=EV3NlvC2I8e43f29-QmvtQ&_nc_tpa=Q5bMBQJXZx4wZgiCLVnDun6fhSeawIvSsypYZOjYvF0v1W8ZgJkVpQ_iFJRzjHMyxKNrUhcemuq614o5NA&oh=00_AQUHyxxvF712aABwTvdspVNib0KHHPRHCUZwmSQmCTnQ-g&oe=6B1D20A6"
+    },
+    "instagram": {
+      "media_id": "18155440723553945",
+      "permalink": "https://www.instagram.com/p/Dgq4_bwiXyT/"
+    },
+    "story": {
+      "media_id": "18109313069347598"
+    }
+  },
+  "published_at": "2026-12-08T07:05+05:00"
 }
