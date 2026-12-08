@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "woman k!lled",
   "caption": "Tragic winter storms in Gaza claim a life as displacement camps face severe flooding 🌧️\n\nAccording to the Palestinian Civil Defence, a Palestinian woman was k!lled and at least four others were injured after a wall collapsed onto tents sheltering displaced people in eastern Gaza City on Monday. Severe winter storms have battered the besieged Strip with torrential rain and strong winds, flooding more than 103,000 tents and damaging thousands of homes.\n\nThe Palestinian news agency Wafa reported that care at field hospitals and clinics has been disrupted, and around 2,000 damaged structures are currently at risk of collapse. The floods have severely worsened the humanitarian crisis caused by the ongoing siege, with Israeli authorities blocking the entry of life saving shelter supplies.\n\nThe United Nations Office for the Coordination of Humanitarian Affairs stated that heavy rainfall over the weekend led to continued flooding and growing needs, while the Union of Municipalities warned that sewage networks can no longer cope. Thousands of Palestinians remain exposed to freezing temperatures, disease and a lack of clean water and fuel.\n\nHow can the international community better protect displaced families in Gaza right now? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Palestine #WinterStorms\n\n📸 Jaber Jehad Badwan / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-08T16:13+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 439,
   "decided_at": "2026-12-08T16:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187074588988633",
+      "post_id": "790959357430859_122187074612988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187074588988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934716217_122187074594988633_6914174918194487944_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEHieuG8NQqwVJuh5cNl4Wzk1IFujTDzeGTUgW6NMPN4Vl_bBfC_TP0NTfbLla0MIYegqkBDXfPIV_W1uai4J-M&_nc_ohc=uSrNxZdLLhYQ7kNvwF2kBUR&_nc_oc=Ado94i1nH71pg5YF4AQdVqLZR42clsHCbnHYu7sVFZSxT_6vl1vFF_DNBiC__GW1cXs&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=qcgjysDeSFsBhumM0Tmxuw&_nc_tpa=Q5bMBQLd9Zuw4vwG3-neTwaVnKtLbtFqsd5ynqSSxABjKaRpMe85Y1DW3aqdu4KniTijwCJIzmkuGj1yDA&oh=00_AQVqXe93_DKVEfe1MHEV8En61Ua7jEEKWniDV5n4rHzi8A&oe=6B1DBD5A"
+    },
+    "instagram": {
+      "media_id": "17999951874025333",
+      "permalink": "https://www.instagram.com/p/Dgr5rh9HE0-/"
+    },
+    "story": {
+      "media_id": "18088227167361243"
+    }
+  },
+  "published_at": "2026-12-08T16:30+05:00"
 }
