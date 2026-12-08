@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "second time in three days",
   "caption": "A US government plane has landed in Moscow for the second time in just three days according to reports.\n\nThe unusual flights have drawn attention amid ongoing international tensions and diplomatic movements between Washington and Moscow.\n\nDetails regarding the passengers or the exact purpose of these rare visits have not yet been officially confirmed by authorities.\n\nWhat do you think is behind these secret flights to Moscow? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USRussia #MoscowFlights #Geopolitics\n\n📸 Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T03:28+05:00",
@@ -36,5 +36,7 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JR3BweURhQjExN1NzZDhWUm1YcmxiclRwcXhtcUVBcmplMU92Zm14dXliSlBobHIwVjlqZlh5dGtsQ0dvb0t4X1RoNE1wdmx6Z0taUUx3c3M?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3RfOGxsc1cwX1Vmc0VKMFdGQXRKX3dzM2ttaEtHakxwdUdBZFFodDlMVzVDNk1ZWWZrYkVaRUJhSUpyN3Q2N0Z4UWc5MndwQ3oweVBOZGRscXNBaF9QWUlJZzZlcVlfc3E1dktHRWl2YlVySUhlOTlMM2tCckdhZmEzd3BQb1duc0Z3a0Z1OU1tTW5MWHRYTXh1N3o5UDBMNDlyNGxfRU80aEk?oc=5"
   ],
-  "issue": 449
+  "issue": 449,
+  "decided_at": "2026-12-09T03:44+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
