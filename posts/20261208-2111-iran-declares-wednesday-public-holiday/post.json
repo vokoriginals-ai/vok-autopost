@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "National Holiday",
   "caption": "Iran shuts down to save energy 🚨\n\nAccording to Bloomberg and Arab News, Iran has declared a national holiday for Wednesday to conserve fuel amid a US blockade.\n\nThe unexpected closure aims to reduce energy consumption across the country as the government faces mounting economic pressure.\n\nFurther details on the long term impact of the fuel shortages and blockade are yet to be fully detailed by local authorities.\n\nWhat do you think the outcome of these ongoing fuel crises will be? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #EnergyCrisis #MiddleEastNews\n\n📸 Amir Pashaei / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T21:11+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 441,
   "decided_at": "2026-12-08T21:31+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187136766988633",
+      "post_id": "790959357430859_122187136790988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187136766988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933598784_122187136772988633_4312643587769082211_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGFcofssvWHJxM-T9YtQ4jYUw1WfNEi9txTDVZ80SL23OeBDAxM9ha31wKdP_gf1W7n4NqtQg2sFRTnZRewMDM4&_nc_ohc=kXNLaWC4vE4Q7kNvwGX7qmO&_nc_oc=AdolxnDA_-o-ImKljxpYI8I8OPQLqu1bNcZHoZ_GWvrkUCE0uTRMF4yvegPYTWfmd-4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=5yZ0JPj03FpQVuGz5VAvhQ&_nc_tpa=Q5bMBQIuTypj3tw4PTCeKx6rwPfEeWpTX-iilf4PkN9_DbrYgwZDHsOPwUXKNkzqlApXeVxn5T3JdEXX-g&oh=00_AQXkZj2igsAjHqNvgrVOl5hgM9tDjOVaw-53qMtg9bzp2Q&oe=6B1E46BE"
+    },
+    "instagram": {
+      "media_id": "18085774901718182",
+      "permalink": "https://www.instagram.com/p/Dgs7A0mF0ZV/"
+    },
+    "story": {
+      "media_id": "18141517078653258"
+    }
+  },
+  "published_at": "2026-12-09T02:01+05:00"
 }
