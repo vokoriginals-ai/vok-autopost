@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "mpox outbreak",
   "caption": "Toronto health officials have officially declared an mpox outbreak after confirming 113 new cases since September.\n\nAccording to Toronto's public health agency, six people were hospitalised with the viral infection during that time. Officials are now urging eligible residents to check their vaccination status and complete the two dose vaccine series.\n\nMichelle Murti, the head of Toronto's public health agency, said that vaccination can significantly reduce the risk of serious infection and prevent painful symptoms.\n\nHave you heard about this new outbreak in your area? Let us know below? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Toronto #HealthNews #Mpox\n\n📸 Wladyslaw / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T21:10+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 440,
   "decided_at": "2026-12-08T21:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187128852988633",
+      "post_id": "790959357430859_122187128876988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187128852988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/933409820_122187128858988633_8787107326500502137_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE3Gpxo4llZwjUD8FNmJ8uoROhT3b3hLW1E6FPdveEtbWJ9SbKs7Xjo2GQPIlK8hhy9rFECpHM_9blhoRbB_Lbp&_nc_ohc=Og26ZAyj4O0Q7kNvwEfcity&_nc_oc=AdqNBKaLx5Cq-SAO-8Xtk0yRAkC0vlg2lW0Rh1v0M5CN_QPHRums5oiCOFC5W4EGPi0&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=xoSUGHnlmcZmJGPOS54CUw&_nc_tpa=Q5bMBQL2NpaonnJrsgkEypZOS34lv1rNe0TrDFP83oECvXWlK4x5Rq3UKhNjD7HlXZElcHz6qxiDdEJKdA&oh=00_AQVanADSf9QJ7SD_auJtFKQJNL0QVoJRHipL6Qk5B3eDAw&oe=6B1E1EAE"
+    },
+    "instagram": {
+      "media_id": "18129297130936032",
+      "permalink": "https://www.instagram.com/p/Dgsz6BYF8Hm/"
+    },
+    "story": {
+      "media_id": "17977949727189129"
+    }
+  },
+  "published_at": "2026-12-09T00:59+05:00"
 }
