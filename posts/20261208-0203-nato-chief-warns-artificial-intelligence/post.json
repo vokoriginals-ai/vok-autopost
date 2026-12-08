@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "threaten encryption systems",
   "caption": "NATO chief warns that rapid artificial intelligence advances could break military encryption systems sooner than expected.\n\nAccording to reports from Anadolu and the Financial Times, the alliance is taking the looming cryptographic threat extremely seriously.\n\nTop technology commanders and officials note that rapid technological shifts could expose sensitive military communications and secrets.\n\nHow soon do you think artificial intelligence will disrupt global cybersecurity? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #NATO #ArtificialIntelligence #CyberSecurity\n\n📸 Swadim / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-08T02:04+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 417,
   "decided_at": "2026-12-08T02:21+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187027608988633",
+      "post_id": "790959357430859_122187027632988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187027608988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/933500901_122187027614988633_614209973661266341_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFPXRpebZZn4Gv0MkAPFOYDxenRBuxVfn7F6dEG7FV-flZhnJ-PqymO_XRjxqZePdSMi7VyrE4MzsagicwNhaxQ&_nc_ohc=0f_7B1Qn9HMQ7kNvwEfy3ZO&_nc_oc=AdpkqLGBG_DMnLhA3aDLDWKgcmHGUU2zAxsT_7_BM8NJEsrc8zD5rI7xdzm0l4mKYG8&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=8S0LusTtj489OZyC-sbZ9Q&_nc_tpa=Q5bMBQLEaQeenmTv1pinFxmvLjVXBvI4Qyh6tHaVJx8Zcw8THCqYpgemtbi1fAV4Nfr4feQGsum6J8S__w&oh=00_AQWOKKDFUU5S18HsKYpdfPOfz9Bxps03Gl5yu6w3lCxtPQ&oe=6B1D4AC0"
+    },
+    "instagram": {
+      "media_id": "18043839914850832",
+      "permalink": "https://www.instagram.com/p/Dgq1CHiDK4z/"
+    },
+    "story": {
+      "media_id": "18138429472708182"
+    }
+  },
+  "published_at": "2026-12-08T06:30+05:00"
 }
