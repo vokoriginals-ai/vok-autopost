@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "330 million dollar",
   "caption": "China has executed a former official following a rare de@th sentence in a massive corruption case according to Reuters and Firstpost. The case involved graft totaling over 330 million dollars. Such rare de@th sentences highlight the strict stance taken on high level financial crimes in the country. What punishment should corrupt officials face for stealing public funds? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #China #Corruption #Execution\n\n📸 N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T21:50+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 472,
   "decided_at": "2026-12-09T22:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187256070988633",
+      "post_id": "790959357430859_122187256094988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187256070988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/943866407_122187256076988633_116800458993128014_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEafwsuwtqpEXmN-_q5swYksQCwfViF31uxALB9WIXfW9deuQWQTMJ34SWh7CuQG3ZexyCrKXo3r4tL3hM7xkNb&_nc_ohc=zU8K4XWvLIYQ7kNvwG28xJn&_nc_oc=Adp0asj8f_wHT88uWdgqvB_B0V7Ttwemgn5J2iTaJXWR0qElDyqel8lnHoCrWfjiWJY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=QUDwMWgO2bN23m_tlR0lzQ&_nc_tpa=Q5bMBQIVCSNEXw9GGn6ZFzR4Lcg7UQbMsEjTY_g4ghetxcafUZboVhhVaC1Xoen1yFpXLSwqNdnc9VAj1Q&oh=00_AQUNOJqE5XK8gzpQG_uQP7YCKlwIc7dQCrKCCtX2C2C5bA&oe=6B1FA2B8"
+    },
+    "instagram": {
+      "media_id": "18073309649788549",
+      "permalink": "https://www.instagram.com/p/DgvblxxmtfX/"
+    },
+    "story": {
+      "media_id": "18129586744718566"
+    }
+  },
+  "published_at": "2026-12-10T01:24+05:00"
 }
