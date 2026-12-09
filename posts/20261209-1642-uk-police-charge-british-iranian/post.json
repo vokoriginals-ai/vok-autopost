@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "surveillance for Iran",
   "caption": "A British national has been charged under the National Security Act for allegedly spying on behalf of Iran 🚨\n\nAccording to police and the Crown Prosecution Service, the British Iranian dual national is accused of monitoring Foreign Office staff on Iran's behalf.\n\nAuthorities stated that the case involves suspected intelligence gathering and hostile state activity on British soil.\n\nFurther details regarding the suspect and court proceedings have not yet been fully released by investigators.\n\nWhat are your thoughts on rising state security cases in Europe? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UKNews #Iran #Security\n\n📸 HJ Mitchell / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-09T16:42+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/uk-police-charge-man-over-suspected-surveillance-iran"
   ],
-  "issue": 462
+  "issue": 462,
+  "decided_at": "2026-12-09T16:59+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
