@@ -19726,7 +19726,49 @@
    "headline": "UK police charge man over suspected surveillance for Iran"
   },
   {
-   "at": "2026-12-09T16:43:04.480647+05:00",
+   "at": "2026-12-09T16:45:32.017943+05:00",
+   "words": [
+    "albania",
+    "anti",
+    "bombs",
+    "clashes",
+    "erupt",
+    "government",
+    "petrol",
+    "police",
+    "protest",
+    "protests",
+    "renewed",
+    "thrown"
+   ],
+   "headline": "Petrol bombs thrown at police in Albania anti-government protest"
+  },
+  {
+   "at": "2026-12-09T16:46:47.060641+05:00",
+   "words": [
+    "channel",
+    "charged",
+    "child",
+    "death",
+    "english",
+    "migrant",
+    "two"
+   ],
+   "headline": "Two charged after death of child migrant in English Channel"
+  },
+  {
+   "at": "2026-12-09T16:46:47.848823+05:00",
+   "words": [
+    "erosion",
+    "gratitude",
+    "public",
+    "sad",
+    "slow"
+   ],
+   "headline": "The Sad Slow Erosion of Public Gratitude"
+  },
+  {
+   "at": "2026-12-09T16:46:51.595971+05:00",
    "words": [
     "500",
     "crisis",
@@ -19743,7 +19785,6 @@
   }
  ],
  "published": [
-  "2026-12-05T16:45+05:00",
   "2026-12-05T17:23+05:00",
   "2026-12-05T17:47+05:00",
   "2026-12-05T18:50+05:00",
@@ -21405,6 +21446,10 @@
   {
    "at": "2026-12-09T16:43:00.650490+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:British_Transport_Police_cars_at_St_Pancras_01.jpg"
+  },
+  {
+   "at": "2026-12-09T16:47:11.085526+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Shifa_Hospital_in_Gaza_after_Gaza_war_23-25.jpg"
   }
  ],
  "drip_until": "2026-12-09T17:01:16.223222+05:00",
