@@ -2,30 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T13:32:18.128023+05:00",
-   "words": [
-    "dh30",
-    "dubai's",
-    "global",
-    "khaimah",
-    "ras",
-    "village"
-   ],
-   "headline": "Go from Ras Al Khaimah to Dubai's Global Village for Dh30"
-  },
-  {
-   "at": "2026-12-05T13:32:21.914664+05:00",
-   "words": [
-    "contain",
-    "europe",
-    "far",
-    "right",
-    "rise",
-    "struggling"
-   ],
-   "headline": "Why Europe is struggling to contain the rise of the far right"
-  },
-  {
    "at": "2026-12-05T14:59:02.280803+05:00",
    "words": [
     "british",
@@ -19142,6 +19118,41 @@
     "worry"
    ],
    "headline": "The End of Meat Does Not Worry the Pharaoh"
+  },
+  {
+   "at": "2026-12-09T13:37:21.560074+05:00",
+   "words": [
+    "backing",
+    "bill",
+    "forces",
+    "france",
+    "french",
+    "parliament",
+    "pen's",
+    "rams",
+    "security",
+    "signals",
+    "social",
+    "through",
+    "vote",
+    "without"
+   ],
+   "headline": "France rams social security bill through parliament as Le Pen's RN signals backing"
+  },
+  {
+   "at": "2026-12-09T13:37:22.813519+05:00",
+   "words": [
+    "000",
+    "across",
+    "affected",
+    "disrupt",
+    "flights",
+    "glitches",
+    "japan",
+    "passengers",
+    "system"
+   ],
+   "headline": "System glitches disrupt flights across Japan, over 9,000 passengers affected"
   }
  ],
  "published": [
@@ -20788,6 +20799,10 @@
   {
    "at": "2026-12-09T12:54:42.185630+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:The_State_Emergency_Service_of_Ukraine_is_Committed_to_Its_Mission_of_Saving_Lives_Under_Any_Circumstances_%E2%80%93_President._(54004469133).jpg"
+  },
+  {
+   "at": "2026-12-09T13:38:10.209665+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Departure_notice_board_at_Tokyo_International_Airport_20201230_1252_photo_by_Pcs34560.jpg"
   }
  ],
  "drip_until": "2026-12-09T13:52:00.822419+05:00",
