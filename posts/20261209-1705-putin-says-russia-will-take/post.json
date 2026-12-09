@@ -1,0 +1,36 @@
+{
+  "headline": "Putin says Russia will take all of Zaporizhia and Donetsk regions in Ukraine",
+  "label": "BREAKING",
+  "highlight": "take all of",
+  "caption": "Vladimir Putin has stated that he believes Russia will take the whole of Ukraine and that capturing the remainder of Donetsk is a priority. 🇷🇺\n\nAccording to Al Jazeera, Chief of General Staff Valery Gerasimov said in a televised meeting that Russian troops are near Zaporizhzhia city and are preparing to storm it.\n\nGerasimov added that Moscow has taken control of more than 8,000 square kilometres of land so far this year and about 1,000 square kilometres every month.\n\nPutin also said during the meeting that it is necessary to continue attacks on Ukraine military industrial complex and logistics facilities.\n\nWhat do you think this means for the future of the conflict? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #RussiaUkraineWar #VladimirPutin #Zaporizhzhia",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-09T17:08+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Vladimir Putin",
+    "event": [
+      "Vladimir Putin",
+      "Kremlin Moscow"
+    ],
+    "ideas": [
+      "Russian military map",
+      "Kremlin press conference",
+      "destroyed building Ukraine"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss"
+  ],
+  "issue": 466
+}
