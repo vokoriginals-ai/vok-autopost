@@ -19120,10 +19120,71 @@
     "rasmi"
    ],
    "headline": "Cartoon by Amjad Rasmi. (Courtesy of Asharq Al-Awsat)"
+  },
+  {
+   "at": "2026-12-10T04:29:16.231610+05:00",
+   "words": [
+    "action",
+    "back",
+    "business",
+    "busting",
+    "calls",
+    "death",
+    "fantasies",
+    "iran",
+    "iranian",
+    "lawmaker",
+    "london",
+    "minister",
+    "oil",
+    "remarks",
+    "row",
+    "sanctions",
+    "target",
+    "they",
+    "trade",
+    "trader",
+    "whom"
+   ],
+   "headline": "Iranian oil minister calls US remarks on Iran’s oil ‘fantasies’"
+  },
+  {
+   "at": "2026-12-10T04:29:18.132946+05:00",
+   "words": [
+    "2027",
+    "bond",
+    "come",
+    "coming",
+    "despite",
+    "fall",
+    "federal",
+    "final",
+    "further",
+    "hikes",
+    "hits",
+    "indicates",
+    "interest",
+    "key",
+    "lifts",
+    "likely",
+    "meeting",
+    "pressure",
+    "raises",
+    "rate",
+    "rates",
+    "reserve",
+    "rise",
+    "rises",
+    "signals",
+    "stocks",
+    "swing",
+    "trump",
+    "yields"
+   ],
+   "headline": "Trump hits out at US Federal Reserve after interest rate rise"
   }
  ],
  "published": [
-  "2026-12-06T04:27+05:00",
   "2026-12-06T05:31+05:00",
   "2026-12-06T06:35+05:00",
   "2026-12-06T12:09+05:00",
@@ -20845,6 +20906,10 @@
   {
    "at": "2026-12-10T02:00:04.932901+05:00",
    "page": "library:marco-rubio-lectern.png"
+  },
+  {
+   "at": "2026-12-10T04:29:38.374638+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Department_of_the_Interior_-_South_Building.jpg"
   }
  ],
  "drip_until": "2026-12-10T04:43:52.667751+05:00",

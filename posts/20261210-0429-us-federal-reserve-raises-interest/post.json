@@ -1,0 +1,43 @@
+{
+  "headline": "US Federal Reserve raises interest rates despite strong pressure from Donald Trump",
+  "label": "NEWS",
+  "highlight": "raises interest rates",
+  "caption": "US President Donald Trump has hit out at the US Federal Reserve after the central bank raised interest rates and signalled more increases are likely next year. 📉\n\nAccording to the BBC, the Federal Reserve raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh stating that the central bank is serious about reducing inflation.\n\nReacting to the decision, Trump said the Fed was doing everything possible to k!ll the economy, adding that lower rates would help the government pay down its debt.\n\nWarsh stated that the central bank remains independent in its conduct of monetary policy, noting that he welcomed views from a variety of people including the president.\n\nFollowing the announcement, US stocks fell and bond yields swung as investors digested the new economic projections.\n\nDo you think central banks should lower interest rates to boost growth or keep raising them to fight inflation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #FederalReserve #DonaldTrump #USNews\n\n📸 AgnosticPreachersKid / Wikimedia Commons (CC BY-SA 3.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-10T04:29+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "AgnosticPreachersKid / Wikimedia Commons (CC BY-SA 3.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Department_of_the_Interior_-_South_Building.jpg",
+  "photo_sharpness": 2455.0,
+  "photo_queries": {
+    "person": "Donald Trump",
+    "event": [
+      "US Federal Reserve building",
+      "Wall Street stock exchange"
+    ],
+    "ideas": [
+      "US Federal Reserve building Washington DC",
+      "financial stock market trading floor screen",
+      "US Capitol building exterior"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Al Jazeera",
+    "BBC",
+    "Sky News"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNellMWkhQTFZpN1YwRW1qLXZLb3pMWEZjYlJRdi1MTTdpNXlpSUtLLVNnRW5teDZGcG1yMDBldURGWml6ZU9VNTBMQWtVQmpPZlQtUlRpZ2VfbERDRXBCSHhVSVJneExsdXhpQzVwQlV3NmRMdnpkcXpfN2k5Qnh1NTFxQjRqM2F1cTlEdXFESVNpTmNfTnJVXw?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
+    "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
+  ],
+  "issue": 477
+}
