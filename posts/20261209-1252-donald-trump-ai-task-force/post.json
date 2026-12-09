@@ -1,0 +1,42 @@
+{
+  "headline": "Donald Trump AI task force meets corporate leaders as encryption fears grow",
+  "label": "NEWS",
+  "highlight": "encryption fears grow",
+  "caption": "The US administration is taking major steps on artificial intelligence security 🚨\n\nAccording to Reuters and Firstpost, Donald Trump and his artificial intelligence task force are set to host a cybersecurity roundtable with critical infrastructure executives. The meeting comes as the National Security Agency sounds the alarm over artificial intelligence and encryption safety.\n\nAccording to TRT World, AI models are now raising severe security concerns after showing capabilities to crack encryption. Artificial intelligence firm Anthropic has even delayed its next model launch due to these growing safety fears.\n\nWhat do you think should be done to keep advanced AI safe from misuse? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n#Vok #VokOriginals #ArtificialIntelligence #Cybersecurity #DonaldTrump\n\n📸 VOK",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-09T12:52+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "VOK",
+  "photo_page": "library:trump-2.png",
+  "photo_sharpness": 999,
+  "photo_queries": {
+    "person": "Donald Trump",
+    "event": [
+      "White House Washington",
+      "cybersecurity server room"
+    ],
+    "ideas": [
+      "artificial intelligence data center",
+      "cybersecurity code screen",
+      "server room technology"
+    ]
+  },
+  "sources_named": [
+    "Firstpost",
+    "Reuters",
+    "TRT World",
+    "The New York Times"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSkFib1A2QmNPSEtTQVBQVUhPUWxIdjlaY203S19aVGJiVk9hSVdsZnVUZENraTBOWm1td01BM3ZaRUhXNkgweTRoMG8yOGVNYTdBNDlRM0tSclNiRTNic2dQR2ZoeWxJaUw1enVsOUR4SDlJM1A1YXdwTVg2TDFVT0g3MkJacFpZYlZnNVFfMkVxd2lMYjd3M1BqakJQdnVIQ2xVLXlHVjdyMXdLa2Npb1pEbVBqZ1JtSnprdTA5U21hRzJBSjQ5MXhHWmh1SGPSAdQBQVVfeXFMTk1WQVFaWkhIc2VrcTcxbGV3QmVTSEltR0RmT2NUWl81V2RHVzYzcnlzS2l4VVZ3aXZzY1ozVl9ZTVNNRVdOZURwMjlIUC0yVGVXdXJXV2FJbGsycFJlbmdEMkY2MngyTFZFajFzY2ZOY0JMRFlNa1lIcFpqWVhnRG1mNmVwQm5ERWQtYnNTSVEyRkR3SklyY1c1cV9HRnMwcVBuUDZQZU5sYzlJUUlrSDZPb1dLV0dyaExmRG5kZzhrSkpDeWJ3aUt0bDhpeVBwbktvWEk?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUJiZGJkdmlNUFJPX3dMQ1RZWVM0TGh2YzRVYXNGLW5JYV8xVThMeUFleWVDd1c0QmdSaTFha3hHMEpSZ0lyYkFsY2R2YktnU1VXcmE0VE1wbmlVdEZIZGFHLVBpWjhZLVpCTnhmSk1SX25vUDh3aENxWGR2UHhydXoyYXlHcjQ5R0hxNWdna1V5MWdtclJETVNaUFZjVy15dW1MamY2NlhsYU9KR1ZMNjJDdzczdENyd2NYaUZJLU4?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WSVRvbC0tc2E5YmtJYVFkMTlVU1R1SU9WZ2ptMnZyX1ozcm85NVVuXzM0QmwzSjhENTVfQ0FZMHp1UzVTUUt5MmJOYTBrOGs3NzlXYlh6Z3ItMGdWVVgzM3ltSWRHTERfeUdxd1BBV3lhS0ZNbGdaYzdHcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Kd3JVRDBlbjhPWHN2cFA5TWRpcjc5UjV6c292YnMtbGJvNzZfQl9fNkRYM0paWjhsMGhDX0VfWkpWVDVzSE1ucUNBX2pWcHJSUGhqWWF4NHg?oc=5"
+  ],
+  "issue": 455
+}
