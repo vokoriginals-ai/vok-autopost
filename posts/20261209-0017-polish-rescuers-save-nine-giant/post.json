@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "nine giant",
   "caption": "Polish rescue teams successfully pulled nine giant European bison out of a deep swamp after their heads began sinking below the mud according to AP News and Al Jazeera reports.\n\nThe animals were part of a herd that got stuck in the difficult terrain in western Poland before local rescue workers arrived to carry out the complex operation.\n\nFootage and reports of the dramatic rescue quickly drew global attention as workers managed to free all nine creatures safely.\n\nWould you have jumped into the mud to help these massive animals? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Poland #BisonRescue #Wildlife\n\n📸 Oliver_Weidmann / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-09T00:17+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 445,
   "decided_at": "2026-12-09T00:33+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187169760988633",
+      "post_id": "790959357430859_122187169784988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187169760988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934075374_122187169766988633_6953275343148890252_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFXfdLdg-mjvyAh1_RE4RpaO0g0LSlCv1Q7SDQtKUK_VOGZPR5j0WG9gjIHvkULXnr5z5-JSY4bPDSdk0-CSVCl&_nc_ohc=sqbcldQlON0Q7kNvwGBwX6H&_nc_oc=Adq2VO7BlYTfdNK7a-6r5BE2GNHD_YpXaw-KXHVN4HJqwHI3cpyNTookvdVqO_J2YIk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=K52dBm-_sNfeYh-MozjHMA&_nc_tpa=Q5bMBQJhRJkzvTkTB5QBSimdtZg5P6jrbZdrQrv2huW8ysfh8nnY4JkWLPS20uMO-SXWK6pQ7YFXMki1oA&oh=00_AQVpyVIUu002FdxLJ2ADR1pi7jnyt7HayHTb6wSPp650IA&oe=6B1EAA28"
+    },
+    "instagram": {
+      "media_id": "18203760448380544",
+      "permalink": "https://www.instagram.com/p/DgtqzcADlXj/"
+    },
+    "story": {
+      "media_id": "17918947887559678"
+    }
+  },
+  "published_at": "2026-12-09T08:59+05:00"
 }
