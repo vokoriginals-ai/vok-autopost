@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raises interest rates",
   "caption": "US President Donald Trump has hit out at the US Federal Reserve after the central bank raised interest rates and signalled more increases are likely next year. 📉\n\nAccording to the BBC, the Federal Reserve raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh stating that the central bank is serious about reducing inflation.\n\nReacting to the decision, Trump said the Fed was doing everything possible to k!ll the economy, adding that lower rates would help the government pay down its debt.\n\nWarsh stated that the central bank remains independent in its conduct of monetary policy, noting that he welcomed views from a variety of people including the president.\n\nFollowing the announcement, US stocks fell and bond yields swung as investors digested the new economic projections.\n\nDo you think central banks should lower interest rates to boost growth or keep raising them to fight inflation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #FederalReserve #DonaldTrump #USNews\n\n📸 AgnosticPreachersKid / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T04:29+05:00",
@@ -39,5 +39,7 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
     "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
   ],
-  "issue": 477
+  "issue": 477,
+  "decided_at": "2026-12-10T04:47+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
