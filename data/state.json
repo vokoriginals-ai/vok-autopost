@@ -2,144 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T17:12:26.991220+05:00",
-   "words": [
-    "abuses",
-    "alliance",
-    "candidate",
-    "exits",
-    "general",
-    "hopes",
-    "hrw",
-    "nomination",
-    "secretary",
-    "securing",
-    "sudan",
-    "uae",
-    "whitewashes"
-   ],
-   "headline": "HRW: UAE Secretary-General candidate whitewashes abuses"
-  },
-  {
-   "at": "2026-12-05T17:12:29.533180+05:00",
-   "words": [
-    "answer",
-    "cube",
-    "everything",
-    "fit",
-    "packing",
-    "sets",
-    "struggling",
-    "suitcase"
-   ],
-   "headline": "Still struggling to fit everything in your suitcase? These 5 packing cube sets could be the answer"
-  },
-  {
-   "at": "2026-12-05T17:12:32.180165+05:00",
-   "words": [
-    "algerian",
-    "bid",
-    "calls",
-    "cynicism",
-    "daily",
-    "emirati",
-    "guterres",
-    "height",
-    "naturalised",
-    "nusseibeh's",
-    "succeed"
-   ],
-   "headline": "'Naturalised Emirati to succeed Guterres?': Algerian daily calls Nusseibeh's UN bid 'height of cynicism'"
-  },
-  {
-   "at": "2026-12-05T17:12:34.777178+05:00",
-   "words": [
-    "base",
-    "court",
-    "declines",
-    "execution",
-    "firing",
-    "halt",
-    "military",
-    "shooter",
-    "squad",
-    "top"
-   ],
-   "headline": "Top US court declines to halt firing squad execution of military base shooter"
-  },
-  {
-   "at": "2026-12-05T17:13:09.595737+05:00",
-   "words": [
-    "27kg",
-    "autograph",
-    "book",
-    "century",
-    "croatian",
-    "farmer's",
-    "history",
-    "holds"
-   ],
-   "headline": "Croatian farmer's 27kg autograph book holds a century of history"
-  },
-  {
-   "at": "2026-12-05T17:13:12.205455+05:00",
-   "words": [
-    "airlines",
-    "crisis",
-    "dubai",
-    "flight",
-    "india",
-    "other",
-    "shift",
-    "slots",
-    "spicejet"
-   ],
-   "headline": "SpiceJet crisis: India to shift Dubai flight slots to other airlines"
-  },
-  {
-   "at": "2026-12-05T17:13:15.120535+05:00",
-   "words": [
-    "blockchain",
-    "call",
-    "com",
-    "cover",
-    "margin",
-    "media",
-    "million",
-    "source",
-    "transfers",
-    "trump"
-   ],
-   "headline": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says"
-  },
-  {
-   "at": "2026-12-05T17:13:17.101581+05:00",
-   "words": [
-    "deputy",
-    "hardening",
-    "hezbollah's",
-    "iran",
-    "lebanon's",
-    "part",
-    "proxies",
-    "unrest"
-   ],
-   "headline": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies"
-  },
-  {
-   "at": "2026-12-05T17:13:18.422828+05:00",
-   "words": [
-    "doha",
-    "forum",
-    "global",
-    "lavrov",
-    "security",
-    "sergei",
-    "speaking"
-   ],
-   "headline": "Sergei Lavrov speaking at Doha Forum on global security"
-  },
-  {
    "at": "2026-12-05T17:34:37.431958+05:00",
    "words": [
     "ballistic",
@@ -21577,6 +21439,14 @@
   {
    "at": "2026-12-09T17:09:42.719602+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2877_Mechanical_Arm_Works_on_the_Surface_of_a_Microchip.jpg"
+  },
+  {
+   "at": "2026-12-09T17:14:24.379419+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:2004_Navvab_Street_Tehran_2639723653.jpg"
+  },
+  {
+   "at": "2026-12-09T17:14:24.379438+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:2004_Navvab_Street_Tehran_2640551334.jpg"
   }
  ],
  "drip_until": "2026-12-09T17:24:13.145594+05:00",
@@ -21667,6 +21537,10 @@
   {
    "at": "2026-12-08T21:18:35.567569+05:00",
    "post": "20261208-1350-brazil-proposes-new-tax-on"
+  },
+  {
+   "at": "2026-12-09T17:12:29.080179+05:00",
+   "post": "20261209-1401-iran-orders-nationwide-public-shutdown"
   }
  ]
 }
