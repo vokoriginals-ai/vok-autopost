@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "second time in three days",
   "caption": "A US government plane has landed in Moscow for the second time in just three days according to reports.\n\nThe unusual flights have drawn attention amid ongoing international tensions and diplomatic movements between Washington and Moscow.\n\nDetails regarding the passengers or the exact purpose of these rare visits have not yet been officially confirmed by authorities.\n\nWhat do you think is behind these secret flights to Moscow? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USRussia #MoscowFlights #Geopolitics\n\n📸 Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T03:28+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 449,
   "decided_at": "2026-12-09T03:44+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187155156988633",
+      "post_id": "790959357430859_122187155180988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187155156988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932887624_122187155162988633_6694230942058145437_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFi9HbB7teKTwsTDfmU7ANk3ohoPQOThQreiGg9A5OFCo6BN0LlERAJl7zEzhW4i6323HYlppYs6YtHpyOAtcgW&_nc_ohc=W7TojAUVtH4Q7kNvwHkDv9x&_nc_oc=AdouMTZuw352FjulEjaScFWhYjy1tYhlTRg5ff3cjAvhMlHw0ZS51-br5Sadf3sAvvs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=XpiHswI3nbuBC6twZjTDWA&_nc_tpa=Q5bMBQJfa_VA6c8WuIcvqHD7HxDiaPlDI79HTxZZ6u59DKw8_XyLXZbHTitz4H2u2leKeE69KYVZ6cEqig&oh=00_AQVcTvaJL-tpBsjLi0l5PRGMFXHH7ykOau7KB019kCGizg&oe=6B1E8135"
+    },
+    "instagram": {
+      "media_id": "17967047355253936",
+      "permalink": "https://www.instagram.com/p/DgtWxwdjEIc/"
+    },
+    "story": {
+      "media_id": "17969482326239405"
+    }
+  },
+  "published_at": "2026-12-09T06:04+05:00"
 }
