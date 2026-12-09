@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Rejects Bid to Block",
   "caption": "A US Senate vote to block a civilian nuclear agreement with Saudi Arabia has failed, paving the way for the pact to go into effect.\n\nAccording to Al Jazeera, the measure failed with 49 votes in favour and 50 against, allowing the Trump administration to move forward with the 30 year agreement.\n\nSenator Jeff Merkley warned that the agreement could spark a Middle East nuclear arms race, while Republican Senator Jim Risch defended it as safe and transparent.\n\nAn administration official stated that the finalisation of the agreement remains subject to Saudi Arabia joining the Abraham Accords.\n\nDo you think this deal will increase stability in the region? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SaudiArabia #USPolitics #NuclearDeal\n\n📸 FEMA/Bill Koplitz / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T05:53+05:00",
@@ -54,5 +54,21 @@
   ],
   "issue": 450,
   "decided_at": "2026-12-09T06:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187159086988633",
+      "post_id": "790959357430859_122187159110988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187159086988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937204591_122187159092988633_4536516947974684415_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEa9AMx2V4dVK9iEAKR97I-6IoQEOhrsKzoihAQ6GuwrAt54EjFTXNtlKGE5mSueHk3MZi14fGjkdGoZsHJKyoR&_nc_ohc=WdjrLLHMkHMQ7kNvwHRYYG8&_nc_oc=AdqaBhJTi8tSGd5sGF0h9CTQ2lXVdBwWuf_LbQ5OIfFDgc_6tIUHjY5fWkZRlHyxJ0A&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Mt7SgMmPJV-l_U27JS5iAA&_nc_tpa=Q5bMBQK0rjmyHfMF1FaGfL2_kpIkQamYE3O5pmkIlJRUFU0AaaM1q_zie6qDr1P2QaiccRWg0izCVtEjUg&oh=00_AQUNq7fXivuW_zVtJ4k1RvBfTEtRo5dBryStkL-M09PzUg&oe=6B1E9D42"
+    },
+    "instagram": {
+      "media_id": "17906346930377696",
+      "permalink": "https://www.instagram.com/p/DgtboUzJYIq/"
+    },
+    "story": {
+      "media_id": "18190503736420694"
+    }
+  },
+  "published_at": "2026-12-09T06:46+05:00"
 }
