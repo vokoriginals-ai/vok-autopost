@@ -2,77 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T17:34:37.431958+05:00",
-   "words": [
-    "ballistic",
-    "homes",
-    "injuring",
-    "killing",
-    "kyiv",
-    "least",
-    "missiles",
-    "pummels",
-    "russia",
-    "russian",
-    "slam",
-    "wounding"
-   ],
-   "headline": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17"
-  },
-  {
-   "at": "2026-12-05T17:35:39.147096+05:00",
-   "words": [
-    "canadian",
-    "cannes",
-    "cities",
-    "decades",
-    "festival",
-    "film",
-    "france",
-    "rank",
-    "starstruck",
-    "top",
-    "two",
-    "world"
-   ],
-   "headline": "Two Canadian cities rank in world’s top 30"
-  },
-  {
-   "at": "2026-12-05T17:35:40.757213+05:00",
-   "words": [
-    "close",
-    "job",
-    "labor",
-    "losses",
-    "lower",
-    "market",
-    "november",
-    "sell",
-    "sharply",
-    "stocks",
-    "suffers",
-    "surprise",
-    "unraveling"
-   ],
-   "headline": "US suffers surprise job losses in November, but labor market not unraveling"
-  },
-  {
-   "at": "2026-12-05T17:35:43.189052+05:00",
-   "words": [
-    "banquet",
-    "cannon",
-    "demonstrators",
-    "french",
-    "gas",
-    "police",
-    "tear",
-    "use",
-    "vannes",
-    "water"
-   ],
-   "headline": "Police use water cannon, tear gas against demonstrators at French banquet in Vannes"
-  },
-  {
    "at": "2026-12-05T17:35:47.071563+05:00",
    "words": [
     "alleged",
@@ -21449,7 +21378,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:2004_Navvab_Street_Tehran_2640551334.jpg"
   }
  ],
- "drip_until": "2026-12-09T17:50:28.733035+05:00",
+ "drip_until": "2026-12-09T17:55:38.360590+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
