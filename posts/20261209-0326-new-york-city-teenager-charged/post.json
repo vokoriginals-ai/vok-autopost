@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "charged with m*rder",
   "caption": "The brutal k!lling of a chef on a New York subway has sparked widespread outrage and security changes.\n\nAccording to the Brooklyn District Attorney Office, a 17 year old boy was charged with m*rder on Monday following the attack on 42 year old Chinese immigrant Liang Jie Cai.\n\nPolice said Liang was commuting home from work on 25 November when he was attacked by three young people, including a 13 year old boy and a 15 year old girl facing other charges.\n\nNew York Governor Kathy Hochul announced that the state is expanding the National Guard presence to reach more than 200 subway stations through the festive season.\n\nHow can cities better protect commuters on public transit systems? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #NewYork #SubwaySafety #CrimeNews\n\n📸 NevinThompson / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T03:26+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 448,
   "decided_at": "2026-12-09T03:44+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187151322988633",
+      "post_id": "790959357430859_122187151346988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187151322988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933138284_122187151328988633_8864128281422768405_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFWZzQ5NOu0w59g9GVMd4XW4lEKc-0a0Z7iUQpz7RrRnuG1fQydmzdZLgxy2i2BvA2QPHeZ4FqAEa5oq6MbHBZV&_nc_ohc=PkMYEcLvrbYQ7kNvwGXreAO&_nc_oc=AdroyksgdKIQGk1ClML0bsa0jr8aRhrEnxkFUVBZeoDxCZZb5Q3aR8AiDLkVOoZfUUw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=4ahK2q8Oxf5aey0bDG5kOg&_nc_tpa=Q5bMBQKE26W_0FvGFavR6F_4qtUHmH5MVpSTcJHfPENnYc0CCq0cDe83i6naSGPXVZ1_xH0UXkSvspZKow&oh=00_AQXnt71Pu984nOtwBCYLNajUf-uqh0z6ktNh0jKnKEZx4Q&oe=6B1E58BC"
+    },
+    "instagram": {
+      "media_id": "18148105489519792",
+      "permalink": "https://www.instagram.com/p/DgtSCTqIQAq/"
+    },
+    "story": {
+      "media_id": "18503857816111518"
+    }
+  },
+  "published_at": "2026-12-09T05:22+05:00"
 }
