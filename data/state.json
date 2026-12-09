@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T09:34:34.965847+05:00",
-   "words": [
-    "armed",
-    "attack",
-    "barrick",
-    "camp",
-    "canadian",
-    "copper",
-    "fighters",
-    "firm",
-    "foreign",
-    "gold",
-    "hostage",
-    "hostages",
-    "militants",
-    "mine",
-    "mining",
-    "nationals",
-    "operated",
-    "pakistan",
-    "pakistani",
-    "take"
-   ],
-   "headline": "Pakistani militants take foreign nationals hostage at Canadian firm-operated mine"
-  },
-  {
-   "at": "2026-12-05T09:34:38.529979+05:00",
-   "words": [
-    "china",
-    "dead",
-    "dozens",
-    "fire",
-    "kills",
-    "leaves",
-    "people",
-    "trapped",
-    "tunnel"
-   ],
-   "headline": "China tunnel fire leaves over 20 people dead"
-  },
-  {
    "at": "2026-12-05T09:36:28.440817+05:00",
    "words": [
     "carter",
@@ -20676,7 +20635,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Oblique_facade_1,_US_Supreme_Court.jpg"
   }
  ],
- "drip_until": "2026-12-09T09:51:11.717904+05:00",
+ "drip_until": "2026-12-09T09:56:19.720380+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
