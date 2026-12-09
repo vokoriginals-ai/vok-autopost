@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "twenty year low",
   "caption": "Thirty five journalists were k!lled worldwide in the past year, marking the lowest de@th toll in two decades according to Reporters Without Borders. 🌍\n\nAccording to the press freedom NGO, the 49 percent decline was largely due to a slowdown in k!llings in conflict zones, particularly in Gaza. However, the organisation warned that the apparent progress is deceptive and progress remains fragile.\n\nRSF highlighted the rise of dangerous new threats including drone attacks in Ukraine, Lebanon and Palestine. Latin America also accounted for 18 of the total de@ths, with Mexico recording nine fatalities.\n\nFurthermore, the report noted that 474 journalists were detained across 46 countries as of December 1, while 141 were missing and 16 were held hostage.\n\nAre declining de@th tolls enough to ensure true press freedom around the world? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #PressFreedom #Journalism #MiddleEastNews\n\n📸 Engin_Akyurt / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T16:47+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss"
   ],
-  "issue": 464
+  "issue": 464,
+  "decided_at": "2026-12-09T17:09+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
