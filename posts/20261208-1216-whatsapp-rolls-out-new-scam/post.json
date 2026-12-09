@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "Scam Alert",
   "caption": "WhatsApp is launching a new safety feature to protect users from online fraud 🚨\n\nAccording to Anadolu Ajansı, WhatsApp is rolling out a Scam Alert tool designed to flag suspicious messages coming from unknown contacts.\n\nThe feature aims to help users identify potential scams and protect their accounts from malicious activity as online fraud increases globally.\n\nFurther details on the global rollout schedule are expected as the update reaches more users.\n\nWhat is the most common scam message you receive on your phone daily? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #WhatsApp #TechNews #CyberSecurity\n\n📸 Helar Lukats / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-08T12:16+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 430,
   "decided_at": "2026-12-08T12:35+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187162848988633",
+      "post_id": "790959357430859_122187162878988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187162848988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933676708_122187162860988633_5013014652247729219_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGaJpkTCzQviLthKFoGgdvsAGzgqf3nsbIAbOCp_eexssQBUr_g50xwVasC9e31CY2UCXe2f5_piQr7MtA5IRqT&_nc_ohc=YW7u7lTQo6oQ7kNvwFRrFRQ&_nc_oc=AdrBVzQu4LF8rCUCP1QS9qD50RP18YmRAOOinru4ftCti9b3OLzA9JdU-mdgjgRFmo0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=3goV9eYZuTUxa2HiEBVsDw&_nc_tpa=Q5bMBQKoblEmUSSO3WThAiCrUHG_OymnHU77ponE1BUwWD97V15GW7wbgtAjZjDA_0xzywi-Rmepw3WOkg&oh=00_AQWqYolYEpknHYO08SKYp1qtp078i76xiH6XPTYNCBoinw&oe=6B1E85AF"
+    },
+    "instagram": {
+      "media_id": "18121088849037075",
+      "permalink": "https://www.instagram.com/p/Dgtf44lDWXI/"
+    },
+    "story": {
+      "media_id": "18144574606624567"
+    }
+  },
+  "published_at": "2026-12-09T07:23+05:00"
 }
