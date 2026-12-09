@@ -2,48 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T18:27:24.710510+05:00",
-   "words": [
-    "coffee",
-    "doesn't",
-    "expensive",
-    "italian",
-    "machine",
-    "require",
-    "secret"
-   ],
-   "headline": "The Italian coffee secret that doesn't require an expensive machine"
-  },
-  {
-   "at": "2026-12-05T18:27:26.741072+05:00",
-   "words": [
-    "dead",
-    "doctor",
-    "exposing",
-    "found",
-    "hospital",
-    "kerala",
-    "lapses",
-    "patient",
-    "suspended",
-    "toilet"
-   ],
-   "headline": "Kerala doctor suspended for exposing hospital lapses after patient found dead in toilet"
-  },
-  {
-   "at": "2026-12-05T18:27:29.566064+05:00",
-   "words": [
-    "bites",
-    "deadlier",
-    "influenza",
-    "iran",
-    "outbreak",
-    "siege",
-    "winter"
-   ],
-   "headline": "Iran’s influenza outbreak could be deadlier this winter as US siege bites"
-  },
-  {
    "at": "2026-12-05T18:28:03.032675+05:00",
    "words": [
     "2027",
@@ -21168,7 +21126,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:2004_Navvab_Street_Tehran_2640551334.jpg"
   }
  ],
- "drip_until": "2026-12-09T18:42:06.908043+05:00",
+ "drip_until": "2026-12-09T18:47:47.711381+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
