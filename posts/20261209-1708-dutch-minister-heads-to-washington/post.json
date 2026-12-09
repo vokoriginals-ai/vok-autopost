@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "last ditch bid",
   "caption": "A Dutch minister is heading to Washington in a final effort to stop new rules on chip machine sales to China 🇳🇱🇺🇸\n\nAccording to AP News, the Dutch official is making the trip in a last ditch bid to halt the potential ban on selling advanced chip manufacturing equipment.\n\nWashington has been pushing to restrict semiconductor technology exports to China over security concerns.\n\nThe talks come as the Netherlands weighs its stance on international trade restrictions affecting major technology firms.\n\nWould you support strict global limits on high tech exports to China? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Netherlands #USChina #Semiconductors\n\n📸 Robert Kerton, CSIRO / Wikimedia Commons (CC BY 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T17:09+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 467,
   "decided_at": "2026-12-09T17:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187247916988633",
+      "post_id": "790959357430859_122187247940988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187247916988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/947597928_122187247922988633_9036472555402331468_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHT1FmH9mI5xat-i7xGPqCm1P6OI019-GLU_o4jTX34YjZCDa9YotUnerDzXnPDz_KKPsjCX3bsPjSwhFQ-P3-D&_nc_ohc=RbwjIAENox8Q7kNvwGkO0iO&_nc_oc=AdrGb8KfRZ9UbRGVutad-NrffI75sjIhBXN2nI75V1PqCc8kaCHdlzurwMF3n40-zhE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=NBYxhilWlMPFZSLxosdVJw&_nc_tpa=Q5bMBQJiGCd5AqcjqXeCf4SB_bVHxkBLUfqcxZ_XndmnE1exLO075APt8x0rNM6ygyy2TtBRghdRmzMe8A&oh=00_AQX34U5RYj9n2RJN_-UxVdrCp9xp1guvATFbMwdzVWbayw&oe=6B1F75C7"
+    },
+    "instagram": {
+      "media_id": "18121621499101347",
+      "permalink": "https://www.instagram.com/p/DgvNVW0miao/"
+    },
+    "story": {
+      "media_id": "18401973001206101"
+    }
+  },
+  "published_at": "2026-12-09T23:19+05:00"
 }
