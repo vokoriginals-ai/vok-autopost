@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T01:15:18.796940+05:00",
-   "words": [
-    "activists",
-    "ban",
-    "demand",
-    "glasses",
-    "meta",
-    "open",
-    "ray",
-    "spoof",
-    "store"
-   ],
-   "headline": "Activists open spoof Ray-Ban store to demand Meta glasses ban"
-  },
-  {
-   "at": "2026-12-06T01:15:50.815489+05:00",
-   "words": [
-    "deems",
-    "intolerable",
-    "lavrov",
-    "membership",
-    "nato",
-    "russia",
-    "ukraine"
-   ],
-   "headline": "Russia deems NATO membership for Ukraine 'intolerable': Lavrov"
-  },
-  {
-   "at": "2026-12-06T01:17:01.537329+05:00",
-   "words": [
-    "attends",
-    "icebreaker",
-    "launch",
-    "nuclear",
-    "petersburg",
-    "powered",
-    "putin"
-   ],
-   "headline": "Putin attends launch of nuclear-powered icebreaker in St. Petersburg"
-  },
-  {
-   "at": "2026-12-06T01:18:09.021858+05:00",
-   "words": [
-    "conflict",
-    "december",
-    "developments",
-    "east",
-    "evening",
-    "key",
-    "know",
-    "middle",
-    "need",
-    "residents",
-    "uae"
-   ],
-   "headline": "Middle East conflict: Key developments UAE residents need to know this evening, December 5"
-  },
-  {
-   "at": "2026-12-06T01:18:13.735091+05:00",
-   "words": [
-    "400m",
-    "50m",
-    "breaks",
-    "douglass",
-    "freestyle",
-    "marchand",
-    "medley",
-    "record",
-    "smashes",
-    "twice",
-    "world"
-   ],
-   "headline": "Marchand smashes 400m medley world record, Douglass breaks 50m freestyle record twice"
-  },
-  {
-   "at": "2026-12-06T01:18:14.969384+05:00",
-   "words": [
-    "albania",
-    "corruption",
-    "defense",
-    "former",
-    "minister",
-    "probed"
-   ],
-   "headline": "Albania former defense minister probed over corruption"
-  },
-  {
-   "at": "2026-12-06T01:18:16.028393+05:00",
-   "words": [
-    "back",
-    "court",
-    "decades",
-    "name",
-    "pov",
-    "reporter",
-    "small",
-    "supreme",
-    "town",
-    "transports"
-   ],
-   "headline": "POV: At the Supreme Court, a small town’s name transports a reporter back 4 decades"
-  },
-  {
-   "at": "2026-12-06T01:18:16.918780+05:00",
-   "words": [
-    "create",
-    "fires",
-    "gambia",
-    "heat",
-    "monster",
-    "pilot",
-    "podcast",
-    "rescued",
-    "storms",
-    "votes"
-   ],
-   "headline": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires"
-  },
-  {
-   "at": "2026-12-06T01:18:18.301218+05:00",
-   "words": [
-    "araghchi",
-    "hasn",
-    "iranian",
-    "khamenei",
-    "met",
-    "since",
-    "start",
-    "war"
-   ],
-   "headline": "Iranian FM Araghchi says he still hasn’t met with Khamenei since start of war"
-  },
-  {
    "at": "2026-12-06T01:39:16.084964+05:00",
    "words": [
     "arrest",
@@ -20675,7 +20542,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Full_Size_Mock-up_Lockheed-Martin_Lightning_II_(32832573040).jpg"
   }
  ],
- "drip_until": "2026-12-10T01:34:05.654612+05:00",
+ "drip_until": "2026-12-10T01:39:15.890152+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
