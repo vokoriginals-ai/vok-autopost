@@ -2,109 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T20:41:40.212091+05:00",
-   "words": [
-    "eupia",
-    "mena",
-    "recap",
-    "siegwerk",
-    "stories",
-    "top",
-    "weekly"
-   ],
-   "headline": "Latest MENA News & Top Stories"
-  },
-  {
-   "at": "2026-12-05T20:41:42.265479+05:00",
-   "words": [
-    "at",
-    "away",
-    "deals",
-    "israel",
-    "last",
-    "moment",
-    "sharaa",
-    "syria's",
-    "walked"
-   ],
-   "headline": "Syria's Sharaa says Israel walked away from deals 'at the last moment'"
-  },
-  {
-   "at": "2026-12-05T20:42:09.522733+05:00",
-   "words": [
-    "araghchi",
-    "care",
-    "don't",
-    "israel",
-    "running"
-   ],
-   "headline": "Araghchi: We don't care who is running Israel"
-  },
-  {
-   "at": "2026-12-05T20:42:18.117637+05:00",
-   "words": [
-    "aviv",
-    "cuisine",
-    "italian",
-    "manners",
-    "passport",
-    "restaurants",
-    "tel",
-    "without"
-   ],
-   "headline": "Tel Aviv’s Italian Restaurants: A Cuisine Without a Passport, but With Manners"
-  },
-  {
-   "at": "2026-12-05T20:42:19.232568+05:00",
-   "words": [
-    "better",
-    "make",
-    "points",
-    "shared",
-    "things"
-   ],
-   "headline": "Things Better Not Shared And the Points We Make – or Not"
-  },
-  {
-   "at": "2026-12-05T20:42:21.360122+05:00",
-   "words": [
-    "bolsonaro",
-    "brazil",
-    "court",
-    "jair",
-    "law",
-    "reduce",
-    "sentence",
-    "supreme",
-    "weighs"
-   ],
-   "headline": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence"
-  },
-  {
-   "at": "2026-12-05T20:42:58.434698+05:00",
-   "words": [
-    "coalition",
-    "escalating",
-    "hostilities",
-    "houthis",
-    "launches",
-    "military",
-    "operation"
-   ],
-   "headline": "Coalition launches military operation against Houthis amid escalating hostilities"
-  },
-  {
-   "at": "2026-12-05T20:42:59.595396+05:00",
-   "words": [
-    "blocked",
-    "gaza",
-    "hamas",
-    "peace",
-    "road"
-   ],
-   "headline": "Gaza’s road to peace is blocked by more than Hamas"
-  },
-  {
    "at": "2026-12-05T21:29:33.101888+05:00",
    "words": [
     "399",
@@ -20992,7 +20889,7 @@
    "page": "library:trump-podium.png"
   }
  ],
- "drip_until": "2026-12-09T20:56:21.252839+05:00",
+ "drip_until": "2026-12-09T21:06:27.389853+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
