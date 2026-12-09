@@ -151,6 +151,8 @@ def publish_next(cfg: dict, st: dict) -> bool:
     if times:
         last = _dt(max(times))
         gap = 10 if breaking else cfg["min_minutes_between_posts"]
+        if 2 <= t.hour < 9 and not breaking:
+            gap = max(gap, 60)       # Saad, 10 Dec: quieter nights, important stories first, some normal
         if (t - last) < timedelta(minutes=gap):
             print("too soon after the last post")
             return True
