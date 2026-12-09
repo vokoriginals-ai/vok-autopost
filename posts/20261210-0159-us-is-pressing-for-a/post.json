@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "90 day humanitarian ceasefire",
   "caption": "The US is pushing hard for a major pause in the ongoing conflict.\n\nAccording to US Secretary of State Marco Rubio, Washington is pressing for a 90 day humanitarian ceasefire in Sudan.\n\nThe diplomatic push comes as the country continues to suffer from widespread violence and a severe humanitarian crisis.\n\nOfficials hope the temporary halt will allow crucial aid to reach millions of affected civilians.\n\nWhat will it take for both sides in Sudan to finally agree to peace? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Sudan #USForeignPolicy #HumanitarianAid\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T02:00+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 476,
   "decided_at": "2026-12-10T02:15+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187272000988633",
+      "post_id": "790959357430859_122187272024988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187272000988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/939673580_122187272006988633_27070977230148403_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHgUvqM9k-2p71YKWPSMCQyyiBvh2F9Q8TKIG-HYX1DxFpK-6L_lkJtkGgVlTrrDLjh1ORo8e-JjffFl3MSZq1K&_nc_ohc=BZei6e2d4FQQ7kNvwGu1cxy&_nc_oc=AdrnOVHDSsvXHsuvp4zbQb-W2a9Ld5vjQSztVJuW8JHt3kKtIkDG-6vxAQRqzSPc2IM&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=sOlYXB6aNs3RfTnuNWyOSQ&_nc_tpa=Q5bMBQI5Aeoh8XcrSWOtS0e3DDTKBLiRFLxcc2bEv97YRQLD92UcYtftRf1ZpTKbm5XoYQQJBjmRTLybmQ&oh=00_AQU83lzVoRsQyiRZ6c__yO_2sfUkEjnWVidu-bXUXDWxQQ&oe=6B1FC4B7"
+    },
+    "instagram": {
+      "media_id": "18101151893484499",
+      "permalink": "https://www.instagram.com/p/Dgvw7_pGDQa/"
+    },
+    "story": {
+      "media_id": "17972799513238247"
+    }
+  },
+  "published_at": "2026-12-10T04:31+05:00"
 }
