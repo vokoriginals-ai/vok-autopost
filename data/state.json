@@ -2,41 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T03:50:43.484147+05:00",
-   "words": [
-    "abdul",
-    "criticises",
-    "funding",
-    "israel",
-    "military",
-    "sayed"
-   ],
-   "headline": "Abdul El-Sayed criticises US military funding for Israel"
-  },
-  {
-   "at": "2026-12-06T03:50:44.414836+05:00",
-   "words": [
-    "fend",
-    "hall",
-    "help",
-    "jake",
-    "mexico",
-    "scores",
-    "state"
-   ],
-   "headline": "Jake Hall scores 15 to help New Mexico fend off New Mexico State 72-64"
-  },
-  {
-   "at": "2026-12-06T03:50:45.278834+05:00",
-   "words": [
-    "brand",
-    "gaza",
-    "power",
-    "toxic"
-   ],
-   "headline": "The toxic power of the Gaza brand"
-  },
-  {
    "at": "2026-12-06T04:11:41.798206+05:00",
    "words": [
     "ankle",
@@ -20832,7 +20797,7 @@
    "page": "library:marco-rubio-lectern.png"
   }
  ],
- "drip_until": "2026-12-10T04:05:09.341103+05:00",
+ "drip_until": "2026-12-10T04:11:55.587964+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
