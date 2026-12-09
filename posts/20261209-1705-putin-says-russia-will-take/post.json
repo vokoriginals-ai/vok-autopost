@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "take all of",
   "caption": "Vladimir Putin has stated that he believes Russia will take the whole of Ukraine and that capturing the remainder of Donetsk is a priority. 🇷🇺\n\nAccording to Al Jazeera, Chief of General Staff Valery Gerasimov said in a televised meeting that Russian troops are near Zaporizhzhia city and are preparing to storm it.\n\nGerasimov added that Moscow has taken control of more than 8,000 square kilometres of land so far this year and about 1,000 square kilometres every month.\n\nPutin also said during the meeting that it is necessary to continue attacks on Ukraine military industrial complex and logistics facilities.\n\nWhat do you think this means for the future of the conflict? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #RussiaUkraineWar #VladimirPutin #Zaporizhzhia",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-09T17:08+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss"
   ],
-  "issue": 466
+  "issue": 466,
+  "decided_at": "2026-12-09T17:19+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187210848988633",
+      "post_id": "790959357430859_122187210878988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187210848988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934055865_122187210854988633_8324812643644124182_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGKLC_FhEVyjue3JYYo-Sj79DGBc-veE9z0MYFz694T3DsOmFYClrXmSi8nDa8P-twjEZdyuRo-dgz6B1n1Xpiv&_nc_ohc=3ysyd8brIg4Q7kNvwF7xpfs&_nc_oc=Adp0lYrLUgXhXM08qFczZJy_vJNHBkahjvhdpkqBu5HQGtRW7G2DEwaDh-mvi3o9mtg&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=Kuv1R0bwUuCxL2U-qDiqqA&_nc_tpa=Q5bMBQIwJi4gknO9Rfwylq__rOA-ZUm5ufTvm0hF8fh4e7SZk-_7u7Sn7mQIJ08DPHmiHxu7rFTXFCpTZg&oh=00_AQUzEcxyQIhsXY5wvRaZb8w2-uVhqTManKRLsHVm-d8-Kg&oe=6B1F0291"
+    },
+    "instagram": {
+      "media_id": "18102322175663068",
+      "permalink": "https://www.instagram.com/p/DgukGbcoeh5/"
+    },
+    "story": {
+      "media_id": "17921436507265147"
+    }
+  },
+  "published_at": "2026-12-09T17:19+05:00"
 }
