@@ -2,31 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T12:21:09.231872+05:00",
-   "words": [
-    "added",
-    "ambassador",
-    "appoints",
-    "chat",
-    "envoy",
-    "house",
-    "journalist",
-    "michael",
-    "mike",
-    "named",
-    "names",
-    "next",
-    "picks",
-    "press",
-    "secretary",
-    "signal",
-    "trump",
-    "waltz",
-    "white"
-   ],
-   "headline": "Trump names UN ambassador Mike Waltz as White House Press Secretary"
-  },
-  {
    "at": "2026-12-05T12:22:26.487116+05:00",
    "words": [
     "boat",
@@ -19364,7 +19339,8 @@
   "2026-12-09T07:55+05:00",
   "2026-12-09T08:27+05:00",
   "2026-12-09T08:59+05:00",
-  "2026-12-09T12:10+05:00"
+  "2026-12-09T12:10+05:00",
+  "2026-12-09T12:21+05:00"
  ],
  "photos": [
   {
@@ -20900,7 +20876,7 @@
    "page": "https://pixabay.com/photos/temple-tower-roof-journey-3294684/"
   }
  ],
- "drip_until": "2026-12-09T12:36:19.601342+05:00",
+ "drip_until": "2026-12-09T12:41:28.145184+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
