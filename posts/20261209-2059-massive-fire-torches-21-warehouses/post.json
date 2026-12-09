@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "Massive fire",
   "caption": "A massive fire has broken out and torched 21 warehouses in Indonesia 🔥\n\nAccording to Al Jazeera, Indonesian firefighters deployed a robot to battle the massive blaze.\n\nFirefighters took this step as warehouse walls threatened to collapse during the incident.\n\nWhat do you think about using robots for dangerous firefighting tasks? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Indonesia #Fire #BreakingNews\n\n📸 tourifee / Pixabay",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-09T20:59+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss"
   ],
-  "issue": 471
+  "issue": 471,
+  "decided_at": "2026-12-09T21:13+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187237992988633",
+      "post_id": "790959357430859_122187238016988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187237992988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936089301_122187237998988633_4762064135837971398_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHfTqx7G4p5TxqT54nbZx0aLJ3L3jiSVj8sncveOJJWP91HFiQ8sXbm0L1I5OpBB-e8QQWmqFd3DmhEDNVwtD6B&_nc_ohc=PC41MLVVPNsQ7kNvwEvjPv0&_nc_oc=AdpGxX-WSE6PYHLDO4lNblTVfpjI50ne2pWs3V_aRrs8M2a2Wu_oZAKJHWGzRqX7nI0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=iD5EX4koL-QCOLe9DY4vGA&_nc_tpa=Q5bMBQKMWkJKgKJQWr7xXbXmuSolf1IPA6NUuStk3R-CPwaX7f9pp8iUCN8v25eiad03huvyQro_s26njg&oh=00_AQXBMJHrIT_nRLVqV3c4wmOHI9jY4Qlrrv5yBAorPJ29uA&oe=6B1F6A7F"
+    },
+    "instagram": {
+      "media_id": "18341039833262090",
+      "permalink": "https://www.instagram.com/p/Dgu-6kkFwgY/"
+    },
+    "story": {
+      "media_id": "18150563353607265"
+    }
+  },
+  "published_at": "2026-12-09T21:13+05:00"
 }
