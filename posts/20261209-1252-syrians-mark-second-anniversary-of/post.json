@@ -1,0 +1,36 @@
+{
+  "headline": "Syrians mark second anniversary of Assad fall as economic and security challenges remain",
+  "label": "NEWS",
+  "highlight": "second anniversary",
+  "caption": "Syrians celebrated two years since former President Bashar al Sharaa fled the country following a rebel campaign 🇸🇾\n\nAccording to Al Jazeera, transitional leader Ahmed al Sharaa addressed the nation on Tuesday, stating that officials have laid the foundations of a new state focused on serving citizens and restoring dignity.\n\nDespite the anniversary celebrations, the country faces severe economic hardship, with around 90 percent of the population living in poverty and struggling to afford basic goods after the removal of key subsidies.\n\nFamilies are still searching for hundreds of thousands of missing people, while authorities continue trials against senior members of the former regime.\n\nWhat steps are needed most for the country to recover? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Damascus #Assad\n\n📸 Iyad / Pixabay",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-09T12:53+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Iyad / Pixabay",
+  "photo_page": "https://pixabay.com/photos/aphamia-byzantine-syria-1078502/",
+  "photo_sharpness": 2934.5,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Damascus Syria celebration",
+      "Damascus street flags"
+    ],
+    "ideas": [
+      "Damascus street flags crowd",
+      "Damascus rebuilding ruined street",
+      "Syrian flag downtown street"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss"
+  ],
+  "issue": 456
+}
