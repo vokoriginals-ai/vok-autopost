@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "18,500 patients",
   "caption": "Medical charity MSF reports that thousands of sick and injured people are waiting to leave Gaza amid a worsening crisis. 🩺\n\nAccording to Middle East Monitor, Doctors Without Borders stated that 18,500 patients in Gaza require urgent medical evacuation due to the collapse of the local health system.\n\nThe organization warned that the ongoing humanitarian situation is leaving critical patients without necessary care or access to treatment abroad.\n\nInternational b0dies continue to face pressure to secure safe passages for those in desperate need of specialized medical attention.\n\nShould international pressure increase to open medical corridors out of Gaza? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #MSF #Healthcare\n\n📸 Jaber Jehad Badwan / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T16:47+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 463,
   "decided_at": "2026-12-09T17:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187228464988633",
+      "post_id": "790959357430859_122187228488988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187228464988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/928202133_122187228470988633_7334071608434152285_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH4GdTv9cj99KRGvUWdmpF1SCMN8MsQ5d5IIw3wyxDl3meNxnS0Y9xeu-QLf2AYCrnnTGqHWxOU_JzsAUnf3d49&_nc_ohc=sm_L54v9He4Q7kNvwE4Z4Vq&_nc_oc=AdpFgEUEwlb-PEgFFCyIXr1xmdRXgkdkqr2_IIwXe3BWgi8ZFAB6DpaG8_o21KwXQzE&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=mWZgMLIxB5puQIYCWirahw&_nc_tpa=Q5bMBQIArr4EXSXhoqFF2qWnu8oOxJV1FhgMZ1bca10HeWRZ13XFKv42oC2rzdEaB6vs_VMhGiGR2b-jfA&oh=00_AQX9CQb6gW2-iKcwJewLEl34lIm96_K2P2OUHVCQuOyjiQ&oe=6B1F55E7"
+    },
+    "instagram": {
+      "media_id": "17917244697555149",
+      "permalink": "https://www.instagram.com/p/DguznWuDUT5/"
+    },
+    "story": {
+      "media_id": "17929082124443581"
+    }
+  },
+  "published_at": "2026-12-09T19:35+05:00"
 }
