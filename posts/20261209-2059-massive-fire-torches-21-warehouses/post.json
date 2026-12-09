@@ -1,0 +1,36 @@
+{
+  "headline": "Massive fire torches 21 warehouses in Indonesia as firefighters deploy a robot",
+  "label": "BREAKING",
+  "highlight": "Massive fire",
+  "caption": "A massive fire has broken out and torched 21 warehouses in Indonesia 🔥\n\nAccording to Al Jazeera, Indonesian firefighters deployed a robot to battle the massive blaze.\n\nFirefighters took this step as warehouse walls threatened to collapse during the incident.\n\nWhat do you think about using robots for dangerous firefighting tasks? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Indonesia #Fire #BreakingNews\n\n📸 tourifee / Pixabay",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-09T20:59+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "tourifee / Pixabay",
+  "photo_page": "https://pixabay.com/photos/fire-conflagration-destruction-1629975/",
+  "photo_sharpness": 593.0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "warehouse fire smoke",
+      "firefighter robot"
+    ],
+    "ideas": [
+      "industrial warehouse fire smoke",
+      "firefighter using robot",
+      "emergency response night fire"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss"
+  ],
+  "issue": 471
+}
