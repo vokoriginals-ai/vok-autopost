@@ -2,156 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T12:22:26.487116+05:00",
-   "words": [
-    "boat",
-    "corsair",
-    "crashes",
-    "drone",
-    "goes",
-    "iran",
-    "jet",
-    "media",
-    "pilot",
-    "rescue",
-    "rescued",
-    "rescues",
-    "saronic",
-    "used"
-   ],
-   "headline": "Drone boat rescues pilot after F-16 goes down near Iran"
-  },
-  {
-   "at": "2026-12-05T12:22:30.660300+05:00",
-   "words": [
-    "around",
-    "claim",
-    "forces",
-    "gov't",
-    "government",
-    "houthi",
-    "positions",
-    "strike",
-    "strikes",
-    "taiz",
-    "yemeni"
-   ],
-   "headline": "Yemeni gov't forces claim 16 strikes on Houthi positions"
-  },
-  {
-   "at": "2026-12-05T12:23:07.426675+05:00",
-   "words": [
-    "antonio",
-    "hospital",
-    "ice",
-    "mall",
-    "man",
-    "officer",
-    "probe",
-    "san",
-    "shoots",
-    "shot",
-    "stop",
-    "strip",
-    "texas",
-    "traffic",
-    "underway"
-   ],
-   "headline": "ICE officer shoots man during traffic stop in San Antonio, probe underway"
-  },
-  {
-   "at": "2026-12-05T12:23:41.071798+05:00",
-   "words": [
-    "admits",
-    "ceo's",
-    "delays",
-    "failings",
-    "failures",
-    "flags",
-    "huang",
-    "management",
-    "mounts",
-    "nvidia",
-    "probe",
-    "quarterly",
-    "relationships",
-    "scrutiny",
-    "top",
-    "world"
-   ],
-   "headline": "Nvidia delays quarterly report, flags top management failures amid probe into CEO's relationships | World News"
-  },
-  {
-   "at": "2026-12-05T12:23:42.827999+05:00",
-   "words": [
-    "affairs",
-    "control",
-    "deadline",
-    "due",
-    "filing",
-    "financial",
-    "huang's",
-    "internal",
-    "investigates",
-    "issues",
-    "jensen",
-    "misses",
-    "nvidia",
-    "quarterly",
-    "reporting",
-    "sec"
-   ],
-   "headline": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs"
-  },
-  {
-   "at": "2026-12-05T12:23:46.290467+05:00",
-   "words": [
-    "china",
-    "exclusive",
-    "fired",
-    "missile",
-    "satellite",
-    "sources",
-    "space",
-    "test",
-    "unprecedented",
-    "weapon"
-   ],
-   "headline": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say"
-  },
-  {
-   "at": "2026-12-05T12:23:48.265644+05:00",
-   "words": [
-    "adds",
-    "agriculture",
-    "appeal",
-    "emergency",
-    "food",
-    "global",
-    "organisation",
-    "pakistan",
-    "resilience"
-   ],
-   "headline": "UN’s Food and Agriculture Organisation adds Pakistan to its ’Global Emergency and Resilience Appeal'"
-  },
-  {
-   "at": "2026-12-05T12:23:51.969915+05:00",
-   "words": [
-    "become",
-    "create",
-    "division",
-    "interventionist",
-    "iran",
-    "muslim",
-    "must",
-    "nations",
-    "powers",
-    "tool",
-    "wealth"
-   ],
-   "headline": "Iran says Muslim nations' wealth 'must not become tool of interventionist powers to create division'"
-  },
-  {
    "at": "2026-12-05T12:45:11.719233+05:00",
    "words": [
     "absence",
@@ -19242,6 +19092,79 @@
     "yemen"
    ],
    "headline": "Hospital damaged in Yemen as Saudi coalition steps up airstrikes"
+  },
+  {
+   "at": "2026-12-09T12:27:24.199608+05:00",
+   "words": [
+    "agrees",
+    "backed",
+    "backs",
+    "exclusive",
+    "grip",
+    "iran",
+    "iraq",
+    "iraqi",
+    "leader",
+    "leave",
+    "let",
+    "linked",
+    "losing",
+    "militia",
+    "now",
+    "refuses",
+    "sit",
+    "strategic",
+    "stronghold",
+    "tight",
+    "zaidi"
+   ],
+   "headline": "Iraq’s Zaidi Backs Down as Iran-Linked Militia Refuses to Leave Strategic Stronghold"
+  },
+  {
+   "at": "2026-12-09T12:27:25.242091+05:00",
+   "words": [
+    "fail",
+    "gargash",
+    "gulf",
+    "more",
+    "nations",
+    "they",
+    "threats",
+    "unite",
+    "vulnerable",
+    "warns"
+   ],
+   "headline": "Gulf nations 'more vulnerable to threats' if they fail to unite, Gargash warns"
+  },
+  {
+   "at": "2026-12-09T12:27:37.318677+05:00",
+   "words": [
+    "babysitter",
+    "back",
+    "bambinoush",
+    "built",
+    "israel",
+    "kids",
+    "two"
+   ],
+   "headline": "Back in Israel With Two Kids and No Babysitter: Why We Built Bambinoush"
+  },
+  {
+   "at": "2026-12-09T12:27:39.355360+05:00",
+   "words": [
+    "600",
+    "add",
+    "airlines",
+    "airspace",
+    "closures",
+    "east",
+    "flights",
+    "flying",
+    "hours",
+    "middle",
+    "reroute"
+   ],
+   "headline": "Middle East airspace closures add 68,600 flying hours as airlines reroute flights"
   }
  ],
  "published": [
@@ -20874,6 +20797,10 @@
   {
    "at": "2026-12-09T12:07:22.336169+05:00",
    "page": "https://pixabay.com/photos/temple-tower-roof-journey-3294684/"
+  },
+  {
+   "at": "2026-12-09T12:28:33.918645+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Flight_around_New_York_City_2025c.jpg"
   }
  ],
  "drip_until": "2026-12-09T12:41:28.145184+05:00",
