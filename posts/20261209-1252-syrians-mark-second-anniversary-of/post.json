@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "second anniversary",
   "caption": "Syrians celebrated two years since former President Bashar al Sharaa fled the country following a rebel campaign 🇸🇾\n\nAccording to Al Jazeera, transitional leader Ahmed al Sharaa addressed the nation on Tuesday, stating that officials have laid the foundations of a new state focused on serving citizens and restoring dignity.\n\nDespite the anniversary celebrations, the country faces severe economic hardship, with around 90 percent of the population living in poverty and struggling to afford basic goods after the removal of key subsidies.\n\nFamilies are still searching for hundreds of thousands of missing people, while authorities continue trials against senior members of the former regime.\n\nWhat steps are needed most for the country to recover? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Damascus #Assad\n\n📸 Iyad / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T12:53+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 456,
   "decided_at": "2026-12-09T13:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187204452988633",
+      "post_id": "790959357430859_122187204482988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187204452988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/927679779_122187204464988633_5652764257773885762_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGhxQEwbFvTrWHB9cwqr5q0Y1CV_4_JBOVjUJX_j8kE5cxoLTZAeXhEFN-EAebS68aT7h5qhh5VLESK7wWP4stY&_nc_ohc=l8LuNPk4HxkQ7kNvwFhZLim&_nc_oc=AdqyabnZrPIIVO5ixL-Fa-bYiaxt6yk330k_Gmt6Ao_WWqHMPy7KRnft30mTZAtzYCg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=3iLT72eXX1sC7C4oe8PbDQ&_nc_tpa=Q5bMBQLtOkGzVha_1vIInfSzBVhLyzWyZ1Hx1mKY5LEHB-8eQB67GbVTTeLE6hQpnoX1xNbWHEnLnO1U3Q&oh=00_AQWdXAliyz9SXb7h2adXmfMinwku6pOYNxlKtkhknnoDgw&oe=6B1EFD70"
+    },
+    "instagram": {
+      "media_id": "18120363752139362",
+      "permalink": "https://www.instagram.com/p/DgudQsNjYKh/"
+    },
+    "story": {
+      "media_id": "18020358920970168"
+    }
+  },
+  "published_at": "2026-12-09T16:19+05:00"
 }
