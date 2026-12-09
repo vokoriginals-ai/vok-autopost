@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "citizenship proof",
   "caption": "The US Supreme Court has heard arguments on Arizona laws requiring proof of citizenship to register to vote. 🗳️\n\nAccording to Al Jazeera and AP News, the high court weighed whether Arizona measures approved in 2022 could result in voter purges within 90 days of an election. The National Voter Registration Act of 1993 prohibits systematic voter removals during that quiet period to prevent accidental disenfranchisement.\n\nAdvocacy groups and left leaning justices warned the rules could purge eligible citizens, while Chief Justice John Roberts questioned if Congress meant to protect non citizens who cannot vote anyway. Conservative justices Brett Kavanaugh and Amy Coney Barrett questioned both sides on the limits of the laws.\n\nThe Republican National Committee and the Trump administration have backed the Arizona proof of citizenship requirements to tighten voter security.\n\nShould voting laws be stricter to prevent fraud or easier to ensure everyone can vote? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SupremeCourt #USPolitics #ArizonaVoters\n\n📸 Daderot / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T07:18+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 451,
   "decided_at": "2026-12-09T07:34+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187165164988633",
+      "post_id": "790959357430859_122187165188988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187165164988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/945718474_122187165170988633_1163437668326323776_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGn1YbwfTNZb3D1dsMp1yLZS1OIHzn7m_NLU4gfOfub81Bo6Pwr1eSCSJj2klwtGu6BsoehoS2sNSAgCi3HI4h-&_nc_ohc=eEWLXTELj2QQ7kNvwGvXEpd&_nc_oc=AdqGpZpEP6o6JtxXAAKnauqCHZ-k3JuMPZP5skMp9VGxT3YWl9YogPsZM-alw2rrTZA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=veYJIY8sSE5LmC3MiIurbA&_nc_tpa=Q5bMBQJiOaq2rN9PTm9mXHKNqroQnH5Gbz8EQUBkSi9RaFxomonrRvc8lDeanFx3gL_-J2cUzaUyYlCVyw&oh=00_AQUZrgg7iuk7uTRmw46Vx3NfU1xFIi2nL27Z-8ceCPXB4g&oe=6B1EA816"
+    },
+    "instagram": {
+      "media_id": "18110784005633803",
+      "permalink": "https://www.instagram.com/p/Dgtjiy8GnSo/"
+    },
+    "story": {
+      "media_id": "17918167401475324"
+    }
+  },
+  "published_at": "2026-12-09T07:55+05:00"
 }
