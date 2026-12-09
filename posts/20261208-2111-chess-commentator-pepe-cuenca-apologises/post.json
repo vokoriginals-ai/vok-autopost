@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "apologises for racist remarks",
   "caption": "Chess commentator Pepe Cuenca has issued an apology after viewers accused him of making racist remarks about Indian world champion Gukesh Dommaraju during the World Championship.\n\nAccording to Dawn, footage of the Spanish language broadcast showed commentators switching to English and adopting exaggerated Indian accents while making remarks about curry. Cuenca stated on X that he was unaware of the historical sensitivity surrounding the imitation of Indian accents and did not realise it could cause offence.\n\nChess.com also apologised and described the remarks made by the Spanish grandmaster as offensive and hurtful to the Indian chess community. International Chess Federation Enterprises CEO Emil Sutovsky criticised the broadcast, stating that mocking the accent and making tasteless jokes is unacceptable.\n\nWhat are your thoughts on this apology? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Chess #GukeshDommaraju #Racism\n\n📸 Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-08T21:13+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 442,
   "decided_at": "2026-12-08T21:31+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187167840988633",
+      "post_id": "790959357430859_122187167864988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187167840988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938251498_122187167846988633_2266446554795319587_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHYIMsVHAPLVuLFxsIhnlfg0gJO9tL3e73SAk720vd7vTENGOkCDCwLNCxT9CO43qQjGIWodkcnwyuts4127vsM&_nc_ohc=_PX0woJFu9IQ7kNvwEN4z7q&_nc_oc=Adpz5r0dnwJOEeBgAwwXtXSMr6qGJlNmzmhweRKSUQr7WCIf61RIeF4VT_so46oXxlw&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=kQTJFpqFfmN8tJzYh_URgg&_nc_tpa=Q5bMBQJDQsCXrYYzNAnH-MtOs-wCAmpmwzKDKSHrgc7giKxb94wWNFoR38CXwF29lNeAa4rJEVkLyXq1Aw&oh=00_AQWO8f-RZ1hvXR1gJuk13T1FmSemAqakXNjXB0Kg5UwIYQ&oe=6B1EA8EB"
+    },
+    "instagram": {
+      "media_id": "17959801083307143",
+      "permalink": "https://www.instagram.com/p/DgtnMYWGumg/"
+    },
+    "story": {
+      "media_id": "18655520068010872"
+    }
+  },
+  "published_at": "2026-12-09T08:27+05:00"
 }
