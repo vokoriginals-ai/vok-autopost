@@ -2,97 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T02:01:26.688520+05:00",
-   "words": [
-    "121",
-    "553",
-    "army",
-    "carried",
-    "fronts",
-    "government",
-    "houthis",
-    "neutralised",
-    "operations",
-    "yemeni"
-   ],
-   "headline": "Yemeni government says army ‘neutralised’ 121 Houthis"
-  },
-  {
-   "at": "2026-12-06T02:01:58.575893+05:00",
-   "words": [
-    "crowd",
-    "elyasaf",
-    "home",
-    "largely",
-    "outside",
-    "peretz",
-    "protest",
-    "religious",
-    "yashar",
-    "youth"
-   ],
-   "headline": "Crowd of largely religious youth protest outside Yashar MK Elyasaf Peretz’s home"
-  },
-  {
-   "at": "2026-12-06T02:02:00.968569+05:00",
-   "words": [
-    "ask",
-    "attest",
-    "character",
-    "family",
-    "friends",
-    "lawyers",
-    "luigi",
-    "mangione's",
-    "maximum",
-    "sentence"
-   ],
-   "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence as friends and family attest to his character"
-  },
-  {
-   "at": "2026-12-06T02:02:34.793495+05:00",
-   "words": [
-    "chief",
-    "clashes",
-    "david",
-    "far",
-    "haredi",
-    "meets",
-    "mordechai",
-    "provocateur",
-    "rabbi",
-    "right",
-    "top",
-    "utj",
-    "youth"
-   ],
-   "headline": "As UTJ chief meets top rabbi, far-right provocateur Mordechai David clashes with Haredi youth"
-  },
-  {
-   "at": "2026-12-06T02:02:35.989081+05:00",
-   "words": [
-    "block",
-    "disarmament",
-    "hezbollah",
-    "protest",
-    "roads",
-    "supporters"
-   ],
-   "headline": "Hezbollah supporters block roads in protest over disarmament"
-  },
-  {
-   "at": "2026-12-06T02:02:36.982579+05:00",
-   "words": [
-    "chief",
-    "government",
-    "hezbollah",
-    "lebanese",
-    "protests",
-    "vows"
-   ],
-   "headline": "Hezbollah chief vows more protests against Lebanese government"
-  },
-  {
    "at": "2026-12-06T02:23:40.661923+05:00",
    "words": [
     "coverage",
@@ -20755,7 +20664,7 @@
    "page": "library:marco-rubio-lectern.png"
   }
  ],
- "drip_until": "2026-12-10T02:16:30.471042+05:00",
+ "drip_until": "2026-12-10T02:25:19.234406+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
