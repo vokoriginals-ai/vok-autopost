@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Three people k!lled",
   "caption": "A deadly Russian attack has hit Ukraine leaving three people de@d. 🇺🇦\n\nAccording to Sky News, three individuals were k!lled following a Russian military strike on the Ukrainian city of Vinnytsia.\n\nLocal authorities and emergency services are responding to the incident as the situation continues to unfold.\n\nWhat measures can be taken to protect civilians in active conflict zones? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Ukraine #Russia #Vinnytsia\n\n📸 TobiasRehbein / Pixabay",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-09T13:42+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3VUNlc5NnpBSnlpbnZkMHVQcWVfV0lMSjVTQXRYWWZLT05uT2owU2RaVklKeGVyQmJOR1lNSjVIUmdudXJsWXh3YUp3S3NhUV9leEhVUnM5cllqRmV1MUlSLUo3T1lxX2pzcHRqdDl1ZTZlb1pPRjV0VlVuemx5S2NUSWhUcTRRbkNMSElrYTNXUlptQ2x3U2F3dzhZdw?oc=5"
   ],
-  "issue": 459
+  "issue": 459,
+  "decided_at": "2026-12-09T13:53+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187189410988633",
+      "post_id": "790959357430859_122187189452988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187189410988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935830983_122187189416988633_2326518681503565792_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHGQVCU-g9JLLZFFBjQakwYbFBrHRwyFl5sUGsdHDIWXqvf3KZB4rD2ksJSaGA97LQc_AQl1KLcAnoRIxElQ1qB&_nc_ohc=Xz0AAXIHc_IQ7kNvwFch7uM&_nc_oc=AdpBN3BayIuxugRZi-2qFDGr64lo_RmHEfGE5QNNmf_cpYhTrQXDYZLGAAWcgplY4t0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Gm4cgQWiWQ8KrWREq7sjaw&_nc_tpa=Q5bMBQJTA3H5fAI5030-BJK9lISJk3eZLG6Q9M7hYyflq_gRLZul7irAPKfxbfMxDBtgVulaOXZFabIJzw&oh=00_AQX31OzmjFdGA9isqSj-ALw3uz_ZY06oLV9sGS0DGIZqYQ&oe=6B1EEE4D"
+    },
+    "instagram": {
+      "media_id": "18002936486822360",
+      "permalink": "https://www.instagram.com/p/DguMe_Zj3fX/"
+    },
+    "story": {
+      "media_id": "17924147445524804"
+    }
+  },
+  "published_at": "2026-12-09T13:53+05:00"
 }
