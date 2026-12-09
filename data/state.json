@@ -2,90 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T01:39:16.084964+05:00",
-   "words": [
-    "arrest",
-    "billie",
-    "decade",
-    "granted",
-    "holiday",
-    "last",
-    "pardon",
-    "pardons",
-    "posthumous",
-    "shadowed",
-    "trump"
-   ],
-   "headline": "Why has Trump granted a posthumous pardon to Billie Holiday?"
-  },
-  {
-   "at": "2026-12-06T01:39:40.075939+05:00",
-   "words": [
-    "back",
-    "dramatic",
-    "draw",
-    "fight",
-    "frosinone",
-    "goals",
-    "inter",
-    "snatch"
-   ],
-   "headline": "Inter fight back from 3 goals down to snatch dramatic 4-4 draw at Frosinone"
-  },
-  {
-   "at": "2026-12-06T01:39:41.164181+05:00",
-   "words": [
-    "doha",
-    "forum",
-    "outlines",
-    "recovery",
-    "sharaa",
-    "syria's"
-   ],
-   "headline": "Al-Sharaa outlines Syria's recovery at Doha Forum"
-  },
-  {
-   "at": "2026-12-06T01:39:42.486153+05:00",
-   "words": [
-    "basij",
-    "discontent",
-    "iran",
-    "popular",
-    "role",
-    "suppressing"
-   ],
-   "headline": "The role of Basij in suppressing popular discontent in Iran"
-  },
-  {
-   "at": "2026-12-06T01:39:43.559244+05:00",
-   "words": [
-    "128",
-    "air",
-    "balloonist",
-    "breaks",
-    "bristol",
-    "flights",
-    "hot",
-    "husband's",
-    "late",
-    "reach",
-    "tally"
-   ],
-   "headline": "Bristol hot air balloonist breaks late husband's tally to reach 128 flights"
-  },
-  {
-   "at": "2026-12-06T01:39:44.554053+05:00",
-   "words": [
-    "help",
-    "indonesia",
-    "joint",
-    "mapping",
-    "palestinians",
-    "plan"
-   ],
-   "headline": "Indonesia’s joint mapping plan will not help Palestinians"
-  },
-  {
    "at": "2026-12-06T02:01:26.688520+05:00",
    "words": [
     "121",
@@ -18820,6 +18736,175 @@
     "turkey"
    ],
    "headline": "Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets"
+  },
+  {
+   "at": "2026-12-10T01:36:14.408820+05:00",
+   "words": [
+    "agreed",
+    "army's",
+    "calls",
+    "chief",
+    "coalition",
+    "deal",
+    "draft",
+    "eisenkot",
+    "exemptions",
+    "expands",
+    "haredi",
+    "idf",
+    "israel's",
+    "judaism",
+    "mass",
+    "need",
+    "netanyahu",
+    "orthodox",
+    "parties",
+    "party",
+    "protest",
+    "reaches",
+    "reiterates",
+    "secures",
+    "signs",
+    "torah",
+    "troops",
+    "ultra",
+    "united",
+    "utj",
+    "vote"
+   ],
+   "headline": "Eisenkot Secures Coalition Deal With Haredi Parties"
+  },
+  {
+   "at": "2026-12-10T01:38:34.494991+05:00",
+   "words": [
+    "000",
+    "800",
+    "dead",
+    "drinking",
+    "electricity",
+    "kills",
+    "leaves",
+    "paraguay",
+    "storm",
+    "thousands",
+    "thunderstorm",
+    "water",
+    "without"
+   ],
+   "headline": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay"
+  },
+  {
+   "at": "2026-12-10T01:39:02.387470+05:00",
+   "words": [
+    "administration",
+    "countries",
+    "court",
+    "deporting",
+    "migrants",
+    "people",
+    "policy",
+    "scrutinizes",
+    "seems",
+    "stop",
+    "supreme",
+    "third",
+    "trump",
+    "unlikely"
+   ],
+   "headline": "Supreme Court seems unlikely to stop Trump administration from deporting migrants to third countries"
+  },
+  {
+   "at": "2026-12-10T01:39:27.567107+05:00",
+   "words": [
+    "almost",
+    "certain",
+    "face",
+    "gaza",
+    "israeli",
+    "laureate",
+    "leaders",
+    "nobel",
+    "one",
+    "trial",
+    "winner"
+   ],
+   "headline": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza"
+  },
+  {
+   "at": "2026-12-10T01:40:11.392375+05:00",
+   "words": [
+    "between",
+    "cites",
+    "cooperation",
+    "israel",
+    "rubio",
+    "syria"
+   ],
+   "headline": "Rubio Cites Cooperation Between Syria and Israel"
+  },
+  {
+   "at": "2026-12-10T01:40:13.262023+05:00",
+   "words": [
+    "director",
+    "fbi",
+    "kash",
+    "makes",
+    "meets",
+    "met",
+    "moscow",
+    "officials",
+    "patel",
+    "russian",
+    "security",
+    "unannounced",
+    "visit",
+    "visited"
+   ],
+   "headline": "FBI director Patel visited Moscow, met Russian officials: Report"
+  },
+  {
+   "at": "2026-12-10T01:40:41.864642+05:00",
+   "words": [
+    "building",
+    "canada",
+    "carney",
+    "cut",
+    "davos",
+    "foreign",
+    "policy",
+    "reliance",
+    "speech",
+    "unveils"
+   ],
+   "headline": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech"
+  },
+  {
+   "at": "2026-12-10T01:40:42.994742+05:00",
+   "words": [
+    "canadian",
+    "carney",
+    "indian",
+    "mark",
+    "modi",
+    "narendra",
+    "rally",
+    "skip",
+    "toronto"
+   ],
+   "headline": "Canadian PM Mark Carney will skip Toronto rally for Indian PM Narendra Modi"
+  },
+  {
+   "at": "2026-12-10T01:40:53.220262+05:00",
+   "words": [
+    "canada",
+    "cites",
+    "gangs",
+    "haiti",
+    "praises",
+    "progress",
+    "rubio"
+   ],
+   "headline": "Rubio cites progress in Haiti against gangs, praises Canada"
   }
  ],
  "published": [
