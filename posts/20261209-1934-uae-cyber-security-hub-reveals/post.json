@@ -1,0 +1,46 @@
+{
+  "headline": "UAE cyber security hub reveals almost 500000 attacks in 14 hours",
+  "label": "NEWS",
+  "highlight": "500000 attacks",
+  "caption": "The digital landscape faces massive security challenges right now 🚨\n\nAccording to The National, the UAE cyber security hub revealed almost 500,000 attacks in 14 hours.\n\nSeparately, UAE officials reported that the Abu Dhabi Grand Prix is the subject of 250,000 daily cyber attacks.\n\nIn the UK, security minister Dan Jarvis stated that cyber attacks could cost the country 15 billion pounds a year.\n\nAre you worried about the increasing scale of global cyber threats? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #CyberSecurity #UAE #TechNews\n\n📸 Shelton Keel / Wikimedia Commons (Public domain)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-09T19:34+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Shelton Keel / Wikimedia Commons (Public domain)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Global_Unity-_US,_Australia,_Canada_and_UK_(241030-F-PO220-1034).jpg",
+  "photo_sharpness": 637.0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "cyber security command center",
+      "digital security screen"
+    ],
+    "ideas": [
+      "cyber security operations center screens",
+      "hacker silhouette in front of screens",
+      "digital code security warning interface"
+    ]
+  },
+  "sources_named": [
+    "Gulf News",
+    "Sky News",
+    "The National",
+    "www.thenationalnews.com"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWFLQjhWNkVaZUFsTzhLUFgyR1NvdU84MDdJSjVVMndpeUFGaGRVMi1SN3AxWEgySk1lRUdqM1RhQTFWQnh2WHRDNG5mbFR3VzgyaTJoRWw1WUJFYXZwX3JXaU1aZHc1XzBPWlBwdEhwdmYycFo0OS1WbVVvMlQ0RU9QTHVQaXRhV0F4M2FpT3BXUmhkd0FUOGRpbjBfMlM5MVFaT1RsVWFtWmVqVWxqZC00em9xTmQz?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTA2N3ZCa1N3Q0hWYXB3eGt6Q3BIQXQxUUxSN0RQY2pHUVBpOFdpOVlqQnAxR1pOSGxSanowRHFLcWxURWt0WkUzZmhuby0tVTY1ZHl4R2J3WDVPeGlGbnlFQjc3WkZZQS1uaExCc2JHdW5OblVXS2FTTElNQWdrWDJUTUdCUmVBMmxCaTFLMjZMNk9WUWd4Y2s2X0ZDVTR5TkRWb0JnSmpVdElTNEI5eFNiQlg?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTW9kd09MdGRNdFFGY2ZZalpMQnkzbWkxZjA2elRkSGQ0WGprbEQ3Vnhocmx0eWhsMUxIZ21NV3NXNEVMaHRDd1o3MXllcm82Y19YM3N2S0V3UWFGblRBa1NDZ1lmQ1I2OVQwUzdzMjF4eGVtdEw3U05yaUJtT1dGUmxUUlVZenc0N3pUcEhoMG15eXRJMFJZLWZ4REZjX2FHcWFIQ3JfWFozWmlNUi0zczd3OA?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSzF6bkJiTkVBbEF3TEhyazJDU2I1SGVlLXlaNy1qSTVzWkRQemNpTlJPTVFyWmR1YVNTeW5NelVGOGZ3bmpkeFFkZkU5eEs3VUhLMW0yODNiZkRnWmJFYUNyV003aTFiaVIxQmpsTGxPNHlvUGFiZkFSWVlkV3BEQ0l6dW1zMEhFZTRPUWM0eHNjeE5ZYTQ4NGwtWHBkZkF2NjdDakctd3JKS1VKekZ0TFJ4RkpjUFVpczlwZGc1X1c5Sy1yYlN6Sw?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVG9PR2lINGRfMTJfRllIeFJYOHFEMjJJVjlfOFJTTi1qRHFHZXdlTS1nQ0lYYmhOX05fSjF2Mi1tbmEwdkFYUmhyOWIxaHo4bFljMUZUODVfa3BxQktqZGxTRW4zUXBXU1JYb2lObnVRLW0yRjBXTEJNQ3FhTVEyR0NNVFRFOTdMb3oxMUMxY3ZBR2Q2NXc?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWWFPaGgtRXV1UndLSkxBejZDNEdFanQwNmtlYnY5S0wyV1FHcXNVVHdrZXg5cExLa1kyVTlTc01xLTBqX3drclpDTEZKamFqNnhLWEpBbUs1eEt5TWRwT2luOFZUOFdPeUlZSGtDYWt1Uk5qWU1lLXlwa1hLSGtsVWlRcTlrZVg3TVhVc0Z0eDFtRm1mU2tXUHp5eHpsUGVGTnRvcFdIWUNiZkttV0xqWkRPZkI4REt0SUhaZWYtQ1RzLVVYdmNmXzBGb29xVFdhQ2dIZVhOQzV5elppa2o3RTN30gHiAUFVX3lxTE9ZYU9oaC1FdXVSd0tKTEF6NkM0R0VqdDA2a2VidjlLTDJXUUdxc1VUd2tleDlwTEtrWTJVOVNzTXEtMGpfd2tyWkNMRkpqYWo2eEtYSkFtSzV4S3lNZHBPaW44VlQ4V095SVlIa0Nha3VSTmpZTWUteXBrWEtIa2xVaVFxOWtlWDdNWFVzRnR4MW1GbWZTa1dQenl4emxQZUZOdG9wV0hZQ2JmS21XTGpaRE9mQjhES3RJSFplZi1DVHMtVVh2Y2ZfMEZvb3FUV2FDZ0hlWE5DNXl6WmlrajdFM3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMERCUVpFR3dTVDk4S0l5WmF0aXA2T1BLdi1GVUZKTnlPeVhpMWZjTGNoRW9keXBhOF9XMlNLbjZXdWVKMHl4cWJHUEVjUUdlQjdmeVJ3N0xiRl92dkpYN2h2bTNkdTdhNzYxaUlicEZCbVhXRV9xSzc2OVNTRGN5Ml9FZXBlM2JndFRTMC1HM0NpaF9VQ05FaTJQclJGT1dOMEtuMHRfOGd5ajcxc084WDNDVlhMTGY0alMyajhEVEh4MVVlNFV1aERoRlpkeVUxYkhsYVpLdDdTQVhwRmRpTFBWSjJ0d9IB5gFBVV95cUxOMERCUVpFR3dTVDk4S0l5WmF0aXA2T1BLdi1GVUZKTnlPeVhpMWZjTGNoRW9keXBhOF9XMlNLbjZXdWVKMHl4cWJHUEVjUUdlQjdmeVJ3N0xiRl92dkpYN2h2bTNkdTdhNzYxaUlicEZCbVhXRV9xSzc2OVNTRGN5Ml9FZXBlM2JndFRTMC1HM0NpaF9VQ05FaTJQclJGT1dOMEtuMHRfOGd5ajcxc084WDNDVlhMTGY0alMyajhEVEh4MVVlNFV1aERoRlpkeVUxYkhsYVpLdDdTQVhwRmRpTFBWSjJ0dw?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFU1QUs3OXNBUjJjVHZac0ZHR2xud1hBT3EzQkQ1S25wNTlCckJma0U4bmJLdDZKSW5KMjVYeFlvQ0pwcnVhWEdYOTNvdlk0NTczd2lleUxiU0Q0bkhqR2hGRjN4MUs2UDVjS2dOdEt4eVh6LVlpZExXemRjTHB1dENWM2p2a0tPNUoyZVlfX1h6aDc3TWlJalc3dzNWT2lUS3F4YlVsN3Rwb0VEM3VMS0tGUVZya1ZHek9VR3RpWQ?oc=5"
+  ],
+  "issue": 468
+}
