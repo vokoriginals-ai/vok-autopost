@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "encryption fears grow",
   "caption": "The US administration is taking major steps on artificial intelligence security 🚨\n\nAccording to Reuters and Firstpost, Donald Trump and his artificial intelligence task force are set to host a cybersecurity roundtable with critical infrastructure executives. The meeting comes as the National Security Agency sounds the alarm over artificial intelligence and encryption safety.\n\nAccording to TRT World, AI models are now raising severe security concerns after showing capabilities to crack encryption. Artificial intelligence firm Anthropic has even delayed its next model launch due to these growing safety fears.\n\nWhat do you think should be done to keep advanced AI safe from misuse? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n#Vok #VokOriginals #ArtificialIntelligence #Cybersecurity #DonaldTrump\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T12:52+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 455,
   "decided_at": "2026-12-09T13:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187198668988633",
+      "post_id": "790959357430859_122187198692988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187198668988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935783139_122187198674988633_7240411460585058813_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG5zu9t4R6H93pwuLJVGLjlNGjg3RQaQVc0aODdFBpBV5oXIzbCpU0rB1TBheozfUB268hskgI8ArOGAXmbM-af&_nc_ohc=q4yOmu--Rc4Q7kNvwGJKsT6&_nc_oc=AdoiqmMSlOm58_nMDmMdp6rEMS2EV-Aqk533wSJmGriRnurcN8Y7DHNK5KtS0uvZIcQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=if_R5ihh2njGpVsbnvhLiA&_nc_tpa=Q5bMBQLsmDmjiQ9BXBu3x5UR7RCI3zX2vBwrDDjcTEObgSuAf7VhC9yBASu0S2vQUXfK5tQd_klKK6fwxQ&oh=00_AQXmONUAJOYDok2CQ_wonoYKMVbRukukL7-sblkA8dbAYA&oe=6B1EE2E8"
+    },
+    "instagram": {
+      "media_id": "17954381298084582",
+      "permalink": "https://www.instagram.com/p/DguVuOTD5QE/"
+    },
+    "story": {
+      "media_id": "18100028966445183"
+    }
+  },
+  "published_at": "2026-12-09T15:14+05:00"
 }
