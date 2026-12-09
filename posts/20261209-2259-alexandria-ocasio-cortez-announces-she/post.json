@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "run for Senate",
   "caption": "Democratic congresswoman Alexandria Ocasio Cortez has announced she will run for a Senate seat in New York in 2028. 🏛️\n\nAccording to the BBC, she is seeking to replace Senate Minority Leader Chuck Schumer, who announced he will retire at the end of his term after over 40 years in Congress.\n\nIn a video posted on X, Ocasio Cortez said Schumer's retirement led many New Yorkers to ask her what is next, adding that she had weighed a potential 2028 presidential run very seriously before making her decision.\n\nHer announcement reshapes the Democratic field for the 2028 presidential race as other progressives now look for alternative candidates.\n\nWould you like to see her run for president in the future?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USPolitics #AOC #Senate2028\n\n📸 Baldur93 / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T22:59+05:00",
@@ -41,5 +41,21 @@
   ],
   "issue": 473,
   "decided_at": "2026-12-09T23:14+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187261470988633",
+      "post_id": "790959357430859_122187261494988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187261470988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938721078_122187261476988633_7659788142274555218_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF5LX6hLRhIrlgIfrhowkbhAml9jFGmhKMCaX2MUaaEo3KgyeMHbLeyclwd4vlVUujHc1bddOs18YY6ryGULhSb&_nc_ohc=0WW2d6hCGUUQ7kNvwFnaIjE&_nc_oc=Adrq7dLZe4ADKorjqNgDwOX5LwuejgGi93trJv5lTxbjLfJNwtuC9nrClsQKb8V0H1Q&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=54_hZLmGSHXoQ8nfC2noGg&_nc_tpa=Q5bMBQKvbrPwOIFp2t-we-mfhWw4Qr9-ZEef7FRztVOjn5juTX2luXYxZtdH_5ymP7cgTQnGBhtcmySUXQ&oh=00_AQWeWN-E0AuOUbai3tfxO8_3oyMdXF9vJicx3mSTYO69fA&oe=6B1FAC01"
+    },
+    "instagram": {
+      "media_id": "18505027243104771",
+      "permalink": "https://www.instagram.com/p/DgvipB3mmCd/"
+    },
+    "story": {
+      "media_id": "18336462955263390"
+    }
+  },
+  "published_at": "2026-12-10T02:26+05:00"
 }
