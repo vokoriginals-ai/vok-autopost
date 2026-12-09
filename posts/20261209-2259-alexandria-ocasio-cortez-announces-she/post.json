@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "run for Senate",
   "caption": "Democratic congresswoman Alexandria Ocasio Cortez has announced she will run for a Senate seat in New York in 2028. 🏛️\n\nAccording to the BBC, she is seeking to replace Senate Minority Leader Chuck Schumer, who announced he will retire at the end of his term after over 40 years in Congress.\n\nIn a video posted on X, Ocasio Cortez said Schumer's retirement led many New Yorkers to ask her what is next, adding that she had weighed a potential 2028 presidential run very seriously before making her decision.\n\nHer announcement reshapes the Democratic field for the 2028 presidential race as other progressives now look for alternative candidates.\n\nWould you like to see her run for president in the future?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USPolitics #AOC #Senate2028\n\n📸 Baldur93 / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-09T22:59+05:00",
@@ -39,5 +39,7 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
     "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 473
+  "issue": 473,
+  "decided_at": "2026-12-09T23:14+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
