@@ -1,0 +1,36 @@
+{
+  "headline": "UK police charge British Iranian man with suspected surveillance for Iran",
+  "label": "NEWS",
+  "highlight": "surveillance for Iran",
+  "caption": "A British national has been charged under the National Security Act for allegedly spying on behalf of Iran 🚨\n\nAccording to police and the Crown Prosecution Service, the British Iranian dual national is accused of monitoring Foreign Office staff on Iran's behalf.\n\nAuthorities stated that the case involves suspected intelligence gathering and hostile state activity on British soil.\n\nFurther details regarding the suspect and court proceedings have not yet been fully released by investigators.\n\nWhat are your thoughts on rising state security cases in Europe? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UKNews #Iran #Security\n\n📸 HJ Mitchell / Wikimedia Commons (CC BY 4.0)",
+  "status": "pending",
+  "priority": 1,
+  "ai_image": false,
+  "created_at": "2026-12-09T16:42+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "HJ Mitchell / Wikimedia Commons (CC BY 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:British_Transport_Police_cars_at_St_Pancras_01.jpg",
+  "photo_sharpness": 3041.1,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "London police cars",
+      "UK Foreign Office"
+    ],
+    "ideas": [
+      "police tape street",
+      "court building exterior",
+      "london street night"
+    ]
+  },
+  "sources_named": [
+    "Middle East Eye"
+  ],
+  "source_links": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/uk-police-charge-man-over-suspected-surveillance-iran"
+  ],
+  "issue": 462
+}
