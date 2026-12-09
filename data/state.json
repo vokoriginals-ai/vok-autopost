@@ -2,138 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T01:00:41.178967+05:00",
-   "words": [
-    "anthropic",
-    "cyberattacks",
-    "encryption",
-    "fast",
-    "internet",
-    "openai",
-    "protect",
-    "safeguards",
-    "track"
-   ],
-   "headline": "Anthropic, OpenAI fast-track AI safeguards to protect internet encryption from cyberattacks"
-  },
-  {
-   "at": "2026-12-06T01:02:12.227296+05:00",
-   "words": [
-    "cyberattack",
-    "greece",
-    "site",
-    "takes",
-    "tax"
-   ],
-   "headline": "Greece takes down tax site after cyberattack"
-  },
-  {
-   "at": "2026-12-06T01:03:03.726407+05:00",
-   "words": [
-    "2026",
-    "breaks",
-    "capacity",
-    "fleet",
-    "merchant",
-    "ownership",
-    "top",
-    "uae",
-    "world's"
-   ],
-   "headline": "UAE breaks into world's top 10 for merchant fleet ownership capacity in 2026"
-  },
-  {
-   "at": "2026-12-06T01:03:05.311142+05:00",
-   "words": [
-    "christmas",
-    "corgis",
-    "elizabeth",
-    "enjoy",
-    "honor",
-    "jumpers",
-    "late",
-    "london",
-    "queen",
-    "stroll"
-   ],
-   "headline": "Corgis in their Christmas jumpers enjoy London stroll in honor of late Queen Elizabeth II"
-  },
-  {
-   "at": "2026-12-06T01:03:06.682064+05:00",
-   "words": [
-    "cubs",
-    "delight",
-    "lion",
-    "pakistan",
-    "rare",
-    "visitors",
-    "white",
-    "zoo"
-   ],
-   "headline": "Rare white lion cubs delight visitors at Pakistan zoo"
-  },
-  {
-   "at": "2026-12-06T01:03:07.650235+05:00",
-   "words": [
-    "cards",
-    "further",
-    "goldman",
-    "hikes",
-    "morgan",
-    "rate",
-    "rbi",
-    "sachs",
-    "see",
-    "stanley",
-    "tightening"
-   ],
-   "headline": "More RBI rate hikes on the cards? Goldman Sachs, Morgan Stanley see further tightening"
-  },
-  {
-   "at": "2026-12-06T01:03:08.539129+05:00",
-   "words": [
-    "allegedly",
-    "bangladesh",
-    "border",
-    "built",
-    "deadline",
-    "fence",
-    "india",
-    "inside",
-    "remove",
-    "seeks",
-    "territory"
-   ],
-   "headline": "Bangladesh seeks deadline from India to remove border fence allegedly built inside its territory"
-  },
-  {
-   "at": "2026-12-06T01:03:09.660733+05:00",
-   "words": [
-    "chief's",
-    "era",
-    "key",
-    "mi6",
-    "speech",
-    "takeaways",
-    "unpeace"
-   ],
-   "headline": "The 'unpeace' era: Key takeaways from MI6 chief's speech"
-  },
-  {
-   "at": "2026-12-06T01:03:10.834411+05:00",
-   "words": [
-    "federal",
-    "home",
-    "inflation",
-    "interest",
-    "policy",
-    "rate",
-    "reserve",
-    "sales"
-   ],
-   "headline": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week"
-  },
-  {
    "at": "2026-12-06T01:15:18.796940+05:00",
    "words": [
     "activists",
@@ -20807,7 +20675,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Full_Size_Mock-up_Lockheed-Martin_Lightning_II_(32832573040).jpg"
   }
  ],
- "drip_until": "2026-12-10T01:18:33.893430+05:00",
+ "drip_until": "2026-12-10T01:23:44.342980+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
