@@ -2,190 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-05T21:29:33.101888+05:00",
-   "words": [
-    "399",
-    "bitcoin",
-    "cryptocurrency",
-    "deepens",
-    "falls",
-    "sell"
-   ],
-   "headline": "Bitcoin falls to $41,399 as cryptocurrency sell-off deepens"
-  },
-  {
-   "at": "2026-12-05T21:30:02.334673+05:00",
-   "words": [
-    "100",
-    "138",
-    "250",
-    "chairmen",
-    "chief's",
-    "closed",
-    "don't",
-    "door",
-    "government",
-    "house",
-    "huang",
-    "interview",
-    "jensen",
-    "know",
-    "nvidia",
-    "recall",
-    "release",
-    "sworn",
-    "testimony",
-    "times"
-   ],
-   "headline": "Jensen Huang said 'I don't know' more than 100 times in closed-door US government interview"
-  },
-  {
-   "at": "2026-12-05T21:30:28.624374+05:00",
-   "words": [
-    "araghchi",
-    "conditions",
-    "if",
-    "reiterates",
-    "renewed",
-    "serious",
-    "talks",
-    "they"
-   ],
-   "headline": "'If they are serious': Araghchi reiterates conditions for renewed US talks"
-  },
-  {
-   "at": "2026-12-05T21:30:51.763000+05:00",
-   "words": [
-    "drop",
-    "exclusive",
-    "foreign",
-    "french",
-    "lana",
-    "macron",
-    "ministry",
-    "nusseibeh",
-    "objection",
-    "overruled"
-   ],
-   "headline": "Exclusive: Macron overruled French foreign ministry to drop objection to Lana Nusseibeh"
-  },
-  {
-   "at": "2026-12-05T21:31:18.029307+05:00",
-   "words": [
-    "action",
-    "british",
-    "islands",
-    "laundering",
-    "legislative",
-    "money",
-    "threatens",
-    "virgin"
-   ],
-   "headline": "UK threatens legislative action against British Virgin Islands over money laundering: Report"
-  },
-  {
-   "at": "2026-12-05T21:31:20.392392+05:00",
-   "words": [
-    "araghchi",
-    "dangerous",
-    "doctrine",
-    "hints",
-    "iran's",
-    "nuclear",
-    "possible",
-    "shift",
-    "situation",
-    "very",
-    "warns"
-   ],
-   "headline": "Iran's Araghchi hints at possible shift in nuclear doctrine and warns of 'very dangerous' situation"
-  },
-  {
-   "at": "2026-12-05T21:31:44.404545+05:00",
-   "words": [
-    "abu",
-    "area",
-    "contained",
-    "dhabi's",
-    "fire",
-    "industrial",
-    "mussaffah"
-   ],
-   "headline": "Fire contained in Abu Dhabi's Mussaffah industrial area"
-  },
-  {
-   "at": "2026-12-05T21:31:47.240408+05:00",
-   "words": [
-    "curbs",
-    "deadline",
-    "democrats",
-    "fresh",
-    "funding",
-    "gives",
-    "iran",
-    "leverage",
-    "seek",
-    "shutdown",
-    "them",
-    "trump's",
-    "war"
-   ],
-   "headline": "US Democrats seek curbs on Trump's Iran war funding as shutdown deadline gives them fresh leverage"
-  },
-  {
-   "at": "2026-12-05T21:32:20.512379+05:00",
-   "words": [
-    "blogs",
-    "hanukkah",
-    "happy",
-    "home",
-    "yours"
-   ],
-   "headline": "The Blogs: Happy Hanukkah- From My Home to Yours"
-  },
-  {
-   "at": "2026-12-05T21:32:21.811947+05:00",
-   "words": [
-    "araghchi",
-    "begun",
-    "dialogue",
-    "form",
-    "gulf",
-    "iran",
-    "some",
-    "states"
-   ],
-   "headline": "Iran’s Araghchi says 'some form of dialogue' has begun with Gulf states"
-  },
-  {
-   "at": "2026-12-05T21:32:44.078765+05:00",
-   "words": [
-    "algerian",
-    "calling",
-    "children",
-    "danger",
-    "journalist",
-    "mosques",
-    "trial"
-   ],
-   "headline": "Algerian journalist on trial after calling mosques a danger to children"
-  },
-  {
-   "at": "2026-12-05T21:32:46.386793+05:00",
-   "words": [
-    "elon",
-    "errol",
-    "father",
-    "hospitalised",
-    "mini",
-    "musk's",
-    "rome",
-    "stroke",
-    "suspected"
-   ],
-   "headline": "Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke"
-  },
-  {
    "at": "2026-12-05T22:48:15.307452+05:00",
    "words": [
     "bet",
@@ -19343,10 +19159,98 @@
     "zealand"
    ],
    "headline": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight"
+  },
+  {
+   "at": "2026-12-09T21:37:10.498813+05:00",
+   "words": [
+    "goes",
+    "menorah",
+    "people"
+   ],
+   "headline": "The Menorah Goes Where the People Are"
+  },
+  {
+   "at": "2026-12-09T21:37:44.005735+05:00",
+   "words": [
+    "blogs",
+    "chabad",
+    "learn",
+    "natalists"
+   ],
+   "headline": "The Blogs: What Natalists Can Learn From Chabad"
+  },
+  {
+   "at": "2026-12-09T21:37:46.457633+05:00",
+   "words": [
+    "blogs",
+    "everything",
+    "gold",
+    "touched",
+    "turned"
+   ],
+   "headline": "The Blogs: Everything he touched turned to gold"
+  },
+  {
+   "at": "2026-12-09T21:38:16.345257+05:00",
+   "words": [
+    "action",
+    "activist",
+    "appeal",
+    "heartbreaking",
+    "it",
+    "jailed",
+    "mother",
+    "palestine",
+    "speaks",
+    "terrorist"
+   ],
+   "headline": "'It was heartbreaking’: Mother of Palestine Action activist jailed as terrorist speaks before appeal"
+  },
+  {
+   "at": "2026-12-09T21:39:12.354304+05:00",
+   "words": [
+    "attack",
+    "client",
+    "cyber",
+    "data",
+    "hargreaves",
+    "lansdown",
+    "obtained",
+    "sees",
+    "some"
+   ],
+   "headline": "Hargreaves Lansdown cyber attack sees 'some client data obtained'"
+  },
+  {
+   "at": "2026-12-09T21:39:34.912891+05:00",
+   "words": [
+    "cards",
+    "collectibles",
+    "dollar",
+    "inside",
+    "market",
+    "multibillion",
+    "pokemon",
+    "valuable"
+   ],
+   "headline": "Why are Pokemon cards so valuable? Inside the multibillion-dollar collectibles market"
+  },
+  {
+   "at": "2026-12-09T21:39:36.255997+05:00",
+   "words": [
+    "air",
+    "billion",
+    "control",
+    "faa",
+    "funding",
+    "lawmakers",
+    "propose",
+    "traffic"
+   ],
+   "headline": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control"
   }
  ],
  "published": [
-  "2026-12-05T21:34+05:00",
   "2026-12-05T22:36+05:00",
   "2026-12-05T23:46+05:00",
   "2026-12-06T00:47+05:00",
@@ -21050,7 +20954,7 @@
    "page": "https://pixabay.com/photos/fire-conflagration-destruction-1629975/"
   }
  ],
- "drip_until": "2026-12-09T21:33:49.039688+05:00",
+ "drip_until": "2026-12-09T21:48:12.925649+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
