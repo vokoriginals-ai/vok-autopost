@@ -1,0 +1,36 @@
+{
+  "headline": "Iranian embassy in London strongly rejects British accusations of spying",
+  "label": "NEWS",
+  "highlight": "strongly rejects",
+  "caption": "Iran hits back at the UK over spying claims. 🚨\n\nThe Iranian embassy in London has strongly rejected British allegations that a British national spied on the UK Foreign Office for an Iran based handler.\n\nAccording to the diplomatic mission, attributing an individual actions to the Iranian government without credible evidence is completely unjustified.\n\nThe embassy also stated on X that the British government has pursued a confrontational policy and adopted hostile measures against Iran over recent years.\n\nWhat do you think is driving these rising diplomatic tensions between London and Tehran? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #UK #Diplomacy\n\n📸 yossiconic / Pixabay",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-10T04:30+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "yossiconic / Pixabay",
+  "photo_page": "https://pixabay.com/photos/building-structure-woman-4303279/",
+  "photo_sharpness": 1211.4,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Iranian Embassy London",
+      "UK Foreign Office"
+    ],
+    "ideas": [
+      "London embassy building exterior",
+      "diplomatic flag waving",
+      "government press conference room"
+    ]
+  },
+  "sources_named": [
+    "Middle East Eye"
+  ],
+  "source_links": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying"
+  ],
+  "issue": 478
+}
