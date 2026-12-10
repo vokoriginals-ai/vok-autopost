@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "ends temporary legal status",
   "caption": "Thousands of Lebanese people living in the US are now facing uncertainty. 🇱🇧\n\nAccording to Al Jazeera and other outlets, the administration of US President Donald Trump has ended Temporary Protected Status for Lebanese citizens. The Department of Homeland Security stated that the country no longer meets the legal requirements for the designation.\n\nDHS Secretary Markwayne Mullin said on X that the decision prioritises national security interests and puts America first, adding that the designation will end in 60 days. The temporary status was initially granted in November 2024 due to the escalation of armed conflict and civilian casualties.\n\nCritics pointed out that Israel continues to occupy parts of southern Lebanon despite ceasefire agreements. US Representative Debbie Dingell expressed outrage over the move, warning that it puts many Lebanese families in danger.\n\nHow will this decision impact families already displaced by the conflict? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Lebanon #USPolitics #MiddleEast\n\n📸 PublicDomainPictures / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T03:33+05:00",
@@ -41,5 +41,21 @@
   ],
   "issue": 502,
   "decided_at": "2026-12-11T03:50+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187386036988633",
+      "post_id": "790959357430859_122187386060988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187386036988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/933422568_122187386042988633_8784411179763984258_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGWv6Vb03qoDJOt3skpt17m-ncwyW72iA76dzDJbvaIDh-9X4urAhB9JcvpFEmCV8-1GjVVWHoukoumZWaE68pc&_nc_ohc=S6hPmhQJUloQ7kNvwGHqKqJ&_nc_oc=AdqtHCUdMZwDPKJfAOEYVb9Lc7MsoddJ6V0WAK5rlNap-JgnWIeUMnKSoSiUPlC-rWY&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=A-7V_emI8YhRblV8dswS9w&_nc_tpa=Q5bMBQK-AgYMMsKuTk07Z6mm8QAmGd1qOoMns4AC4_z-65Q7xlwpqvOp8dvUeqictrckVQZuzXKHobVS3Q&oh=00_AQWlm5GYZP4QdHyyIl-Pl3S9A2Nu7KgkhjnfrFtmcE-oMg&oe=6B20F9F9"
+    },
+    "instagram": {
+      "media_id": "18125396396280610",
+      "permalink": "https://www.instagram.com/p/DgySPHVljfR/"
+    },
+    "story": {
+      "media_id": "18158500348491232"
+    }
+  },
+  "published_at": "2026-12-11T04:00+05:00"
 }
