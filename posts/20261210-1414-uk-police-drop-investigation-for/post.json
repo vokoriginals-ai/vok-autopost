@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "drop investigation",
   "caption": "British authorities have dropped the case against four men arrested near a key military base 🚨\n\nAccording to Middle East Eye and other outlets, UK police will not take any further action against four men arrested near the RAF Fairford military base in September.\n\nThe September incident prompted the US to withdraw its B 1 bombers from the base in southwest England, which had been used to carry out strikes on Iran.\n\nCounter Terrorism Policing stated that four of the five men who had been on police bail will no longer be investigated.\n\nA fifth man, previously charged regarding alleged reconnaissance of the base in August, will stand trial next year alongside another individual.\n\nWhat do you think about this decision? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #RAFFairford #UKPolice #USMilitary\n\n📸 Senior Airman Ryan Hayman / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T14:14+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 487,
   "decided_at": "2026-12-10T14:36+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187336602988633",
+      "post_id": "790959357430859_122187336626988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187336602988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/927679637_122187336608988633_6975971327024762569_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEkX6HgQCIrqoiRG-UuChqxKyTAsh-YZFkrJMCyH5hkWQgI8Mp4fhtoa8K88qACj_IoBRugFh_14u_mggdn32w_&_nc_ohc=NB3dvHZmXz8Q7kNvwG54Cst&_nc_oc=AdqGXxh9NhzeR-XuxAtd6YGsIm19eLxhkeom5JwRRokwtnP1GpaNVIlWaF2kOrowRFc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=GxdbGPwq9KFrwDDfXCJyEQ&_nc_tpa=Q5bMBQK3ZeeBwBmXXivPVLJciRHcIXY3Os8r1d8RC0dssyshzPH6UsnhgHp5-gxzapiKd4lERgNB-trM0g&oh=00_AQVP-u-iPvcpZk7X7GYgW7LaX8h-EIoM8bxAC-mNdsJG5A&oe=6B205DC7"
+    },
+    "instagram": {
+      "media_id": "17930401065443981",
+      "permalink": "https://www.instagram.com/p/DgxJyc1jlxo/"
+    },
+    "story": {
+      "media_id": "18659565817050504"
+    }
+  },
+  "published_at": "2026-12-10T17:27+05:00"
 }
