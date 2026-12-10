@@ -2,154 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T13:27:14.165379+05:00",
-   "words": [
-    "absorb",
-    "all",
-    "atid",
-    "b'yachad's",
-    "bennett",
-    "bringing",
-    "eisenkot's",
-    "even",
-    "israeli",
-    "join",
-    "lapid",
-    "lawmakers",
-    "level",
-    "likud",
-    "members",
-    "mks",
-    "netanyahu's",
-    "party",
-    "reportedly",
-    "returns",
-    "six",
-    "split",
-    "yachad",
-    "yair",
-    "yashar",
-    "yesh"
-   ],
-   "headline": "Eisenkot's Yashar to absorb B'Yachad's six MKs as Yair Lapid returns to Yesh Atid"
-  },
-  {
-   "at": "2026-12-06T13:27:15.838491+05:00",
-   "words": [
-    "all",
-    "bennett",
-    "bringing",
-    "eisenkot",
-    "even",
-    "gains",
-    "join",
-    "knesset",
-    "level",
-    "likud",
-    "members",
-    "six",
-    "yachad",
-    "yashar"
-   ],
-   "headline": "All six members of Bennett’s B’Yachad to join Yashar, bringing it even with Likud"
-  },
-  {
-   "at": "2026-12-06T13:27:41.210059+05:00",
-   "words": [
-    "belt",
-    "benavidez",
-    "cieslak",
-    "cruiserweight",
-    "david",
-    "michal",
-    "stops",
-    "wbc",
-    "win"
-   ],
-   "headline": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt"
-  },
-  {
-   "at": "2026-12-06T13:27:42.160767+05:00",
-   "words": [
-    "google's",
-    "here's",
-    "holidays",
-    "indian",
-    "plan",
-    "reveals",
-    "study",
-    "travellers",
-    "use"
-   ],
-   "headline": "69% of Indian travellers use AI to plan holidays. Here's what Google's new study reveals"
-  },
-  {
-   "at": "2026-12-06T13:27:43.142315+05:00",
-   "words": [
-    "electoral",
-    "europe's",
-    "eyes",
-    "gains",
-    "meloni",
-    "mend",
-    "pen",
-    "right",
-    "seek",
-    "ties"
-   ],
-   "headline": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains"
-  },
-  {
-   "at": "2026-12-06T13:27:43.951012+05:00",
-   "words": [
-    "bangladesh",
-    "hasina",
-    "india",
-    "locked",
-    "return",
-    "standoff"
-   ],
-   "headline": "Bangladesh, India locked in standoff over Hasina’s return"
-  },
-  {
-   "at": "2026-12-06T13:27:44.941630+05:00",
-   "words": [
-    "aoun",
-    "escalation",
-    "hezbollah",
-    "lebanon",
-    "pro",
-    "protests",
-    "warns"
-   ],
-   "headline": "Lebanon’s Aoun warns against escalation after pro-Hezbollah protests"
-  },
-  {
-   "at": "2026-12-06T13:27:45.776567+05:00",
-   "words": [
-    "blogs",
-    "lights",
-    "posts",
-    "six",
-    "thousand"
-   ],
-   "headline": "The Blogs: Six Thousand Posts. Six Thousand Lights"
-  },
-  {
-   "at": "2026-12-06T13:27:46.738635+05:00",
-   "words": [
-    "added",
-    "brawl",
-    "extra",
-    "fairfield",
-    "game",
-    "manhattan",
-    "players",
-    "suspensions"
-   ],
-   "headline": "5 players in Manhattan-Fairfield brawl have an extra game added to their suspensions"
-  },
-  {
    "at": "2026-12-06T13:48:47.021377+05:00",
    "words": [
     "british",
@@ -18913,6 +18765,49 @@
     "walk"
    ],
    "headline": "'Walk Away...': U.S' Nuke Ultimatum to Iran"
+  },
+  {
+   "at": "2026-12-10T13:29:56.112236+05:00",
+   "words": [
+    "2026",
+    "brief",
+    "cartoon",
+    "daily",
+    "december",
+    "iran"
+   ],
+   "headline": "Daily News Brief | December 10"
+  },
+  {
+   "at": "2026-12-10T13:29:57.246127+05:00",
+   "words": [
+    "access",
+    "better",
+    "business",
+    "dialogue",
+    "economic",
+    "india",
+    "market",
+    "opportunities",
+    "sitharaman",
+    "unlock"
+   ],
+   "headline": "India-UK economic dialogue: Sitharaman says better market access will unlock new business opportunities"
+  },
+  {
+   "at": "2026-12-10T13:30:20.041704+05:00",
+   "words": [
+    "case",
+    "hadi",
+    "matar",
+    "rushdie",
+    "salman",
+    "sentenced",
+    "stabbed",
+    "terrorism",
+    "today"
+   ],
+   "headline": "Hadi Matar who stabbed Salman Rushdie to be sentenced today in terrorism case"
   }
  ],
  "published": [
@@ -20665,6 +20560,10 @@
   {
    "at": "2026-12-10T12:47:26.624789+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Exodus_2_(3177884163).jpg"
+  },
+  {
+   "at": "2026-12-10T13:30:35.660565+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_Force_gavel_(cropped).JPG"
   }
  ],
  "drip_until": "2026-12-10T13:44:38.750487+05:00",
