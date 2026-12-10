@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "1.7 million passengers",
   "caption": "⚠️ A massive data breach has hit one of the world's busiest travel hubs.\n\nAccording to BBC and Reuters, the personal data of about 1.7 million passengers who passed through Singapore's Changi Airport was stolen in a recent hack.\n\nOfficials stated that the breach involved unauthorized access to a cloud based computing environment hosting support systems, exposing flight booking details and passport information.\n\nAirport authorities are now warning affected travellers to remain vigilant against potential scam calls, phishing emails, and identity fraud attempts.\n\nOfficials confirmed that no credit card numbers, banking details, or critical airport operations were affected by the security incident.\n\nAre you worried about your travel data being secure online? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Singapore #ChangiAirport #CyberSecurity\n\n📸 Larry D. Moore / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T01:14+05:00",
@@ -44,5 +44,21 @@
   ],
   "issue": 500,
   "decided_at": "2026-12-11T01:31+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187379016988633",
+      "post_id": "790959357430859_122187379046988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187379016988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/928291918_122187379022988633_4267700911444677060_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGk-X6TvSr1Y-25-leWCagT-qTNZcs07dT6pM1lyzTt1FKrKLuhaei4psuejkRr8F7wNxIrHiVNJ-4HYXz2pTa2&_nc_ohc=wkMySk7qrR8Q7kNvwHxcivZ&_nc_oc=AdodiqI_BfSPquYiJUp612GffE-1Wvw2FZFf8BIAw40fX9g-mxWvC2CNlZqgk4f1bgs&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=pyXRf5qwgkO6XBzIiJKN-g&_nc_tpa=Q5bMBQKsNd3d0SxeQJ5mVHJ4p6k5k438a0qebiD-r2geagW89kT2WrLgQKwxVxxpE8JJL8-q9oHKhfYIBQ&oh=00_AQXb9A-vmK1hg-P99oDL--Ed8IJ4v_01MF6aZCfkn-y1LQ&oe=6B20F9D9"
+    },
+    "instagram": {
+      "media_id": "17993865291083587",
+      "permalink": "https://www.instagram.com/p/DgyEVRSobU4/"
+    },
+    "story": {
+      "media_id": "17895466068457388"
+    }
+  },
+  "published_at": "2026-12-11T01:59+05:00"
 }
