@@ -2,133 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T13:48:47.021377+05:00",
-   "words": [
-    "british",
-    "dubai",
-    "freed",
-    "man",
-    "prison"
-   ],
-   "headline": "British man freed after 18 years in Dubai prison"
-  },
-  {
-   "at": "2026-12-06T13:48:48.427584+05:00",
-   "words": [
-    "ain",
-    "air",
-    "arabia",
-    "egypt",
-    "flights",
-    "launches",
-    "pakistan",
-    "travel",
-    "uae"
-   ],
-   "headline": "UAE travel: Air Arabia launches flights from Al Ain to Pakistan and Egypt"
-  },
-  {
-   "at": "2026-12-06T13:48:49.911841+05:00",
-   "words": [
-    "diplomacy",
-    "egypt",
-    "iran",
-    "pakistan",
-    "qatar",
-    "saudi",
-    "turkiye",
-    "urge",
-    "war"
-   ],
-   "headline": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy"
-  },
-  {
-   "at": "2026-12-06T13:49:13.927438+05:00",
-   "words": [
-    "advance",
-    "anti",
-    "drc",
-    "east",
-    "govt",
-    "halt",
-    "powers",
-    "urge",
-    "western"
-   ],
-   "headline": "Western powers urge halt to anti-govt advance in east DRC"
-  },
-  {
-   "at": "2026-12-06T13:49:14.789388+05:00",
-   "words": [
-    "berated",
-    "call",
-    "citizen",
-    "embassy",
-    "held",
-    "huckabee",
-    "israel",
-    "no",
-    "parents",
-    "photo",
-    "posts",
-    "record",
-    "she",
-    "staffer"
-   ],
-   "headline": "After Huckabee says 'no record' US embassy staffer berated parents of citizen held by Israel, she posts photo of call"
-  },
-  {
-   "at": "2026-12-06T13:49:15.782139+05:00",
-   "words": [
-    "car",
-    "co2",
-    "emissions",
-    "europe",
-    "ireland",
-    "made",
-    "makes",
-    "proposals"
-   ],
-   "headline": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe'"
-  },
-  {
-   "at": "2026-12-06T13:49:17.019346+05:00",
-   "words": [
-    "andrew",
-    "entering",
-    "marsh",
-    "michigan",
-    "portal"
-   ],
-   "headline": "Reports: Michigan WR Andrew Marsh entering portal"
-  },
-  {
-   "at": "2026-12-06T13:49:17.840843+05:00",
-   "words": [
-    "freiburg",
-    "held",
-    "hoffenheim",
-    "leverkusen",
-    "moenchengladbach",
-    "second",
-    "win"
-   ],
-   "headline": "Leverkusen go second with win over Moenchengladbach, Freiburg held by Hoffenheim"
-  },
-  {
-   "at": "2026-12-06T13:49:18.642798+05:00",
-   "words": [
-    "booster",
-    "challenging",
-    "landing",
-    "misses",
-    "most",
-    "rocket",
-    "spacex"
-   ],
-   "headline": "SpaceX rocket booster misses its 'most challenging landing'"
-  },
-  {
    "at": "2026-12-06T14:10:46.871792+05:00",
    "words": [
     "appeal",
@@ -18891,6 +18764,107 @@
     "suffering"
    ],
    "headline": "Co-ordinated, collaborative care is needed for patients suffering from rare cancers"
+  },
+  {
+   "at": "2026-12-10T13:51:31.608521+05:00",
+   "words": [
+    "amoc",
+    "climate",
+    "cool",
+    "cooling",
+    "effects",
+    "europe",
+    "global",
+    "gulf",
+    "large",
+    "likely",
+    "offset",
+    "parts",
+    "stream",
+    "study",
+    "unlikely",
+    "warming",
+    "weakening"
+   ],
+   "headline": "Global warming likely to offset cooling effects of weakening Gulf Stream in Europe: Study"
+  },
+  {
+   "at": "2026-12-10T13:51:32.533467+05:00",
+   "words": [
+    "blogs",
+    "catch",
+    "politics",
+    "until"
+   ],
+   "headline": "The Blogs: Until Our Politics Catch Up"
+  },
+  {
+   "at": "2026-12-10T13:51:33.494582+05:00",
+   "words": [
+    "agreement",
+    "budget",
+    "far",
+    "italian",
+    "premier",
+    "proposal",
+    "unacceptable"
+   ],
+   "headline": "Italian premier says EU budget proposal unacceptable, agreement still far off"
+  },
+  {
+   "at": "2026-12-10T13:51:34.540089+05:00",
+   "words": [
+    "appeal",
+    "australia",
+    "drops",
+    "extradition",
+    "former",
+    "marines",
+    "pilot"
+   ],
+   "headline": "Former US Marines pilot drops appeal against extradition from Australia"
+  },
+  {
+   "at": "2026-12-10T13:51:35.612312+05:00",
+   "words": [
+    "assess",
+    "diplomacy",
+    "forms",
+    "government",
+    "israel",
+    "regional",
+    "rubio"
+   ],
+   "headline": "US to assess regional diplomacy after Israel forms new government, says Rubio"
+  },
+  {
+   "at": "2026-12-10T13:51:36.681386+05:00",
+   "words": [
+    "anniversary",
+    "committed",
+    "intifada",
+    "islamic",
+    "jihad",
+    "land",
+    "palestinians",
+    "remain",
+    "rights"
+   ],
+   "headline": "“Palestinians remain committed to their land and rights”, Islamic Jihad says on First Intifada anniversary"
+  },
+  {
+   "at": "2026-12-10T13:51:38.473819+05:00",
+   "words": [
+    "better",
+    "conditions",
+    "fifpro",
+    "footballers",
+    "pay",
+    "tournament",
+    "want",
+    "women"
+   ],
+   "headline": "Women footballers want better tournament pay, conditions: FIFPRO"
   }
  ],
  "published": [
@@ -20647,6 +20621,10 @@
   {
    "at": "2026-12-10T13:30:35.660565+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Air_Force_gavel_(cropped).JPG"
+  },
+  {
+   "at": "2026-12-10T13:51:55.824341+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Women_Association_Football_Zambia_-_Malawi_match_inc_Yamikani_Kawonga.jpg"
   }
  ],
  "drip_until": "2026-12-10T14:06:09.360953+05:00",
