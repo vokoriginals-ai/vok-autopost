@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T01:18:12.795264+05:00",
-   "words": [
-    "antisemitic",
-    "attacked",
-    "business",
-    "dies",
-    "don't",
-    "indicate",
-    "israeli",
-    "london",
-    "motive",
-    "north",
-    "outside",
-    "owner",
-    "police",
-    "punched",
-    "restaurant"
-   ],
-   "headline": "Israeli restaurant owner dies after being punched outside his business near London"
-  },
-  {
-   "at": "2026-12-07T01:18:40.317817+05:00",
-   "words": [
-    "cryptography",
-    "exclusive",
-    "nsa",
-    "powered",
-    "restrictions",
-    "weighing",
-    "work"
-   ],
-   "headline": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work"
-  },
-  {
-   "at": "2026-12-07T01:18:41.264725+05:00",
-   "words": [
-    "beyond",
-    "countries",
-    "europe",
-    "five",
-    "hub",
-    "migrant",
-    "plan",
-    "return",
-    "rwanda"
-   ],
-   "headline": "Five EU countries, Rwanda plan first migrant return hub beyond Europe"
-  },
-  {
-   "at": "2026-12-07T01:18:42.099690+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
-   "at": "2026-12-07T01:18:42.834769+05:00",
-   "words": [
-    "announces",
-    "december",
-    "eight",
-    "etihad",
-    "festival",
-    "liwa",
-    "rail",
-    "trains"
-   ],
-   "headline": "Etihad Rail announces eight trains to Liwa festival from December 10"
-  },
-  {
-   "at": "2026-12-07T01:18:43.962494+05:00",
-   "words": [
-    "affirms",
-    "bbb",
-    "credit",
-    "fitch",
-    "oman",
-    "outlook",
-    "positive",
-    "rating",
-    "revises"
-   ],
-   "headline": "Fitch revises Oman’s credit outlook to positive, affirms BBB- rating"
-  },
-  {
-   "at": "2026-12-07T01:18:44.755446+05:00",
-   "words": [
-    "at",
-    "bbc",
-    "democrats",
-    "fund",
-    "household",
-    "levy",
-    "liberal",
-    "look",
-    "prepared"
-   ],
-   "headline": "Liberal Democrats 'prepared to look at' household levy to fund the BBC"
-  },
-  {
-   "at": "2026-12-07T01:18:45.867968+05:00",
-   "words": [
-    "country",
-    "jenrick",
-    "markle",
-    "meghan",
-    "reform's",
-    "shed",
-    "tear",
-    "wasn't",
-    "wouldn't"
-   ],
-   "headline": "Reform's Jenrick: 'I wouldn't shed a tear if Meghan Markle wasn't in the country'"
-  },
-  {
-   "at": "2026-12-07T01:18:46.984637+05:00",
-   "words": [
-    "contact",
-    "cutting",
-    "devastating",
-    "family",
-    "found",
-    "peace"
-   ],
-   "headline": "'Cutting contact with my family was devastating, but I found peace'"
-  },
-  {
    "at": "2026-12-07T01:39:37.112915+05:00",
    "words": [
     "blockade",
@@ -19786,7 +19661,7 @@
    "page": "library:macron-tv-mics.webp"
   }
  ],
- "drip_until": "2026-12-11T01:33:07.891090+05:00",
+ "drip_until": "2026-12-11T01:41:18.554910+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
