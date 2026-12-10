@@ -2,85 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T08:13:13.922728+05:00",
-   "words": [
-    "bullying",
-    "iran",
-    "never",
-    "pezeshkian",
-    "submit"
-   ],
-   "headline": "Iran will never submit to bullying: Pezeshkian"
-  },
-  {
-   "at": "2026-12-06T08:13:15.014230+05:00",
-   "words": [
-    "asia",
-    "faces",
-    "mounting",
-    "pacific",
-    "scarcity",
-    "warns",
-    "water"
-   ],
-   "headline": "Asia-Pacific faces mounting water scarcity, UN warns"
-  },
-  {
-   "at": "2026-12-06T08:13:15.970399+05:00",
-   "words": [
-    "101",
-    "108",
-    "beats",
-    "samford",
-    "sanders",
-    "scores",
-    "tech",
-    "tennessee"
-   ],
-   "headline": "Sanders scores 42 as Tennessee Tech beats Samford 108-101 in OT"
-  },
-  {
-   "at": "2026-12-06T08:13:17.126985+05:00",
-   "words": [
-    "acc",
-    "forest",
-    "game",
-    "gio",
-    "leads",
-    "lopez",
-    "miami",
-    "mvp",
-    "title",
-    "wake",
-    "way",
-    "win"
-   ],
-   "headline": "Gio Lopez leads the way as MVP in No. 7 Wake Forest’s ACC title-game win vs. No. 4 Miami"
-  },
-  {
-   "at": "2026-12-06T08:13:18.118204+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-12-06T08:13:19.280066+05:00",
-   "words": [
-    "conservative",
-    "election",
-    "far",
-    "leaders",
-    "react",
-    "right",
-    "spanish",
-    "vox",
-    "win",
-    "world"
-   ],
-   "headline": "World leaders react as conservative PP and far-right Vox win Spanish election"
-  },
-  {
    "at": "2026-12-06T08:34:14.117829+05:00",
    "words": [
     "children",
@@ -20746,7 +20667,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-10T08:28:49.059581+05:00",
+ "drip_until": "2026-12-10T08:34:00.728923+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
