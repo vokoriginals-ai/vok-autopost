@@ -2,147 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T22:59:17.209383+05:00",
-   "words": [
-    "accessed",
-    "claiming",
-    "daughter",
-    "drew",
-    "eisenkot",
-    "eisenkot's",
-    "group",
-    "hacker",
-    "hackers",
-    "iran",
-    "leak",
-    "linked",
-    "military",
-    "personal",
-    "photos",
-    "plans",
-    "publish",
-    "secret",
-    "threaten",
-    "threatens"
-   ],
-   "headline": "Iran-linked hackers threaten Eisenkot’s daughter, publish personal photos"
-  },
-  {
-   "at": "2026-12-06T22:59:18.363484+05:00",
-   "words": [
-    "attack",
-    "benches",
-    "blogs",
-    "death",
-    "many",
-    "missing",
-    "nigeria",
-    "plateau",
-    "rises",
-    "toll"
-   ],
-   "headline": "Nigeria’s Plateau attack death toll rises to 80, many still missing"
-  },
-  {
-   "at": "2026-12-06T22:59:19.190294+05:00",
-   "words": [
-    "2028",
-    "euro",
-    "home",
-    "ireland",
-    "nations",
-    "opponents",
-    "qualifying",
-    "revealed"
-   ],
-   "headline": "Euro 2028 qualifying opponents revealed for UK home nations and Ireland"
-  },
-  {
-   "at": "2026-12-06T22:59:21.032547+05:00",
-   "words": [
-    "000",
-    "362",
-    "authorities",
-    "captagon",
-    "lebanon",
-    "pills",
-    "seize",
-    "smuggled",
-    "syrian"
-   ],
-   "headline": "Syrian authorities seize 362,000 captagon pills smuggled from Lebanon"
-  },
-  {
-   "at": "2026-12-06T22:59:42.414940+05:00",
-   "words": [
-    "attacks",
-    "devastation",
-    "editorial",
-    "fresh",
-    "guardian",
-    "israel",
-    "lebanon",
-    "loom",
-    "persists",
-    "spring",
-    "threats",
-    "view"
-   ],
-   "headline": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial"
-  },
-  {
-   "at": "2026-12-06T22:59:43.231726+05:00",
-   "words": [
-    "announced",
-    "data",
-    "flight",
-    "government",
-    "lands",
-    "moscow",
-    "plane",
-    "registered",
-    "show",
-    "visit",
-    "without"
-   ],
-   "headline": "US-registered government plane lands in Moscow without announced visit, flight data show"
-  },
-  {
-   "at": "2026-12-06T22:59:44.384051+05:00",
-   "words": [
-    "arrives",
-    "britain",
-    "crimea",
-    "meeting",
-    "platform",
-    "talks",
-    "ukraine's",
-    "zelenskiy"
-   ],
-   "headline": "Ukraine's Zelenskiy arrives in Britain for talks with PM, meeting of Crimea Platform"
-  },
-  {
-   "at": "2026-12-06T23:00:06.172607+05:00",
-   "words": [
-    "advances",
-    "attorney",
-    "final",
-    "general",
-    "knesset",
-    "law",
-    "panel",
-    "repeal",
-    "votes",
-    "weakening"
-   ],
-   "headline": "Knesset panel advances repeal of law weakening attorney general to final votes"
-  },
-  {
-   "at": "2026-12-06T23:00:07.225905+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
    "at": "2026-12-06T23:21:33.274733+05:00",
    "words": [
     "armenia",
@@ -18161,10 +18020,103 @@
     "state"
    ],
    "headline": "Eisenkot, Abbas and the Meaning of a Jewish State"
+  },
+  {
+   "at": "2026-12-10T23:02:40.606601+05:00",
+   "words": [
+    "aim",
+    "another",
+    "balanced",
+    "china",
+    "expire",
+    "extend",
+    "jan",
+    "looms",
+    "meet",
+    "prepares",
+    "set",
+    "trade",
+    "truce",
+    "trump"
+   ],
+   "headline": "Trump says US will extend trade truce with China"
+  },
+  {
+   "at": "2026-12-10T23:07:10.815335+05:00",
+   "words": [
+    "appeal",
+    "copyright",
+    "dispute",
+    "generator",
+    "getty",
+    "image",
+    "images",
+    "lawsuit",
+    "loses",
+    "stability"
+   ],
+   "headline": "Getty Images loses appeal in UK copyright lawsuit over AI image generator"
+  },
+  {
+   "at": "2026-12-10T23:07:19.036658+05:00",
+   "words": [
+    "agree",
+    "annual",
+    "dialogue",
+    "hold",
+    "inaugural",
+    "institutionalise",
+    "mechanism",
+    "pakistan",
+    "political",
+    "round"
+   ],
+   "headline": "Pakistan, UK hold inaugural round of political dialogue, agree to institutionalise it as an annual mechanism"
+  },
+  {
+   "at": "2026-12-10T23:07:23.853334+05:00",
+   "words": [
+    "debate",
+    "israeli",
+    "knesset",
+    "lawmakers",
+    "others",
+    "removed",
+    "walk"
+   ],
+   "headline": "Israeli lawmakers removed, others walk out during Israeli Knesset debate"
+  },
+  {
+   "at": "2026-12-10T23:07:26.067900+05:00",
+   "words": [
+    "900",
+    "armed",
+    "forces",
+    "houthis",
+    "inflicted",
+    "strikes",
+    "yemen"
+   ],
+   "headline": "Yemen’s armed forces say 900 strikes inflicted on Houthis"
+  },
+  {
+   "at": "2026-12-10T23:07:29.576278+05:00",
+   "words": [
+    "albania",
+    "exclusive",
+    "israeli",
+    "protests",
+    "purchased",
+    "rama",
+    "rule",
+    "stifle",
+    "threatening",
+    "weapons"
+   ],
+   "headline": "Exclusive: Albania’s Rama purchased Israeli weapons to stifle protests threatening his rule"
   }
  ],
  "published": [
-  "2026-12-06T23:05+05:00",
   "2026-12-07T00:08+05:00",
   "2026-12-07T01:12+05:00",
   "2026-12-07T02:16+05:00",
@@ -19977,6 +19929,10 @@
   {
    "at": "2026-12-10T21:11:22.653394+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:2026_Capitol_Christmas_Tree_with_Lights_(55687980449).jpg"
+  },
+  {
+   "at": "2026-12-10T23:07:58.180144+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Miners_protest_Tirana_img_1252.jpg"
   }
  ],
  "drip_until": "2026-12-10T23:16:03.729626+05:00",
