@@ -2,24 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T03:48:30.079096+05:00",
-   "words": [
-    "late",
-    "launch",
-    "markets",
-    "overnight",
-    "stock",
-    "sunday",
-    "trading"
-   ],
-   "headline": "US stock markets to launch overnight trading late Sunday"
-  },
-  {
-   "at": "2026-12-07T03:48:31.093165+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
    "at": "2026-12-07T04:09:44.955283+05:00",
    "words": [
     "antisemitism",
@@ -19476,7 +19458,7 @@
    "page": "https://pixabay.com/photos/passport-united-states-documentation-315266/"
   }
  ],
- "drip_until": "2026-12-11T04:05:00.230782+05:00",
+ "drip_until": "2026-12-11T04:10:07.955816+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",

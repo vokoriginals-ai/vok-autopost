@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "ends temporary legal status",
   "caption": "Thousands of Lebanese people living in the US are now facing uncertainty. 🇱🇧\n\nAccording to Al Jazeera and other outlets, the administration of US President Donald Trump has ended Temporary Protected Status for Lebanese citizens. The Department of Homeland Security stated that the country no longer meets the legal requirements for the designation.\n\nDHS Secretary Markwayne Mullin said on X that the decision prioritises national security interests and puts America first, adding that the designation will end in 60 days. The temporary status was initially granted in November 2024 due to the escalation of armed conflict and civilian casualties.\n\nCritics pointed out that Israel continues to occupy parts of southern Lebanon despite ceasefire agreements. US Representative Debbie Dingell expressed outrage over the move, warning that it puts many Lebanese families in danger.\n\nHow will this decision impact families already displaced by the conflict? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Lebanon #USPolitics #MiddleEast\n\n📸 PublicDomainPictures / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T03:33+05:00",
@@ -39,5 +39,7 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zeFlNS0dHTzdBWXBhTm50N0I1RndYRVFBTDVNWVpFbHA2em90OWhYNHRBQXNMcUhtbmM4d2ZZSFhnRnM5aWZWd1FEdy0yNGE0QXdXQ011aTlUeGJHVXR1eVRSekRCSGxVZjlGN2g4RHZFZ1U?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTlUQnJxZnRoU0NZLUxtS3pUUEN3SUZPR2R0a3RybXhnTXpYZ01aY0lLczYxZGkyaVM2Ri04RklnSFNIeFlYTFZlMFNrYkZuQmdnUmFzb1lsYjhlQk9jSXgxcVBnendJM05GZzZlcncwZzAzSjIydUptU1QzRUJYMUc5R3hiRDQ0b2NvdEhQVlkwSEk?oc=5"
   ],
-  "issue": 502
+  "issue": 502,
+  "decided_at": "2026-12-11T03:50+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
