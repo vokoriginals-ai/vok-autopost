@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "makes history",
   "caption": "Music history is being made as a legendary album hits a massive milestone 🎸\n\nPink Floyd's iconic album The Dark Side of the Moon has officially made history by spending one thousand weeks on the Billboard 200 chart according to Firstpost.\n\nThe legendary record continues its incredible run on the charts decades after its original release, cementing its status as one of the most enduring releases of all time.\n\nFans around the world are celebrating the milestone achievement for the timeless classic.\n\nWhich classic album can you listen to on repeat forever? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #PinkFloyd #Billboard200 #MusicHistory\n\n📸 Franz van Duns / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-09T17:04+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 465,
   "decided_at": "2026-12-09T17:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187298280988633",
+      "post_id": "790959357430859_122187298304988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187298280988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/934771476_122187298286988633_7399947919400592113_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGCea3rU-gFbHiboCBWUlD7OoYvUlMdJcs6hi9SUx0ly9XZTWzckacPt4BYRr6EfpUPnRvaHMXrLOyIV8fBT4ef&_nc_ohc=v6BzIta7D6QQ7kNvwGLyr5Q&_nc_oc=AdrwIbTxIqo2SblkZF0dxtcmdh0_32Y2oJ1E81Utl2GyfWIvbnDnVmUxCnWQDeczEjo&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=12R6owipXReyVO440ai9qA&_nc_tpa=Q5bMBQJ9CVkvlTdlgAAhCt8rBCOHrtLokydVZbJWixASGGkzFrWw20ovWRCFVncXpVzt1ACiu9KKy8L7wQ&oh=00_AQVx_BRPi_6BNYk_g4lOIX_ys0yrSHR-Q6bCCaz-xO1AKw&oe=6B1FEBF3"
+    },
+    "instagram": {
+      "media_id": "18104016821101505",
+      "permalink": "https://www.instagram.com/p/DgwOxD8m-M3/"
+    },
+    "story": {
+      "media_id": "18117719093174168"
+    }
+  },
+  "published_at": "2026-12-10T08:51+05:00"
 }
