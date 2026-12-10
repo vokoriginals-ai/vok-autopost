@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "facing threats",
   "caption": "Sikh nationalist leader Gurpatwant Singh Pannun released a list of more than 100 Sikh activists in Canada who he claims are at risk of being targeted by Indian government agencies.\n\nAccording to Dawn, Pannun urged the Canadian government to ensure the safety of these activists during Indian Prime Minister Narendra Modi's upcoming visit and to hold him accountable for alleged threats.\n\nPannun stated that the information had been shared with Canadian law enforcement authorities, though the allegations could not be independently verified.\n\nThe visit comes as both nations seek to rebuild diplomatic ties following previous confrontations over allegations of Indian involvement in violence targeting Sikh separatists on Canadian soil.\n\nHow should governments handle foreign interference and activist safety concerns during official visits? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n\n#Vok #VokOriginals #Canada #India #SikhActivists\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T12:25+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 482,
   "decided_at": "2026-12-10T12:41+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187319148988633",
+      "post_id": "790959357430859_122187319172988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187319148988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937756364_122187319154988633_5864931291217407415_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHeG6GmHeIxmoKuuQLVguNE0b-edAFgR3zRv550AWBHfGDsi5Up4eLag54X8h-_2RJS3z1FSuObIauW6dOUggHQ&_nc_ohc=xdE0cW5vSVEQ7kNvwF074Gg&_nc_oc=Adp3-Pkp93m924tVfnqtw-JP-iOQ-Z4rUdHUor9Ej2efuE-O9OvVLck1JYREB4BFNpk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8Xbcd44RtthdgozdI1_AkA&_nc_tpa=Q5bMBQIgWUj-eO9fjtAczLY7wC40gg91Hf97B9sXIvXJ4-v4-XMSLe9KuvKQ673PQGQwrzCBgQ7DupJqgQ&oh=00_AQUM6y9YFT76C51b5CLUCL8nf0x34TO3RfI2gZuAMkCnlg&oe=6B203039"
+    },
+    "instagram": {
+      "media_id": "18120340327830911",
+      "permalink": "https://www.instagram.com/p/DgwxuX2DI9s/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,920,2"
+    }
+  },
+  "published_at": "2026-12-10T13:57+05:00"
 }
