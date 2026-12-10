@@ -2,121 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T03:27:40.601509+05:00",
-   "words": [
-    "corum",
-    "extend",
-    "lig",
-    "matches",
-    "streak",
-    "super",
-    "trabzonspor",
-    "victory",
-    "winning"
-   ],
-   "headline": "Trabzonspor extend winning streak to 9 matches in Super Lig with 3-0 victory over Corum FK"
-  },
-  {
-   "at": "2026-12-07T03:27:41.655522+05:00",
-   "words": [
-    "israel",
-    "seats",
-    "there",
-    "time"
-   ],
-   "headline": "74 Seats. There Is Still Time, Israel"
-  },
-  {
-   "at": "2026-12-07T03:27:42.564419+05:00",
-   "words": [
-    "close",
-    "coordination",
-    "government",
-    "rkiye",
-    "trnc",
-    "vows"
-   ],
-   "headline": "Türkiye vows close coordination with new TRNC government"
-  },
-  {
-   "at": "2026-12-07T03:27:43.596526+05:00",
-   "words": [
-    "ending",
-    "palestinians",
-    "priority",
-    "qatar",
-    "violence"
-   ],
-   "headline": "Qatar’s PM says ending violence against Palestinians is a priority"
-  },
-  {
-   "at": "2026-12-07T03:27:44.625789+05:00",
-   "words": [
-    "ecb",
-    "hike",
-    "likely",
-    "meeting",
-    "moulin",
-    "need",
-    "rates",
-    "upcoming"
-   ],
-   "headline": "ECB will likely need to hike rates at upcoming meeting, says Moulin"
-  },
-  {
-   "at": "2026-12-07T03:27:45.566347+05:00",
-   "words": [
-    "coalition",
-    "expect",
-    "join",
-    "judaism",
-    "liberman",
-    "tomorrow",
-    "torah",
-    "united"
-   ],
-   "headline": "Liberman: I expect United Torah Judaism to join coalition tomorrow"
-  },
-  {
-   "at": "2026-12-07T03:27:46.788130+05:00",
-   "words": [
-    "free",
-    "french",
-    "gains",
-    "lisnard",
-    "market",
-    "pen",
-    "poll",
-    "presidential",
-    "race",
-    "shows"
-   ],
-   "headline": "Free-market Lisnard gains in French presidential race, Le Pen still ahead, poll shows"
-  },
-  {
-   "at": "2026-12-07T03:27:47.792824+05:00",
-   "words": [
-    "cfp",
-    "crimson",
-    "doubt",
-    "field",
-    "group",
-    "never",
-    "really",
-    "six",
-    "spot",
-    "team",
-    "tide",
-    "trojans"
-   ],
-   "headline": "No Trojans, no Crimson Tide in the 12-team CFP field as Group of Six spot never really in doubt"
-  },
-  {
-   "at": "2026-12-07T03:27:48.739735+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
    "at": "2026-12-07T03:48:30.079096+05:00",
    "words": [
     "late",
@@ -17584,6 +17469,29 @@
     "tightens"
    ],
    "headline": "Britain tightens rules for lower-skilled hiring from abroad"
+  },
+  {
+   "at": "2026-12-11T03:32:59.524396+05:00",
+   "words": [
+    "administration",
+    "designation",
+    "despite",
+    "eligible",
+    "ends",
+    "invasion",
+    "israeli",
+    "lebanese",
+    "lebanon",
+    "legal",
+    "nationals",
+    "ongoing",
+    "people",
+    "protected",
+    "status",
+    "temporary",
+    "trump"
+   ],
+   "headline": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion"
   }
  ],
  "published": [
@@ -19423,6 +19331,10 @@
   {
    "at": "2026-12-11T02:17:57.876206+05:00",
    "page": "library:netanyahu-3.png"
+  },
+  {
+   "at": "2026-12-11T03:33:42.911944+05:00",
+   "page": "https://pixabay.com/photos/passport-united-states-documentation-315266/"
   }
  ],
  "drip_until": "2026-12-11T03:45:57.840646+05:00",
