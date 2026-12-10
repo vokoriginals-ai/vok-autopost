@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "facing threats",
   "caption": "Sikh nationalist leader Gurpatwant Singh Pannun released a list of more than 100 Sikh activists in Canada who he claims are at risk of being targeted by Indian government agencies.\n\nAccording to Dawn, Pannun urged the Canadian government to ensure the safety of these activists during Indian Prime Minister Narendra Modi's upcoming visit and to hold him accountable for alleged threats.\n\nPannun stated that the information had been shared with Canadian law enforcement authorities, though the allegations could not be independently verified.\n\nThe visit comes as both nations seek to rebuild diplomatic ties following previous confrontations over allegations of Indian involvement in violence targeting Sikh separatists on Canadian soil.\n\nHow should governments handle foreign interference and activist safety concerns during official visits? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n\n#Vok #VokOriginals #Canada #India #SikhActivists\n\n📸 VOK",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T12:25+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.dawn.com/news/2050300/ahead-of-modis-visit-sikh-leader-urges-canada-to-ensure-safety-of-over-100-activists-facing-threats"
   ],
-  "issue": 482
+  "issue": 482,
+  "decided_at": "2026-12-10T12:41+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
