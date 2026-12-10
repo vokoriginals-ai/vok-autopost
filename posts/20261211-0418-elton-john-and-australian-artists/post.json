@@ -1,0 +1,36 @@
+{
+  "headline": "Elton John and Australian artists fight proposed copyright law changes for AI companies",
+  "label": "NEWS",
+  "highlight": "fight proposed copyright law",
+  "caption": "Artists are pushing back against potential changes to Australian copyright laws that could let tech giants use creative works without permission. 🎵\n\nAccording to the BBC, music legend Sir Elton John and local artists have launched a campaign against reported government proposals following lobbying by AI companies like OpenAI and Anthropic.\n\nAuthor Anna Funder warned the changes could turn the country into a pariah copyright state where collected works can be taken.\n\nProponents argue Australia cannot afford to fall behind in the tech race and could gain investment and a bigger regulatory role.\n\nAnthropic and OpenAI have been courting Australia with billions in promised investments, but critics say the move threatens global creators.\n\nWould you support AI companies using creative works to train their models if it brings economic investment? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ArtificialIntelligence #Copyright #EltonJohn\n\n📸 Will Fisher from Richmond, VA, United States / Wikimedia Commons (CC BY-SA 2.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-11T04:18+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Will Fisher from Richmond, VA, United States / Wikimedia Commons (CC BY-SA 2.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg",
+  "photo_sharpness": 618.8,
+  "photo_queries": {
+    "person": "Elton John",
+    "event": [
+      "artificial intelligence technology",
+      "music studio artist"
+    ],
+    "ideas": [
+      "recording studio microphone",
+      "server rack data center",
+      "artist holding a guitar"
+    ]
+  },
+  "sources_named": [
+    "BBC"
+  ],
+  "source_links": [
+    "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+  ],
+  "issue": 504
+}
