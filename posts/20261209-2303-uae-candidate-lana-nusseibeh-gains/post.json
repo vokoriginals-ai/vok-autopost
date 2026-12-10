@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "gains ground",
   "caption": "The race for the top UN job is heating up with a strong Middle Eastern contender. 🌍\n\nAccording to Reuters, UAE candidate Lana Nusseibeh is gaining ground in the race to become the next UN chief.\n\nThe diplomatic push comes despite concerns raised regarding Sudan.\n\nSupport for her candidacy has been growing among member states during the ongoing selection process.\n\nDo you think a Middle Eastern leader should head the United Nations next? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UN #UAE #Diplomacy\n\n📸 Jakub Hałun / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-09T23:04+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 474,
   "decided_at": "2026-12-09T23:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187301508988633",
+      "post_id": "790959357430859_122187301532988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187301508988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934808157_122187301514988633_8064374354354763806_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHIAx2Rsg6nawQXJls2IOoMq4vxMXP0g3Ori_Exc_SDc_N0ZJ-fDly-PDWj98oQ0x-iVjBTpw48B8TSX8fRbHWV&_nc_ohc=fsEa62oYMA0Q7kNvwFx7hYf&_nc_oc=Ado7-36Hkn3EWaP7jJX5W3JUksx4rNhOsR0rfEcInAushFCXV5ogx33j7F2i-S1lqao&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=uTPRFP7S9UnXcaZeNAL1gQ&_nc_tpa=Q5bMBQIOU3p91_pEeag9Umz_1RBk8U3fh3Kh2o_VsE9KicGEdSIYjItAnbCSEW3ZUBiz_tnqrTsd0mYPpA&oh=00_AQVvIJb7IbvUIUTa4fr1faXFGhUumM6wTgWhETgITRfaaA&oe=6B1FE2B1"
+    },
+    "instagram": {
+      "media_id": "17946079830389071",
+      "permalink": "https://www.instagram.com/p/DgwShaHDylA/"
+    },
+    "story": {
+      "media_id": "18120850238022883"
+    }
+  },
+  "published_at": "2026-12-10T09:24+05:00"
 }
