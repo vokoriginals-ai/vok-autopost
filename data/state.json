@@ -2,67 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T14:32:22.934664+05:00",
-   "words": [
-    "attacks",
-    "australia",
-    "eastern",
-    "found",
-    "human",
-    "remains",
-    "shark",
-    "surfer"
-   ],
-   "headline": "Shark attacks surfer in eastern Australia, remains found"
-  },
-  {
-   "at": "2026-12-06T14:32:24.107900+05:00",
-   "words": [
-    "canada",
-    "champions",
-    "concacaf",
-    "crowned",
-    "jamaica",
-    "win",
-    "women"
-   ],
-   "headline": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica"
-  },
-  {
-   "at": "2026-12-06T14:32:25.074027+05:00",
-   "words": [
-    "america",
-    "away",
-    "bank",
-    "banking",
-    "chair",
-    "executive",
-    "former",
-    "india",
-    "kaku",
-    "nakhate",
-    "passes",
-    "veteran"
-   ],
-   "headline": "Kaku Nakhate, former Bank of America India Chair and veteran banking executive, passes away"
-  },
-  {
-   "at": "2026-12-06T14:36:23.110458+05:00",
-   "words": [
-    "boat",
-    "china",
-    "coast",
-    "disputed",
-    "expels",
-    "fishing",
-    "guard",
-    "japanese",
-    "waters",
-    "xinhua"
-   ],
-   "headline": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua"
-  },
-  {
    "at": "2026-12-06T14:37:00.815753+05:00",
    "words": [
     "choosing",
@@ -18923,6 +18862,145 @@
     "warned"
    ],
    "headline": "Canadian military inquiry warned of safety risks years before deadly fire: Report"
+  },
+  {
+   "at": "2026-12-10T14:34:18.918036+05:00",
+   "words": [
+    "2027",
+    "alongside",
+    "booker",
+    "dunham",
+    "joins",
+    "judging",
+    "lena",
+    "lorrie",
+    "moore",
+    "novelist",
+    "panel",
+    "prize"
+   ],
+   "headline": "Lena Dunham joins 2027 Booker Prize judging panel alongside novelist Lorrie Moore"
+  },
+  {
+   "at": "2026-12-10T14:34:19.547632+05:00",
+   "words": [
+    "abbas",
+    "announces",
+    "eisenkot",
+    "government",
+    "joint",
+    "list",
+    "mansour",
+    "position",
+    "support",
+    "weighs"
+   ],
+   "headline": "Mansour Abbas announces support for Eisenkot’s government as Joint List weighs its position"
+  },
+  {
+   "at": "2026-12-10T14:34:41.939832+05:00",
+   "words": [
+    "aid",
+    "appeal",
+    "camps",
+    "city",
+    "declare",
+    "disaster",
+    "displacement",
+    "issue",
+    "khan",
+    "municipalities",
+    "urgent",
+    "yunis",
+    "zones"
+   ],
+   "headline": "Khan Yunis municipalities declare city and displacement camps disaster zones, issue urgent appeal for aid"
+  },
+  {
+   "at": "2026-12-10T14:35:48.835310+05:00",
+   "words": [
+    "delhi's",
+    "frustration",
+    "hazare",
+    "ishant",
+    "omission",
+    "sharma's",
+    "squad",
+    "trophy",
+    "vijay",
+    "voices",
+    "wife"
+   ],
+   "headline": "Ishant Sharma's wife voices frustration over his omission from Delhi's Vijay Hazare Trophy squad"
+  },
+  {
+   "at": "2026-12-10T14:36:10.357833+05:00",
+   "words": [
+    "doumb",
+    "dric",
+    "dubai",
+    "fight",
+    "jake",
+    "paul",
+    "schedule"
+   ],
+   "headline": "Jake Paul vs Cédric Doumbé: Dubai fight week schedule"
+  },
+  {
+   "at": "2026-12-10T14:36:11.057088+05:00",
+   "words": [
+    "british",
+    "community",
+    "east",
+    "eim",
+    "group",
+    "join",
+    "middle",
+    "safa",
+    "school",
+    "schools"
+   ],
+   "headline": "Safa British School and Community School join EIM Group as their first schools in Middle East"
+  },
+  {
+   "at": "2026-12-10T14:36:11.995523+05:00",
+   "words": [
+    "bigger",
+    "firstpost",
+    "greenland",
+    "island",
+    "military",
+    "nato",
+    "push",
+    "pushes",
+    "role",
+    "trump's"
+   ],
+   "headline": "Trump's Greenland Push: Island Pushes for a Bigger NATO Military Role | Firstpost Live | 4K"
+  },
+  {
+   "at": "2026-12-10T14:36:13.757606+05:00",
+   "words": [
+    "attack",
+    "colombian",
+    "drone",
+    "fatal",
+    "helicopter",
+    "president",
+    "targeted"
+   ],
+   "headline": "Colombian president says his helicopter was targeted in fatal drone attack"
+  },
+  {
+   "at": "2026-12-10T14:36:29.519352+05:00",
+   "words": [
+    "demand",
+    "jumps",
+    "november",
+    "revenue",
+    "tsmc's"
+   ],
+   "headline": "TSMC's November revenue jumps 63.5% y/y on AI demand"
   }
  ],
  "published": [
@@ -20694,7 +20772,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Airmen_from_the_9th_Expeditionary_Bomb_Squadron_perform_a_rapid_engine_change_on_a_B-1_Lancer_at_RAF_Fairford,_England,_November_1,_2023.jpg"
   }
  ],
- "drip_until": "2026-12-10T14:45:39.696712+05:00",
+ "drip_until": "2026-12-10T14:53:05.283829+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
