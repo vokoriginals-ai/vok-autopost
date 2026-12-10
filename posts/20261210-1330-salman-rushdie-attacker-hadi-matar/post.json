@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "faces terrorism sentencing",
   "caption": "The man who attacked author Salman Rushdie is facing his court sentence 🕊️\n\nAccording to Firstpost, Hadi Matar is set to be sentenced today in a terrorism case following the brutal stabbing of author Salman Rushdie.\n\nThe attack shocked the literary world and left the author with severe injuries.\n\nLegal proceedings have reached their final stage as the court prepares to deliver the verdict for the terrorism charges.\n\nWhat sentence do you think he should receive for this attack? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SalmanRushdie #CourtNews #TerrorismCase\n\n📸 U.S. Air Force photo/Airman 1st Class Grace Lee / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T13:30+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 484,
   "decided_at": "2026-12-10T13:46+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187326012988633",
+      "post_id": "790959357430859_122187326042988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187326012988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/927602273_122187326018988633_2676948449754643848_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGAp0rpskZUEgEBraWf8MIJ5YuaOmcTJ7Pli5o6ZxMns8jVBlsDC6CdSy8cs5gG65u92_IXUNLS7D5d_W-g5e2q&_nc_ohc=IryrEoEJnbAQ7kNvwGc2zFY&_nc_oc=AdpmBIKC7g8q7FkhoeI5iTltuOIo-_YhPLYnsah6qf5iREbALPzr2xLi3j-ksk3u7CA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=H6qfF_cHUzMah6rQ1u7n_A&_nc_tpa=Q5bMBQKWfLjRLOHwZHW1JilrToPjF_Iwx8ViryZu-eaBKxlaiZ7CiMAmv9gQoVvgYXsamrqKsMd1toaDuw&oh=00_AQUyS4ycSmigXMZ28pfgpKWIYEABJyxqRli48zUkvlOhpQ&oe=6B20697E"
+    },
+    "instagram": {
+      "media_id": "18129864293007661",
+      "permalink": "https://www.instagram.com/p/Dgw7ytFDmq8/"
+    },
+    "story": {
+      "media_id": "17967670554227484"
+    }
+  },
+  "published_at": "2026-12-10T15:25+05:00"
 }
