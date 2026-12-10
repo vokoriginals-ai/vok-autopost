@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "$1 trillion US investment",
   "caption": "Saudi Arabia is reportedly expected to run out the clock on President Donald Trump's time in office rather than meet its $1 trillion US investment pledge.\n\nAccording to Middle East Eye, regional conflicts, a domestic liquidity crunch and Houthi attacks have heavily impacted the kingdom's economy and oil activity.\n\nExperts note that Saudi Arabia faced a 3.2 percent economic contraction in the third quarter while borrowing to finance domestic spending.\n\nAnalysts also point out that Democrats controlling Congress and post Trump political uncertainties make Riyadh unlikely to fulfill the ambitious economic pledges.\n\nDo you think Gulf nations will scale back economic deals with Washington given ongoing regional tensions? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #SaudiArabia #USInvestment #MiddleEastNews\n\n📸 muflih_alhababi / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T00:15+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 499,
   "decided_at": "2026-12-11T00:30+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187375074988633",
+      "post_id": "790959357430859_122187375098988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187375074988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937961530_122187375080988633_7687822864601222178_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF346cIbZ58cTZ132-ttHCVdJs7EO17HZ10mzsQ7XsdnWbDmSAAL9cjd7rtni6lEuV2OA-ExglZTqbIuCyueASV&_nc_ohc=ybicjGO8s6cQ7kNvwGCIqSv&_nc_oc=Adorszr-UwVK6K9qYvW9q73hj0B0VDGepEt1UeCSsdOqisLR2yUvQBRqCc686aGn4fo&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=4MvvnKekcCPvSFZJzzsC2g&_nc_tpa=Q5bMBQLmGq6Ki3zdE4R56IwkzacP7w-7XTKpfaIDfeK10C2bCRZ7VtBc4rLqUu7DFVrDGfg9FmswXk_O9w&oh=00_AQXqsLRbzssEbs947DZoPezXyZFm4sX5Fn-OpWU2rWAvdw&oe=6B20F046"
+    },
+    "instagram": {
+      "media_id": "18134573983878497",
+      "permalink": "https://www.instagram.com/p/Dgx9OWpiY9f/"
+    },
+    "story": {
+      "media_id": "18122314735779937"
+    }
+  },
+  "published_at": "2026-12-11T00:56+05:00"
 }
