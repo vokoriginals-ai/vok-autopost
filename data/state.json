@@ -18934,6 +18934,118 @@
     "white"
    ],
    "headline": "Trump hints at strike on Iran’s Pickaxe Mountain"
+  },
+  {
+   "at": "2026-12-10T12:25:32.055533+05:00",
+   "words": [
+    "accuses",
+    "aid",
+    "another",
+    "blocking",
+    "comply",
+    "deadly",
+    "demand",
+    "education",
+    "floods",
+    "front",
+    "gaza",
+    "genocide",
+    "get",
+    "hollen",
+    "international",
+    "israel",
+    "jerry",
+    "later",
+    "law",
+    "merkley",
+    "misspoke",
+    "nadler",
+    "rep",
+    "rubio",
+    "sanders",
+    "scholasticide",
+    "senator",
+    "van",
+    "violating",
+    "welch"
+   ],
+   "headline": "Sanders, Van Hollen, Merkley, Welch Demand Rubio Comply with U.S. Law and Get Aid into Gaza"
+  },
+  {
+   "at": "2026-12-10T12:25:32.993297+05:00",
+   "words": [
+    "airline",
+    "battles",
+    "bse",
+    "cash",
+    "crisis",
+    "india's",
+    "shares",
+    "spicejet",
+    "strapped",
+    "suspends",
+    "trading"
+   ],
+   "headline": "BSE suspends trading in SpiceJet shares as cash-strapped airline battles crisis"
+  },
+  {
+   "at": "2026-12-10T12:25:33.923521+05:00",
+   "words": [
+    "agenda",
+    "begins",
+    "canada",
+    "czech",
+    "embarks",
+    "india's",
+    "modi",
+    "nation",
+    "republic",
+    "stop",
+    "today",
+    "tour",
+    "visits"
+   ],
+   "headline": "India's Modi begins 4-nation tour, with US, Canada visits on agenda"
+  },
+  {
+   "at": "2026-12-10T12:25:34.870124+05:00",
+   "words": [
+    "2027",
+    "air",
+    "alarm",
+    "based",
+    "chief",
+    "china's",
+    "force",
+    "interceptor",
+    "missile",
+    "orbital",
+    "plans",
+    "raise",
+    "space",
+    "test",
+    "weapon",
+    "weapons"
+   ],
+   "headline": "US plans space weapon test in 2027, Air Force chief says"
+  },
+  {
+   "at": "2026-12-10T12:25:36.695343+05:00",
+   "words": [
+    "100",
+    "activists",
+    "canada",
+    "ensure",
+    "facing",
+    "leader",
+    "modi's",
+    "safety",
+    "sikh",
+    "threats",
+    "urges",
+    "visit"
+   ],
+   "headline": "Ahead of Modi's visit, Sikh leader urges Canada to ensure safety of over 100 activists 'facing threats'"
   }
  ],
  "published": [
@@ -20677,6 +20789,10 @@
   {
    "at": "2026-12-10T06:27:38.126393+05:00",
    "page": "library:ai-trump-pointing-clock.png"
+  },
+  {
+   "at": "2026-12-10T12:25:41.750463+05:00",
+   "page": "library:modi.png"
   }
  ],
  "drip_until": "2026-12-10T12:39:40.825845+05:00",
