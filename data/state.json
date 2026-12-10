@@ -2,129 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T00:35:54.863589+05:00",
-   "words": [
-    "eisenkot",
-    "government",
-    "israeli",
-    "partners",
-    "president",
-    "tells"
-   ],
-   "headline": "Eisenkot Tells Israeli President He Has Partners for Government"
-  },
-  {
-   "at": "2026-12-07T00:35:55.840343+05:00",
-   "words": [
-    "antibiotic",
-    "choices",
-    "critically",
-    "doctors",
-    "face",
-    "ill",
-    "patients",
-    "resistance",
-    "rises",
-    "tougher",
-    "treating"
-   ],
-   "headline": "As antibiotic resistance rises, doctors face tougher choices in treating critically ill patients"
-  },
-  {
-   "at": "2026-12-07T00:35:56.650409+05:00",
-   "words": [
-    "france",
-    "french",
-    "grandfather",
-    "great",
-    "knighted",
-    "refused",
-    "speak"
-   ],
-   "headline": "France Knighted My Great-Grandfather. He Refused to Speak French"
-  },
-  {
-   "at": "2026-12-07T00:35:57.534366+05:00",
-   "words": [
-    "chief",
-    "envoy",
-    "foreign",
-    "in",
-    "kushner",
-    "narratives",
-    "policy",
-    "russia's",
-    "takes",
-    "trump's"
-   ],
-   "headline": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives"
-  },
-  {
-   "at": "2026-12-07T00:35:58.890134+05:00",
-   "words": [
-    "battle",
-    "curb",
-    "finally",
-    "government",
-    "settler",
-    "uphill",
-    "violence"
-   ],
-   "headline": "A new government could finally curb settler violence, but it will be an uphill battle"
-  },
-  {
-   "at": "2026-12-07T00:35:59.955259+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
-   "at": "2026-12-07T00:36:00.892377+05:00",
-   "words": [
-    "adoption",
-    "calls",
-    "cryptography",
-    "current",
-    "cyber",
-    "directorate",
-    "encryption",
-    "faster",
-    "fearing",
-    "methods",
-    "post",
-    "quantum",
-    "threat"
-   ],
-   "headline": "Cyber directorate calls for faster adoption of post-quantum cryptography, fearing AI threat to current encryption methods"
-  },
-  {
-   "at": "2026-12-07T00:36:01.513609+05:00",
-   "words": [
-    "chief",
-    "intel",
-    "iranian",
-    "surge",
-    "threats",
-    "warns"
-   ],
-   "headline": "US intel chief warns against surge in 'Iranian threats'"
-  },
-  {
-   "at": "2026-12-07T00:36:02.666985+05:00",
-   "words": [
-    "2017",
-    "covered",
-    "genocide",
-    "importance",
-    "massacre",
-    "myanmar",
-    "reminder",
-    "ruling",
-    "testimony",
-    "witness"
-   ],
-   "headline": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder of the importance of witness testimony"
-  },
-  {
    "at": "2026-12-07T00:56:48.298147+05:00",
    "words": [
     "cooperation",
@@ -19849,7 +19726,7 @@
    "page": "https://pixabay.com/photos/saudi-arabia-riyadh-city-urban-7375729/"
   }
  ],
- "drip_until": "2026-12-11T00:50:47.698028+05:00",
+ "drip_until": "2026-12-11T00:56:06.867345+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
