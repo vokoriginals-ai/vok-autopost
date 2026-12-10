@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demand greater financial compensation",
   "caption": "Women footballers are demanding major changes to pay and tournament conditions ⚽\n\nA new FIFPRO survey reveals that 90 percent of international women footballers want greater financial compensation for playing in regional tournaments.\n\nThe global players union polled 439 footballers from 47 national teams, finding players earned an average of 23,619 euros annually from football while one in five received no compensation for playing for their country.\n\nAccording to the report, players also highlighted persistent shortcomings in medical support and working conditions, with nearly half saying no mental health support was available during tournaments.\n\nEngland defender Lucy Bronze recently urged FIFA to lead the way towards equal prize money and resources at the men and women World Cups.\n\nWould you support equal prize money for women footballers in the upcoming World Cup ? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #FIFPRO #WomensFootball #EqualPay\n\n📸 ChaloNiZambia / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T13:51+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss"
   ],
-  "issue": 485
+  "issue": 485,
+  "decided_at": "2026-12-10T14:07+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
