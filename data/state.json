@@ -2,133 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T12:43:40.076657+05:00",
-   "words": [
-    "africa",
-    "breaking",
-    "finds",
-    "military",
-    "presence",
-    "russia",
-    "spot",
-    "ukraine",
-    "weak"
-   ],
-   "headline": "Ukraine finds a weak spot in Russia’s military presence in Africa"
-  },
-  {
-   "at": "2026-12-06T12:43:41.194034+05:00",
-   "words": [
-    "british",
-    "envoy",
-    "india",
-    "resolve",
-    "row",
-    "scotch",
-    "whisky",
-    "working"
-   ],
-   "headline": "India, UK working to resolve Scotch whisky row: British envoy"
-  },
-  {
-   "at": "2026-12-06T12:43:42.014614+05:00",
-   "words": [
-    "bilateral",
-    "china",
-    "concludes",
-    "korea",
-    "north",
-    "significant",
-    "summit",
-    "ties"
-   ],
-   "headline": "North Korea says China summit concludes most significant year in bilateral ties"
-  },
-  {
-   "at": "2026-12-06T12:43:43.050066+05:00",
-   "words": [
-    "greece",
-    "greek",
-    "meets",
-    "mitsotakis",
-    "mohamed",
-    "president",
-    "sheikh",
-    "strategic",
-    "strengthen",
-    "ties",
-    "uae"
-   ],
-   "headline": "President Sheikh Mohamed meets Greek PM Mitsotakis to strengthen UAE-Greece strategic ties"
-  },
-  {
-   "at": "2026-12-06T12:43:44.189712+05:00",
-   "words": [
-    "destinations",
-    "dubai",
-    "festive",
-    "one",
-    "season",
-    "sought",
-    "travel"
-   ],
-   "headline": "Dubai one of the most sought-after destinations for festive season travel"
-  },
-  {
-   "at": "2026-12-06T12:43:45.442762+05:00",
-   "words": [
-    "airstrike",
-    "building",
-    "gaza",
-    "israeli",
-    "killed",
-    "residential"
-   ],
-   "headline": "4 killed in Israeli airstrike on residential building in Gaza"
-  },
-  {
-   "at": "2026-12-06T12:44:05.858766+05:00",
-   "words": [
-    "beat",
-    "big",
-    "early",
-    "kings",
-    "mammoth",
-    "period",
-    "strike",
-    "use"
-   ],
-   "headline": "Kings strike early, use big first period to beat Mammoth 4-1"
-  },
-  {
-   "at": "2026-12-06T12:44:07.136843+05:00",
-   "words": [
-    "army",
-    "christian",
-    "churches",
-    "israeli",
-    "occupiers",
-    "palestine",
-    "symbols",
-    "target"
-   ],
-   "headline": "Israeli army, occupiers target churches, Christian symbols in Palestine"
-  },
-  {
-   "at": "2026-12-06T12:44:07.923694+05:00",
-   "words": [
-    "cardiologists",
-    "cholesterol",
-    "explain",
-    "lower",
-    "medicines",
-    "without",
-    "works",
-    "you"
-   ],
-   "headline": "Can you lower cholesterol without medicines? Cardiologists explain what works"
-  },
-  {
    "at": "2026-12-06T12:53:21.717112+05:00",
    "words": [
     "agent",
@@ -19087,6 +18960,66 @@
     "yashar"
    ],
    "headline": "Yashar MKs defend deal with UTJ as price of replacing government"
+  },
+  {
+   "at": "2026-12-10T12:47:03.729382+05:00",
+   "words": [
+    "38th",
+    "basic",
+    "full",
+    "government",
+    "guidelines",
+    "incoming",
+    "israel",
+    "list",
+    "ministers",
+    "text"
+   ],
+   "headline": "Israel’s 38th Government: The Full List Of Incoming Ministers"
+  },
+  {
+   "at": "2026-12-10T12:47:05.043056+05:00",
+   "words": [
+    "china",
+    "imports",
+    "lifts",
+    "meat",
+    "poultry",
+    "products",
+    "related",
+    "restrictions",
+    "turkish"
+   ],
+   "headline": "China lifts restrictions on imports of Turkish poultry meat, related products"
+  },
+  {
+   "at": "2026-12-10T12:47:06.036455+05:00",
+   "words": [
+    "experts",
+    "faces",
+    "finance",
+    "ibrahim",
+    "jibril",
+    "meet",
+    "minister",
+    "sanctions",
+    "sudanese"
+   ],
+   "headline": "UN experts meet Sudanese Finance Minister Jibril Ibrahim, who faces US sanctions"
+  },
+  {
+   "at": "2026-12-10T12:47:08.080118+05:00",
+   "words": [
+    "batter",
+    "claim",
+    "displaced",
+    "gaza",
+    "population",
+    "storms",
+    "they",
+    "victims"
+   ],
+   "headline": "Storms claim more victims as they batter Gaza’s displaced population"
   }
  ],
  "published": [
@@ -20835,6 +20768,10 @@
   {
    "at": "2026-12-10T12:25:41.750463+05:00",
    "page": "library:modi.png"
+  },
+  {
+   "at": "2026-12-10T12:47:26.624789+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Exodus_2_(3177884163).jpg"
   }
  ],
  "drip_until": "2026-12-10T13:01:42.785552+05:00",

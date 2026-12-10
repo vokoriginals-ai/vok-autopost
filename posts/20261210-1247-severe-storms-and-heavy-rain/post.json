@@ -1,0 +1,37 @@
+{
+  "headline": "Severe storms and heavy rain k!ll 15 people across Gaza displacement camps",
+  "label": "NEWS",
+  "highlight": "k!ll 15 people",
+  "caption": "Tragic conditions in Gaza as fierce storms claim lives 🌧️\n\nAt least 15 people have d!ed across Gaza as heavy rain and strong winds continue to batter the enclave for a ninth day, according to Al Jazeera reports.\n\nA child was k!lled in Gaza City when a wall collapsed onto a tent sheltering displaced Palestinians, while an elderly woman d!ed after the top floors of a damaged building caved in under rainwater.\n\nCivil defence director Raed al Dahshan stated that crews have been forced to break through concrete with hand hammers and bare hands because heavy machinery is not allowed into the territory.\n\nThe Winter Emergency Committee reported that rain and strong winds have flooded or damaged more than 100,000 tents, affecting about 187,000 people across the enclave.\n\nHow can the international community allow these horrific conditions to continue for displaced families? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Gaza #Weather #MiddleEast\n\n📸 RafahKid Kid from Rafah, Palestine / Wikimedia Commons (CC BY-SA 2.0)",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-10T12:47+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "RafahKid Kid from Rafah, Palestine / Wikimedia Commons (CC BY-SA 2.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Exodus_2_(3177884163).jpg",
+  "photo_sharpness": 635.9,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Gaza refugee camp rain",
+      "damaged building Gaza"
+    ],
+    "ideas": [
+      "flooded refugee camp tents",
+      "destroyed building rubble rain",
+      "people walking through flooded street"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNODNxS0FUblRIQ1l3djJBekJhZFhidVVRTDBqV3dxZW0zMFVHc1hSUEpJVzU5VUI4SjZPMUE5cTRpUjVqMy1uNGt5OTZOVDc1ZUNva3pMdXI5eU96RktoYkt5S01TOEo1Mk51SmtDMUdUTXRvbDQ5WS1PRWZUQXRFSVlUT2ROUGtVYnJDNXZGNUNwaXM3Mjhodi11cE92RVRWSi1rZUc3R0J3RFpQU0HSAbMBQVVfeXFMTlkxMFo3cXY4cVpOS1hLaDJ4MFhFdkp4eDdvTGlUSkwyQlFvbVJKXzhPbDRCemEtRldMR1NMaWFPLUh3UUF4ZEZxcmhwenhlYTZEb1dmblFtbjdBTTdqd09Td0xQYjFpMVZscWswSF9zVEx6TWpHWEpETDlCclFwRGZiT056UmVXWlpGMmtWTzVoS3V1bUtDR0NfbnRMTlRPaXZyUzR2ZVN3c2FGN1NlSUw2U1U?oc=5",
+    "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss"
+  ],
+  "issue": 483
+}
