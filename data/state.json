@@ -17558,6 +17558,21 @@
     "takes"
    ],
    "headline": "Czech Interior Ministry takes systems offline after cyberattack"
+  },
+  {
+   "at": "2026-12-11T04:16:30.970813+05:00",
+   "words": [
+    "close",
+    "energy",
+    "iranian",
+    "provinces",
+    "save",
+    "schools",
+    "several",
+    "shutter",
+    "universities"
+   ],
+   "headline": "Several Iranian provinces shutter schools and universities to save energy"
   }
  ],
  "published": [
@@ -19401,6 +19416,10 @@
   {
    "at": "2026-12-11T03:33:42.911944+05:00",
    "page": "https://pixabay.com/photos/passport-united-states-documentation-315266/"
+  },
+  {
+   "at": "2026-12-11T04:16:48.151564+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:University_of_Tehran1.jpg"
   }
  ],
  "drip_until": "2026-12-11T04:31:12.210741+05:00",
