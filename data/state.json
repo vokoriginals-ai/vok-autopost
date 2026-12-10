@@ -2,128 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T16:19:53.350037+05:00",
-   "words": [
-    "advice",
-    "firms",
-    "founder",
-    "infosys",
-    "jobs",
-    "murthy",
-    "narayana",
-    "replace"
-   ],
-   "headline": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms"
-  },
-  {
-   "at": "2026-12-06T16:19:54.855553+05:00",
-   "words": [
-    "again",
-    "baidoa",
-    "city",
-    "control",
-    "fighting",
-    "flares",
-    "people",
-    "somalia",
-    "wounds"
-   ],
-   "headline": "Fighting for control of Somalia’s Baidoa city flares again and wounds 8 people"
-  },
-  {
-   "at": "2026-12-06T16:19:55.750858+05:00",
-   "words": [
-    "blogs",
-    "business",
-    "disaster",
-    "good"
-   ],
-   "headline": "The Blogs: When Disaster Is Good for Business"
-  },
-  {
-   "at": "2026-12-06T16:19:56.775645+05:00",
-   "words": [
-    "500",
-    "aleppo",
-    "draw",
-    "electricity",
-    "grid",
-    "syria's",
-    "turkish"
-   ],
-   "headline": "Syria's Aleppo to draw up to 500 MW of electricity from Turkish grid"
-  },
-  {
-   "at": "2026-12-06T16:19:57.725020+05:00",
-   "words": [
-    "abroad",
-    "heirs",
-    "israeli",
-    "objects",
-    "probate",
-    "someone"
-   ],
-   "headline": "Israeli Probate for Heirs Abroad: When Someone Objects"
-  },
-  {
-   "at": "2026-12-06T16:19:59.726497+05:00",
-   "words": [
-    "attack",
-    "congo",
-    "ebola",
-    "killed",
-    "supplies",
-    "tedros",
-    "transporting",
-    "two",
-    "who's",
-    "workers"
-   ],
-   "headline": "Two workers transporting Ebola supplies killed in Congo attack, WHO's Tedros says"
-  },
-  {
-   "at": "2026-12-06T16:20:35.806073+05:00",
-   "words": [
-    "000",
-    "blue",
-    "displaces",
-    "families",
-    "fighting",
-    "nile",
-    "region",
-    "sudan's"
-   ],
-   "headline": "Fighting in Sudan's Blue Nile region displaces 50,000 families"
-  },
-  {
-   "at": "2026-12-06T16:21:06.717526+05:00",
-   "words": [
-    "antibiotic",
-    "lakes",
-    "overlooked",
-    "reservoirs",
-    "resistance",
-    "rivers",
-    "study",
-    "warns"
-   ],
-   "headline": "Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns"
-  },
-  {
-   "at": "2026-12-06T16:21:07.727690+05:00",
-   "words": [
-    "000",
-    "abroad",
-    "death",
-    "dream",
-    "followers",
-    "instagram",
-    "london",
-    "mysterious"
-   ],
-   "headline": "65,000 Instagram followers, a dream to live abroad and a mysterious death in London"
-  },
-  {
    "at": "2026-12-06T16:42:08.614297+05:00",
    "words": [
     "baltic",
@@ -19151,6 +19029,82 @@
     "wins"
    ],
    "headline": "UAE’s first registered dollar stablecoin wins regional fintech award"
+  },
+  {
+   "at": "2026-12-10T16:24:07.666999+05:00",
+   "words": [
+    "adx",
+    "analyses",
+    "dfm",
+    "financial",
+    "index",
+    "investors",
+    "launches",
+    "market",
+    "markets",
+    "stock",
+    "uae",
+    "unified"
+   ],
+   "headline": "UAE Financial Markets - Stock Market News and Analyses"
+  },
+  {
+   "at": "2026-12-10T16:24:08.901954+05:00",
+   "words": [
+    "empire",
+    "fetch",
+    "france",
+    "millions",
+    "must",
+    "napoleon",
+    "napoleon's",
+    "now",
+    "outlived",
+    "stay",
+    "sword"
+   ],
+   "headline": "Napoleon's sword outlived his empire. Now it could fetch millions"
+  },
+  {
+   "at": "2026-12-10T16:24:09.966294+05:00",
+   "words": [
+    "industrial",
+    "mining",
+    "output",
+    "production",
+    "rebounds",
+    "rises",
+    "saudi"
+   ],
+   "headline": "Saudi industrial production rises 2.1% as mining output rebounds"
+  },
+  {
+   "at": "2026-12-10T16:24:12.048729+05:00",
+   "words": [
+    "arab",
+    "became",
+    "future",
+    "own",
+    "spectator",
+    "world"
+   ],
+   "headline": "How the Arab world became a spectator in its own future"
+  },
+  {
+   "at": "2026-12-10T16:24:14.880136+05:00",
+   "words": [
+    "angry",
+    "embarrassed",
+    "him",
+    "hoax",
+    "left",
+    "life",
+    "real",
+    "show",
+    "subject",
+    "truman"
+   ],
+   "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed"
   }
  ],
  "published": [
@@ -20931,6 +20885,10 @@
   {
    "at": "2026-12-10T16:08:04.767634+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:CADRE_Rover_Testing_in_JPL%27s_Mars_Yard_(PIA25665).jpg"
+  },
+  {
+   "at": "2026-12-10T16:24:49.348266+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Man_reads_on_Greenwich%27s_drought-stricken_parkland_(55497410055).jpg"
   }
  ],
  "drip_until": "2026-12-10T16:38:47.458087+05:00",
