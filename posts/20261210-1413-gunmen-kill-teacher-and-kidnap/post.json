@@ -1,0 +1,45 @@
+{
+  "headline": "Gunmen k!ll teacher and kidnap 25 students in Nigeria school raid",
+  "label": "NEWS",
+  "highlight": "kidnap 25 students",
+  "caption": "Armed attackers have targeted another educational institution in a deeply concerning raid 📚\n\nAccording to police, gunmen k!lled a teacher and abducted at least 25 students during an attack on a secondary school in Nigeria's Kogi State. Police spokesperson Saliu Oyiza Afusat stated that the victims include 14 girls and 11 boys from a total school enrollment of 85 students.\n\nAuthorities have deployed additional security personnel to the area and launched a search operation to rescue the captives and arrest the culprits. No group has claimed responsibility yet and the exact motives remain unclear.\n\nMass kidnappings by armed groups seeking ransoms have become a recurring security crisis across parts of Nigeria. Schools and remote communities continue to face severe safety threats as security forces struggle to contain the violence.\n\nWhat measures can governments take to protect schools from armed raids? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Nigeria #SchoolKidnapping #BreakingNews\n\n📸 Danslafrique / Wikimedia Commons (CC BY-SA 4.0)",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-10T14:14+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Danslafrique / Wikimedia Commons (CC BY-SA 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Empty_Classroom.JPG",
+  "photo_sharpness": 654.8,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Nigerian police school",
+      "school gate Nigeria"
+    ],
+    "ideas": [
+      "empty school classroom Nigeria",
+      "police tape at school entrance",
+      "concerned crowd outside school"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Arab News",
+    "BBC",
+    "Firstpost",
+    "Reuters"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEdfZEExQ01Sb3BXSzN0WnVOczRiZXhGdXlvV2RVWjRqc0V4YWtUYkhfQk45cWdoMWJ0UzVuUFViNU00bkJ4ajZTYW1GX0l0R24zbWg4bks2aUpXaDdSOFVVNy0tNm01SkpSaFlMVXNoVjgyTFg2bEtBcmdLXzJTYnRMV25aYnAzcGpoZzlScmFQYmRzNEFxY2dKY3gzRFhVMFJ1WEZ4Mk5rckJienpMZGp1dmpScTDSAbwBQVVfeXFMT0xDVGhFV0JxWm1KSVVqd0lWMkRBaEZtbG1pQ0x2N0tRZXF0OU0tbzRrWkFXSFNxbkstODh1cW9nUW9OSkl2elY5RWEtX0ZHTlBicFJPdnNPM2hWNUpKSUpPTzB3Z0FCZVV4M29tOF9lOFRNMjVkd1pCU05QbDZ6Z2tBc0FoRUlmRlhMR1YwNEJSMVVodDBRM0gwbl9XLXdMYS1MNFBvZktNUjcteUMwSlBnNktkTjZjWndnZWw?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQk9pcmJ0d2JEZVNnbm5GaS1sanB6eDFhME1USTllNDJBWFNUeURneXYzZk9mZjF3RTFCbldXMENtci1rVW5qUTctUGRQalB3RFNieThKd1FYZGU0SjVxZGxQTHVXWFJZSThtUVVrMWthcFpuT0NncXRYX0U2T1h5R0tMMDZGUEJjTDdQNHZSeTZ6R3N3ckNGUGFTRQ?oc=5",
+    "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmVXSlFmSS1EWFpxLXpwQnQ3aEhPNUYwVXZyaHp4dzBLTl96V1RSekV6bUJtMnhUd3BjLWQtdXdINmJaRkhFQjdKbkxIYkwzWHI5RDYyNlNqa3FmUExsTGdaUmtlb0xwX2Rid2RrYkE1aC1wdDM4UzZFS0p0cDNCWnBvbFpuQ09CcktRTlRmckpTdFN0ZnhyeTc4WVRsdWU0SkV5RUFxM0tIZHBmTGFmT05fbkJaUW00MGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHRNMUFfZVE3alhmOUR6NTM4WmpvNWlBX3BqTENOV3IyUEpINngwMS1YNGNmNnhmVkdwV1VTa1BEWnJELWV4OS1RUjV5ME9Ca0l2WEF4NUg0TjVOMXg1MEV6REh0ZDM0Q1hyMXdPQzNGb2EwUE9HYWZFS0JMOW1aYW1FYkJRbWVYWjN5bFk0aVhIQ3FEMnRDS2RsckdQSzJaNmsyZG43VWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHRMWFhaZmdCWExEcXpfc3dlZkJUMmlaSVBVMWZKTE1JbUdrYVUzUlRseW5URDNtczIxamhDYUxvMThwUEI4d0s5Q2FuX2dFdTBmYjdwMk8tbmZaa3dtUEpWa2RITFFlVjJLQi0tZ2hXdkpCdnhkQ0haalR0NVJtbVE1cWwyVU1mNlFPRHZCWHVLaGJJV1gxbW8tMklHc0RXVnFTUEtJU2k?oc=5"
+  ],
+  "issue": 486
+}
