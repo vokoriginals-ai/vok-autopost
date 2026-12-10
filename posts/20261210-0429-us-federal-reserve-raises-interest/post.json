@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raises interest rates",
   "caption": "US President Donald Trump has hit out at the US Federal Reserve after the central bank raised interest rates and signalled more increases are likely next year. 📉\n\nAccording to the BBC, the Federal Reserve raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh stating that the central bank is serious about reducing inflation.\n\nReacting to the decision, Trump said the Fed was doing everything possible to k!ll the economy, adding that lower rates would help the government pay down its debt.\n\nWarsh stated that the central bank remains independent in its conduct of monetary policy, noting that he welcomed views from a variety of people including the president.\n\nFollowing the announcement, US stocks fell and bond yields swung as investors digested the new economic projections.\n\nDo you think central banks should lower interest rates to boost growth or keep raising them to fight inflation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #FederalReserve #DonaldTrump #USNews\n\n📸 AgnosticPreachersKid / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T04:29+05:00",
@@ -41,5 +41,21 @@
   ],
   "issue": 477,
   "decided_at": "2026-12-10T04:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187281594988633",
+      "post_id": "790959357430859_122187281624988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187281594988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/934326318_122187281600988633_5054765026820431785_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE7Lmsbxoc56lmU2DyluHM3HjMUMoIdxukeMxQygh3G6f68Og9KMq2lD0UgSUwZzGDUjlspSz0YNQqfInlLf3wX&_nc_ohc=HpHEqI_aGHwQ7kNvwGViUAB&_nc_oc=AdoFq5ZFzNGVL_oTn7mSx6wUSmLdjTRXzgTlYErsvjct3VZ8E9OJq5QwAY6p8gDi-z8&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=QruoEfQtGSz_QzDxkvmxKg&_nc_tpa=Q5bMBQKaUh366bTT73dyhe94g7gXEmUj4IM-EhXlDmXQPQ0ELvYE-d7WORY_hyd5L7KW6CGcrbBk7Kje6g&oh=00_AQV-5cKZ9_h007OKr5rYG93tYz62qmbR0lwMkVGD1ZjVZg&oe=6B1FD5B3"
+    },
+    "instagram": {
+      "media_id": "18116639390137035",
+      "permalink": "https://www.instagram.com/p/Dgv_en9G9TL/"
+    },
+    "story": {
+      "media_id": "18141019078567764"
+    }
+  },
+  "published_at": "2026-12-10T06:38+05:00"
 }
