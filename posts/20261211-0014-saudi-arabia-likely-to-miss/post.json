@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "$1 trillion US investment",
   "caption": "Saudi Arabia is reportedly expected to run out the clock on President Donald Trump's time in office rather than meet its $1 trillion US investment pledge.\n\nAccording to Middle East Eye, regional conflicts, a domestic liquidity crunch and Houthi attacks have heavily impacted the kingdom's economy and oil activity.\n\nExperts note that Saudi Arabia faced a 3.2 percent economic contraction in the third quarter while borrowing to finance domestic spending.\n\nAnalysts also point out that Democrats controlling Congress and post Trump political uncertainties make Riyadh unlikely to fulfill the ambitious economic pledges.\n\nDo you think Gulf nations will scale back economic deals with Washington given ongoing regional tensions? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #SaudiArabia #USInvestment #MiddleEastNews\n\n📸 muflih_alhababi / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T00:15+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/news/saudi-arabia-1-trillion-us-investment-pledge-clashes-with-war-liquidity-crunch"
   ],
-  "issue": 499
+  "issue": 499,
+  "decided_at": "2026-12-11T00:30+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
