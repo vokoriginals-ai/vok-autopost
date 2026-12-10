@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T13:06:02.196701+05:00",
-   "words": [
-    "2026",
-    "brief",
-    "daily",
-    "december",
-    "iran"
-   ],
-   "headline": "Daily News Brief | December 6"
-  },
-  {
-   "at": "2026-12-06T13:06:03.312286+05:00",
-   "words": [
-    "form",
-    "good",
-    "government",
-    "israeli",
-    "late",
-    "too"
-   ],
-   "headline": "It is not too late to form a good Israeli government"
-  },
-  {
-   "at": "2026-12-06T13:06:04.638391+05:00",
-   "words": [
-    "contest",
-    "images",
-    "photographer",
-    "shark",
-    "sharks",
-    "stunning",
-    "swimming"
-   ],
-   "headline": "Swimming with the Sharks: The most stunning images from Shark Photographer of the Year contest"
-  },
-  {
-   "at": "2026-12-06T13:06:05.624264+05:00",
-   "words": [
-    "battlespace",
-    "becomes",
-    "entire",
-    "front",
-    "power",
-    "transformative",
-    "uavs"
-   ],
-   "headline": "When the entire battlespace becomes the front: The transformative power of UAVs"
-  },
-  {
-   "at": "2026-12-06T13:06:06.778118+05:00",
-   "words": [
-    "coventry",
-    "cunha",
-    "fernandes",
-    "man",
-    "player",
-    "ratings",
-    "santos",
-    "united"
-   ],
-   "headline": "Man United player ratings v Coventry: Cunha 8, Fernandes 8, Santos 7"
-  },
-  {
-   "at": "2026-12-06T13:06:07.552722+05:00",
-   "words": [
-    "behind",
-    "burns",
-    "challenge",
-    "last",
-    "lead",
-    "lined",
-    "scheffler",
-    "share",
-    "stars",
-    "them",
-    "woods",
-    "world"
-   ],
-   "headline": "Scheffler and Burns share the World Challenge lead with stars lined up behind them and Woods in last"
-  },
-  {
-   "at": "2026-12-06T13:06:08.691112+05:00",
-   "words": [
-    "finally",
-    "man",
-    "pochettino",
-    "progress",
-    "protest",
-    "savour",
-    "united"
-   ],
-   "headline": "From protest to progress: Pochettino, Man United finally have a day to savour"
-  },
-  {
-   "at": "2026-12-06T13:06:09.558261+05:00",
-   "words": [
-    "beirut",
-    "burn",
-    "fireworks",
-    "hezbollah",
-    "launch",
-    "protests",
-    "supporters",
-    "tyres"
-   ],
-   "headline": "Hezbollah supporters launch fireworks and burn tyres in Beirut protests"
-  },
-  {
-   "at": "2026-12-06T13:06:10.427714+05:00",
-   "words": [
-    "2nd",
-    "arizona",
-    "big",
-    "clutch",
-    "free",
-    "half",
-    "hall's",
-    "john's",
-    "lift",
-    "second",
-    "throws"
-   ],
-   "headline": "Hall's big 2nd second half and clutch free throws lift No. 15 St. John's over No. 6 Arizona 64-62"
-  },
-  {
    "at": "2026-12-06T13:27:14.165379+05:00",
    "words": [
     "absorb",
@@ -18908,6 +18783,136 @@
     "uae"
    ],
    "headline": "Egypt's Nesma Airlines rebrands as flyplus and announces new UAE flights"
+  },
+  {
+   "at": "2026-12-10T13:08:46.944663+05:00",
+   "words": [
+    "37m",
+    "defends",
+    "dumping",
+    "government",
+    "help",
+    "illegal",
+    "scheme",
+    "sites",
+    "tackle",
+    "unveils",
+    "waste"
+   ],
+   "headline": "Government defends £37m scheme to help tackle illegal waste sites"
+  },
+  {
+   "at": "2026-12-10T13:08:47.880420+05:00",
+   "words": [
+    "diplomat",
+    "fluent",
+    "geopolitical",
+    "kapoor",
+    "navigated",
+    "pavan",
+    "russian",
+    "shifts",
+    "speaking",
+    "wars"
+   ],
+   "headline": "Who is Pavan Kapoor? A fluent Russian-speaking diplomat who navigated geopolitical shifts amid wars"
+  },
+  {
+   "at": "2026-12-10T13:08:48.845466+05:00",
+   "words": [
+    "advance",
+    "cloud",
+    "drones",
+    "seeding",
+    "technology",
+    "turns",
+    "uae"
+   ],
+   "headline": "UAE turns to AI and drones to advance cloud-seeding technology"
+  },
+  {
+   "at": "2026-12-10T13:08:49.967198+05:00",
+   "words": [
+    "agree",
+    "cooperation",
+    "expand",
+    "indonesia",
+    "military",
+    "qatar",
+    "training"
+   ],
+   "headline": "Qatar, Indonesia agree to expand military training cooperation"
+  },
+  {
+   "at": "2026-12-10T13:08:50.764758+05:00",
+   "words": [
+    "airport",
+    "christmas",
+    "dubai",
+    "expects",
+    "holiday",
+    "million",
+    "month",
+    "passengers",
+    "rush",
+    "seven"
+   ],
+   "headline": "Dubai airport expects seven million passengers this month in Christmas holiday rush"
+  },
+  {
+   "at": "2026-12-10T13:08:52.078560+05:00",
+   "words": [
+    "caution",
+    "dollar",
+    "fed's",
+    "firms",
+    "hawkish",
+    "hike",
+    "spurs",
+    "trader",
+    "weak",
+    "yen"
+   ],
+   "headline": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution"
+  },
+  {
+   "at": "2026-12-10T13:08:53.361325+05:00",
+   "words": [
+    "agent",
+    "fbi",
+    "lollipop",
+    "mocks",
+    "newsom",
+    "title",
+    "too",
+    "trump"
+   ],
+   "headline": "'A lollipop too?': Newsom mocks Trump over 'FBI agent' title"
+  },
+  {
+   "at": "2026-12-10T13:08:54.355517+05:00",
+   "words": [
+    "decade",
+    "decides",
+    "gulf's",
+    "integrators",
+    "models",
+    "shape",
+    "trust",
+    "wins"
+   ],
+   "headline": "'Trust decides who wins': Why integrators, not models, will shape the Gulf's AI decade"
+  },
+  {
+   "at": "2026-12-10T13:09:16.325300+05:00",
+   "words": [
+    "away",
+    "iran",
+    "nuke",
+    "ultimatum",
+    "walk"
+   ],
+   "headline": "'Walk Away...': U.S' Nuke Ultimatum to Iran"
   }
  ],
  "published": [
