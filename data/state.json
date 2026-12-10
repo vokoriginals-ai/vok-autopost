@@ -2,98 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T03:06:15.304240+05:00",
-   "words": [
-    "braathen",
-    "discipline",
-    "earns",
-    "lucas",
-    "marco",
-    "odermatt",
-    "pinheiro",
-    "race",
-    "snaps",
-    "streak",
-    "win"
-   ],
-   "headline": "Marco Odermatt earns GS win, snaps Lucas Pinheiro Braathen’s 5-race streak in discipline"
-  },
-  {
-   "at": "2026-12-07T03:06:16.448910+05:00",
-   "words": [
-    "battle",
-    "damaged",
-    "eisenkot",
-    "faces",
-    "gadi",
-    "israel",
-    "relationship",
-    "reset",
-    "uphill"
-   ],
-   "headline": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US"
-  },
-  {
-   "at": "2026-12-07T03:06:17.411581+05:00",
-   "words": [
-    "adam",
-    "arena",
-    "parsons",
-    "poisonous",
-    "political",
-    "pretty",
-    "this"
-   ],
-   "headline": "Adam Parsons: 'This is a pretty poisonous political arena'"
-  },
-  {
-   "at": "2026-12-07T03:06:18.269519+05:00",
-   "words": [
-    "accuses",
-    "cling",
-    "democracy",
-    "eisenkot",
-    "exploiting",
-    "leadership",
-    "national",
-    "outgoing",
-    "power",
-    "security",
-    "undermining"
-   ],
-   "headline": "Eisenkot accuses outgoing leadership of undermining democracy, exploiting national security to cling to power"
-  },
-  {
-   "at": "2026-12-07T03:06:19.566295+05:00",
-   "words": [
-    "army",
-    "battlefield",
-    "changes",
-    "chief",
-    "fell",
-    "losses",
-    "reinforcement",
-    "ukraine"
-   ],
-   "headline": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes"
-  },
-  {
-   "at": "2026-12-07T03:06:54.813271+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
-   "at": "2026-12-07T03:06:55.812287+05:00",
-   "words": [
-    "emerge",
-    "grief",
-    "mathematicians",
-    "must",
-    "stages"
-   ],
-   "headline": "Mathematicians must emerge from the stages of AI grief"
-  },
-  {
    "at": "2026-12-07T03:27:40.601509+05:00",
    "words": [
     "corum",
@@ -17540,6 +17448,142 @@
     "you"
    ],
    "headline": "What Kind of Man Do You Become When You Get the Power? (Miketz)"
+  },
+  {
+   "at": "2026-12-11T03:10:30.572871+05:00",
+   "words": [
+    "american",
+    "dies",
+    "don",
+    "eulogy",
+    "masterpiece",
+    "mclean",
+    "pie",
+    "singer",
+    "wrote"
+   ],
+   "headline": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81"
+  },
+  {
+   "at": "2026-12-11T03:10:56.461597+05:00",
+   "words": [
+    "africa",
+    "angola",
+    "candidate",
+    "cattle",
+    "cows",
+    "election",
+    "fee",
+    "firstpost",
+    "interior",
+    "minister",
+    "names",
+    "offers",
+    "party",
+    "pay",
+    "presidential",
+    "ruling",
+    "south",
+    "sudan"
+   ],
+   "headline": "Angola ruling party names interior minister as candidate for presidential election"
+  },
+  {
+   "at": "2026-12-11T03:11:34.003007+05:00",
+   "words": [
+    "arab",
+    "change",
+    "citizens",
+    "historic",
+    "joint",
+    "leader",
+    "led",
+    "list",
+    "made",
+    "palestinian",
+    "possible",
+    "vote"
+   ],
+   "headline": "Palestinian-led Joint List leader says historic vote by 'Arab citizens' made change possible"
+  },
+  {
+   "at": "2026-12-11T03:13:27.048103+05:00",
+   "words": [
+    "divided",
+    "isolated",
+    "israel",
+    "leaves",
+    "netanyahu",
+    "powerful"
+   ],
+   "headline": "Netanyahu leaves an Israel more powerful, more isolated and more divided"
+  },
+  {
+   "at": "2026-12-11T03:14:02.941304+05:00",
+   "words": [
+    "chanukah",
+    "comes",
+    "ein",
+    "elections",
+    "lesson",
+    "milvado",
+    "three",
+    "war",
+    "won",
+    "words"
+   ],
+   "headline": "After the Elections, What Comes First? A Lesson from Chanukah"
+  },
+  {
+   "at": "2026-12-11T03:14:12.094525+05:00",
+   "words": [
+    "house",
+    "people",
+    "standing",
+    "uniform"
+   ],
+   "headline": "Standing in Uniform at the People’s House"
+  },
+  {
+   "at": "2026-12-11T03:14:23.337267+05:00",
+   "words": [
+    "business",
+    "economy",
+    "era",
+    "israel's",
+    "netanyahu",
+    "poised",
+    "post"
+   ],
+   "headline": "Business - Israel's economy poised for post-Netanyahu era"
+  },
+  {
+   "at": "2026-12-11T03:15:04.007462+05:00",
+   "words": [
+    "confirms",
+    "decision",
+    "exit",
+    "future",
+    "lebanon",
+    "peacekeepers",
+    "proposal",
+    "puts",
+    "support"
+   ],
+   "headline": "UN proposal confirms exit of Lebanon peacekeepers, puts off decision on future support"
+  },
+  {
+   "at": "2026-12-11T03:15:41.943970+05:00",
+   "words": [
+    "abroad",
+    "britain",
+    "hiring",
+    "lower",
+    "rules",
+    "skilled",
+    "tightens"
+   ],
+   "headline": "Britain tightens rules for lower-skilled hiring from abroad"
   }
  ],
  "published": [
