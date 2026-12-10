@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "1.7 million passengers",
   "caption": "⚠️ A massive data breach has hit one of the world's busiest travel hubs.\n\nAccording to BBC and Reuters, the personal data of about 1.7 million passengers who passed through Singapore's Changi Airport was stolen in a recent hack.\n\nOfficials stated that the breach involved unauthorized access to a cloud based computing environment hosting support systems, exposing flight booking details and passport information.\n\nAirport authorities are now warning affected travellers to remain vigilant against potential scam calls, phishing emails, and identity fraud attempts.\n\nOfficials confirmed that no credit card numbers, banking details, or critical airport operations were affected by the security incident.\n\nAre you worried about your travel data being secure online? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Singapore #ChangiAirport #CyberSecurity\n\n📸 Larry D. Moore / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T01:14+05:00",
@@ -42,5 +42,7 @@
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR0I0MGFObHpyOFB5aWNMY0pEZTVlUGVSQ2F5eElab0VSblJlaUd2WU9CUTlYRTlCUGpyUTVBdzcwN3RMcGF5UEZkWnlQNzhwcDNMYVZwMEVJNDNHczhzalZNRXVjNzhMWEY5dDVvVk1QeVZONzB3V3lISm8wU0ZHN3JVcDlaRHhXSng3c3ZVbGFwM0Z3UUc0T3lHNUhtelR6MW1TSU5wRjhFRnBtbl9waUZyaFlkSzlJZWcwYVBSSXhOVlI4ZHNJekZVbXhGT2dsTVE?oc=5",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaHFXU2VnVm5sYXNnU2ZESy1BTnVPWnNYdUY1UHBpVDh0ZW85NEFtempxYWkyUHR3cVRmZE5HOW5ySVota1hYUnV6dlhVd2pQd2d5R1VvS3RYa1JIb0x0WTRlSUFHMURrRGQ4cVNxS2FDY2ktODRTeWNCb1JEQkozZ1RQV2xzNk9LaHp1VWxKRXh5WGNzbi0xVE10QUJud0hJUnQtY2lKeU1NenJydXprWDM4QldLZjl5QlNvYW92c3o3dmlaNTk5Q0xwbkpJaW5CWUJsLW80YVEyT2tDVHh0cWxB0gHiAUFVX3lxTE1ocVdTZWdWbmxhc2dTZkRLLUFOdU9ac1h1RjVQcGlUOHRlbzk0QW16anFhaTJQdHdxVGZkTkc5bnJJWi1rWFhSdXp2WFV3alB3Z3lHVW9LdFhrUkhvTHRZNGVJQUcxRGtEZDhxU3FLYUNjaS04NFN5Y0JvUkRCSjNnVFBXbHM2T0toenVVbEpFeHlYY3NuLTFUTXRBQm53SElSdC1jaUp5TU16cnJ1emtYMzhCV0tmOXlCU29hb3Zzejd2aVo1OTlDTHBuSklpbkJZQmwtbzRhUTJPa0NUeHRxbEE?oc=5"
   ],
-  "issue": 500
+  "issue": 500,
+  "decided_at": "2026-12-11T01:31+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
