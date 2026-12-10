@@ -2,86 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T06:48:09.216986+05:00",
-   "words": [
-    "beloved",
-    "brought",
-    "fiona",
-    "hippo",
-    "joy",
-    "memorial",
-    "millions",
-    "remembered",
-    "she"
-   ],
-   "headline": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions"
-  },
-  {
-   "at": "2026-12-06T06:48:13.692966+05:00",
-   "words": [
-    "air",
-    "bullets",
-    "correspondent",
-    "mayadeen",
-    "rubber",
-    "struck"
-   ],
-   "headline": "Al Mayadeen correspondent struck by rubber bullets live on air"
-  },
-  {
-   "at": "2026-12-06T06:48:15.299679+05:00",
-   "words": [
-    "anthropic",
-    "data",
-    "found",
-    "models",
-    "online",
-    "openai",
-    "protected",
-    "some",
-    "ways",
-    "weaknesses"
-   ],
-   "headline": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
-  },
-  {
-   "at": "2026-12-06T06:48:16.419320+05:00",
-   "words": [
-    "boats",
-    "cuba",
-    "fuel",
-    "grounds",
-    "patrol",
-    "poaching",
-    "shortage",
-    "spikes",
-    "turtle"
-   ],
-   "headline": "Cuba turtle-poaching spikes as fuel shortage grounds patrol boats"
-  },
-  {
-   "at": "2026-12-06T06:48:17.494379+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-12-06T06:48:18.675200+05:00",
-   "words": [
-    "arabia",
-    "battles",
-    "economy",
-    "financial",
-    "hit",
-    "houthis",
-    "oil",
-    "saudi",
-    "targets"
-   ],
-   "headline": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets"
-  },
-  {
    "at": "2026-12-06T07:09:13.223667+05:00",
    "words": [
     "bodies",
@@ -20706,7 +20626,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-10T07:03:49.599344+05:00",
+ "drip_until": "2026-12-10T07:09:00.948420+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
