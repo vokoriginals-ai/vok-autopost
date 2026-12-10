@@ -2,90 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T08:55:13.648031+05:00",
-   "words": [
-    "acting",
-    "finance",
-    "luxon",
-    "minister",
-    "prime",
-    "zealand"
-   ],
-   "headline": "New Zealand acting Prime Minister Luxon to be acting finance minister"
-  },
-  {
-   "at": "2026-12-06T08:55:14.686712+05:00",
-   "words": [
-    "changes",
-    "court",
-    "doctors",
-    "govt",
-    "indian",
-    "nhs",
-    "rules",
-    "take",
-    "training"
-   ],
-   "headline": "Indian doctors take UK govt to court after it changes NHS training rules"
-  },
-  {
-   "at": "2026-12-06T08:55:15.727772+05:00",
-   "words": [
-    "arrest",
-    "back",
-    "bolsonaro",
-    "brazil's",
-    "house",
-    "lula",
-    "surgery"
-   ],
-   "headline": "Brazil's Lula has surgery, Bolsonaro back to house arrest"
-  },
-  {
-   "at": "2026-12-06T08:55:16.732349+05:00",
-   "words": [
-    "000",
-    "abu",
-    "dhabi",
-    "emirati",
-    "meet",
-    "private",
-    "schools",
-    "step",
-    "target",
-    "teachers",
-    "training"
-   ],
-   "headline": "Abu Dhabi private schools step up training to meet target of 2,000 Emirati teachers"
-  },
-  {
-   "at": "2026-12-06T08:55:18.153513+05:00",
-   "words": [
-    "attach",
-    "attacks",
-    "colonel",
-    "croatia",
-    "europe",
-    "expels",
-    "irgc",
-    "military",
-    "plotted",
-    "reportedly",
-    "served"
-   ],
-   "headline": "Croatia reportedly expels IRGC colonel who served as military attaché and plotted attacks in Europe"
-  },
-  {
-   "at": "2026-12-06T08:55:19.193146+05:00",
-   "words": [
-    "attacks",
-    "nothing",
-    "suicide",
-    "today's"
-   ],
-   "headline": "We have nothing to do with today's suicide attacks"
-  },
-  {
    "at": "2026-12-06T09:06:33.394280+05:00",
    "words": [
     "explainers",
@@ -19058,6 +18974,94 @@
     "solve"
    ],
    "headline": "GCHQ's Christmas challenge - solve the puzzles set by its secret codebreakers"
+  },
+  {
+   "at": "2026-12-10T09:02:00.001229+05:00",
+   "words": [
+    "claims",
+    "detect",
+    "dubai",
+    "health",
+    "insurance",
+    "pilot",
+    "project",
+    "suspicious",
+    "unusual",
+    "uses"
+   ],
+   "headline": "How Dubai uses AI to detect suspicious health insurance claims"
+  },
+  {
+   "at": "2026-12-10T09:02:12.018120+05:00",
+   "words": [
+    "bomb",
+    "calls",
+    "mosques",
+    "mount",
+    "probe",
+    "series",
+    "threats"
+   ],
+   "headline": "Calls mount for probe into series of bomb threats against mosques in US"
+  },
+  {
+   "at": "2026-12-10T09:02:42.504403+05:00",
+   "words": [
+    "defence",
+    "drones",
+    "ever",
+    "expo",
+    "grown",
+    "home",
+    "largest",
+    "showcases",
+    "vietnam",
+    "weapons"
+   ],
+   "headline": "Vietnam showcases home-grown weapons, drones at largest-ever defence expo"
+  },
+  {
+   "at": "2026-12-10T09:03:34.010889+05:00",
+   "words": [
+    "aged",
+    "approves",
+    "changing",
+    "gene",
+    "life",
+    "older",
+    "patients",
+    "therapy",
+    "two",
+    "uae"
+   ],
+   "headline": "UAE approves life-changing gene therapy for patients aged two and older"
+  },
+  {
+   "at": "2026-12-10T09:03:34.960568+05:00",
+   "words": [
+    "change",
+    "cusp",
+    "democrats",
+    "generational",
+    "leaders",
+    "make",
+    "pelosi",
+    "schumer",
+    "way"
+   ],
+   "headline": "Democrats are on the cusp of generational change as Schumer, Pelosi make way for new leaders"
+  },
+  {
+   "at": "2026-12-10T09:03:36.336797+05:00",
+   "words": [
+    "across",
+    "adoption",
+    "advances",
+    "banking",
+    "dib",
+    "operations"
+   ],
+   "headline": "DIB advances AI adoption across banking operations"
   }
  ],
  "published": [
@@ -20803,7 +20807,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-10T09:11:37.646380+05:00",
+ "drip_until": "2026-12-10T09:19:02.164757+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
