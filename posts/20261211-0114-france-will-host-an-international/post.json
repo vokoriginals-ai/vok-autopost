@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "air defense coalition",
   "caption": "France is stepping up its support for Ukraine with a major international meeting. 🇫🇷\n\nFrench President Emmanuel Macron announced that Paris will host a meeting of the Ukraine air defense coalition on Wednesday according to Reuters and Anadolu.\n\nThe gathering aims to bolster air defense capabilities for Ukraine amid ongoing conflict and international diplomatic efforts.\n\nWhat more should global powers do to support Ukraine right now? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ukraine #France #Macron\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T01:14+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 501,
   "decided_at": "2026-12-11T01:31+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187383060988633",
+      "post_id": "790959357430859_122187383090988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187383060988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/934357957_122187383066988633_1374503658934109885_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFgv6oSC5nnFuk4-uoUMQa1lET9bi1d0JWURP1uLV3QlSK1dWj_yZFXcsvteZOQwwO9s9un6tvMUygkVQec4SXy&_nc_ohc=-wlXQA82MlUQ7kNvwHRR1js&_nc_oc=Ado_m2yCqcJ4ELT-8b7OAJWCKjkLJL0YPeegESmk8RGh9Nz11MsYE1b6iakvztOia58&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=eT9cnqdsj28ee7l51Sum-g&_nc_tpa=Q5bMBQKPRJdUeoUOXrTtlq9OaCzu9l8XmGTjsqLYAubfgE-Ez6q1H8HWARqNtKD9cOWBRnriCuMjpfDx5g&oh=00_AQUbypDBYLPmN_HxUWxM-_1pDTrI3apGK1hW-BpxTYiqiw&oe=6B20F8A7"
+    },
+    "instagram": {
+      "media_id": "17944698936396009",
+      "permalink": "https://www.instagram.com/p/DgyLNMvCc1K/"
+    },
+    "story": {
+      "media_id": "18503006914105294"
+    }
+  },
+  "published_at": "2026-12-11T02:59+05:00"
 }
