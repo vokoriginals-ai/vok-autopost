@@ -2,97 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T07:09:13.223667+05:00",
-   "words": [
-    "bodies",
-    "border",
-    "carrying",
-    "explosives",
-    "found",
-    "gunmen",
-    "idf",
-    "killed",
-    "neared",
-    "rifles",
-    "rpg",
-    "rpgs",
-    "six",
-    "syria"
-   ],
-   "headline": "IDF says six gunmen killed in Syria were carrying rifles, explosives and RPGs"
-  },
-  {
-   "at": "2026-12-06T07:09:14.127241+05:00",
-   "words": [
-    "armistice",
-    "between",
-    "blogs",
-    "hanukkah",
-    "rededication"
-   ],
-   "headline": "The Blogs: Hanukkah: Between Armistice and Rededication"
-  },
-  {
-   "at": "2026-12-06T07:09:15.695368+05:00",
-   "words": [
-    "cell",
-    "daesh",
-    "daraa",
-    "extremists",
-    "forces",
-    "killed",
-    "leader",
-    "pursue",
-    "security",
-    "syrian"
-   ],
-   "headline": "Daesh cell leader in Daraa killed as Syrian security forces pursue extremists"
-  },
-  {
-   "at": "2026-12-06T07:09:37.867214+05:00",
-   "words": [
-    "american",
-    "asked",
-    "hakavod",
-    "idf",
-    "jews",
-    "kol",
-    "soldiers",
-    "tzahal"
-   ],
-   "headline": "Kol HaKavod L’Tzahal: What IDF Soldiers Asked of American Jews"
-  },
-  {
-   "at": "2026-12-06T07:09:39.245496+05:00",
-   "words": [
-    "all",
-    "come",
-    "crown",
-    "dubai",
-    "hamdan",
-    "made",
-    "meet",
-    "prince",
-    "sheikh",
-    "true",
-    "wanted",
-    "wish"
-   ],
-   "headline": "All he wanted was to meet Sheikh Hamdan, and Dubai Crown Prince made his wish come true"
-  },
-  {
-   "at": "2026-12-06T07:09:40.450634+05:00",
-   "words": [
-    "become",
-    "guests",
-    "hosts",
-    "making",
-    "reciprocal",
-    "solidarity"
-   ],
-   "headline": "When the Guests Become the Hosts: Making Solidarity Reciprocal"
-  },
-  {
    "at": "2026-12-06T07:30:49.864096+05:00",
    "words": [
     "2023",
@@ -20715,7 +20624,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-10T07:24:51.436846+05:00",
+ "drip_until": "2026-12-10T07:30:03.500046+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
