@@ -2,84 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T18:15:29.233295+05:00",
-   "words": [
-    "chemical",
-    "drones",
-    "factory",
-    "missiles",
-    "oblast",
-    "plant",
-    "region",
-    "reportedly",
-    "russia's",
-    "russian",
-    "strike",
-    "target",
-    "tver",
-    "ukrainian"
-   ],
-   "headline": "Ukrainian drones strike factory in Russia's Tver region"
-  },
-  {
-   "at": "2026-12-06T18:15:30.061863+05:00",
-   "words": [
-    "abu",
-    "alex",
-    "connection",
-    "dhabi",
-    "dunne",
-    "east",
-    "extra",
-    "hadjar's",
-    "history",
-    "ireland's",
-    "irish",
-    "isack",
-    "maiden",
-    "makes",
-    "middle",
-    "motorsport",
-    "pole",
-    "special",
-    "takes",
-    "title"
-   ],
-   "headline": "Alex Dunne makes Irish motorsport history in Abu Dhabi"
-  },
-  {
-   "at": "2026-12-06T18:15:31.194461+05:00",
-   "words": [
-    "continued",
-    "dar",
-    "dpm",
-    "framework",
-    "german",
-    "gsp",
-    "pakistan's",
-    "seeks",
-    "status",
-    "support"
-   ],
-   "headline": "DPM Dar seeks continued German support for Pakistan's GSP+ status under new EU framework"
-  },
-  {
-   "at": "2026-12-06T18:15:32.776025+05:00",
-   "words": [
-    "1st",
-    "alerts",
-    "all",
-    "bangladesh",
-    "case",
-    "confirmed",
-    "health",
-    "issues",
-    "mpox",
-    "ports"
-   ],
-   "headline": "Bangladesh issues health alerts at all ports after 1st mpox case confirmed"
-  },
-  {
    "at": "2026-12-06T18:16:03.204847+05:00",
    "words": [
     "best",
@@ -20889,7 +20811,7 @@
    "page": "library:putin.png"
   }
  ],
- "drip_until": "2026-12-10T18:30:22.558274+05:00",
+ "drip_until": "2026-12-10T18:35:33.318695+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
