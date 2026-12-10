@@ -2,92 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T05:37:13.001426+05:00",
-   "words": [
-    "army",
-    "bank",
-    "beit",
-    "fajar",
-    "forces",
-    "israeli",
-    "kill",
-    "kills",
-    "palestinian",
-    "raid",
-    "teen",
-    "teenager",
-    "west"
-   ],
-   "headline": "Israeli army kills Palestinian teen during West Bank raid"
-  },
-  {
-   "at": "2026-12-06T05:37:13.916560+05:00",
-   "words": [
-    "boost",
-    "chief",
-    "defense",
-    "massive",
-    "pentagon",
-    "presses",
-    "spending"
-   ],
-   "headline": "US defense chief presses for massive Pentagon spending boost"
-  },
-  {
-   "at": "2026-12-06T05:37:15.118520+05:00",
-   "words": [
-    "basilica",
-    "convoy",
-    "machado",
-    "pelted",
-    "pilgrimage",
-    "stone",
-    "venezuela"
-   ],
-   "headline": "Stone pelted at Machado convoy during Venezuela pilgrimage to basilica"
-  },
-  {
-   "at": "2026-12-06T05:37:16.060832+05:00",
-   "words": [
-    "beckford",
-    "bowling",
-    "ends",
-    "game",
-    "green",
-    "michigan's",
-    "points",
-    "streak",
-    "tristan",
-    "western",
-    "win"
-   ],
-   "headline": "Tristan Beckford has 23 points and Bowling Green ends Western Michigan's 7-game win streak, 84-64"
-  },
-  {
-   "at": "2026-12-06T05:37:17.109135+05:00",
-   "words": [
-    "abdul",
-    "agrees",
-    "book",
-    "deal",
-    "incoming",
-    "michigan",
-    "sayed",
-    "senator"
-   ],
-   "headline": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal"
-  },
-  {
-   "at": "2026-12-06T05:37:18.074544+05:00",
-   "words": [
-    "apprentice",
-    "lesson",
-    "safety",
-    "sorcerer"
-   ],
-   "headline": "The Sorcerer’s Apprentice: A Lesson in AI Safety"
-  },
-  {
    "at": "2026-12-06T05:58:13.491178+05:00",
    "words": [
     "deepens",
@@ -20810,7 +20724,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building,_sunset.JPG"
   }
  ],
- "drip_until": "2026-12-10T05:54:07.325798+05:00",
+ "drip_until": "2026-12-10T05:59:59.743753+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
