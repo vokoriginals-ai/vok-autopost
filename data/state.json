@@ -2,127 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T20:47:59.027706+05:00",
-   "words": [
-    "100th",
-    "barca",
-    "celta",
-    "goal",
-    "raphinha",
-    "scores",
-    "victory",
-    "vigo"
-   ],
-   "headline": "Raphinha scores his 100th Barca goal in 4-1 victory over Celta Vigo"
-  },
-  {
-   "at": "2026-12-06T20:48:01.277047+05:00",
-   "words": [
-    "democrats",
-    "gulf",
-    "iran",
-    "let",
-    "lifting",
-    "mediators",
-    "pressure",
-    "think",
-    "urge"
-   ],
-   "headline": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting"
-  },
-  {
-   "at": "2026-12-06T20:48:04.793918+05:00",
-   "words": [
-    "agents",
-    "app",
-    "apple",
-    "apps",
-    "bundle",
-    "explores",
-    "model",
-    "store"
-   ],
-   "headline": "Apple explores new App Store model that could bundle AI agents with apps: Report"
-  },
-  {
-   "at": "2026-12-06T20:48:07.059942+05:00",
-   "words": [
-    "army",
-    "attends",
-    "kyiv",
-    "ukraine",
-    "zelenskyy"
-   ],
-   "headline": "Zelenskyy attends Ukraine’s Army Day in Kyiv"
-  },
-  {
-   "at": "2026-12-06T20:48:08.623697+05:00",
-   "words": [
-    "baltic",
-    "deeper",
-    "defence",
-    "estonia",
-    "gulf",
-    "leads",
-    "nordic",
-    "operation",
-    "push"
-   ],
-   "headline": "Estonia leads Nordic-Baltic push for deeper defence co-operation with Gulf"
-  },
-  {
-   "at": "2026-12-06T20:48:11.866942+05:00",
-   "words": [
-    "archaeological",
-    "complex",
-    "finds",
-    "hanukkah",
-    "history",
-    "illuminates",
-    "trio"
-   ],
-   "headline": "Trio of new archaeological finds illuminates Hanukkah’s complex history"
-  },
-  {
-   "at": "2026-12-06T20:48:14.649885+05:00",
-   "words": [
-    "change",
-    "russia",
-    "tactics",
-    "ukraine's",
-    "urges",
-    "zelenskiy"
-   ],
-   "headline": "Ukraine's Zelenskiy urges US to change tactics on Russia"
-  },
-  {
-   "at": "2026-12-06T20:48:15.678420+05:00",
-   "words": [
-    "age",
-    "antisemitism",
-    "blogs",
-    "writing"
-   ],
-   "headline": "The Blogs: Writing in an Age of Antisemitism"
-  },
-  {
-   "at": "2026-12-06T20:48:17.220381+05:00",
-   "words": [
-    "claude",
-    "code",
-    "company",
-    "copy",
-    "cto",
-    "float's",
-    "helped",
-    "leaving",
-    "source",
-    "trace",
-    "without"
-   ],
-   "headline": "How Claude helped Float's ex-CTO copy years of company source code without leaving a trace: Report"
-  },
-  {
    "at": "2026-12-06T21:09:47.634646+05:00",
    "words": [
     "bilateral",
@@ -18753,10 +18632,124 @@
     "washington"
    ],
    "headline": "President Trump visits FBI Academy near Washington DC"
+  },
+  {
+   "at": "2026-12-10T20:52:24.800835+05:00",
+   "words": [
+    "badly",
+    "centcom",
+    "chief",
+    "commander",
+    "extreme",
+    "fall",
+    "got",
+    "iran",
+    "israel",
+    "message",
+    "more",
+    "needed",
+    "note",
+    "nyt",
+    "planning",
+    "predicted",
+    "pushed",
+    "regime",
+    "required",
+    "rigorous",
+    "secret",
+    "shows",
+    "top",
+    "war",
+    "warned",
+    "wrong"
+   ],
+   "headline": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong"
+  },
+  {
+   "at": "2026-12-10T20:53:16.123460+05:00",
+   "words": [
+    "backs",
+    "cabinet",
+    "conversations",
+    "eisenkot",
+    "excellent",
+    "gadi",
+    "great",
+    "him",
+    "incoming",
+    "israel's",
+    "israeli",
+    "job",
+    "ministers",
+    "next",
+    "numerous",
+    "security",
+    "slates",
+    "trump",
+    "unveils"
+   ],
+   "headline": "Trump backs Gadi Eisenkot as Israel's next PM, says he will do an 'excellent' job"
+  },
+  {
+   "at": "2026-12-10T20:53:50.908763+05:00",
+   "words": [
+    "allowing",
+    "allows",
+    "case",
+    "charge",
+    "claims",
+    "declines",
+    "double",
+    "drop",
+    "faces",
+    "jeopardy",
+    "judge",
+    "luigi",
+    "mangione",
+    "murder",
+    "proceed",
+    "rejects",
+    "state",
+    "york"
+   ],
+   "headline": "New York judge allows murder case against Luigi Mangione to proceed"
+  },
+  {
+   "at": "2026-12-10T20:54:35.980302+05:00",
+   "words": [
+    "assisted",
+    "attack",
+    "concerns",
+    "cybersecurity",
+    "election",
+    "greece",
+    "major",
+    "raised",
+    "tightens"
+   ],
+   "headline": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year"
+  },
+  {
+   "at": "2026-12-10T20:54:37.659319+05:00",
+   "words": [
+    "again",
+    "dark",
+    "gilgamesh",
+    "iraq",
+    "lit",
+    "museum",
+    "national",
+    "nearly",
+    "recovered",
+    "reopens",
+    "tablet",
+    "treasures",
+    "two"
+   ],
+   "headline": "Iraq’s national museum reopens with recovered Gilgamesh tablet"
   }
  ],
  "published": [
-  "2026-12-06T20:53+05:00",
   "2026-12-06T21:53+05:00",
   "2026-12-06T22:04+05:00",
   "2026-12-06T23:05+05:00",
@@ -20554,6 +20547,10 @@
   {
    "at": "2026-12-10T19:40:26.880838+05:00",
    "page": "https://pixabay.com/photos/street-buildings-town-road-5950957/"
+  },
+  {
+   "at": "2026-12-10T20:55:04.462290+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Carved_ivory_panel_showing_Egyptianized_scene._From_Nimrud,_Iraq._Iraq_Museum,_Baghdad.jpg"
   }
  ],
  "drip_until": "2026-12-10T21:06:37.877306+05:00",
