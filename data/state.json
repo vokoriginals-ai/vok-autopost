@@ -2,122 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T16:42:08.614297+05:00",
-   "words": [
-    "baltic",
-    "beyond",
-    "matters",
-    "mediterranean",
-    "navy",
-    "shores",
-    "turkiye"
-   ],
-   "headline": "From the Baltic to the Mediterranean: Why Turkiye’s navy matters beyond her shores"
-  },
-  {
-   "at": "2026-12-06T16:42:09.940537+05:00",
-   "words": [
-    "cyprus",
-    "elections",
-    "local",
-    "northern",
-    "parliamentary",
-    "republic",
-    "turkish",
-    "votes"
-   ],
-   "headline": "Turkish Republic of Northern Cyprus votes in parliamentary, local elections"
-  },
-  {
-   "at": "2026-12-06T16:42:12.002579+05:00",
-   "words": [
-    "000",
-    "871",
-    "another",
-    "arabia",
-    "arrests",
-    "deports",
-    "expats",
-    "nearly",
-    "saudi"
-   ],
-   "headline": "Saudi Arabia deports nearly 10,000 expats in a week, arrests another 8,871"
-  },
-  {
-   "at": "2026-12-06T16:42:13.010307+05:00",
-   "words": [
-    "chanukah",
-    "israel",
-    "mamdani",
-    "miracle",
-    "reliving",
-    "york"
-   ],
-   "headline": "The Miracle of Chanukah in Mamdani’s New York"
-  },
-  {
-   "at": "2026-12-06T16:42:14.081099+05:00",
-   "words": [
-    "businesses",
-    "israeli",
-    "needs",
-    "number",
-    "source"
-   ],
-   "headline": "For Israeli Businesses, an AI Number Needs a Source"
-  },
-  {
-   "at": "2026-12-06T16:42:14.977573+05:00",
-   "words": [
-    "boy",
-    "burna",
-    "career",
-    "inspired",
-    "kulthum",
-    "music",
-    "n'dour",
-    "umm",
-    "youssou"
-   ],
-   "headline": "From Umm Kulthum to Burna Boy: Youssou N'Dour on the music that has inspired his career"
-  },
-  {
-   "at": "2026-12-06T16:42:16.052546+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-12-06T16:42:17.557609+05:00",
-   "words": [
-    "color",
-    "fatigue",
-    "feel",
-    "name",
-    "people",
-    "race",
-    "relations",
-    "there"
-   ],
-   "headline": "There is a name for the fatigue people of color feel over race relations in the US"
-  },
-  {
-   "at": "2026-12-06T16:42:19.224281+05:00",
-   "words": [
-    "attack",
-    "condemns",
-    "deadly",
-    "diq",
-    "mine",
-    "pakistan's",
-    "reko",
-    "rkiye",
-    "terrorist"
-   ],
-   "headline": "Türkiye condemns deadly terrorist attack on Pakistan's Reko Diq mine"
-  },
-  {
    "at": "2026-12-06T17:03:20.751202+05:00",
    "words": [
     "belgian",
@@ -19162,6 +19046,70 @@
     "regulatory"
    ],
    "headline": "Meta loses fight in EU data dispute, court confirms EU regulatory power"
+  },
+  {
+   "at": "2026-12-10T16:46:22.614728+05:00",
+   "words": [
+    "among",
+    "aptopix",
+    "attacks",
+    "batters",
+    "building",
+    "child",
+    "collapse",
+    "commanders",
+    "enclave",
+    "gaza",
+    "hamas",
+    "hits",
+    "idf",
+    "israel",
+    "israeli",
+    "kill",
+    "killed",
+    "kills",
+    "palestinians",
+    "shafaq",
+    "storm",
+    "strikes",
+    "three",
+    "two",
+    "winter"
+   ],
+   "headline": "APTOPIX Israel Palestinians Gaza"
+  },
+  {
+   "at": "2026-12-10T16:47:20.371152+05:00",
+   "words": [
+    "2026",
+    "athletes",
+    "breaks",
+    "global",
+    "globally",
+    "google's",
+    "googled",
+    "india",
+    "personality",
+    "ranks",
+    "searched",
+    "sooryavanshi",
+    "sportspersons",
+    "top",
+    "vaibhav"
+   ],
+   "headline": "Vaibhav Sooryavanshi ranks as India’s most-googled personality; breaks into top 10 athletes globally"
+  },
+  {
+   "at": "2026-12-10T16:47:21.712581+05:00",
+   "words": [
+    "171",
+    "abuse",
+    "bangladesh",
+    "libya",
+    "nationals",
+    "repatriates"
+   ],
+   "headline": "Bangladesh repatriates 171 nationals from Libya amid abuse reports"
   }
  ],
  "published": [
@@ -20947,6 +20895,10 @@
   {
    "at": "2026-12-10T16:24:49.348266+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Man_reads_on_Greenwich%27s_drought-stricken_parkland_(55497410055).jpg"
+  },
+  {
+   "at": "2026-12-10T16:47:36.148250+05:00",
+   "page": "https://pixabay.com/photos/airplane-plane-aircraft-airport-7721277/"
   }
  ],
  "drip_until": "2026-12-10T17:01:00.481252+05:00",
