@@ -2,133 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T15:36:31.241228+05:00",
-   "words": [
-    "drones",
-    "dubai",
-    "dubai's",
-    "hatta",
-    "hiker",
-    "losing",
-    "mountains",
-    "police",
-    "rescue",
-    "rescued",
-    "stranded",
-    "using",
-    "way"
-   ],
-   "headline": "Hiker rescued after losing his way in Dubai's Hatta Mountains"
-  },
-  {
-   "at": "2026-12-06T15:36:32.739041+05:00",
-   "words": [
-    "1921",
-    "beijing",
-    "breaking",
-    "climbs",
-    "december",
-    "heat",
-    "hits",
-    "record",
-    "set",
-    "shanghai",
-    "shatters",
-    "snowstorm",
-    "temperature"
-   ],
-   "headline": "Shanghai heat shatters December record as snowstorm hits Beijing"
-  },
-  {
-   "at": "2026-12-06T15:37:00.076762+05:00",
-   "words": [
-    "air",
-    "births",
-    "deformities",
-    "delhi",
-    "newborn",
-    "premature",
-    "toxic",
-    "victims"
-   ],
-   "headline": "Premature births, deformities: The newborn victims of New Delhi’s toxic air"
-  },
-  {
-   "at": "2026-12-06T15:37:01.002768+05:00",
-   "words": [
-    "american",
-    "latin"
-   ],
-   "headline": "Latin American News | Latest Latin American News"
-  },
-  {
-   "at": "2026-12-06T15:37:04.763423+05:00",
-   "words": [
-    "best",
-    "december",
-    "gaza",
-    "parade",
-    "photos",
-    "rainbow",
-    "venezuela"
-   ],
-   "headline": "Best photos of December 6: Rainbow over Gaza to parade in Venezuela"
-  },
-  {
-   "at": "2026-12-06T15:37:09.934434+05:00",
-   "words": [
-    "casualties",
-    "estimates",
-    "russia",
-    "war",
-    "zelenskyy"
-   ],
-   "headline": "Zelenskyy says Russia estimates war casualties at 1.7M"
-  },
-  {
-   "at": "2026-12-06T15:37:10.958418+05:00",
-   "words": [
-    "2028",
-    "chuck",
-    "nyt",
-    "retire",
-    "schumer",
-    "senator"
-   ],
-   "headline": "Senator Chuck Schumer to retire in 2028, NYT reports"
-  },
-  {
-   "at": "2026-12-06T15:37:33.518788+05:00",
-   "words": [
-    "american",
-    "bigger",
-    "city",
-    "dubai",
-    "ever",
-    "hospital",
-    "medical",
-    "rising",
-    "thinking"
-   ],
-   "headline": "A new Medical City is rising in Dubai — American Hospital Dubai is thinking bigger than ever"
-  },
-  {
-   "at": "2026-12-06T15:37:34.870566+05:00",
-   "words": [
-    "000",
-    "fines",
-    "jail",
-    "law",
-    "offences",
-    "qatar",
-    "riyals",
-    "serious",
-    "three",
-    "traffic"
-   ],
-   "headline": "Qatar’s new traffic law: Up to 50,000 riyals in fines, three years in jail for serious offences"
-  },
-  {
    "at": "2026-12-06T16:19:53.350037+05:00",
    "words": [
     "advice",
@@ -19010,6 +18883,65 @@
     "worsening"
    ],
    "headline": "UN agencies condemn attacks on commercial vessels, warn of worsening conditions for seafarers"
+  },
+  {
+   "at": "2026-12-10T15:41:46.504765+05:00",
+   "words": [
+    "disease",
+    "eradicate",
+    "guinea",
+    "help",
+    "million",
+    "pledges",
+    "uae",
+    "worm"
+   ],
+   "headline": "UAE pledges $13 million to help eradicate Guinea worm disease"
+  },
+  {
+   "at": "2026-12-10T15:41:47.374785+05:00",
+   "words": [
+    "beijing",
+    "bill",
+    "chinese",
+    "countries",
+    "models",
+    "other",
+    "seeking",
+    "slams",
+    "suppress",
+    "track",
+    "users"
+   ],
+   "headline": "'Suppress other countries': Beijing slams US bill seeking to track users of Chinese AI models"
+  },
+  {
+   "at": "2026-12-10T15:41:48.799269+05:00",
+   "words": [
+    "250",
+    "billion",
+    "deepseek",
+    "eyes",
+    "february",
+    "filing",
+    "ipo",
+    "targets",
+    "valuation"
+   ],
+   "headline": "DeepSeek eyes $250 billion IPO valuation, targets February filing"
+  },
+  {
+   "at": "2026-12-10T15:41:50.584791+05:00",
+   "words": [
+    "bodies",
+    "crocodiles",
+    "drug",
+    "ecuadorean",
+    "fed",
+    "gang",
+    "officials"
+   ],
+   "headline": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials"
   }
  ],
  "published": [
@@ -20783,6 +20715,10 @@
   {
    "at": "2026-12-10T15:19:23.702999+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:2026_Capitol_Christmas_Tree_with_Lights_(55687806591).jpg"
+  },
+  {
+   "at": "2026-12-10T15:42:25.030398+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:22nd_MEU_(SOC)_-_Raid_with_Ecuadorian_Marines_(9681644).jpg"
   }
  ],
  "drip_until": "2026-12-10T15:56:01.863824+05:00",
