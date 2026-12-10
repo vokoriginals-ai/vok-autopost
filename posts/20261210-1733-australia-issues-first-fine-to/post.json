@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "first fine to TikTok",
   "caption": "📱 More children were using major social media platforms months after Australia's teen ban began than before it.\n\nAccording to a report by the country's online safety watchdog eSafety, overall usage among children aged 10 to 15 dropped by just 3% since the ban started. The report surveyed more than 1,400 kids under 16 and found that many children simply created new accounts or pivoted to other platforms after old ones were shut down.\n\nOn the same day the report was released, TikTok became the first company to be fined for alleged offences linked to the ban. The regulator fined TikTok A$364,000 after accusing the firm of failing to hand over documents during compliance investigations.\n\nPrime Minister Anthony Albanese warned that if TikTok failed to co operate in the future, it would not be the last time the law is used against them. Communications Minister Anika Wells admitted the ban was not working as well as she would have liked, but placed the blame on tech firms rather than the law itself.\n\nWould a ban like this work if tried in your country?\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #TikTok #Australia #SocialMediaBan\n\n📸 sharkolot / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T17:33+05:00",
@@ -42,5 +42,21 @@
   ],
   "issue": 493,
   "decided_at": "2026-12-10T17:49+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187352844988633",
+      "post_id": "790959357430859_122187352868988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187352844988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938150207_122187352850988633_5823970552652194716_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE5FDKmmNokG2txyAX-WaBvtYid7o95_2-1iJ3uj3n_b1rAnteqp3X5onhT4hil15NxsvriB9_EymxidIbZynLc&_nc_ohc=BR4GpXKGEuAQ7kNvwE8H_S2&_nc_oc=AdodnACMLY6yM5Vx2AZk0Ae35926hz6_aekA0mjdhpbZG2S4LFcAN5CHPqBQosD6blQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=yfFFBTpzn4mdtYtKZkueVA&_nc_tpa=Q5bMBQKvkgHSb2hmyKcO0fLnzjmCHPiIBUo6z7-waEfl-wJJEtsZtzxaPHVuUCb4hmDDnKvsXVIEnshoCQ&oh=00_AQXfSH458FWHiKTvKAULteeaA3-47KzJtD6-r9YeL7rP1A&oe=6B20905A"
+    },
+    "instagram": {
+      "media_id": "17991744452877736",
+      "permalink": "https://www.instagram.com/p/DgxfDRBCeew/"
+    },
+    "story": {
+      "media_id": "18123227899983803"
+    }
+  },
+  "published_at": "2026-12-10T20:33+05:00"
 }
