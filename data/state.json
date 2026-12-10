@@ -2,127 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T12:04:58.831166+05:00",
-   "words": [
-    "bid",
-    "deadline",
-    "eisenkot",
-    "end",
-    "era",
-    "faces",
-    "fooled",
-    "israel's",
-    "netanyahu"
-   ],
-   "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era"
-  },
-  {
-   "at": "2026-12-06T12:05:28.652097+05:00",
-   "words": [
-    "120",
-    "arrests",
-    "backed",
-    "chinese",
-    "crackdown",
-    "lanka",
-    "scam",
-    "sri"
-   ],
-   "headline": "Sri Lanka arrests 120 in Chinese-backed scam crackdown"
-  },
-  {
-   "at": "2026-12-06T12:06:18.183370+05:00",
-   "words": [
-    "accounts",
-    "australia",
-    "ban",
-    "hit",
-    "media",
-    "meta",
-    "million",
-    "social",
-    "teen"
-   ],
-   "headline": "Meta says Australia social media ban hit 1.5 million teen accounts in first year"
-  },
-  {
-   "at": "2026-12-06T12:07:32.513919+05:00",
-   "words": [
-    "allegedly",
-    "arrested",
-    "cryptocurrency",
-    "exchange",
-    "including",
-    "iran",
-    "israelis",
-    "soldier",
-    "spying"
-   ],
-   "headline": "6 Israelis, including soldier, arrested for allegedly spying for Iran in exchange for cryptocurrency"
-  },
-  {
-   "at": "2026-12-06T12:08:17.350816+05:00",
-   "words": [
-    "000",
-    "2024",
-    "below",
-    "bitcoin",
-    "falls",
-    "since",
-    "time"
-   ],
-   "headline": "Bitcoin falls below $42,000 for first time since 2024"
-  },
-  {
-   "at": "2026-12-06T12:08:43.411847+05:00",
-   "words": [
-    "backlash",
-    "documentary",
-    "free",
-    "gaza",
-    "israel",
-    "naza"
-   ],
-   "headline": "After backlash in Israel, how to watch Gaza documentary Naza for free"
-  },
-  {
-   "at": "2026-12-06T12:08:45.206961+05:00",
-   "words": [
-    "families",
-    "mh370",
-    "missing",
-    "plane",
-    "resumes",
-    "search"
-   ],
-   "headline": "Search for missing MH370 plane resumes, families say"
-  },
-  {
-   "at": "2026-12-06T12:09:05.026167+05:00",
-   "words": [
-    "arabian",
-    "centcom",
-    "destroyer",
-    "guided",
-    "missile",
-    "sea",
-    "transits"
-   ],
-   "headline": "US guided-missile destroyer transits Arabian Sea, CENTCOM says"
-  },
-  {
-   "at": "2026-12-06T12:09:06.090484+05:00",
-   "words": [
-    "assist",
-    "canucks",
-    "goals",
-    "rantanen",
-    "stars",
-    "win"
-   ],
-   "headline": "Rantanen has 2 goals and an assist in the Stars’ 5-2 win over the Canucks"
-  },
-  {
    "at": "2026-12-06T12:21:46.438637+05:00",
    "words": [
     "bind",
@@ -19155,7 +19034,6 @@
   }
  ],
  "published": [
-  "2026-12-06T12:09+05:00",
   "2026-12-06T12:55+05:00",
   "2026-12-06T13:59+05:00",
   "2026-12-06T15:03+05:00",
@@ -20898,7 +20776,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-10T12:21:45.924835+05:00",
+ "drip_until": "2026-12-10T12:29:26.888073+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
