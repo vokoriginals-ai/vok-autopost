@@ -2,32 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T00:15:11.424063+05:00",
-   "words": [
-    "flash",
-    "floods",
-    "hit",
-    "island",
-    "miguel",
-    "portugal",
-    "sao"
-   ],
-   "headline": "Flash floods hit Portugal’s Sao Miguel Island"
-  },
-  {
-   "at": "2026-12-07T00:15:12.238131+05:00",
-   "words": [
-    "absence",
-    "arabian",
-    "caracal",
-    "reserve",
-    "returns",
-    "royal",
-    "saudi"
-   ],
-   "headline": "Arabian caracal returns to Saudi royal reserve after 30-year absence"
-  },
-  {
    "at": "2026-12-07T00:35:54.863589+05:00",
    "words": [
     "eisenkot",
@@ -18030,6 +18004,22 @@
     "war"
    ],
    "headline": "Saudi Arabia's $1 trillion US investment pledge clashes with war and liquidity crunch"
+  },
+  {
+   "at": "2026-12-11T00:15:14.383928+05:00",
+   "words": [
+    "command",
+    "cyber",
+    "foreign",
+    "hackers",
+    "hit",
+    "networks",
+    "pentagon",
+    "platforms",
+    "software",
+    "targeted"
+   ],
+   "headline": "US Cyber Command networks hit by foreign hackers, Pentagon software platforms targeted: Report"
   }
  ],
  "published": [
