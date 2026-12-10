@@ -2,33 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T19:40:27.270242+05:00",
-   "words": [
-    "cancel",
-    "december",
-    "dubai",
-    "renew",
-    "residence",
-    "tomorrow",
-    "via",
-    "visas",
-    "whatsapp"
-   ],
-   "headline": "Dubai: Renew or cancel residence visas via WhatsApp from tomorrow, December 7"
-  },
-  {
-   "at": "2026-12-06T19:40:28.455422+05:00",
-   "words": [
-    "congregations",
-    "council",
-    "jewish",
-    "muslim",
-    "standing",
-    "women"
-   ],
-   "headline": "Why a Muslim Women’s Council Is Standing With Jewish Congregations"
-  },
-  {
    "at": "2026-12-06T20:01:43.574159+05:00",
    "words": [
     "165",
@@ -18934,6 +18907,117 @@
     "visit"
    ],
    "headline": "UK suspends visit visas for Eritrean nationals over asylum seeker row"
+  },
+  {
+   "at": "2026-12-10T19:40:30.159980+05:00",
+   "words": [
+    "announces",
+    "centre",
+    "centres",
+    "changes",
+    "data",
+    "gives",
+    "law",
+    "major",
+    "oversee",
+    "powers",
+    "regulation",
+    "regulator",
+    "renames",
+    "tdra",
+    "telecoms",
+    "uae"
+   ],
+   "headline": "UAE renames telecoms regulator and gives it powers to oversee data centres"
+  },
+  {
+   "at": "2026-12-10T19:40:52.536391+05:00",
+   "words": [
+    "amodei",
+    "anthropic",
+    "ceo",
+    "dario",
+    "magazine",
+    "names",
+    "person",
+    "time"
+   ],
+   "headline": "TIME magazine names Anthropic CEO Dario Amodei as Person of the Year"
+  },
+  {
+   "at": "2026-12-10T19:41:50.426434+05:00",
+   "words": [
+    "confirms",
+    "cyberattack",
+    "demand",
+    "hackers",
+    "million",
+    "nestle"
+   ],
+   "headline": "Nestle confirms cyberattack after hackers demand $80 million"
+  },
+  {
+   "at": "2026-12-10T19:41:54.779129+05:00",
+   "words": [
+    "between",
+    "calls",
+    "derby",
+    "lazio",
+    "leo",
+    "pope",
+    "roma",
+    "unity",
+    "xiv"
+   ],
+   "headline": "Pope Leo XIV calls for unity between Roma, Lazio ahead of derby"
+  },
+  {
+   "at": "2026-12-10T19:42:18.505221+05:00",
+   "words": [
+    "charity",
+    "decade",
+    "england",
+    "homelessness",
+    "housing",
+    "rises"
+   ],
+   "headline": "Homelessness in England rises 58% over decade: Housing charity"
+  },
+  {
+   "at": "2026-12-10T19:42:20.519795+05:00",
+   "words": [
+    "create",
+    "cut",
+    "dependency",
+    "digital",
+    "dollar",
+    "euro",
+    "version"
+   ],
+   "headline": "EU to create digital version of euro to cut dollar dependency"
+  },
+  {
+   "at": "2026-12-10T19:42:21.470724+05:00",
+   "words": [
+    "cyberattacks",
+    "havoc",
+    "nestl",
+    "woolworths",
+    "wreaked"
+   ],
+   "headline": "Nestlé, Woolworths and more: The cyberattacks that have wreaked havoc this week"
+  },
+  {
+   "at": "2026-12-10T19:42:27.958131+05:00",
+   "words": [
+    "academy",
+    "fbi",
+    "president",
+    "trump",
+    "visits",
+    "washington"
+   ],
+   "headline": "President Trump visits FBI Academy near Washington DC"
   }
  ],
  "published": [
@@ -20737,7 +20821,7 @@
    "page": "https://pixabay.com/photos/street-buildings-town-road-5950957/"
   }
  ],
- "drip_until": "2026-12-10T19:58:45.459993+05:00",
+ "drip_until": "2026-12-10T19:53:03.593074+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
