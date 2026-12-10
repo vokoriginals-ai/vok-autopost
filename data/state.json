@@ -2,123 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T22:37:18.953690+05:00",
-   "words": [
-    "calls",
-    "ceo",
-    "encryption",
-    "face",
-    "hugging",
-    "risky",
-    "scary",
-    "warning"
-   ],
-   "headline": "Hugging Face CEO calls AI encryption warning 'risky, scary'"
-  },
-  {
-   "at": "2026-12-06T22:37:20.286457+05:00",
-   "words": [
-    "circle",
-    "completes",
-    "departing",
-    "emotional",
-    "lambiase",
-    "verstappen"
-   ],
-   "headline": "Emotional Verstappen completes a circle with departing Lambiase"
-  },
-  {
-   "at": "2026-12-06T22:37:21.049614+05:00",
-   "words": [
-    "ado",
-    "coalition",
-    "israel",
-    "much",
-    "nothing",
-    "talks"
-   ],
-   "headline": "Israel coalition talks much ado about nothing"
-  },
-  {
-   "at": "2026-12-06T22:37:22.787907+05:00",
-   "words": [
-    "attacks",
-    "dozens",
-    "group",
-    "killed",
-    "local",
-    "nigerian",
-    "plateau"
-   ],
-   "headline": "Dozens killed in attacks in Nigerian plateau, local group says"
-  },
-  {
-   "at": "2026-12-06T22:37:50.051925+05:00",
-   "words": [
-    "farewell",
-    "german",
-    "herzog",
-    "president",
-    "steinmeier",
-    "vashem",
-    "visit",
-    "yad"
-   ],
-   "headline": "Herzog, Steinmeier visit Yad Vashem during German president’s farewell visit"
-  },
-  {
-   "at": "2026-12-06T22:37:51.046154+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
-   "at": "2026-12-06T22:37:52.877957+05:00",
-   "words": [
-    "1bn",
-    "2026",
-    "approve",
-    "arms",
-    "exports",
-    "five",
-    "germany",
-    "israel",
-    "last",
-    "set",
-    "times",
-    "total",
-    "year's"
-   ],
-   "headline": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total"
-  },
-  {
-   "at": "2026-12-06T22:38:35.156565+05:00",
-   "words": [
-    "back",
-    "blues",
-    "bounce",
-    "look",
-    "predators"
-   ],
-   "headline": "Predators look to bounce back against Blues"
-  },
-  {
-   "at": "2026-12-06T22:38:36.403139+05:00",
-   "words": [
-    "booster",
-    "california",
-    "car",
-    "children",
-    "fulfill",
-    "must",
-    "riding",
-    "rules",
-    "seat",
-    "soon",
-    "without"
-   ],
-   "headline": "California children must soon fulfill new rules before riding in a car without a booster seat"
-  },
-  {
    "at": "2026-12-06T22:59:17.209383+05:00",
    "words": [
     "accessed",
@@ -18375,7 +18258,8 @@
   "2026-12-10T18:31+05:00",
   "2026-12-10T19:33+05:00",
   "2026-12-10T20:33+05:00",
-  "2026-12-10T21:37+05:00"
+  "2026-12-10T21:37+05:00",
+  "2026-12-10T22:40+05:00"
  ],
  "photos": [
   {
@@ -20095,7 +19979,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:2026_Capitol_Christmas_Tree_with_Lights_(55687980449).jpg"
   }
  ],
- "drip_until": "2026-12-10T22:54:45.407401+05:00",
+ "drip_until": "2026-12-10T22:59:55.670138+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",

@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raid Josephs Tomb",
   "caption": "Hundreds of people entered a contested West Bank site overnight.\n\nAccording to reports from Middle East Monitor and Anadolu, hundreds of Israeli settlers raided Josephs Tomb in Nablus under the protection of the Israeli army.\n\nThe site has frequently been a flashpoint for clashes and tension in the occupied West Bank.\n\nLocal authorities and security forces monitored the raid as crowds gathered in the area.\n\nWhat are your thoughts on escalating tensions in the West Bank? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #WestBank #Nablus #Israel\n\n📸 The U.S. Army / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T20:55+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 496,
   "decided_at": "2026-12-10T21:16+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187364988988633",
+      "post_id": "790959357430859_122187365024988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187364988988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/944415640_122187364994988633_2492879488584263881_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH5KUiQ-l2q9JGWOnnI8JupxnGPY5T0a5HGcY9jlPRrkbZ17NKLmqQ0snA_pgvBTYU1fbXOQPnVP4NaBXva4t6M&_nc_ohc=JdzzjReFZtYQ7kNvwGS31Pz&_nc_oc=Adqf5E6UWZQm40cjFNvGgkejhkMn-H4vRxFdktqUmYFpv1D9DPBvrHjhy31wqlBvpsA&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=mqn5Cfs0p6jTIF6fK5Qy9w&_nc_tpa=Q5bMBQKNi6iQRWDh130cGsi-JFw-2-wJyholZ0NP8ZXPa2pTOyz82Z3o-bW-2tJb8Xzk82HnfqLHhemAbw&oh=00_AQX1k0DTDPmZPQ7HUL_jWoMeu21xgG6Dq144yRKgg5sOMg&oe=6B20B6E1"
+    },
+    "instagram": {
+      "media_id": "18505557400103303",
+      "permalink": "https://www.instagram.com/p/Dgxtjo0iT5k/"
+    },
+    "story": {
+      "media_id": "18102755399536900"
+    }
+  },
+  "published_at": "2026-12-10T22:40+05:00"
 }
