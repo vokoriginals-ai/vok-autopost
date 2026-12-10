@@ -2,186 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T12:53:21.717112+05:00",
-   "words": [
-    "agent",
-    "critically",
-    "immigration",
-    "injures",
-    "man",
-    "texas"
-   ],
-   "headline": "Immigration agent critically injures man in Texas"
-  },
-  {
-   "at": "2026-12-06T12:54:20.155624+05:00",
-   "words": [
-    "adgm",
-    "asserting",
-    "compensation",
-    "employees",
-    "penalised",
-    "proposes",
-    "rights",
-    "two",
-    "wages"
-   ],
-   "headline": "ADGM proposes up to two years’ wages in compensation for employees penalised for asserting rights"
-  },
-  {
-   "at": "2026-12-06T12:54:21.146987+05:00",
-   "words": [
-    "beer",
-    "belgium's",
-    "beyond",
-    "brew",
-    "brussels",
-    "culture",
-    "exploring",
-    "one",
-    "rich",
-    "time"
-   ],
-   "headline": "Beyond Brussels, exploring Belgium's rich beer culture, one brew at a time"
-  },
-  {
-   "at": "2026-12-06T12:54:22.978881+05:00",
-   "words": [
-    "building",
-    "collapses",
-    "dead",
-    "east",
-    "feared",
-    "indonesia",
-    "java",
-    "leaving",
-    "market",
-    "others",
-    "trapped"
-   ],
-   "headline": "Market building collapses in Indonesia’s East Java, leaving 3 dead and others feared trapped"
-  },
-  {
-   "at": "2026-12-06T12:54:55.212146+05:00",
-   "words": [
-    "assumptions",
-    "earth",
-    "forests",
-    "israeli",
-    "metal",
-    "planting",
-    "research",
-    "scrap",
-    "tower",
-    "uproots",
-    "warm"
-   ],
-   "headline": "Can planting forests warm the Earth? Israeli scrap-metal research tower uproots assumptions"
-  },
-  {
-   "at": "2026-12-06T12:54:56.686318+05:00",
-   "words": [
-    "gaza",
-    "girl",
-    "isn't",
-    "leg",
-    "lost",
-    "matches",
-    "nbc",
-    "pulled",
-    "real",
-    "story",
-    "they"
-   ],
-   "headline": "'I lost my leg, they say it isn't real?' — Gaza girl in pulled NBC ad says video matches her story"
-  },
-  {
-   "at": "2026-12-06T12:55:28.311735+05:00",
-   "words": [
-    "breaks",
-    "chinese",
-    "fire",
-    "killing",
-    "traffic",
-    "tunnel"
-   ],
-   "headline": "Fire breaks out in Chinese traffic tunnel, killing 26"
-  },
-  {
-   "at": "2026-12-06T12:56:14.583486+05:00",
-   "words": [
-    "colorado",
-    "east",
-    "expected",
-    "hail",
-    "heavy",
-    "hit",
-    "march",
-    "snow",
-    "storms",
-    "texas",
-    "tornadoes"
-   ],
-   "headline": "Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east"
-  },
-  {
-   "at": "2026-12-06T12:56:15.539891+05:00",
-   "words": [
-    "beyond",
-    "europe",
-    "looks",
-    "partner",
-    "vaccine",
-    "valneva"
-   ],
-   "headline": "Valneva looks beyond Europe for vaccine partner"
-  },
-  {
-   "at": "2026-12-06T12:56:16.539717+05:00",
-   "words": [
-    "3ot",
-    "alabama",
-    "backup",
-    "kaeden",
-    "prairie",
-    "rallies",
-    "smith",
-    "swac",
-    "title",
-    "view",
-    "win"
-   ],
-   "headline": "Backup QB Kaeden Smith rallies Prairie View A&M over Alabama A&M to win SWAC title, 59-57 in 3OT"
-  },
-  {
-   "at": "2026-12-06T12:56:17.915037+05:00",
-   "words": [
-    "choose",
-    "dictionaries",
-    "heard",
-    "never",
-    "slopaganda",
-    "words"
-   ],
-   "headline": "Slopaganda? Never heard of it. How dictionaries choose their words of the year"
-  },
-  {
-   "at": "2026-12-06T12:56:18.986310+05:00",
-   "words": [
-    "conscription",
-    "decision",
-    "eisenkot's",
-    "ends",
-    "immediate",
-    "legislation",
-    "meeting",
-    "rabbis",
-    "utj",
-    "word"
-   ],
-   "headline": "Meeting of UTJ rabbis on Eisenkot's conscription legislation ends; no immediate word on decision"
-  },
-  {
    "at": "2026-12-06T13:06:02.196701+05:00",
    "words": [
     "2026",
@@ -19091,7 +18911,6 @@
   }
  ],
  "published": [
-  "2026-12-06T12:55+05:00",
   "2026-12-06T13:59+05:00",
   "2026-12-06T15:03+05:00",
   "2026-12-06T16:03+05:00",
@@ -19186,7 +19005,8 @@
   "2026-12-10T07:42+05:00",
   "2026-12-10T08:51+05:00",
   "2026-12-10T09:24+05:00",
-  "2026-12-10T12:36+05:00"
+  "2026-12-10T12:36+05:00",
+  "2026-12-10T12:57+05:00"
  ],
  "photos": [
   {
@@ -20842,7 +20662,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Exodus_2_(3177884163).jpg"
   }
  ],
- "drip_until": "2026-12-10T13:12:41.697838+05:00",
+ "drip_until": "2026-12-10T13:17:48.710685+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
