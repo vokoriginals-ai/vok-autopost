@@ -2,74 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T21:52:07.843767+05:00",
-   "words": [
-    "drone",
-    "faisaliah",
-    "injuries",
-    "reported",
-    "riyadh",
-    "riyadh's",
-    "strikes",
-    "struck",
-    "tower"
-   ],
-   "headline": "Riyadh’s Faisaliah tower struck by drone, report says"
-  },
-  {
-   "at": "2026-12-06T21:52:33.202070+05:00",
-   "words": [
-    "chief",
-    "congo",
-    "contain",
-    "drc",
-    "ebola",
-    "impossible",
-    "making",
-    "nearly",
-    "outbreak",
-    "violence",
-    "warns",
-    "worsening"
-   ],
-   "headline": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief"
-  },
-  {
-   "at": "2026-12-06T21:52:57.199744+05:00",
-   "words": [
-    "hit",
-    "iran",
-    "resort",
-    "ski",
-    "slopes",
-    "work",
-    "you"
-   ],
-   "headline": "Iran’s ski resort where you can hit the slopes before work"
-  },
-  {
-   "at": "2026-12-06T21:52:59.128048+05:00",
-   "words": [
-    "attacks",
-    "iranian",
-    "justify",
-    "partnership",
-    "qatar"
-   ],
-   "headline": "Qatar’s PM says partnership with US can’t justify Iranian attacks"
-  },
-  {
-   "at": "2026-12-06T21:53:20.133612+05:00",
-   "words": [
-    "clashes",
-    "killed",
-    "one",
-    "somalia",
-    "wounded"
-   ],
-   "headline": "One killed, 28 wounded in Somalia clashes"
-  },
-  {
    "at": "2026-12-06T21:53:40.604959+05:00",
    "words": [
     "claim",
@@ -18522,7 +18454,6 @@
   }
  ],
  "published": [
-  "2026-12-06T21:53+05:00",
   "2026-12-06T22:04+05:00",
   "2026-12-06T23:05+05:00",
   "2026-12-07T00:08+05:00",
@@ -20338,7 +20269,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:2026_Capitol_Christmas_Tree_with_Lights_(55687980449).jpg"
   }
  ],
- "drip_until": "2026-12-10T22:08:08.611715+05:00",
+ "drip_until": "2026-12-10T22:13:20.145569+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
