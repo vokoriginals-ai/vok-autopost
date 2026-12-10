@@ -2,22 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T20:22:54.574072+05:00",
-   "words": [
-    "account",
-    "angles",
-    "execution",
-    "eyewitness",
-    "films",
-    "hasan",
-    "multiple",
-    "nidal",
-    "pentagon",
-    "reuters"
-   ],
-   "headline": "The execution of Nidal Hasan: a Reuters eyewitness account"
-  },
-  {
    "at": "2026-12-06T20:23:16.996147+05:00",
    "words": [
     "abu",
@@ -20687,7 +20671,7 @@
    "page": "https://pixabay.com/photos/street-buildings-town-road-5950957/"
   }
  ],
- "drip_until": "2026-12-10T20:37:39.700291+05:00",
+ "drip_until": "2026-12-10T20:42:49.789582+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
