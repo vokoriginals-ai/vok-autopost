@@ -2,45 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T19:40:24.192962+05:00",
-   "words": [
-    "envoy",
-    "former",
-    "involved",
-    "should",
-    "yemen"
-   ],
-   "headline": "Former envoy to Yemen says US should be more involved"
-  },
-  {
-   "at": "2026-12-06T19:40:25.501275+05:00",
-   "words": [
-    "cartridges",
-    "foreign",
-    "four",
-    "guns",
-    "held",
-    "made",
-    "mumbai",
-    "woman"
-   ],
-   "headline": "Woman held with four foreign-made guns and 9 live cartridges in Mumbai"
-  },
-  {
-   "at": "2026-12-06T19:40:26.241216+05:00",
-   "words": [
-    "delayed",
-    "iran",
-    "launches",
-    "licensing",
-    "long",
-    "motorcycle",
-    "scheme",
-    "women"
-   ],
-   "headline": "Iran launches long-delayed motorcycle licensing scheme for women"
-  },
-  {
    "at": "2026-12-06T19:40:27.270242+05:00",
    "words": [
     "cancel",
@@ -18876,7 +18837,7 @@
    "headline": "US regulators finalise Basel III capital reforms after 16-year journey; timeline of key developments"
   },
   {
-   "at": "2026-12-10T19:39:14.038478+05:00",
+   "at": "2026-12-10T19:40:03.185860+05:00",
    "words": [
     "answering",
     "asked",
@@ -18910,7 +18871,7 @@
    "headline": "Putin refuses to give timeline for ending Ukraine war"
   },
   {
-   "at": "2026-12-10T19:39:14.958276+05:00",
+   "at": "2026-12-10T19:40:04.262270+05:00",
    "words": [
     "2027",
     "again",
@@ -18939,7 +18900,7 @@
    "headline": "World Darts Championship 2027: Who are the Irish contenders and is Luke Littler nailed on to win again?"
   },
   {
-   "at": "2026-12-10T19:39:16.212124+05:00",
+   "at": "2026-12-10T19:40:05.842547+05:00",
    "words": [
     "2028",
     "2034",
@@ -18960,7 +18921,7 @@
    "headline": "EU budget talks pushed to January after Spain says it cannot negotiate without a new government"
   },
   {
-   "at": "2026-12-10T19:39:17.235657+05:00",
+   "at": "2026-12-10T19:40:07.384440+05:00",
    "words": [
     "asylum",
     "deportation",
@@ -18973,81 +18934,6 @@
     "visit"
    ],
    "headline": "UK suspends visit visas for Eritrean nationals over asylum seeker row"
-  },
-  {
-   "at": "2026-12-10T19:39:18.291296+05:00",
-   "words": [
-    "announces",
-    "centre",
-    "centres",
-    "changes",
-    "data",
-    "gives",
-    "law",
-    "major",
-    "oversee",
-    "powers",
-    "regulation",
-    "regulator",
-    "renames",
-    "tdra",
-    "telecoms",
-    "uae"
-   ],
-   "headline": "UAE renames telecoms regulator and gives it powers to oversee data centres"
-  },
-  {
-   "at": "2026-12-10T19:39:29.694131+05:00",
-   "words": [
-    "amodei",
-    "anthropic",
-    "ceo",
-    "dario",
-    "magazine",
-    "names",
-    "person",
-    "time"
-   ],
-   "headline": "TIME magazine names Anthropic CEO Dario Amodei as Person of the Year"
-  },
-  {
-   "at": "2026-12-10T19:39:49.848656+05:00",
-   "words": [
-    "confirms",
-    "cyberattack",
-    "demand",
-    "hackers",
-    "million",
-    "nestle"
-   ],
-   "headline": "Nestle confirms cyberattack after hackers demand $80 million"
-  },
-  {
-   "at": "2026-12-10T19:39:50.818855+05:00",
-   "words": [
-    "between",
-    "calls",
-    "derby",
-    "lazio",
-    "leo",
-    "pope",
-    "roma",
-    "unity",
-    "xiv"
-   ],
-   "headline": "Pope Leo XIV calls for unity between Roma, Lazio ahead of derby"
-  },
-  {
-   "at": "2026-12-10T19:40:05.310717+05:00",
-   "words": [
-    "charity",
-    "decade",
-    "england",
-    "homelessness",
-    "housing",
-    "rises"
-   ],
-   "headline": "Homelessness in England rises 58% over decade: Housing charity"
   }
  ],
  "published": [
@@ -20845,6 +20731,10 @@
   {
    "at": "2026-12-10T17:39:28.513260+05:00",
    "page": "library:putin.png"
+  },
+  {
+   "at": "2026-12-10T19:40:26.880838+05:00",
+   "page": "https://pixabay.com/photos/street-buildings-town-road-5950957/"
   }
  ],
  "drip_until": "2026-12-10T19:58:45.459993+05:00",
