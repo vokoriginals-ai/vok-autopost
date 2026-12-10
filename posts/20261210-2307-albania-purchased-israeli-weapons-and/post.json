@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Israeli weapons",
   "caption": "Albanian authorities bought military equipment from Israel to crack down on ongoing anti government protests.\n\nAccording to Middle East Eye, a senior security source revealed that Albania purchased two sophisticated drones, rifles and rubber bullets through an expedited tender. The equipment includes an Israeli Sentinel G3 drone that malfunctioned and crashed while dropping tear gas on demonstrators.\n\nProtests have continued across Albania against government corruption and proposed land developments. The interior ministry and prime minister's office did not respond to requests for comment regarding the procurement.\n\nWhat do you think about governments using foreign military equipment against domestic protesters? \n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Albania #Israel #Protests\n\n📸 Dori / Wikimedia Commons (CC BY 3.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T23:07+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/news/albanias-rama-purchased-israeli-weapons-stifle-protests-threaten-rule"
   ],
-  "issue": 497
+  "issue": 497,
+  "decided_at": "2026-12-10T23:25+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
