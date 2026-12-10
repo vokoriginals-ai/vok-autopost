@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "suspends visit visas",
   "caption": "The UK has taken a major step regarding immigration policy 🇬🇧\n\nAccording to Sky News and Anadolu, the UK government has suspended visit visas for Eritrean nationals.\n\nThe decision comes amid an ongoing dispute concerning deportation and asylum seekers from the East African nation.\n\nFurther details on how long the suspension will last have not been fully outlined by immigration authorities.\n\nWhat are your thoughts on this visa suspension policy? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #UKVisas #Eritrea #AsylumRow\n\n📸 eduardovieiraphoto / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-10T19:40+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 494,
   "decided_at": "2026-12-10T19:55+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187357944988633",
+      "post_id": "790959357430859_122187357974988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187357944988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938485553_122187357950988633_8842749434347210338_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGs-8ardJpfPJbcJZPMcHhndLA_lPCJGQ90sD-U8IkZD7kCv4TWOqs-2CMOHPiNWkogLT-_nvOzEI57w5cLMG2d&_nc_ohc=SVeDfVyqKR0Q7kNvwExRSqb&_nc_oc=AdpQplBNoR7KK8G9Ogw7qpWw_Td1-z35fY7iZUr767G2lfu1U54ni_E8IxxgQVBRX_I&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=KiAM9ApydnlvQ0eBEOTefQ&_nc_tpa=Q5bMBQLKfi61GG_mPBnxQ0iJ3r5NVbNlj5rFTCilAmRybl5LwX34sMLVqr6TStShZBp5Ovbqc2nCzTHaxQ&oh=00_AQVU-_eiN1jelfSr2pYLtNe63kgDTck_k-giDANAwyNr2g&oe=6B20C31D"
+    },
+    "instagram": {
+      "media_id": "18158042311483219",
+      "permalink": "https://www.instagram.com/p/DgxmYKaiY2t/"
+    },
+    "story": {
+      "media_id": "17942209191408803"
+    }
+  },
+  "published_at": "2026-12-10T21:37+05:00"
 }
