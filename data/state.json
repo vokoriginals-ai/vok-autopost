@@ -2,75 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-06T17:04:46.899016+05:00",
-   "words": [
-    "host",
-    "jordan",
-    "laws",
-    "talks",
-    "upholding",
-    "war"
-   ],
-   "headline": "Jordan to host talks on upholding laws of war"
-  },
-  {
-   "at": "2026-12-06T17:04:47.963223+05:00",
-   "words": [
-    "commitments",
-    "conference",
-    "investment",
-    "projects",
-    "ready",
-    "seeks",
-    "terra",
-    "turn",
-    "water"
-   ],
-   "headline": "Terra seeks to turn commitments into investment-ready projects at UN Water Conference"
-  },
-  {
-   "at": "2026-12-06T17:04:49.242795+05:00",
-   "words": [
-    "case",
-    "divorce",
-    "father",
-    "girl",
-    "killed",
-    "mother",
-    "old",
-    "refusing",
-    "testify"
-   ],
-   "headline": "10-year-old girl killed by father for refusing to testify against mother in divorce case"
-  },
-  {
-   "at": "2026-12-06T17:04:50.936654+05:00",
-   "words": [
-    "anniversary",
-    "beach",
-    "bondi",
-    "crowds",
-    "gather",
-    "mark",
-    "mass",
-    "shooting"
-   ],
-   "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting"
-  },
-  {
-   "at": "2026-12-06T17:05:22.884469+05:00",
-   "words": [
-    "almost",
-    "australia",
-    "bondi",
-    "dead",
-    "one",
-    "remembers",
-    "shooting"
-   ],
-   "headline": "Australia remembers Bondi shooting dead, almost one year on"
-  },
-  {
    "at": "2026-12-06T17:24:34.031011+05:00",
    "words": [
     "22bn",
@@ -19140,7 +19071,6 @@
   }
  ],
  "published": [
-  "2026-12-06T17:05+05:00",
   "2026-12-06T18:07+05:00",
   "2026-12-06T19:18+05:00",
   "2026-12-06T19:50+05:00",
@@ -21025,6 +20955,10 @@
   {
    "at": "2026-12-09T21:19:48.057455+05:00",
    "post": "20261209-2059-massive-fire-torches-21-warehouses"
+  },
+  {
+   "at": "2026-12-10T17:05:39.655700+05:00",
+   "post": "20261210-1413-gunmen-kill-teacher-and-kidnap"
   }
  ]
 }
