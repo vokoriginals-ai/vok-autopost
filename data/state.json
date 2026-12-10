@@ -2,92 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T00:14:30.602502+05:00",
-   "words": [
-    "aircraft",
-    "carrying",
-    "crashes",
-    "light",
-    "sea",
-    "spain",
-    "three"
-   ],
-   "headline": "Light aircraft carrying three crashes into sea off Spain"
-  },
-  {
-   "at": "2026-12-07T00:14:31.854997+05:00",
-   "words": [
-    "election",
-    "flood",
-    "mexico",
-    "protest",
-    "rules",
-    "streets",
-    "thousands"
-   ],
-   "headline": "Thousands flood Mexico streets in protest over election rules"
-  },
-  {
-   "at": "2026-12-07T00:15:06.522787+05:00",
-   "words": [
-    "aceh",
-    "flash",
-    "floods",
-    "indonesia",
-    "tear",
-    "through",
-    "villages"
-   ],
-   "headline": "Flash floods tear through villages in Indonesia’s Aceh"
-  },
-  {
-   "at": "2026-12-07T00:15:07.407130+05:00",
-   "words": [
-    "airbus",
-    "aircraft",
-    "commercial",
-    "flight",
-    "longest",
-    "record",
-    "sets",
-    "world"
-   ],
-   "headline": "Airbus sets world record for longest flight by a commercial aircraft"
-  },
-  {
-   "at": "2026-12-07T00:15:08.509391+05:00",
-   "words": [
-    "active",
-    "bengals",
-    "browns",
-    "burrow",
-    "higgins",
-    "inactive",
-    "joe",
-    "tee"
-   ],
-   "headline": "Bengals' Joe Burrow active, Tee Higgins inactive vs. Browns"
-  },
-  {
-   "at": "2026-12-07T00:15:09.317237+05:00",
-   "words": [
-    "china",
-    "declaration",
-    "four",
-    "historic",
-    "issue",
-    "point",
-    "russia",
-    "summit"
-   ],
-   "headline": "China, Russia, US issue four-point declaration after 'historic summit'"
-  },
-  {
-   "at": "2026-12-07T00:15:10.434532+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
    "at": "2026-12-07T00:15:11.424063+05:00",
    "words": [
     "flash",
@@ -18062,6 +17976,60 @@
     "zelenskyy"
    ],
    "headline": "Zelenskyy says Russia plans to deploy 40,000 troops in Kaliningrad exclave"
+  },
+  {
+   "at": "2026-12-11T00:14:03.959301+05:00",
+   "words": [
+    "blue",
+    "costa",
+    "famed",
+    "longevity",
+    "losing",
+    "rica's",
+    "zone"
+   ],
+   "headline": "Costa Rica's famed 'Blue Zone' is losing its longevity"
+  },
+  {
+   "at": "2026-12-11T00:14:05.065058+05:00",
+   "words": [
+    "affecting",
+    "claims",
+    "cyberattacks",
+    "government",
+    "multiple",
+    "paychecks",
+    "states",
+    "unemployment"
+   ],
+   "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states"
+  },
+  {
+   "at": "2026-12-11T00:14:08.079131+05:00",
+   "words": [
+    "english",
+    "france",
+    "pen",
+    "president",
+    "speak",
+    "won"
+   ],
+   "headline": "France’s Le Pen says won’t speak English if president"
+  },
+  {
+   "at": "2026-12-11T00:14:15.573385+05:00",
+   "words": [
+    "arabia's",
+    "clashes",
+    "crunch",
+    "investment",
+    "liquidity",
+    "pledge",
+    "saudi",
+    "trillion",
+    "war"
+   ],
+   "headline": "Saudi Arabia's $1 trillion US investment pledge clashes with war and liquidity crunch"
   }
  ],
  "published": [
@@ -19885,6 +19853,10 @@
   {
    "at": "2026-12-11T00:13:38.773795+05:00",
    "page": "https://pixabay.com/photos/window-ukraine-flag-solidarity-7111422/"
+  },
+  {
+   "at": "2026-12-11T00:15:10.851765+05:00",
+   "page": "https://pixabay.com/photos/saudi-arabia-riyadh-city-urban-7375729/"
   }
  ],
  "drip_until": "2026-12-11T00:24:53.856955+05:00",
