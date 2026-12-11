@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "shutter schools",
   "caption": "Several Iranian provinces shut down schools and universities to conserve energy supplies.\n\nAccording to reports from Arab News and The Times of Israel, the closures affect multiple regions across the country as authorities try to manage power consumption.\n\nOfficials implemented these measures to prevent major shortages and keep essential services running during high demand periods.\n\nHow do you think governments should handle energy shortages in winter months? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #EnergyCrisis #MiddleEastNews\n\n📸 درپیت / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T04:16+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 503,
   "decided_at": "2026-12-11T04:34+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187458924988633",
+      "post_id": "790959357430859_122187458948988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187458924988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/926872229_122187458930988633_1391190339357716049_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF93thhxpIGPgx2I7cEViweJgX0ebQzBkgmBfR5tDMGSGkrLFqVoeq0xnWcRrzrCynLAC4r9vY_76kNvIuxDohZ&_nc_ohc=lDMugvci8VwQ7kNvwG2t1cT&_nc_oc=Adqpc-736FZl3BFX7U84V1p6Yoaqm2zPb1k6EDLXf94oGBlorJeFx7UFDGuLJJF6hHE&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=5gwnszaPcbWSBCI0vf_ylw&_nc_tpa=Q5bMBQKy91ioncH5CDiFLiU9GJlpHREnoRJxw96ROdfhO6D2UAArQDZ0lMOU1C85B0y1LoqevH22dIM4kg&oh=00_AQW8DK2RnRACrr_Mim8wbRp_3EBMYyDc3sJTBdF6amnvhg&oe=6B21C3AB"
+    },
+    "instagram": {
+      "media_id": "18656940064050044",
+      "permalink": "https://www.instagram.com/p/Dgz8HTmoD4I/"
+    },
+    "story": {
+      "media_id": "17975867259192592"
+    }
+  },
+  "published_at": "2026-12-11T19:25+05:00"
 }
