@@ -6,7 +6,7 @@
   "speaker": "Vladimir Putin",
   "title": "Russian President",
   "caption": "Russian President Vladimir Putin issued a stern warning during his year end news conference in Moscow regarding the strategic exclave of Kaliningrad bordering NATO members Poland and Lithuania.\n\nPutin announced plans to reinforce the region with military assets to deter any potential threats or annexation plans from Western allies supporting Ukraine.\n\nThe announcement comes amid heightened regional tensions and follows recent disputes over leaked transcripts allegedly involving European leaders, as reported by Al Jazeera.\n\nHow will NATO respond to this escalation in the Baltic region? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n\n#Vok #VokOriginals #Putin #Kaliningrad #Russia",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "created_at": "2026-12-10T17:39+05:00",
   "decided_at": "2026-12-10T17:39+05:00",
@@ -24,5 +24,21 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56M0FrMExuVElpV2RvVXRJQUxjeHRaeEU5WUVMLXFkYkQ2SVMwODZBSHZnd1RzQnNiLW0yYmIwd0NzM0RqdERoVkRWMXRWVk44cEszWTRCVUM?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYk0taGM3Q01BUy0zdkNKZHJrTUZpUW9yQ3NlRmc2d2ZyVUN0UGxlcW9mODQxcnNXUHBSVHF1czFEbURPcENFc28ySnV2eU51d0pLMENZOHBEMkdGRktsdWYtVE45eENOQTJJRU5OMmNTVFIzNFlSTEVXeVhvZmpPYnMyeXQxRVdZNzFRbzJ0X2JmZF9OekNsSENyTkhJZ0EzMGtxSmtZU3NTMENZVFE?oc=5"
   ],
-  "note": "quote verified word for word against the article text"
+  "note": "quote verified word for word against the article text",
+  "result": {
+    "facebook": {
+      "photo_id": "122187406598988633",
+      "post_id": "790959357430859_122187406622988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187406598988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938402654_122187406604988633_3042626622791116036_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFXuMnNC4o60X-K0_VB9dL9AGNV9_0TKwYAY1X3_RMrBrcvslbLVE6risGtVZcGGkYdSn4HP_I1Rs9tcS2iV7A7&_nc_ohc=eiCbKkm2j-YQ7kNvwFIYlDy&_nc_oc=AdqG8EkgLaewdTI_vxrAOFIPXS1hkl6qyJshWsyPOJOlFsjA-myLoRiIiE9tVEyEzq4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=SoV32wYBR2RfmsMwdLuZBg&_nc_tpa=Q5bMBQJcKpcYF_MFAT_UOm21zBwh8FH4na12qkPX25W-bIN24GXMwDiP-zlU5N4h8bEytzCGwc-bH71tDQ&oh=00_AQVo69K2JmX_sQ9wusbCo_jArgzzQA3-MXv2CMhnmZ8xuQ&oe=6B215C42"
+    },
+    "instagram": {
+      "media_id": "18173383564474049",
+      "permalink": "https://www.instagram.com/p/DgyyPeylQCK/"
+    },
+    "story": {
+      "media_id": "18041017394895645"
+    }
+  },
+  "published_at": "2026-12-11T08:40+05:00"
 }
