@@ -1,12 +1,14 @@
-statephotos: OK ids=25 first=['55702392861', '55702578234', '55702578229'] titles=['Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards', 'Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards', 'Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards', 'Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards'] lic=['8', '8', '8', '8', '8']
-secdef: OK ids=25 first=['55686378169', '55686378179', '55685210312'] titles=['261202-D-XO220-2973', '261202-D-XO220-2730', '261202-D-XO220-2408', '261202-D-FN350-1834'] lic=['10', '10', '10', '10', '10']
-usarmy: OK ids=0 first=[] titles=['US army mealdish 30 x 40', 'M16 卡賓分解圖s1', 'M16 卡賓分解圖s', 'M16 卡賓分解圖 72 x 52'] lic=['0', '0', '0', '0', '0']
-usnavy: FAIL HTTP Error 410: Gone
-usairforce: OK ids=25 first=['48000710007', '48000715068', '48000752581'] titles=['190528-F-QP609-0463', '190528-F-OF524-0148', '190528-F-IZ563-1048', '190527-F-TB767-0070'] lic=['2', '2', '2', '2', '2']
-whitehouse: OK ids=25 first=['55696755772', '55697744091', '55696755747'] titles=['P20261204DT-2433', 'P20261204DT-2385', 'P20261204DT-2364', 'P20261204DT-2361'] lic=['8', '8', '8', '8', '8']
-europeanparliament: FAIL HTTP Error 404: Not Found
-idfonline: FAIL HTTP Error 410: Gone
-number10gov: OK ids=25 first=['55702851324', '55703064765', '55702777923'] titles=['Prime Minister Andy Burnham visits troops at RAF Brize Norton', 'Prime Minister Andy Burnham visits troops at RAF Brize Norton', 'Prime Minister Andy Burnham visits troops at RAF Brize Norton', 'Prime Minister Andy Burnham visits troops at RAF Brize Norton'] lic=['16', '16', '16', '16', '16']
-dvidshub: FAIL HTTP Error 404: Not Found
-centcom: FAIL HTTP Error 404: Not Found
-sizes 55702392861: ['https://live.staticflickr.com/65535/55702392861_569351c830_k.jpg'] dateTaken=['2026-12-10 20:53:46'] lic=['8', '8'] title=['Secretary Rubio Delivers Remarks at Fox Nation Patriot Awa… | Flickr']
+Marco Rubio: 6
+   https://www.flickr.com/photos/statephotos/55702392861 | Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards | U.S. Department of State / Flickr (free licence) | 5/55702392861_569351c830_k.jpg
+   https://www.flickr.com/photos/statephotos/55702578234 | Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards | U.S. Department of State / Flickr (free licence) | 5/55702578234_212ec7c47b_k.jpg
+   https://www.flickr.com/photos/statephotos/55702578229 | Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards | U.S. Department of State / Flickr (free licence) | 5/55702578229_1aabf4e0e9_k.jpg
+Donald Trump: 6
+   https://www.flickr.com/photos/whitehouse/55696755772 | P20261204DT-2433 | The White House / Flickr (free licence) | 5/55696755772_2de72781d0_k.jpg
+   https://www.flickr.com/photos/whitehouse/55697744091 | P20261204DT-2385 | The White House / Flickr (free licence) | 5/55697744091_f4e88eb939_k.jpg
+   https://www.flickr.com/photos/whitehouse/55696755747 | P20261204DT-2364 | The White House / Flickr (free licence) | 5/55696755747_5af6a9e82f_k.jpg
+Hegseth: 6
+   https://www.flickr.com/photos/secdef/55686378169 | 261202-D-XO220-2973 | U.S. Department of Defense / Flickr (free licence) | 5/55686378169_d087864f09_k.jpg
+   https://www.flickr.com/photos/secdef/55686378179 | 261202-D-XO220-2730 | U.S. Department of Defense / Flickr (free licence) | 5/55686378179_27f61fd9d8_k.jpg
+   https://www.flickr.com/photos/secdef/55685210312 | 261202-D-XO220-2408 | U.S. Department of Defense / Flickr (free licence) | 5/55685210312_ada228f9bf_k.jpg
+Zelensky: 0
+Gaza: 0
