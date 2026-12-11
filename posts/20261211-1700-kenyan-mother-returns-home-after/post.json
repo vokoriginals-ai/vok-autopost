@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Overturns Lashing Sentence",
   "caption": "A Kenyan mother has finally returned home after a Saudi court overturned her lashing sentence 🇸🇦\n\nAccording to The New York Times, the reversal of the sentence allowed the woman to leave Saudi Arabia and reunite with her family in Kenya.\n\nNo further details about the original charges or the court proceedings were provided in the report.\n\nWhat are your thoughts on this legal outcome? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Kenya #SaudiArabia #LegalNews\n\n📸 Fawaz.tairou / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T17:00+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTVKbVJHQXJTbnc2RHFwWThrVVZwWmVJZ1pDbWpiQ085Q3gyaUNmUG84T01WNHU0LWpGN2o2VWd5UnZ6c2ZaZVBZaDlfRnJfZlMtOExDdkRRajlyaUotdUkyWDNKZlVUQV94anhvY3RkamJiX0RpR3NkOEJISUY5VXkzVk1GNlhtSnUyN2QzZ2RENUhC?oc=5"
   ],
-  "issue": 518
+  "issue": 518,
+  "decided_at": "2026-12-11T17:21+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

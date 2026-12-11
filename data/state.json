@@ -2,101 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T17:19:29.741919+05:00",
-   "words": [
-    "alleged",
-    "billionaire",
-    "bollore",
-    "charges",
-    "corruption",
-    "french",
-    "stands",
-    "togo",
-    "trial",
-    "vincent"
-   ],
-   "headline": "French billionaire Vincent Bollore stands trial over alleged corruption in Togo"
-  },
-  {
-   "at": "2026-12-07T17:19:31.142871+05:00",
-   "words": [
-    "agree",
-    "call",
-    "deadlock",
-    "end",
-    "failing",
-    "merger",
-    "spacex",
-    "talks",
-    "tesla",
-    "valuation"
-   ],
-   "headline": "Tesla, SpaceX end merger talks after failing to agree on valuation"
-  },
-  {
-   "at": "2026-12-07T17:20:00.905421+05:00",
-   "words": [
-    "announcing",
-    "eisenkot",
-    "expand",
-    "government",
-    "israel's",
-    "seeks",
-    "support"
-   ],
-   "headline": "Israel's Eisenkot seeks to expand support after announcing new government"
-  },
-  {
-   "at": "2026-12-07T17:20:37.449386+05:00",
-   "words": [
-    "case",
-    "charges",
-    "cyber",
-    "grooming",
-    "key",
-    "member",
-    "murder",
-    "network",
-    "online",
-    "other",
-    "sadistic",
-    "sentenced"
-   ],
-   "headline": "Key member of sadistic online network sentenced for murder and other charges in cyber grooming case"
-  },
-  {
-   "at": "2026-12-07T17:20:39.035519+05:00",
-   "words": [
-    "blogs",
-    "far",
-    "gone",
-    "rabbis",
-    "religious",
-    "too",
-    "zionist"
-   ],
-   "headline": "The Blogs: Religious Zionist Rabbis Have Gone Too Far"
-  },
-  {
-   "at": "2026-12-07T17:20:40.159366+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-12-07T17:20:42.036729+05:00",
-   "words": [
-    "declared",
-    "ebola",
-    "free",
-    "monitoring",
-    "nigeria",
-    "period"
-   ],
-   "headline": "Nigeria declared free of Ebola after 42-day monitoring period"
-  },
-  {
    "at": "2026-12-07T17:22:16.464119+05:00",
    "words": [
     "bank",
@@ -16884,7 +16789,6 @@
   }
  ],
  "published": [
-  "2026-12-07T17:22+05:00",
   "2026-12-07T18:25+05:00",
   "2026-12-08T00:48+05:00",
   "2026-12-08T01:49+05:00",
@@ -16980,7 +16884,8 @@
   "2026-12-11T13:35+05:00",
   "2026-12-11T14:37+05:00",
   "2026-12-11T15:37+05:00",
-  "2026-12-11T16:37+05:00"
+  "2026-12-11T16:37+05:00",
+  "2026-12-11T17:21+05:00"
  ],
  "photos": [
   {
@@ -18784,7 +18689,7 @@
    "page": "https://pixabay.com/photos/gate-door-grid-iron-door-entrance-3095586/"
   }
  ],
- "drip_until": "2026-12-11T17:18:24.858206+05:00",
+ "drip_until": "2026-12-11T17:41:28.964569+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
