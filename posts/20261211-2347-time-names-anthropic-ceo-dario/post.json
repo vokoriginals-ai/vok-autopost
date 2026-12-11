@@ -1,0 +1,46 @@
+{
+  "headline": "Time names Anthropic CEO Dario Amodei as Person of the Year amid AI safety concerns",
+  "label": "NEWS",
+  "highlight": "Person of the Year",
+  "caption": "Time magazine has named Anthropic chief executive Dario Amodei as its 2026 Person of the Year. 🤖\n\nAccording to Time, Amodei is the main author of the rapidly expanding capabilities of AI, a technology that is raising growing global concerns over cybersecurity and jobs. \n\nAnthropic recently raised its assessment of catastrophic risks from automated AI research from low to uncertain. Amodei has warned that tech leaders misunderstand complex AI systems and called for deep concern regarding safety.\n\nUS President Donald Trump has dismissed the idea of tighter regulation, citing competition with China. Meanwhile, Microsoft has called for urgent global action to reduce AI risks.\n\nWould you trust AI development to self regulate or need strict government control? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ArtificialIntelligence #DarioAmodei #TechNews\n\n📸 Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-11T23:47+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:AI_Artificial_Intelligence_concept_(52917075159).jpg",
+  "photo_sharpness": 3162.4,
+  "photo_queries": {
+    "person": "Dario Amodei",
+    "event": [
+      "Dario Amodei",
+      "Anthropic office"
+    ],
+    "ideas": [
+      "artificial intelligence concept",
+      "futuristic server room",
+      "silicon valley tech office"
+    ]
+  },
+  "sources_named": [
+    "Anadolu",
+    "Arab News",
+    "BBC",
+    "Firstpost",
+    "Gulf News",
+    "TRT World"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZHljaXJpWXNNWlBwVVpySXlLN2dzdkNYcTljOU1LdVg5U2tjc1Z4c296dUk1Zy1QUTYzT2hYMGR2TE9kTDJBLTJ3Z0JxelcyZnE2U1UxY2c0YmxjRUgxOVZ0TUpXQk1waWFBYTFRSk1iLTZSeHRodkliakJLck5BS0VtbHBQbkxqZU5NUmhRWmtTSjVjWG4xakZyRWo1TWNuc1d0MmdkYXMzc0Q5QXBhbEpNR2VWX29SMWJpLUdrUHVWTmRYaHF2bnUtTG5aZFpoTHBSZUw1cXdKRllKTEU5RE1mdzNpM0VXbUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNEdCWkx4bTN3WGQ3Wkxic3FEcXh4RHV1eGRBOUs0aXhhZ0dzYXZFb0t5Q3NuVXFSaW4zSzhRNlJOR1JwUmM1cEVEcDV4cDdjNV9nYi1kYVB5SVVfNThhWk42MDdhTE9WZm1JT1JKaF9MaGRZTE1EeFNIc1ZidWtTNmJHUkVtQTU5OHBfQ2hfYVpqVV9hZFZIZEx1QXY0alZPXzRXUjQ1eVp5VlFLZ2luTUstZDlWZmZVLS1iZEY0V2_SAcABQVVfeXFMTTRHQlpMeG0zd1hkN1pMYnNxRHF4eER1dXhkQTlLNGl4YWdHc2F2RW9LeUNzblVxUmluM0s4UTZSTkdScFJjNXBFRHA1eHA3YzVfZ2ItZGFQeUlVXzU4YVpONjA3YUxPVmZtSU9SSmhfTGhkWUxNRHhTSHNWYnVrUzZiR1JFbUE1OThwX0NoX2FaalVfYWRWSGRMdUF2NGpWT180V1I0NXlaeVZRS2dpbk1LLWQ5VmZmVS0tYmRGNFdv?oc=5",
+    "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAycWFMaS1HR1pUYXJLWWl6OEtaeFQ2Zi1nTHJBT0VhX05UeVZoUzZ6elJzOWEyVHcyWUozdFpQOW5UOTlCY29QMExCbTdQT3h1UDZCOXJJNU4?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDdsemFiaUZyRlh1ODlXc19QcWVYU2ZSczllTk1iRFgwRHJaa1FOVURCRHVkd013SGU5SktYNm9RYmtlcUtacUt5ZTk1dlNXdDRaMzFVMWxtM09OY3V6azZobGFrSTQwTjZVMXpOelh6NWxUMHRNYjdwTU1TdXVOTzVfMWd6VkdwRjJZRFhJYnZHRmpENXBCd0RfaS00eW1kWmZ2T3pwQ1hZcHpfQV9MbWhJOHZxTHJ5LW05dVRzWjJSNnZTSkNr?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY21IREx0NGhhekQya0xJeTkwY2o4SE5yTUpUcDl5ekpDaXZkaENpN2hsWlFzczBUY1lRWGdycGs3XzFpUmNwa3dlUGh6VGtyVElMdHJ0WjVKQ1NwdGVrYjBqZ1ZTS2ZITjVjQTJLUlhtcTY3d2JOLU5VRTNjVy04RXlzQjV3YXRJZkhyS1E2NV9VNk5tMk9hOTJBMjNaS1RjNEE?oc=5"
+  ],
+  "issue": 524
+}
