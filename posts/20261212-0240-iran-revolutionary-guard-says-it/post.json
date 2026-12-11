@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "brought down 3 US attack drones",
   "caption": "Tehran says its forces targeted foreign military hardware in a major escalation 🚨\n\nAccording to Anadolu, Iran s Revolutionary Guard stated that it brought down 3 US attack drones.\n\nThe official report provides no further details on where or when the incident took place.\n\nUS authorities have not yet confirmed the loss of the drones.\n\nWhat does this mean for regional stability? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #US #Military\n\n📸 VOK",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-12T02:40+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 528,
   "decided_at": "2026-12-12T02:51+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187500438988633",
+      "post_id": "790959357430859_122187500462988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187500438988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/957129582_122187500444988633_6983908062947292044_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG4QgtyIpyxp6rj3T27pZDy-45yEsUyiif7jnISxTKKJ9ixoZiB1C8Z-ulciyQkiVbt-05qcHlVWNSaKVegUMlG&_nc_ohc=mt_TGT69FygQ7kNvwEQHed4&_nc_oc=Adp5_Dh5iBXkegLecCrHlPGAfmYdg_HJgNxpiLysgvVc9KuRP-jT-qkKf_8GezhVZic&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=IzWrp2CEiqoE5orcaqGiKw&_nc_tpa=Q5bMBQJZh_VD0KxqVDpIB1-g8gzzHcrhJC8bALm2Ac3mtusPAk-HfEotnbYA5t3RiBd7RerEDceFiQIZHA&oh=00_AQW8vYEUKPsrzsiBtnQ0MA0M-zTCCQZdMOStIY6I2g0XWg&oe=6B222CB4"
+    },
+    "instagram": {
+      "media_id": "18149988151590010",
+      "permalink": "https://www.instagram.com/p/Dg0wf5Bmnv7/"
+    },
+    "story": {
+      "media_id": "17998415850109725"
+    }
+  },
+  "published_at": "2026-12-12T03:03+05:00"
 }
