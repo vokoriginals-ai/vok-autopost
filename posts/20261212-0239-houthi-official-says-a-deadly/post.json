@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!lled 32 prisoners",
   "caption": "A devastating strike in Yemen has left dozens de@d behind bars. 🇾🇪\n\nAccording to an AP News report, a Houthi official stated that an airstrike k!lled 32 prisoners in Yemen.\n\nThe official confirmed the casualties from the attack as the conflict in the region continues to cause severe loss of life.\n\nWhat are your thoughts on this ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Yemen #Houthi #MiddleEast\n\n📸 Chatham House / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-12T02:39+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVExQaFRMVTRlUWdjbUVJa0RWTDhOTTZURGxGdC1rRXVBa2VySmNkY0RHdXA4UnlrOFlaa3VndHhnal9fbTlIZ0VVenU0dlV6ZEtZU0ZLMTNiNzBBWi1tQjNLQnpNNlhmcTBKbTd0ZzNxVmtBMkhiOHN3UlVsMFc3SE1vbTlMNVdCOThiTw?oc=5"
   ],
-  "issue": 527
+  "issue": 527,
+  "decided_at": "2026-12-12T02:51+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187499340988633",
+      "post_id": "790959357430859_122187499364988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187499340988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/955668815_122187499346988633_2769148799273174483_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHVSA5FvPya6biDrbUC5GNYTal_lDCaOzZNqX-UMJo7NrsW7KREMBw0fu-U3zxsC52FP0jayhLAE0_q8aP9XEgn&_nc_ohc=SIqiVauz9eEQ7kNvwEaJrtu&_nc_oc=AdoM9w6oWxMqjLtzBihZLgU1oN5_DfR823q73f4mX7jt9g_hnNw3988MRXzwMv1tuOI&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=HWZBeSTpS0AaknZ7qUCmbg&_nc_tpa=Q5bMBQIXi1o0nxIVEnH6f25djQtBLsQ9nwY1tGPM0w1HM5SyU5RrcZWrn4chpz-MHuYjmmYhHFSRiPShDg&oh=00_AQV7cRHv1uYN8Uw8Sm_5bzo6tHgvC3hUuunbHZjXC5OzfA&oe=6B224EBE"
+    },
+    "instagram": {
+      "media_id": "17935918617166956",
+      "permalink": "https://www.instagram.com/p/Dg0vIuPGp1u/"
+    },
+    "story": {
+      "media_id": "18142162585727352"
+    }
+  },
+  "published_at": "2026-12-12T02:51+05:00"
 }
