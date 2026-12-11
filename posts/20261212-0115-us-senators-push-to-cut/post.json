@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "cut off funding",
   "caption": "US lawmakers scrambled to avert a government shutdown as Democrats made a final push to limit war funding against Iran 🚨\n\nAccording to Al Jazeera, Senator Tammy Duckworth called for a vote on Friday to advance an amendment that would cut off funding for offensive attacks and the US naval blockade.\n\nThe amendment ultimately failed after Senator John Barrasso objected and called the measure reckless, dangerous and wrong.\n\nCongress is now on a path to pass a stopgap funding bill that keeps military operations funded through March without any war limits.\n\nTop Democrat Chuck Schumer said his party will move quickly after January 3rd to use every tool at their disposal to stop the conflict.\n\nHow will this impact the ongoing conflict in the region? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USIranWar #USCongress #MiddleEastNews\n\n📸 dcandau / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-12T01:16+05:00",
@@ -35,5 +35,21 @@
   ],
   "issue": 525,
   "decided_at": "2026-12-12T01:32+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187494024988633",
+      "post_id": "790959357430859_122187494048988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187494024988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/935831062_122187494030988633_889247989591104756_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFuliEhkLjSthC1wu2boZPHm8KD2w-nismbwoPbD6eKydyOh4WuLQwtCX0WfCgOQYDV1y-AHZ2Y9uKM5MULRtza&_nc_ohc=o2H_wNBECdYQ7kNvwEbD-NY&_nc_oc=AdrPYOA2925T-EXv-d0Hl7n_YbS7eW-60JClr1OkELJ97C6DV3zyg91K36VkhfbXhVQ&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=NzuLHl5WRttuPJ2D2P-89A&_nc_tpa=Q5bMBQK88NKjfJS6ZAbqghAveb3Yc_fBsi3pZiisWgeWWL2CQtQRch3S107bR_TwHYA7XF6SB8az2kHgyw&oh=00_AQULVkRm5DCQUzKyFeA9GhMd6_ssnL6Zuz8rDR3HUHrX7w&oe=6B224E0F"
+    },
+    "instagram": {
+      "media_id": "17931298221442876",
+      "permalink": "https://www.instagram.com/p/Dg0n1-_j-mX/"
+    },
+    "story": {
+      "media_id": "18081926633734678"
+    }
+  },
+  "published_at": "2026-12-12T01:47+05:00"
 }
