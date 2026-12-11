@@ -2,68 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T13:10:49.035379+05:00",
-   "words": [
-    "assad",
-    "crises",
-    "faces",
-    "multiple",
-    "progress",
-    "slow",
-    "syria"
-   ],
-   "headline": "2 years after Assad, Syria faces multiple crises and slow progress"
-  },
-  {
-   "at": "2026-12-07T13:10:49.869150+05:00",
-   "words": [
-    "alleged",
-    "arrests",
-    "blow",
-    "energy",
-    "facility",
-    "foreign",
-    "ivanovo",
-    "national",
-    "plot",
-    "region",
-    "russia"
-   ],
-   "headline": "Russia arrests foreign national over alleged plot to blow up energy facility in Ivanovo region"
-  },
-  {
-   "at": "2026-12-07T13:10:50.825677+05:00",
-   "words": [
-    "biotech",
-    "chief",
-    "cyber",
-    "incident",
-    "major",
-    "matter",
-    "tech",
-    "time",
-    "uae",
-    "warns"
-   ],
-   "headline": "Major AI cyber or biotech incident 'a matter of time,' UAE tech chief warns"
-  },
-  {
-   "at": "2026-12-07T13:10:52.331424+05:00",
-   "words": [
-    "airspace",
-    "ban",
-    "belgian",
-    "cross",
-    "despite",
-    "dozens",
-    "israel",
-    "military",
-    "shipments",
-    "suspected"
-   ],
-   "headline": "Dozens of suspected military shipments to Israel cross Belgian airspace despite ban: Report"
-  },
-  {
    "at": "2026-12-07T13:12:15.691216+05:00",
    "words": [
     "change",
@@ -19315,7 +19253,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:At_Farchana_refugee_camp_-_L%27int%C3%A9rieur_du_camp_(5389419107).jpg"
   }
  ],
- "drip_until": "2026-12-11T13:26:50.951462+05:00",
+ "drip_until": "2026-12-11T13:31:58.608357+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
