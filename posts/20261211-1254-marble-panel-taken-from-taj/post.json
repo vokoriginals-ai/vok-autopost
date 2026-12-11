@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "huge money",
   "caption": "A historical piece of South Asian heritage just fetched a massive price abroad 🏛️\n\nAccording to Firstpost, a marble panel that was taken from the Taj Mahal in the year 1816 has been sold at a United Kingdom auction.\n\nThe historical artifact managed to fetch Rs 1.23 crore during the bidding process.\n\nThe item originally left the iconic monument over two centuries ago before finally reappearing at the recent auction.\n\nWould you want to see colonial era artifacts returned to their home countries? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #TajMahal #Auction #History\n\n📸 Imperfect-1019 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T12:54+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 510,
   "decided_at": "2026-12-11T13:12+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187483740988633",
+      "post_id": "790959357430859_122187483764988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187483740988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/958803129_122187483746988633_7645040163380166001_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH4aK86-jF-TKWVI9NPOmJv051UI7nlQVHTnVQjueVBUWbg-l6IleOZQie0HWOHap0xTJTxvAAI8AA-EhaHxHqO&_nc_ohc=EjSpXZyiQvAQ7kNvwG1AnNW&_nc_oc=AdpYiRs6EvFBRMEOp9hAvJEJM4rxdT26DYUa9FYKe4qrmYyviin8NzhkUJTtNShnsWw&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=lR1_kbCY6t-_2uB1zaOPPw&_nc_tpa=Q5bMBQIR_HHYdOahPJh4D2jr3PkP9pgowxooe0cl_KEEhE7EHh9GSTf4j5bj85bdfCn0chks-zkBwDz2PA&oh=00_AQXmft9dSo0mx1bKtWouNxf9_DZIEAl6X3fWeaZ9Ofe7zQ&oe=6B2204CA"
+    },
+    "instagram": {
+      "media_id": "18131531998878145",
+      "permalink": "https://www.instagram.com/p/Dg0YzDXCVsS/"
+    },
+    "story": {
+      "media_id": "17980053879150681"
+    }
+  },
+  "published_at": "2026-12-11T23:36+05:00"
 }
