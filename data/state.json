@@ -16881,6 +16881,51 @@
     "wounded"
    ],
    "headline": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report"
+  },
+  {
+   "at": "2026-12-11T16:59:40.110367+05:00",
+   "words": [
+    "change",
+    "chips",
+    "customers",
+    "nvidia",
+    "selling",
+    "some",
+    "stop",
+    "stunning"
+   ],
+   "headline": "Nvidia to stop selling AI chips to some customers in 'stunning' change"
+  },
+  {
+   "at": "2026-12-11T16:59:41.820725+05:00",
+   "words": [
+    "bank",
+    "court",
+    "french",
+    "grants",
+    "landmark",
+    "palestinian",
+    "refugee",
+    "ruling",
+    "status",
+    "west"
+   ],
+   "headline": "French court grants refugee status to West Bank Palestinian in landmark ruling"
+  },
+  {
+   "at": "2026-12-11T17:00:34.193815+05:00",
+   "words": [
+    "court",
+    "home",
+    "kenyan",
+    "lashing",
+    "mother",
+    "overturns",
+    "returns",
+    "saudi",
+    "sentence"
+   ],
+   "headline": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence"
   }
  ],
  "published": [
@@ -18774,6 +18819,10 @@
   {
    "at": "2026-12-11T16:16:54.662715+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Passport_control,_UK_Border_(42031045291).jpg"
+  },
+  {
+   "at": "2026-12-11T17:00:58.754377+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Jomo_Kenyatta_international_airport_-_Nairobi_-_International_arrivals.jpg"
   }
  ],
  "drip_until": "2026-12-11T17:13:17.582759+05:00",
