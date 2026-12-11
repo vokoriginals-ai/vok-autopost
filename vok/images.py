@@ -240,11 +240,8 @@ def flickr(query: str, days: int = 10) -> list[dict]:
 # 11 CC BY 4.0, 12 CC BY-SA 4.0. Non-commercial (NC) licences are skipped.
 FLICKR_STREAMS = {
     "statephotos": "U.S. Department of State", "whitehouse": "The White House",
-    "secdef": "U.S. Department of Defense", "usmissiongeneva": "U.S. Mission Geneva",
-    "presidentofukraine": "President of Ukraine", "usembassyjerusalem": "U.S. Embassy Jerusalem",
-    "usembassyislamabad": "U.S. Embassy Islamabad", "eucouncil": "Council of the EU",
-    "europeancommission": "European Commission", "mfa_russia": "Russian MFA",
-    "nasahqphoto": "NASA HQ", "usarmyeurope": "U.S. Army Europe", "usmarines": "U.S. Marines",
+    "secdef": "U.S. Department of Defense", "eucouncil": "Council of the EU",
+    "nasahqphoto": "NASA HQ", "usmarines": "U.S. Marines",
 }
 FREE_FLICKR = {"4", "5", "7", "8", "9", "10", "11", "12"}
 _STREAM_CACHE: dict = {}
