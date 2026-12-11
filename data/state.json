@@ -2,71 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T16:11:06.716324+05:00",
-   "words": [
-    "change",
-    "difference",
-    "iran",
-    "israeli",
-    "leadership",
-    "make"
-   ],
-   "headline": "Iran says change in Israeli leadership would make no difference"
-  },
-  {
-   "at": "2026-12-07T16:11:16.120327+05:00",
-   "words": [
-    "bridge",
-    "changes",
-    "december",
-    "dubai",
-    "maktoum",
-    "opening",
-    "schedule"
-   ],
-   "headline": "Dubai changes Al Maktoum Bridge opening schedule from December 14"
-  },
-  {
-   "at": "2026-12-07T16:11:17.247898+05:00",
-   "words": [
-    "2026",
-    "eating",
-    "food",
-    "habits",
-    "india's",
-    "shaped",
-    "shifts",
-    "trends"
-   ],
-   "headline": "2026 food trends: 10 food shifts that shaped India's eating habits"
-  },
-  {
-   "at": "2026-12-07T16:11:18.219933+05:00",
-   "words": [
-    "change",
-    "debt",
-    "despite",
-    "government",
-    "iran",
-    "remains",
-    "syria's",
-    "valid"
-   ],
-   "headline": "Iran says Syria's debt remains valid despite change of government"
-  },
-  {
-   "at": "2026-12-07T16:11:39.909353+05:00",
-   "words": [
-    "6tn",
-    "banks",
-    "gcc",
-    "hits",
-    "lending",
-    "record"
-   ],
-   "headline": "GCC banks’ lending hits record $2.6tn in Q3"
-  },
-  {
    "at": "2026-12-07T16:33:06.229285+05:00",
    "words": [
     "attacks",
@@ -16999,10 +16934,142 @@
     "teaching"
    ],
    "headline": "UK teaching regulator drops misconduct case over Gaza protest 'coconuts' placard"
+  },
+  {
+   "at": "2026-12-11T16:16:06.092279+05:00",
+   "words": [
+    "american",
+    "bibi",
+    "bye",
+    "comeback",
+    "ever",
+    "harder",
+    "israel",
+    "looks",
+    "netanyahu",
+    "perspective"
+   ],
+   "headline": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever"
+  },
+  {
+   "at": "2026-12-11T16:16:07.386507+05:00",
+   "words": [
+    "church",
+    "huge",
+    "medieval",
+    "sections",
+    "sudan",
+    "unearthed"
+   ],
+   "headline": "Sections of huge medieval church are unearthed in Sudan"
+  },
+  {
+   "at": "2026-12-11T16:16:28.676846+05:00",
+   "words": [
+    "aid",
+    "attached",
+    "chief",
+    "comes",
+    "humanitarian",
+    "increasingly",
+    "msf",
+    "political",
+    "strings"
+   ],
+   "headline": "MSF chief says humanitarian aid increasingly comes with political strings attached"
+  },
+  {
+   "at": "2026-12-11T16:16:29.598817+05:00",
+   "words": [
+    "energy",
+    "france",
+    "inflation",
+    "lower",
+    "november",
+    "prices",
+    "services",
+    "slows"
+   ],
+   "headline": "France inflation slows to 2.8% in November on lower energy, services prices"
+  },
+  {
+   "at": "2026-12-11T16:16:32.094906+05:00",
+   "words": [
+    "beirut",
+    "capital",
+    "downtown",
+    "empties",
+    "hezbollah",
+    "locks",
+    "unrest"
+   ],
+   "headline": "Downtown Beirut empties out as Hezbollah unrest locks down capital"
+  },
+  {
+   "at": "2026-12-11T16:16:33.113720+05:00",
+   "words": [
+    "behind",
+    "family",
+    "full",
+    "lego",
+    "legoland",
+    "madame",
+    "merlin",
+    "owner",
+    "ownership",
+    "take",
+    "tussauds"
+   ],
+   "headline": "Family behind Lego to take full ownership of Legoland, Madame Tussauds owner Merlin"
+  },
+  {
+   "at": "2026-12-11T16:16:34.242051+05:00",
+   "words": [
+    "2035",
+    "7bn",
+    "expansion",
+    "gatwick",
+    "open",
+    "plan",
+    "runway",
+    "second"
+   ],
+   "headline": "Gatwick to open second runway by 2035 in £7bn expansion plan"
+  },
+  {
+   "at": "2026-12-11T16:16:35.027465+05:00",
+   "words": [
+    "chair",
+    "charity",
+    "commission",
+    "control",
+    "exert",
+    "following",
+    "ihrc",
+    "meddling",
+    "resigns",
+    "trust",
+    "unprecedented"
+   ],
+   "headline": "Chair of IHRC Trust resigns following unprecedented meddling by Charity Commission to exert control"
+  },
+  {
+   "at": "2026-12-11T16:16:39.857363+05:00",
+   "words": [
+    "breach",
+    "data",
+    "expose",
+    "flaws",
+    "harry",
+    "meghan",
+    "passport",
+    "probes",
+    "records"
+   ],
+   "headline": "UK probes passport data breach after flaws expose Harry and Meghan records"
   }
  ],
  "published": [
-  "2026-12-07T16:11+05:00",
   "2026-12-07T17:22+05:00",
   "2026-12-07T18:25+05:00",
   "2026-12-08T00:48+05:00",
@@ -18888,6 +18955,10 @@
   {
    "at": "2026-12-11T14:53:05.422273+05:00",
    "page": "https://pixabay.com/photos/padlock-castle-old-glittering-2503865/"
+  },
+  {
+   "at": "2026-12-11T16:16:54.662715+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Passport_control,_UK_Border_(42031045291).jpg"
   }
  ],
  "drip_until": "2026-12-11T16:30:46.753914+05:00",
