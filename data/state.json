@@ -2,79 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T07:36:47.777553+05:00",
-   "words": [
-    "aragchi",
-    "demand",
-    "fall",
-    "government",
-    "iranian",
-    "netanyahu",
-    "small",
-    "too"
-   ],
-   "headline": "Aragchi says Netanyahu 'too small' to demand fall of Iranian government"
-  },
-  {
-   "at": "2026-12-07T07:37:12.593411+05:00",
-   "words": [
-    "agent",
-    "alice",
-    "allegations",
-    "blanche",
-    "chit",
-    "clean",
-    "doj",
-    "foreign",
-    "gives",
-    "huang",
-    "jensen",
-    "probes"
-   ],
-   "headline": "DoJ probes Alice Huang over foreign agent allegations as Blanche gives 'clean-chit' to Jensen"
-  },
-  {
-   "at": "2026-12-07T07:37:13.571459+05:00",
-   "words": [
-    "decision",
-    "fed",
-    "focus",
-    "gold",
-    "high",
-    "retreats",
-    "two"
-   ],
-   "headline": "Gold retreats from over two-week high; Fed decision in focus"
-  },
-  {
-   "at": "2026-12-07T07:37:14.501941+05:00",
-   "words": [
-    "begins",
-    "confidence",
-    "debate",
-    "ministers",
-    "parliament",
-    "thai"
-   ],
-   "headline": "Thai parliament begins no-confidence debate against PM and 17 ministers"
-  },
-  {
-   "at": "2026-12-07T07:37:15.676319+05:00",
-   "words": [
-    "280",
-    "bills",
-    "court",
-    "customer",
-    "dh56",
-    "dubai",
-    "orders",
-    "pay",
-    "phone",
-    "unpaid"
-   ],
-   "headline": "Dubai court orders customer to pay Dh56,280 in unpaid phone bills"
-  },
-  {
    "at": "2026-12-07T07:57:57.222819+05:00",
    "words": [
     "gulf",
@@ -17160,6 +17087,77 @@
     "safe"
    ],
    "headline": "Kenya’s femicide crisis: When home is no longer safe"
+  },
+  {
+   "at": "2026-12-11T07:46:06.852791+05:00",
+   "words": [
+    "ai's",
+    "amodei",
+    "anthropic",
+    "centre",
+    "ceo",
+    "dangers",
+    "dario",
+    "leaders",
+    "magazine",
+    "misunderstand",
+    "named",
+    "names",
+    "person",
+    "promise",
+    "risks",
+    "stage",
+    "take",
+    "tech",
+    "time",
+    "vantage"
+   ],
+   "headline": "Anthropic CEO Amodei says tech leaders misunderstand AI risks"
+  },
+  {
+   "at": "2026-12-11T07:46:24.593896+05:00",
+   "words": [
+    "become",
+    "bill",
+    "enforcement",
+    "epstein",
+    "files",
+    "law",
+    "lawmaker",
+    "looking",
+    "signature",
+    "trump",
+    "warns",
+    "without"
+   ],
+   "headline": "US lawmaker warns Trump Epstein bill will become law without signature in 5 days"
+  },
+  {
+   "at": "2026-12-11T07:47:09.662039+05:00",
+   "words": [
+    "britain",
+    "draft",
+    "g20",
+    "publishes",
+    "safety",
+    "standards",
+    "talks"
+   ],
+   "headline": "Britain publishes draft AI safety standards before G20 talks"
+  },
+  {
+   "at": "2026-12-11T07:47:45.597856+05:00",
+   "words": [
+    "bata's",
+    "czech",
+    "gifts",
+    "legacy",
+    "letter",
+    "modi's",
+    "special",
+    "tagore's"
+   ],
+   "headline": "From Bata's legacy to Tagore's letter: PM Modi's special gifts for Czech PM"
   }
  ],
  "published": [
