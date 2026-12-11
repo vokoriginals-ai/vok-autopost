@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "return of ISIS",
   "caption": "British officials are currently in discussions with Iraq regarding the potential return of ISIS members to serve prison sentences in their home country. 🇬🇧🇮🇶\n\nThe talks focus on how to handle citizens who joined the extremist group and are now held abroad.\n\nAccording to The National, the negotiations involve complex legal and security considerations.\n\nFurther details on any finalized agreements have not yet been released by officials.\n\nWhat do you think should happen to foreign ISIS fighters? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ISIS #UKNews #IraqNews\n\n📸 anaterate / Pixabay",
-  "status": "approved",
+  "status": "expired",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T17:01+05:00",
@@ -34,5 +34,6 @@
   ],
   "issue": 519,
   "decided_at": "2026-12-11T17:21+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "expired_reason": "stock photo on news (Saad 12 Dec rule)"
 }
