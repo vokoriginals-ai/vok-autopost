@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Person of the Year",
   "caption": "Time magazine has named Anthropic chief executive Dario Amodei as its 2026 Person of the Year. 🤖\n\nAccording to Time, Amodei is the main author of the rapidly expanding capabilities of AI, a technology that is raising growing global concerns over cybersecurity and jobs. \n\nAnthropic recently raised its assessment of catastrophic risks from automated AI research from low to uncertain. Amodei has warned that tech leaders misunderstand complex AI systems and called for deep concern regarding safety.\n\nUS President Donald Trump has dismissed the idea of tighter regulation, citing competition with China. Meanwhile, Microsoft has called for urgent global action to reduce AI risks.\n\nWould you trust AI development to self regulate or need strict government control? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ArtificialIntelligence #DarioAmodei #TechNews\n\n📸 Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T23:47+05:00",
@@ -42,5 +42,7 @@
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDdsemFiaUZyRlh1ODlXc19QcWVYU2ZSczllTk1iRFgwRHJaa1FOVURCRHVkd013SGU5SktYNm9RYmtlcUtacUt5ZTk1dlNXdDRaMzFVMWxtM09OY3V6azZobGFrSTQwTjZVMXpOelh6NWxUMHRNYjdwTU1TdXVOTzVfMWd6VkdwRjJZRFhJYnZHRmpENXBCd0RfaS00eW1kWmZ2T3pwQ1hZcHpfQV9MbWhJOHZxTHJ5LW05dVRzWjJSNnZTSkNr?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY21IREx0NGhhekQya0xJeTkwY2o4SE5yTUpUcDl5ekpDaXZkaENpN2hsWlFzczBUY1lRWGdycGs3XzFpUmNwa3dlUGh6VGtyVElMdHJ0WjVKQ1NwdGVrYjBqZ1ZTS2ZITjVjQTJLUlhtcTY3d2JOLU5VRTNjVy04RXlzQjV3YXRJZkhyS1E2NV9VNk5tMk9hOTJBMjNaS1RjNEE?oc=5"
   ],
-  "issue": 524
+  "issue": 524,
+  "decided_at": "2026-12-12T00:07+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
