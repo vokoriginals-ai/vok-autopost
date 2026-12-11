@@ -2,87 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T07:15:10.933030+05:00",
-   "words": [
-    "ctp",
-    "election",
-    "general",
-    "trnc",
-    "vote",
-    "wins"
-   ],
-   "headline": "CTP wins TRNC general election with 40.18% of vote"
-  },
-  {
-   "at": "2026-12-07T07:15:12.006785+05:00",
-   "words": [
-    "360",
-    "december",
-    "filing",
-    "hotels",
-    "india",
-    "ipo",
-    "launch",
-    "million",
-    "oyo",
-    "parent",
-    "prism",
-    "shows"
-   ],
-   "headline": "Oyo Hotels parent Prism to launch $360 million India IPO on December 11, filing shows"
-  },
-  {
-   "at": "2026-12-07T07:15:12.903312+05:00",
-   "words": [
-    "age",
-    "securing",
-    "sophos"
-   ],
-   "headline": "Securing the age of AI with Sophos"
-  },
-  {
-   "at": "2026-12-07T07:15:13.720296+05:00",
-   "words": [
-    "acer",
-    "decades",
-    "era",
-    "five",
-    "innovation",
-    "possibilities"
-   ],
-   "headline": "Acer at 50: Five decades of innovation, a new era of possibilities"
-  },
-  {
-   "at": "2026-12-07T07:15:14.577472+05:00",
-   "words": [
-    "2026",
-    "find",
-    "gitex",
-    "global",
-    "invites",
-    "sharjah",
-    "technology",
-    "visitors",
-    "you"
-   ],
-   "headline": "What can technology do for you? Sharjah invites GITEX Global 2026 visitors to find out"
-  },
-  {
-   "at": "2026-12-07T07:15:15.556542+05:00",
-   "words": [
-    "camp",
-    "closures",
-    "displaced",
-    "families",
-    "homes",
-    "idlib",
-    "return",
-    "steps",
-    "syria"
-   ],
-   "headline": "Syria steps up camp closures as more displaced families return to homes in Idlib"
-  },
-  {
    "at": "2026-12-07T07:35:58.372803+05:00",
    "words": [
     "decade",
@@ -17171,6 +17090,88 @@
     "trump"
    ],
    "headline": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship"
+  },
+  {
+   "at": "2026-12-11T07:19:37.272919+05:00",
+   "words": [
+    "blast",
+    "ceo",
+    "classified",
+    "hearing",
+    "lawmakers",
+    "nvidia"
+   ],
+   "headline": "US lawmakers blast Nvidia CEO after classified hearing"
+  },
+  {
+   "at": "2026-12-11T07:20:06.510720+05:00",
+   "words": [
+    "diplomacy",
+    "gaza",
+    "iran",
+    "israel's",
+    "leader",
+    "offers",
+    "openings",
+    "trump"
+   ],
+   "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy"
+  },
+  {
+   "at": "2026-12-11T07:20:11.586654+05:00",
+   "words": [
+    "dangerous",
+    "meteorologists",
+    "record",
+    "remains",
+    "split",
+    "strongest",
+    "whether"
+   ],
+   "headline": "El Niño remains dangerous but meteorologists are split on whether it’s strongest on record"
+  },
+  {
+   "at": "2026-12-11T07:20:17.595315+05:00",
+   "words": [
+    "carries",
+    "convicted",
+    "death",
+    "execution",
+    "florida",
+    "killer",
+    "last",
+    "old",
+    "putting",
+    "scheduled"
+   ],
+   "headline": "Florida carries out last scheduled execution of year, putting 80-year-old convicted killer to death"
+  },
+  {
+   "at": "2026-12-11T07:20:23.299670+05:00",
+   "words": [
+    "britain",
+    "delayed",
+    "firm",
+    "holds",
+    "leader",
+    "next",
+    "poll",
+    "sources",
+    "uae"
+   ],
+   "headline": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say"
+  },
+  {
+   "at": "2026-12-11T07:20:44.104700+05:00",
+   "words": [
+    "crisis",
+    "femicide",
+    "home",
+    "kenya",
+    "longer",
+    "safe"
+   ],
+   "headline": "Kenya’s femicide crisis: When home is no longer safe"
   }
  ],
  "published": [
@@ -19024,7 +19025,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg"
   }
  ],
- "drip_until": "2026-12-11T07:31:53.016179+05:00",
+ "drip_until": "2026-12-11T07:38:28.973093+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
