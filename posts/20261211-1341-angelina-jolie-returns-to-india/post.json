@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "20 years",
   "caption": "Hollywood star Angelina Jolie is back in India after two decades for a special visit.\n\nAccording to Firstpost and Gulf News, the actress traveled to Varanasi where she visited the Kaal Bhairav temple and attended the Ganga aarti.\n\nFans and local media captured her presence during the traditional ceremony by the river.\n\nWhat is your favorite spot to visit in India? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #AngelinaJolie #Varanasi #Bollywood\n\n📸 Philip Nalangan / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T13:41+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 512,
   "decided_at": "2026-12-11T13:57+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187504080988633",
+      "post_id": "790959357430859_122187504104988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187504080988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/947219864_122187504086988633_1046426433829216147_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEvkVgqo9DAdPSBcyTBcEaWmTIjERudYayZMiMRG51hrC6lm0CUaxgqraEZOisUHxfAYh120iEbIoFeVdMwpPQg&_nc_ohc=5Gt4V6fhzqAQ7kNvwFDPJCB&_nc_oc=AdpnrUWSi3J7jKozFg-ll_SV6ryORnN012_QaCQOZ2Zyde_Shboy2aKain9_Yf2hMVc&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Wt3IfM6rLWHregULgGHkmQ&_nc_tpa=Q5bMBQJpNH954MNt2c-8GzXqOWi_4nHHPcy_haFxSe19_xknREeC2rWK_vSQ2__iPdWKPLGGni0VSf7fWg&oh=00_AQXuw3B4Fq-Cl_sPjLD-xZ-aHgT3cvZ4tjomKZi4Ml3y4A&oe=6B227125"
+    },
+    "instagram": {
+      "media_id": "18080449688474862",
+      "permalink": "https://www.instagram.com/p/Dg038OUGtlK/"
+    },
+    "story": {
+      "media_id": "18031284644703606"
+    }
+  },
+  "published_at": "2026-12-12T04:08+05:00"
 }
