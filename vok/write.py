@@ -71,7 +71,7 @@ PHOTO (who or what the picture shows)
   2. otherwise the person the story is mainly about;
   3. otherwise, if the story is about a country's government, army or policy, that country's
      current head of state or head of government (Iran → Supreme Leader or President, Israel →
-     Benjamin Netanyahu). Use the name as of today's date.
+     the current prime minister from the office holders list). Use the name as of today's date.
   BUT for military actions, attacks, accidents, disasters, protests and other EVENTS where no
   named person spoke, set "photo_person" to "" and describe the event in "image_query"
   (shot down drone → "military drone"; flood → "flood rescue"; strike → "airstrike smoke").
