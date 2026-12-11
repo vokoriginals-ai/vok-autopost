@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "major passport data breach",
   "caption": "British authorities are urgently investigating a massive data breach after passport details and travel documents of prominent figures were exposed online. 🌐\n\nAccording to Reuters and the Guardian, government immigration systems around the world exposed millions of people's personal travel data and passport records in the security lapse.\n\nReports indicate that the exposed records include travel documents belonging to Prince Harry and Meghan Markle, OpenAI chief Sam Altman and Microsoft founder Bill Gates.\n\nMedia outlets including CNN and the BBC reported that personal documents of royals and world leaders were apparently leaked in the extensive hack.\n\nGovernment agencies are currently working to secure vulnerable systems and assess the full scale of the sensitive data leak.\n\nWould you trust government systems with your private travel data? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UKNews #DataLeak #Royals\n\n📸 Eric Fischer / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T16:16+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 516,
   "decided_at": "2026-12-11T16:32+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187453584988633",
+      "post_id": "790959357430859_122187453608988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187453584988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935866926_122187453590988633_1343584806533832191_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHGhMD3d3BQ3khktmrSKF3oddd7Xs_kJ_N113tez-Qn87T8EXrqE9XsmLi2BCXlTOkynXAc7cu8r1fuMV9Pzyzw&_nc_ohc=XI4CA7-hf-YQ7kNvwH-VuY8&_nc_oc=AdrBMmDYe90p_n9tl1f5ZYkWzH4nQCYYlp3tX_U9OkrwgzAWCOJNrzYjSiHpOaBey3s&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=vfdbLadVL4W6bzNYfM5Kfg&_nc_tpa=Q5bMBQIpB6U8iRL06xCNM4MhwDUr0FhF2yaFlKC7z_FkocRx0UeBjvT3rD18Ssdh0JfldLUwHOj3poPyAQ&oh=00_AQXxqYG_ssrTjwLom0piCnflQ8plcT1Bmn-VfD3rIOKIpQ&oe=6B21B20D"
+    },
+    "instagram": {
+      "media_id": "18145342297620755",
+      "permalink": "https://www.instagram.com/p/Dgz1AdCDODU/"
+    },
+    "story": {
+      "media_id": "18132307435884567"
+    }
+  },
+  "published_at": "2026-12-11T18:23+05:00"
 }
