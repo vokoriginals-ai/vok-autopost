@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "angry and needing help",
   "caption": "A reality TV prank left a man feeling like he was living in a real life Truman Show 🤯\n\nDanish comedian Rasmus Wallbridge spent four months filming what he thought was a documentary about himself, only to discover it was an elaborate stunt involving 149 people including his friends, according to the BBC.\n\nThe series titled Everyone Loves Rasmus aired once before being withdrawn following a massive public backlash and the resignation of three TV2 executives.\n\nWallbridge told the DR Genstart podcast that the experience left him hugely embarrassed and needing professional help after lying to his family about working on a cool project.\n\nTV2 apologised and admitted the premise was fundamentally unethical, while production company Drive Studios also issued an apology.\n\nWould you ever forgive your friends if they pulled a prank like this on you? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Denmark #TrumanShow #TVScandal\n\n📸 Alisdare Hickson / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-10T16:24+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 491,
   "decided_at": "2026-12-10T16:41+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187394106988633",
+      "post_id": "790959357430859_122187394130988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187394106988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/937178297_122187394112988633_698232978781513075_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEDyz87ExNFWLaCz0HGL63U1kGGs3zovbvWQYazfOi9u5rZQztET2VGh0llNWlhez8t5h3GGSVi9djgKPnBeMtq&_nc_ohc=c3KOb_sI48kQ7kNvwGThxY8&_nc_oc=Adrf0EoymcZAFy75J9b7p7H7HdNvzEYexBPgEp9sW4D2pxKYOL-Q-s_K5oEbzxg3Wsg&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=K5ESeTEtPVtXBiMk-FRY9Q&_nc_tpa=Q5bMBQLmfpe3S-ZDM4efAyx7LuCfeiWAo5S3k38FQIl0qi66fIiWQIOl415kopSup7y28UVxypGFxZhERg&oh=00_AQUrD00pcNr03tWXYmAm8zBYNmCwIATZ5g5T73FLgTAHKA&oe=6B210E37"
+    },
+    "instagram": {
+      "media_id": "18112360778294318",
+      "permalink": "https://www.instagram.com/p/DgygtRSFJtI/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,920,3"
+    }
+  },
+  "published_at": "2026-12-11T06:06+05:00"
 }
