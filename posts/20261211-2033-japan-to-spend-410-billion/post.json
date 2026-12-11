@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "410 billion dollars",
   "caption": "Japan plans to massively boost its military spending to counter growing regional security concerns. 🇯🇵\n\nAccording to Firstpost, Japan will spend 410 billion dollars on defence over a five year period.\n\nThe strategic financial move comes amid rising concerns and regional tensions involving China.\n\nHow will this massive military expansion impact stability in the region?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Japan #Defence #China\n\n📸 PublicDomainPictures / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T20:34+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 523,
   "decided_at": "2026-12-11T20:49+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187477440988633",
+      "post_id": "790959357430859_122187477464988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187477440988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/955686683_122187477446988633_6381357074523832369_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGr9AbWSx78Hrgxls4xlaOrZgf1ht286vFmB_WG3bzq8RpIDwVYCKAdyDsl1QJzsRP934sOpK1DlTT4VhxHNNgF&_nc_ohc=fduFiQKSAH8Q7kNvwFy1AOf&_nc_oc=AdqDZnhCxhJg5kRX9ynX0WkGDSSVa_bPC_Dmf_-6eIp9ANeDu7QZUGsSVJ04ABl_Bg8&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=RmamNIzL3hE9sNEEa1l-OA&_nc_tpa=Q5bMBQKEHkxQ395brfr7bRji7C6pvSGo0JbXajol9y2PaMfbxeFtiu8itEkLPu-o-MX2jPvhpANJ7Jc5EA&oh=00_AQWl3S43S8bvp4iV3NszgsDcq7mv-QUZQbT-vYUb5A5NDw&oe=6B22188C"
+    },
+    "instagram": {
+      "media_id": "18136140778765348",
+      "permalink": "https://www.instagram.com/p/Dg0Rp32CcOG/"
+    },
+    "story": {
+      "media_id": "18001363935103106"
+    }
+  },
+  "published_at": "2026-12-11T22:33+05:00"
 }
