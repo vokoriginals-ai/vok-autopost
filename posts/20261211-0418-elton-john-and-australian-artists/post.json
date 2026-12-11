@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "fight proposed copyright law",
   "caption": "Artists are pushing back against potential changes to Australian copyright laws that could let tech giants use creative works without permission. 🎵\n\nAccording to the BBC, music legend Sir Elton John and local artists have launched a campaign against reported government proposals following lobbying by AI companies like OpenAI and Anthropic.\n\nAuthor Anna Funder warned the changes could turn the country into a pariah copyright state where collected works can be taken.\n\nProponents argue Australia cannot afford to fall behind in the tech race and could gain investment and a bigger regulatory role.\n\nAnthropic and OpenAI have been courting Australia with billions in promised investments, but critics say the move threatens global creators.\n\nWould you support AI companies using creative works to train their models if it brings economic investment? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ArtificialIntelligence #Copyright #EltonJohn\n\n📸 Will Fisher from Richmond, VA, United States / Wikimedia Commons (CC BY-SA 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T04:18+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 504,
   "decided_at": "2026-12-11T04:34+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187389636988633",
+      "post_id": "790959357430859_122187389660988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187389636988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/935610476_122187389642988633_924239498630058190_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeETvO1WhJMjc5G40mhuNEuQWSTANAxhgiVZJMA0DGGCJR1m_CGEdaWE9TMaYrhLoN7MfFjUnfUkuL1k_i4d2MJm&_nc_ohc=Q4FlgtDjEiwQ7kNvwFv4W9i&_nc_oc=AdoL1BuYottx1bfkTdtctWEijY_9b7htSzJ0hImqyQA0NcQU_LRotwKPSUpAfO3DlEU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=dsG_xnTPcySTkUf2OQDRWQ&_nc_tpa=Q5bMBQKggWbqgs6mp0nxhAfFZgn0xgBco9H3CHNNfOygG8I9RLDJ_hUlj5eNOrFWKAdpA3dr1dYJ1gBQNQ&oh=00_AQXzRRYK-G4IxOpv43B2FqkIkCJeGmwYpU_Pc7otjruThw&oe=6B211F99"
+    },
+    "instagram": {
+      "media_id": "18356922943283481",
+      "permalink": "https://www.instagram.com/p/DgyZn8RFtN3/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,920,2"
+    }
+  },
+  "published_at": "2026-12-11T05:05+05:00"
 }
