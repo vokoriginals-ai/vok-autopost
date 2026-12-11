@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "reopens doors",
   "caption": "Iraq has officially reopened its national museum after nearly two years in the dark, welcoming visitors back with a newly recovered ancient treasure.\n\nAccording to Arab News and The National, the museum displayed the famous Gilgamesh tablet among its restored collection after it was successfully recovered and returned to the country.\n\nThe reopening marks a major milestone for the country as cultural officials work to protect and showcase historical artifacts following years of conflict and closure.\n\nWould you visit this museum to see ancient Mesopotamian history in person? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #IraqMuseum #GilgameshTablet #MiddleEastHistory\n\n📸 Osama Shukir Muhammed Amin FRCP(Glasg) / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-10T20:55+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 495,
   "decided_at": "2026-12-10T21:16+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187409256988633",
+      "post_id": "790959357430859_122187409280988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187409256988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934770899_122187409262988633_6469067760647712040_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE53hh03cp5l6rM1eja1iMDKx92ILVYZNArH3YgtVhk0FDvxXuqBoJmCqPDa3OIC_pcthFomYCsYvO039sDiVZ9&_nc_ohc=KUN9maaiOw4Q7kNvwFsDIix&_nc_oc=AdoscU80TXMlP1Z5Dy6fLqQdzduUYeliGFdp2mPU3pH2KXmj4lfZ-UjOJhvqj8QCUIc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=Rma4DUUArOk3MsMnSHMLVw&_nc_tpa=Q5bMBQIrjOj3TYhxZoPC42_jF_8rUs6OSWsDNg5vZJUKKxgz-xyfDBvFjBwaPfs12qh7QyA537XlzK3Hrg&oh=00_AQVwq8BiZX0zRqj6420m2gpC9uIM9_DUJ7EmdLSoVVAhWA&oe=6B213970"
+    },
+    "instagram": {
+      "media_id": "18064506950551630",
+      "permalink": "https://www.instagram.com/p/Dgy18KLlY5s/"
+    },
+    "story": {
+      "media_id": "18183764596435133"
+    }
+  },
+  "published_at": "2026-12-11T09:12+05:00"
 }
