@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "government shutdown",
   "caption": "US lawmakers are racing against the clock to prevent a federal shutdown before the Friday deadline.\n\nAccording to Al Jazeera, the House passed a stopgap funding bill by a 344 to 74 vote to extend funding until March 19. Senate Majority Leader John Thune stated that the Senate will vote on the House passed continuing resolution on Friday after earlier efforts stalled.\n\nIf Congress fails to pass the legislation, essential services such as air traffic control and social security payments will continue but could face delays. Federal workers also risk delayed paycheques and furloughs, impacting state budgets and millions of employees.\n\nCould this closure finally force a permanent fix to the US budget cycle? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #USGovernmentShutdown #USCongress #WashingtonDC\n\n📸 USCapitol / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-11T09:55+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
   ],
-  "issue": 506
+  "issue": 506,
+  "decided_at": "2026-12-11T12:02+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187421790988633",
+      "post_id": "790959357430859_122187421814988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187421790988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/937096774_122187421796988633_4287421948669484784_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGIgot3MaGyW7tBIec92cck37Nb5Y1dw2Dfs1vljV3DYBZx0pMikSwJ5nS6BD7b91ikJ5X7xNHw1J29SOo507lp&_nc_ohc=4K1ZaVPHZvkQ7kNvwHLlVdJ&_nc_oc=AdrEyranEbrbEItafrfzFrWO2nRZDA9RhaJOxvoxIQHKJk_U33votH6ObEh9spcNtHk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=EeUrTZwv1zjK4ZVoMDe-Yg&_nc_tpa=Q5bMBQL_x1WWKg7CiqIG_Kd6KNDzeRD8MaD3Xddw7a8arGOxBLRAZSbh8CruuTm9VbCLPN2v6ng2ETAiAA&oh=00_AQWkrlii0v1FFOrquaW_xxefsl7pKXdH45nSUo4LtT9tDQ&oe=6B218B1C"
+    },
+    "instagram": {
+      "media_id": "17892596103486574",
+      "permalink": "https://www.instagram.com/p/DgzJbPom_dT/"
+    },
+    "story": {
+      "media_id": "17961590562328116"
+    }
+  },
+  "published_at": "2026-12-11T12:02+05:00"
 }
