@@ -2,150 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T12:48:35.842951+05:00",
-   "words": [
-    "anthropic",
-    "backs",
-    "boss",
-    "ceo",
-    "china",
-    "global",
-    "included",
-    "it's",
-    "joins",
-    "pause",
-    "proposes",
-    "verifiable"
-   ],
-   "headline": "Anthropic boss backs global AI pause if China included"
-  },
-  {
-   "at": "2026-12-07T12:48:57.847618+05:00",
-   "words": [
-    "arrives",
-    "conference",
-    "high",
-    "humanitarian",
-    "jordan",
-    "level",
-    "president",
-    "syrian",
-    "zelenskyy"
-   ],
-   "headline": "Syrian president arrives in Jordan for high-level humanitarian conference"
-  },
-  {
-   "at": "2026-12-07T12:48:59.022393+05:00",
-   "words": [
-    "2026",
-    "cotton",
-    "crore",
-    "cross",
-    "hit",
-    "imports",
-    "india's",
-    "lakh",
-    "mark",
-    "november",
-    "output",
-    "record",
-    "sales",
-    "set",
-    "slashes",
-    "vehicle"
-   ],
-   "headline": "India's vehicle sales hit record 41.7 lakh in November, cross 3-crore mark in 2026"
-  },
-  {
-   "at": "2026-12-07T12:49:00.104062+05:00",
-   "words": [
-    "army",
-    "ground",
-    "hezbollah",
-    "hold",
-    "lebanon",
-    "mounting",
-    "pressure",
-    "screws",
-    "tightens"
-   ],
-   "headline": "Lebanon Tightens the Screws on Hezbollah"
-  },
-  {
-   "at": "2026-12-07T12:49:01.719772+05:00",
-   "words": [
-    "baker",
-    "baseball",
-    "bochy",
-    "bruce",
-    "dusty",
-    "fame",
-    "hall",
-    "managers",
-    "picks",
-    "unanimous",
-    "unanimously",
-    "voted"
-   ],
-   "headline": "Managers Dusty Baker, Bruce Bochy unanimously voted into Hall of Fame"
-  },
-  {
-   "at": "2026-12-07T12:49:02.712715+05:00",
-   "words": [
-    "agentic",
-    "cryptocurrencies",
-    "executive",
-    "key",
-    "openai",
-    "payments",
-    "play",
-    "role",
-    "set"
-   ],
-   "headline": "Cryptocurrencies set to play key role in AI agentic payments, OpenAI executive says"
-  },
-  {
-   "at": "2026-12-07T12:49:03.618856+05:00",
-   "words": [
-    "billion",
-    "chinese",
-    "egypt",
-    "exchange",
-    "hits",
-    "investments",
-    "reach",
-    "trade"
-   ],
-   "headline": "Chinese investments in Egypt reach $10 billion, trade exchange hits $20 billion"
-  },
-  {
-   "at": "2026-12-07T12:49:05.011707+05:00",
-   "words": [
-    "000",
-    "almost",
-    "cost",
-    "couples",
-    "marry",
-    "stonehenge",
-    "time"
-   ],
-   "headline": "Couples can marry at Stonehenge for the first time - but it will cost almost £15,000"
-  },
-  {
-   "at": "2026-12-07T12:49:26.201634+05:00",
-   "words": [
-    "2027",
-    "assets",
-    "bajaj",
-    "finance",
-    "forecast",
-    "india's",
-    "lifts",
-    "management"
-   ],
-   "headline": "India's Bajaj Finance lifts 2027 assets under management forecast"
-  },
-  {
    "at": "2026-12-07T13:10:49.035379+05:00",
    "words": [
     "assad",
@@ -17457,6 +17313,34 @@
     "world"
    ],
    "headline": "UK 'urgently investigating' breach appearing to expose passports of royals and world leaders"
+  },
+  {
+   "at": "2026-12-11T12:54:27.289412+05:00",
+   "words": [
+    "chapter",
+    "eisenkot's",
+    "hopeful",
+    "job",
+    "leaders",
+    "new",
+    "world"
+   ],
+   "headline": "'New chapter': World leaders hopeful on Eisenkot's first day of new job"
+  },
+  {
+   "at": "2026-12-11T12:54:28.655731+05:00",
+   "words": [
+    "1816",
+    "auction",
+    "crore",
+    "fetches",
+    "mahal",
+    "marble",
+    "panel",
+    "taj",
+    "taken"
+   ],
+   "headline": "Taken from Taj Mahal in 1816, marble panel fetches Rs 1.23 crore at UK auction"
   }
  ],
  "published": [
@@ -19322,9 +19206,13 @@
   {
    "at": "2026-12-11T12:24:26.581716+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Fisherman_in_Stormy_Weather_(25120830278).jpg"
+  },
+  {
+   "at": "2026-12-11T12:55:00.371009+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Marble_Nandi_statue_inside_Krishna_Pura_Chhatri,_Indore,_Madhya_Pradesh.jpg"
   }
  ],
- "drip_until": "2026-12-11T13:06:02.998255+05:00",
+ "drip_until": "2026-12-11T13:13:45.476375+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
