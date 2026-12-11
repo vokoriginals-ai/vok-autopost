@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "accessed millions",
   "caption": "Millions of travel records and royal passports were left exposed by severe border system vulnerabilities. 🛂\n\nA US security researcher revealed that he exploited major vulnerabilities in the immigration systems of six countries, gaining access to the personal records of millions of people, according to the BBC.\n\nAnalyst Eaton Zveare shared redacted passport photos of high profile figures, including the Duke and Duchess of Sussex, to demonstrate that the threat was real. He explained that in certain cases, the flaws even allowed the power to approve or deny visa applications.\n\nZveare stated that the affected border systems have now patched the weaknesses. He also confirmed that the governments involved never offered any monetary rewards for his findings, giving him only messages of thanks.\n\nHow safe do you think your personal data is with government immigration portals? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #CyberSecurity #DataBreach #Privacy\n\n📸 Momentmal / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T14:53+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 515
+  "issue": 515,
+  "decided_at": "2026-12-11T15:11+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
