@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "military call up",
   "caption": "People in Eritrea are fleeing into the mountains as authorities intensify a massive military call up. 🏔️\n\nAccording to the BBC, the authorities are targeting school dropouts and elderly residents, with some people in their 70s being taken to the front line.\n\nResidents reported that security forces are picking people up from homes, marketplaces, mosques, and streets, while relatives of those who evade service are reportedly being detained.\n\nHuman rights organisations have long criticised the country's indefinite national service, citing arbitrary detention and forced labour.\n\nHow can governments justify forcing elderly citizens and teenagers into military service? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Eritrea #MilitaryDraft #AfricaNews\n\n📸 EritreanPost / Wikimedia Commons (CC BY-SA 2.5)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T14:27+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 514,
   "decided_at": "2026-12-11T14:43+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187445286988633",
+      "post_id": "790959357430859_122187445310988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187445286988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935413445_122187445292988633_7986727923673127305_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEy4Xn1eKWf5-P-UmnmM4QDdcwsq7UhBN11zCyrtSEE3XPrhVwpc2kX68YJLsTs6nZXHUvNOnqBB7sdcKWbx9kK&_nc_ohc=7u-8jIgH5PEQ7kNvwHQVdhf&_nc_oc=AdpwcYuKNraFZr75mZs10LP5jAD9E02vZxXicWBh--S0CzTUDllLADL-8OEw7s7kV1Q&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=1kXwy4BRzZKyTpPoaxXg_g&_nc_tpa=Q5bMBQKSxVDbJU2O42tQ2RrtMNL5xTle5zyKQH7P7AE1kjwlQEYdFNHv_qhk8gIu5cmXnfxVco04f87J9Q&oh=00_AQUVxrgeGgfe7P4xuCfIZ8psjDiWJV3Iq9gn4aZYQxYyCQ&oe=6B21BF7F"
+    },
+    "instagram": {
+      "media_id": "18139332866499957",
+      "permalink": "https://www.instagram.com/p/Dgzo3ldGj0B/"
+    },
+    "story": {
+      "media_id": "17903333277613604"
+    }
+  },
+  "published_at": "2026-12-11T16:37+05:00"
 }
