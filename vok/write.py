@@ -253,6 +253,9 @@ Reject the photo (ok=false) if ANY of these is true:
 - it shows a different person than the story is about, or a person unrelated to the story
 - the scene does not match the story (e.g. a petrol station for a bus crash, a mountain for a
   military story, soldiers of another country, a random building)
+- it is a symbolic or stock picture instead of the story itself: a gavel, a microphone, a
+  flag on its own, a keyboard, a passport, an empty classroom, a Christmas tree, a famous
+  building or skyline that is not where the story happened (Saad, 12 Dec: no random pictures)
 - it is a screenshot, a social media post, a chart, a graph, an infographic or a document
 - it is a painting, drawing, woodblock print, illustration, artwork or an old historical image
   (a news story needs a real modern photo, unless the story itself is about that artwork)

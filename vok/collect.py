@@ -120,6 +120,20 @@ def _instagram(f: dict, now, max_age_hours: int) -> list[dict]:
     return out
 
 
+# Stories that must never be missed (Saad, 12 Dec: Netanyahu's fall was missed)
+URGENT = re.compile(r"\b(ousted|oust|toppled|topples|resigns?|resignation|steps? down|no.confidence|"
+                    r"confidence vote|sworn in|new (prime minister|president|government)|assassinat\w*|"
+                    r"coup|has died|dies at|declares war|ceasefire (deal|agreed|announced|takes effect)|"
+                    r"truce (deal|agreed)|earthquake|tsunami|martial law|state of emergency|"
+                    r"nuclear (test|strike)|invades?|invasion)\b", re.I)
+
+
+def is_big(g: dict) -> bool:
+    """A story every news page carries: many outlets, or a few outlets and an urgent event."""
+    urgent = any(URGENT.search(it["title"]) for it in g["items"][:5])
+    return len(g["sources"]) >= 5 or (urgent and len(g["sources"]) >= 2)
+
+
 def _similar(a: set[str], b: set[str]) -> bool:
     common = len(a & b)
     return common >= 3 or (common >= 2 and common / max(1, min(len(a), len(b))) >= 0.5)
@@ -143,6 +157,8 @@ def cluster(items: list[dict]) -> list[dict]:
         age_h = (now - newest).total_seconds() / 3600
         hot = len(g["words"] & HOT)
         g["score"] = 3 * len(g["sources"]) + max(0, 6 - age_h / 2) + 2 * min(hot, 3)
+        if any(URGENT.search(i["title"]) for i in g["items"][:5]):
+            g["score"] += 8                       # urgent events go to the front
         g["headline"] = g["items"][0]["title"]
     groups.sort(key=lambda g: g["score"], reverse=True)
     return groups

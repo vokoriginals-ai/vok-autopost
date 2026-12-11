@@ -26,7 +26,8 @@ def _save_to_github(post_id: str) -> None:
                   '&& (git pull -q --rebase -X theirs || git rebase --abort) && git push -q')
 
 
-def main(count: int | None = None, auto_approve: bool = False, hold: bool = False) -> int:
+def main(count: int | None = None, auto_approve: bool = False, hold: bool = False,
+         big_only: bool = False) -> int:
     cfg = config()
     from vok import write as _w
     print(f"gemini keys available: {len(_w._keys())}")
@@ -56,6 +57,11 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
     except Exception as e:
         print(f"couldn't read VOK's recent posts: {str(e)[:100]}")
     stories = collect.top_stories(cfg, seen, limit=room * 3, soft_seen=soft_seen)
+    if big_only:                       # the queue is full: only stories that must not wait
+        stories = [g for g in stories if collect.is_big(g)]
+        room = min(room, 1)
+    for g in stories:
+        g["big"] = collect.is_big(g)
     print(f"{len(stories)} candidate stories, room for {room}")
 
     if gh.enabled():
@@ -89,6 +95,8 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
         if not w.get("publishable"):
             print(f"skip: {story['headline'][:70]} – {w.get('reason')}")
             continue
+        if story.get("big") and int(w.get("priority") or 1) < 2:
+            w["priority"] = 2             # big story: goes ahead of the normal queue
         if breaking_only and int(w.get("priority") or 1) < 3:
             print(f"skip (daily limit, not breaking): {w['headline'][:70]}")
             continue
@@ -135,16 +143,21 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
                 w["photo_person"] = ""
         # Photo search in rounds: 1) the person / the event itself, 2) safe generic pictures
         # (Pexels, Pixabay, Openverse). Every pick must pass the Gemini photo check.
+        # Saad, 12 Dec: news gets real, recent photos only. Generic stock pictures (gavels,
+        # microphones, flags, classrooms) are for VIRAL stories; a news story without a real
+        # photo is skipped (breaking news gets the headline card).
         rounds = [([w.get("photo_person", ""), w.get("image_query", ""),
-                    w.get("image_query_backup", "")], False),
-                  ([q for q in (w.get("photo_ideas") or [])[:3] if isinstance(q, str)], True)]
+                    w.get("image_query_backup", "")], False)]
+        if w["label"] == "VIRAL":
+            rounds.append(([q for q in (w.get("photo_ideas") or [])[:3] if isinstance(q, str)], True))
         photo, why = None, "no safe photo found"
         folder.mkdir(parents=True, exist_ok=True)
         for queries, generic in rounds:
             if not any(queries):
                 continue
             cand = images.best_photo(queries, person="" if generic else w.get("photo_person", ""),
-                                     exclude=used, workdir=str(folder / "_candidates"), generic=generic)
+                                     exclude=used, workdir=str(folder / "_candidates"), generic=generic,
+                                     fresh_only=w["label"] != "VIRAL")
             if not cand:
                 continue
             try:

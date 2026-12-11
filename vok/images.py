@@ -198,6 +198,42 @@ def nasa(query: str) -> list[dict]:
     return out
 
 
+FLICKR_LICENSES = {"4": "CC BY 2.0", "5": "CC BY-SA 2.0", "7": "No known copyright restrictions",
+                   "8": "United States Government Work", "9": "CC0", "10": "Public Domain",
+                   "11": "CC BY 4.0", "12": "CC BY-SA 4.0"}
+
+
+def flickr(query: str, days: int = 10) -> list[dict]:
+    """Fresh photos from Flickr, where governments, ministries, militaries, parliaments and
+    embassies upload event photos the same day. Only free-to-reuse licences, newest first.
+    Needs the free FLICKR_API_KEY secret."""
+    import os, datetime as _d
+    key = os.environ.get("FLICKR_API_KEY", "").strip()
+    if not key:
+        return []
+    since = int((_d.datetime.utcnow() - _d.timedelta(days=days)).timestamp())
+    data = json.loads(net.get("https://api.flickr.com/services/rest/", {
+        "method": "flickr.photos.search", "api_key": key, "text": query, "format": "json",
+        "nojsoncallback": "1", "license": ",".join(FLICKR_LICENSES), "min_upload_date": str(since),
+        "sort": "relevance", "content_type": "1", "media": "photos", "per_page": "30",
+        "extras": "license,owner_name,url_o,url_k,url_h,o_dims,date_upload,description,tags"}))
+    out = []
+    for i, ph in enumerate((data.get("photos") or {}).get("photo", [])):
+        url = ph.get("url_k") or ph.get("url_h") or ph.get("url_o")
+        if not url:
+            continue
+        w = int(ph.get("width_k") or ph.get("width_h") or ph.get("width_o") or 0)
+        h = int(ph.get("height_k") or ph.get("height_h") or ph.get("height_o") or 0)
+        title = ph.get("title", ""); owner = ph.get("ownername", "")
+        desc = ((ph.get("description") or {}).get("_content") or "")[:400]
+        if is_agency(title, owner, desc, ph.get("tags", "")):
+            continue
+        out.append({"url": url, "page": f"https://www.flickr.com/photos/{ph['owner']}/{ph['id']}",
+                    "credit": f"{owner} / Flickr ({FLICKR_LICENSES.get(str(ph.get('license')), 'free licence')})",
+                    "pixels": w * h, "rank": i - 6, "title": title, "fresh": True})
+    return out
+
+
 def official_finders(query: str) -> tuple:
     """Pick the official sources that fit this story."""
     f = []
@@ -426,7 +462,7 @@ def library_photo(person: str, queries: list[str], recent: set) -> dict | None:
 
 
 def best_photo(queries: list[str], exclude: set, workdir: str, person: str = "",
-               generic: bool = False) -> dict | None:
+               generic: bool = False, fresh_only: bool = False) -> dict | None:
     """Return the best checked photo (with 'path' to the downloaded file), or None.
     Saad's photo library first; then photos of the person; then the event/place."""
     lib = None if generic else library_photo(person, queries, exclude)
@@ -436,11 +472,15 @@ def best_photo(queries: list[str], exclude: set, workdir: str, person: str = "",
     for q in [q for q in queries if q]:
         official = official_finders(q)
         if q == person:
-            finders = official + (wikimedia_person, wikimedia, openverse)
+            finders = (flickr,) + official + (wikimedia_recent, wikimedia_person, wikimedia)
         elif generic:
             finders = (pexels, pixabay, openverse, wikimedia)
+        elif fresh_only:
+            # Saad, 12 Dec: no old or random pictures on news. Events get only photos from the
+            # last days (Flickr, official sites, new Commons uploads); nothing else.
+            finders = (flickr,) + official + (wikimedia_recent,)
         else:
-            finders = official + (wikimedia_recent, wikimedia, openverse, pexels, pixabay)
+            finders = (flickr,) + official + (wikimedia_recent, wikimedia, openverse, pexels, pixabay)
         for finder in finders:
             try:
                 for c in finder(q):

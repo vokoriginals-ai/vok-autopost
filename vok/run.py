@@ -140,8 +140,13 @@ def drip(max_hours: float = 5.5) -> None:
             # hourly: look for new stories too (GitHub's own timer isn't reliable)
             queued = sum(1 for _, m in all_posts() if m.get("status") in ("approved", "pending"))
             if queued >= 6 and time.time() - last_news > 1200:
-                last_news = time.time()        # enough waiting: save the Gemini quota for photo checks
-                print(f"news check skipped: {queued} posts already waiting")
+                last_news = time.time()        # queue full: only stories that must not be missed
+                print(f"{queued} posts waiting: checking for big stories only")
+                try:
+                    from vok import make_posts
+                    make_posts.main(count=1, big_only=True)
+                except Exception as e:
+                    print(f"big story check failed: {str(e)[:120]}")
             if time.time() - last_news > 1200 and os.environ.get("GEMINI_API_KEY"):
                 last_news = time.time()
                 try:
