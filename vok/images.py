@@ -234,6 +234,115 @@ def flickr(query: str, days: int = 10) -> list[dict]:
     return out
 
 
+# Official photostreams on Flickr, read WITHOUT an API key (the page carries each photo's
+# licence). Governments upload event photos the same day. Only free licences are used:
+# 4 CC BY, 5 CC BY-SA, 7 no known copyright, 8 US Government work, 9 CC0, 10 public domain,
+# 11 CC BY 4.0, 12 CC BY-SA 4.0. Non-commercial (NC) licences are skipped.
+FLICKR_STREAMS = {
+    "statephotos": "U.S. Department of State", "whitehouse": "The White House",
+    "secdef": "U.S. Department of Defense", "usmissiongeneva": "U.S. Mission Geneva",
+    "presidentofukraine": "President of Ukraine", "usembassyjerusalem": "U.S. Embassy Jerusalem",
+    "usembassyislamabad": "U.S. Embassy Islamabad", "eucouncil": "Council of the EU",
+    "europeancommission": "European Commission", "mfa_russia": "Russian MFA",
+    "nasahqphoto": "NASA HQ", "usarmyeurope": "U.S. Army Europe", "usmarines": "U.S. Marines",
+}
+FREE_FLICKR = {"4", "5", "7", "8", "9", "10", "11", "12"}
+_STREAM_CACHE: dict = {}
+_PAGE_CACHE: dict = {}
+UA_BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                            "(KHTML, like Gecko) Chrome/120 Safari/537.36"}
+
+
+def _fl_get(url: str) -> str:
+    import urllib.request
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA_BROWSER), timeout=25).read() \
+        .decode("utf8", "ignore")
+
+
+def _fl_stream(acc: str) -> list[dict]:
+    import time as _t
+    hit = _STREAM_CACHE.get(acc)
+    if hit and _t.time() - hit[0] < 1200:
+        return hit[1]
+    items = []
+    try:
+        h = _fl_get(f"https://www.flickr.com/photos/{acc}/")
+        for m in re.finditer(r'"id":"(\d{10,12})"', h):
+            pid = m.group(1)
+            if pid in {i["id"] for i in items}:
+                continue
+            chunk = h[m.start(): m.start() + 2500]
+            t = re.search(r'"title":"([^"]*)"', chunk)
+            lic = re.search(r'"license":(\d+)', chunk)
+            items.append({"id": pid, "title": (t.group(1) if t else ""), "license": lic.group(1) if lic else ""})
+    except Exception as e:
+        print(f"flickr stream {acc}: {str(e)[:60]}")
+    _STREAM_CACHE[acc] = (_t.time(), items[:25])
+    return items[:25]
+
+
+def _fl_page(acc: str, pid: str) -> dict:
+    if pid in _PAGE_CACHE:
+        return _PAGE_CACHE[pid]
+    info = {}
+    try:
+        p = _fl_get(f"https://www.flickr.com/photos/{acc}/{pid}/")
+        d = re.search(r'<meta name="description" content="([^"]*)"', p)
+        t = re.search(r'<meta property="og:title" content="([^"]*)"', p)
+        dt = re.search(r'"dateTaken":"?([0-9-]{10})', p) or re.search(r'"datetaken":"?([0-9-]{10})', p)
+        lic = re.search(r'"license":"?(\d+)', p)
+        info = {"desc": html.unescape(d.group(1)) if d else "", "title": html.unescape(t.group(1)) if t else "",
+                "date": dt.group(1) if dt else "", "license": lic.group(1) if lic else ""}
+        for size in ("k", "h", "b"):
+            sz = _fl_get(f"https://www.flickr.com/photos/{acc}/{pid}/sizes/{size}/")
+            u = re.search(r'(https://live\.staticflickr\.com/[^"\']+_%s\.jpg)' % size, sz)
+            if u:
+                info["url"] = u.group(1); info["size"] = size
+                break
+    except Exception as e:
+        print(f"flickr page {pid}: {str(e)[:60]}")
+    _PAGE_CACHE[pid] = info
+    return info
+
+
+def flickr_streams(query: str, days: int = 10) -> list[dict]:
+    """Recent photos from official Flickr photostreams whose title or description match the
+    query (a person's surname, a place). Newest first; only free licences."""
+    import datetime as _d
+    words = [w.lower() for w in re.findall(r"[A-Za-z]{4,}", query)
+             if w.lower() not in {"president", "minister", "prime", "secretary", "foreign", "with",
+                                   "from", "after", "visit", "talks", "meeting", "state", "news"}]
+    if not words:
+        return []
+    cutoff = (_d.date.today() - _d.timedelta(days=days)).isoformat()
+    out = []
+    for acc, owner in FLICKR_STREAMS.items():
+        checked = 0
+        for it in _fl_stream(acc):
+            if it["license"] and it["license"] not in FREE_FLICKR:
+                break                                   # the whole stream has a non-free licence
+            title = it["title"].lower()
+            coded = " " not in it["title"].strip()      # e.g. "P20261204DT-2433": need the page
+            if not coded and not any(w in title for w in words):
+                continue
+            if checked >= 6:
+                break
+            checked += 1
+            info = _fl_page(acc, it["id"])
+            text = (info.get("title", "") + " " + info.get("desc", "")).lower()
+            if not info.get("url") or info.get("license") not in FREE_FLICKR:
+                continue
+            if not any(w in text for w in words) or (info.get("date") and info["date"] < cutoff):
+                continue
+            if is_agency(text):
+                continue
+            hits = sum(1 for w in words if w in text)
+            out.append({"url": info["url"], "page": f"https://www.flickr.com/photos/{acc}/{it['id']}",
+                        "credit": f"{owner} / Flickr (free licence)", "pixels": 2048 * 1365 if info.get("size") == "k" else 1600 * 1067,
+                        "rank": -8 - 2 * hits, "title": info.get("title", ""), "fresh": True})
+    return out
+
+
 def official_finders(query: str) -> tuple:
     """Pick the official sources that fit this story."""
     f = []
@@ -472,15 +581,15 @@ def best_photo(queries: list[str], exclude: set, workdir: str, person: str = "",
     for q in [q for q in queries if q]:
         official = official_finders(q)
         if q == person:
-            finders = (flickr,) + official + (wikimedia_recent, wikimedia_person, wikimedia)
+            finders = (flickr, flickr_streams) + official + (wikimedia_recent, wikimedia_person, wikimedia)
         elif generic:
             finders = (pexels, pixabay, openverse, wikimedia)
         elif fresh_only:
             # Saad, 12 Dec: no old or random pictures on news. Events get only photos from the
             # last days (Flickr, official sites, new Commons uploads); nothing else.
-            finders = (flickr,) + official + (wikimedia_recent,)
+            finders = (flickr, flickr_streams) + official + (wikimedia_recent,)
         else:
-            finders = (flickr,) + official + (wikimedia_recent, wikimedia, openverse, pexels, pixabay)
+            finders = (flickr, flickr_streams) + official + (wikimedia_recent, wikimedia, openverse, pexels, pixabay)
         for finder in finders:
             try:
                 for c in finder(q):
