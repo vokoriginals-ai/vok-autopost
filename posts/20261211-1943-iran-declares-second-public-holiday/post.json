@@ -1,0 +1,39 @@
+{
+  "headline": "Iran declares second public holiday as war deepens energy shortages and flu outbreak",
+  "label": "NEWS",
+  "highlight": "second public holiday",
+  "caption": "Iran just announced another shutdown to deal with mounting crises 🇮🇷\n\nAccording to reports from Firstpost and Anadolu, Iran declared a second public holiday as ongoing conflict deepens severe energy shortages across the country.\n\nThe emergency closure includes Saturday to help conserve dwindling energy supplies.\n\nAuthorities also face a rising flu outbreak alongside the energy crunch driven by the deepening war.\n\nWhat are your thoughts on these emergency measures? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #IranNews #MiddleEast #EnergyCrisis\n\n📸 Orijentolog / Wikimedia Commons (CC BY 4.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-11T19:44+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Orijentolog / Wikimedia Commons (CC BY 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Bobby_Sands_Street_in_Tehran_3.jpg",
+  "photo_sharpness": 414.7,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Tehran street",
+      "Iran government building"
+    ],
+    "ideas": [
+      "empty Tehran street",
+      "power plant energy",
+      "medical clinic waiting room"
+    ]
+  },
+  "sources_named": [
+    "Anadolu",
+    "Firstpost"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGNSc09EZ3d0ZFlzZXV6TFhqaDhTT29wejI5dU1VSERONFlkMFo3S0ZIZkxINWNfRHhvdDJlYUdRZlR3RU1tWk5OazZTNFJteXBJY3VYTXFLUktpUFNvREVIN09UZ3hsV0JYdVhURGpYMXFBa1lxRTdZVXRXYWQyb1d5bE1aeGtyYWFXN2JoZmhZaDV2eTJWV0lvQkU1TlV6cUQ0T0IwOFl4R3BhNGM5bVNkRnJzOENlWnRIc0FsS2duRVE50gHKAUFVX3lxTFA3dEQ4eEpaaWRCeDkydGkyZm5EVmZmX2ZqQUJ2QWdWQlZHNFJqbVZmeFdsU2czd1VLTmQ3SDM1dWtoSW9Mb1ZQRzV0LW5icUVuZWxPd2gxQW5KR3NUS21USFNXeDB2Q1NrSTRIZW0wamRPT2c2OWRVRDdiaF9MUXdIaFRuQXRmZnRvMkNiSXVPX2xxZF9lek56M19QanlYRDl3eFpacWJIR013MjhfTXBER0xLUE9OZ0NSVEVPb00wNVVwRFAyYUh6blE?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzIxd1RiN2ctOWV2ZDVWS2h6aUZ5TzJ3UlU3SDhpSXJ3MTI0Q1Nzb253ZEh1QWpXd1JLYVl2NzdmTHNDYWtnRjNWOFVRVGc4bW1lc0pTYmNHU2N2cmZMbmMtU2N4NVN3cnBCbDZqei1zV2twbzBLWmVObFJKc0lLbDBtLTVyVzdqWGVfdEJwcmhLajI0N1lCSzc0YTN4eVMtNnVJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzIxd1RiN2ctOWV2ZDVWS2h6aUZ5TzJ3UlU3SDhpSXJ3MTI0Q1Nzb253ZEh1QWpXd1JLYVl2NzdmTHNDYWtnRjNWOFVRVGc4bW1lc0pTYmNHU2N2cmZMbmMtU2N4NVN3cnBCbDZqei1zV2twbzBLWmVObFJKc0lLbDBtLTVyVzdqWGVfdEJwcmhLajI0N1lCSzc0YTN4eVMtNnVJ?oc=5"
+  ],
+  "issue": 520
+}
