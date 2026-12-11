@@ -2,33 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-08T01:54:41.853724+05:00",
-   "words": [
-    "army",
-    "barracks",
-    "base",
-    "counter",
-    "counterterrorism",
-    "examined",
-    "found",
-    "investigate",
-    "items",
-    "launched",
-    "military",
-    "one",
-    "oxfordshire",
-    "package",
-    "police",
-    "probe",
-    "same",
-    "sent",
-    "suspicious",
-    "terror",
-    "terrorism"
-   ],
-   "headline": "UK counter-terrorism police investigate package found at army barracks"
-  },
-  {
    "at": "2026-12-08T02:02:12.327973+05:00",
    "words": [
     "air",
@@ -17102,6 +17075,111 @@
     "used"
    ],
    "headline": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects"
+  },
+  {
+   "at": "2026-12-12T01:58:48.958338+05:00",
+   "words": [
+    "100",
+    "accuse",
+    "arabia",
+    "areas",
+    "attacks",
+    "china",
+    "civilian",
+    "houthi",
+    "houthis",
+    "launching",
+    "nonmilitary",
+    "saudi",
+    "speaks",
+    "strikes",
+    "targets"
+   ],
+   "headline": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas"
+  },
+  {
+   "at": "2026-12-12T01:58:55.016273+05:00",
+   "words": [
+    "abu",
+    "access",
+    "back",
+    "banquet",
+    "basquiat",
+    "becoming",
+    "declaration",
+    "dhabi",
+    "eighty",
+    "events",
+    "global",
+    "guggenheim",
+    "hub",
+    "jean",
+    "leaders",
+    "michel",
+    "nearly",
+    "netflix",
+    "nobel",
+    "opening",
+    "opens",
+    "photos",
+    "pictures",
+    "prize",
+    "secure",
+    "spotlight",
+    "sweden",
+    "tourism",
+    "water",
+    "world"
+   ],
+   "headline": "The Guggenheim Abu Dhabi opens after nearly 20 years, in photos"
+  },
+  {
+   "at": "2026-12-12T01:58:56.031763+05:00",
+   "words": [
+    "change",
+    "ending",
+    "israeli",
+    "leadership",
+    "mamdani",
+    "priority",
+    "takes",
+    "war"
+   ],
+   "headline": "Mamdani says ending war takes priority over Israeli leadership change"
+  },
+  {
+   "at": "2026-12-12T01:58:57.600717+05:00",
+   "words": [
+    "agree",
+    "athletes",
+    "banks",
+    "banning",
+    "bulgaria",
+    "combatants",
+    "envoys",
+    "lifts",
+    "russia",
+    "russian",
+    "sanctions",
+    "soldiers",
+    "veto"
+   ],
+   "headline": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes"
+  },
+  {
+   "at": "2026-12-12T01:59:11.696155+05:00",
+   "words": [
+    "center",
+    "centre",
+    "islamic",
+    "milwaukee",
+    "police",
+    "reported",
+    "respond",
+    "responding",
+    "shooting"
+   ],
+   "headline": "Police responding to reported shooting at Milwaukee Islamic centre in US"
   }
  ],
  "published": [
@@ -19033,7 +19111,7 @@
    "page": "https://pixabay.com/photos/us-capitol-building-washington-dc-826993/"
   }
  ],
- "drip_until": "2026-12-12T02:13:29.039484+05:00",
+ "drip_until": "2026-12-12T02:17:06.411714+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",

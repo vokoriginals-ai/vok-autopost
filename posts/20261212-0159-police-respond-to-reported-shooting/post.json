@@ -1,0 +1,39 @@
+{
+  "headline": "Police respond to reported shooting with multiple victims at Milwaukee Islamic centre",
+  "label": "BREAKING",
+  "highlight": "multiple victims",
+  "caption": "Police are responding to a reported shooting at an Islamic centre in Milwaukee. 🕌\n\nAccording to Al Jazeera and Anadolu, a spokesman for the city mayor office stated that there appear to be multiple victims at the Islamic Dawa Center located in the north of the city.\n\nLive helicopter video from local media showed the centre cordoned off with police tape and a heavy police presence, including a responder wearing an FBI jacket.\n\nMilwaukee police urged residents to stay away from the area in a post on X, but did not provide further details as this is a breaking news story.\n\nWhat more information are you hoping authorities will release about this incident? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Milwaukee #USNews #BreakingNews",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-12T01:59+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "police tape",
+      "police car lights"
+    ],
+    "ideas": [
+      "police tape at crime scene",
+      "police cars with flashing lights",
+      "police officer at cordon"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "Anadolu"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEIzOFdRUmxNTzk3WXVfd2owN0l6SEktd2RQdlhVR05wV0UtUXNESHE0Q0RHZDFyQXhNZmNTYzlKTGNLNlN3a1dhYUR2MFZKSFdldzRuQnFBbmlZY2lTUlRBTjJTcGNpU3RWUHhfS25GRVAwRzhxWnczSGZCS3hwQ3Y5NUZ3NUY2LVI0S19vRUZZb25zMUUzVl9aeWpJeEl2bUdCRURUdngtZGUz0gGyAUFVX3lxTFBVNnJEWFh2T1daQXEyanYyY0ZWanhBLWVKbndid2k3Zi00eVkyTUxxNGNWWXZvTGxBVUVnSGx4TDVBNEJEWkx6RGw2dG81VE1VMzdleFRQN1ZzcTVGc3Zuc282V0VldGlyLVA0SVZhSzdGUGFDOGp6WkswNEc0TkdsRGVHTmFYNm5oU2JDSHdvR2QwbEFsaFpfZFhNVktCVGRGbWdSTGxGcHpPV3lscU9PM2c?oc=5",
+    "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajdRLU5GRzh1N2RTeTZHY3BUcUpEaV93cDR2amdzbmNYeEpJcklvSE5maGZTZEw0bGNrVE9wRlFkcERqS3RHakpyb196Q0x2MUpXdmQ3MG5QT25XVFJqekRHZ0ZFRHV0MVVYaXE0TGotOWhVZ2VXZGJHR0Y4U0xRT015eUpzTUw2aTlCNnJwZFpxYVd2YjktWk1Qaw?oc=5"
+  ],
+  "issue": 526
+}
