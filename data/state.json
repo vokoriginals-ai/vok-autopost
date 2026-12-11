@@ -2,108 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T06:30:58.663599+05:00",
-   "words": [
-    "bus",
-    "injured",
-    "killed",
-    "morocco",
-    "overturns",
-    "passenger",
-    "southwestern"
-   ],
-   "headline": "10 killed, 45 injured as passenger bus overturns in southwestern Morocco"
-  },
-  {
-   "at": "2026-12-07T06:31:30.332370+05:00",
-   "words": [
-    "chip",
-    "elevates",
-    "fill",
-    "jerry",
-    "kelly's",
-    "neuheisel",
-    "northwestern",
-    "role"
-   ],
-   "headline": "Northwestern elevates Jerry Neuheisel to fill Chip Kelly's OC role"
-  },
-  {
-   "at": "2026-12-07T06:31:31.430591+05:00",
-   "words": [
-    "asia",
-    "edge",
-    "eye",
-    "nvidia",
-    "shares",
-    "wary"
-   ],
-   "headline": "Asia shares edge down, with wary eye on Nvidia"
-  },
-  {
-   "at": "2026-12-07T06:31:32.386539+05:00",
-   "words": [
-    "alive",
-    "city",
-    "exhausted",
-    "inside",
-    "nation",
-    "tehran",
-    "wartime"
-   ],
-   "headline": "Inside wartime Tehran: A city still alive, but a nation exhausted"
-  },
-  {
-   "at": "2026-12-07T06:31:33.437351+05:00",
-   "words": [
-    "dollar",
-    "fed",
-    "stands",
-    "tall",
-    "traders",
-    "turn"
-   ],
-   "headline": "Dollar stands tall as traders turn to the Fed"
-  },
-  {
-   "at": "2026-12-07T06:31:34.942607+05:00",
-   "words": [
-    "back",
-    "commander",
-    "cut",
-    "holding",
-    "losses",
-    "quarter",
-    "russia",
-    "troop",
-    "ukraine"
-   ],
-   "headline": "Ukraine cut troop losses by a quarter while holding back Russia, commander says"
-  },
-  {
-   "at": "2026-12-07T06:32:24.357830+05:00",
-   "words": [],
-   "headline": "الرئيس اللبناني يدعو للتهدئة بعد احتجاجات أنصار حزب الله"
-  },
-  {
-   "at": "2026-12-07T06:32:25.295539+05:00",
-   "words": [
-    "bet",
-    "combating",
-    "disagreements",
-    "head",
-    "jewish",
-    "leaving",
-    "position",
-    "shin",
-    "tasked",
-    "terror",
-    "unit",
-    "zini"
-   ],
-   "headline": "Report: Head of Shin Bet unit tasked with combating Jewish terror leaving position amid disagreements with Zini"
-  },
-  {
    "at": "2026-12-07T06:53:06.203008+05:00",
    "words": [
     "almost",
@@ -17261,7 +17159,8 @@
   "2026-12-11T02:59+05:00",
   "2026-12-11T04:00+05:00",
   "2026-12-11T05:05+05:00",
-  "2026-12-11T06:06+05:00"
+  "2026-12-11T06:06+05:00",
+  "2026-12-11T06:34+05:00"
  ],
  "photos": [
   {
@@ -19017,7 +18916,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg"
   }
  ],
- "drip_until": "2026-12-11T06:49:04.999632+05:00",
+ "drip_until": "2026-12-11T06:54:12.178455+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",

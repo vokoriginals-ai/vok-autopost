@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "rock Kyiv",
   "caption": "Russian forces launch major attacks hitting Kyiv and other Ukrainian cities with ballistic missiles.\n\nAccording to Reuters and The Kyiv Independent, the strikes hit key infrastructure and left at least three people injured.\n\nEmergency services responded to the damage across the affected areas as the attacks continued.\n\nWhat steps should be taken to protect civilian infrastructure during ongoing conflicts? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ukraine #Russia #Kyiv",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-11T06:23+05:00",
@@ -34,5 +34,23 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORl9IdWhfSlpUdndLdmRmZU43eUtid3hvSjhLdjNSZ0MyN3k3VFhzTDZFU29NVjZfMGdmRGpfNkR2VVp5ZjNDRDB1bnZObk9HdFpfc0hpajlfbkdDV09DakpqYm02dktNRHdNUUpvR0lBS184WG9yN2pscEVzQzNrS0hrbkxCS3JaaDVSaFA2bkotU0M0ZEVoODdmdV9pVDQ1LXRLUlBDdFIzM0dsbG43MWVUaUVfT2lo?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5"
   ],
-  "issue": 505
+  "issue": 505,
+  "decided_at": "2026-12-11T06:34+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187396176988633",
+      "post_id": "790959357430859_122187396200988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187396176988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/933164818_122187396182988633_4295009233138379504_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGvqBAhGwfEdiEMGA5sPGsIxjbWBRipeKXGNtYFGKl4pQqGENUPthQQ3zkJbM5-M8GpJRYUA4ZyWzYfhJlmshZB&_nc_ohc=SZ7p5OmQHLgQ7kNvwF0J4Pv&_nc_oc=AdqFcevnAcWRRHAfGhkOtCjGwDvqJfwG7tT8KzXUTiICfeA2j--hB7O93sbDhdW0tbA&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=oDNZV0weWdLVsfsZdw2YAQ&_nc_tpa=Q5bMBQLuRkcWP7QSkkwfIlQRpAaVdi4QsGbhoDNEUC6lPlalK3xLTO5jh6BVLGWXIWMNYcNdyHducJictw&oh=00_AQUFKx1uhbOh4Pl49jDF07pGkXWvNd0wErrjR6ro6jTDCA&oe=6B214069"
+    },
+    "instagram": {
+      "media_id": "18139725490707888",
+      "permalink": "https://www.instagram.com/p/Dgyj1XoFitz/"
+    },
+    "story": {
+      "media_id": "18117053107869426"
+    }
+  },
+  "published_at": "2026-12-11T06:34+05:00"
 }
