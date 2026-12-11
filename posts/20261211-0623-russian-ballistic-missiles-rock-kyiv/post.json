@@ -1,0 +1,38 @@
+{
+  "headline": "Russian ballistic missiles rock Kyiv and other Ukrainian cities injuring at least 3 people",
+  "label": "BREAKING",
+  "highlight": "rock Kyiv",
+  "caption": "Russian forces launch major attacks hitting Kyiv and other Ukrainian cities with ballistic missiles.\n\nAccording to Reuters and The Kyiv Independent, the strikes hit key infrastructure and left at least three people injured.\n\nEmergency services responded to the damage across the affected areas as the attacks continued.\n\nWhat steps should be taken to protect civilian infrastructure during ongoing conflicts? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Ukraine #Russia #Kyiv",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-11T06:23+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Kyiv skyline",
+      "Ukraine war damage"
+    ],
+    "ideas": [
+      "smoke over city skyline",
+      "emergency vehicles at night",
+      "damaged building exterior"
+    ]
+  },
+  "sources_named": [
+    "Reuters",
+    "The Kyiv Independent"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORl9IdWhfSlpUdndLdmRmZU43eUtid3hvSjhLdjNSZ0MyN3k3VFhzTDZFU29NVjZfMGdmRGpfNkR2VVp5ZjNDRDB1bnZObk9HdFpfc0hpajlfbkdDV09DakpqYm02dktNRHdNUUpvR0lBS184WG9yN2pscEVzQzNrS0hrbkxCS3JaaDVSaFA2bkotU0M0ZEVoODdmdV9pVDQ1LXRLUlBDdFIzM0dsbG43MWVUaUVfT2lo?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5"
+  ],
+  "issue": 505
+}
