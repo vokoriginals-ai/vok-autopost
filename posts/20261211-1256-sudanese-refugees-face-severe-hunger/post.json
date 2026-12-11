@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "severe hunger and shortages",
   "caption": "Thousands of Sudanese refugees fleeing ongoing conflict are facing extreme hardships and severe shortages of basic necessities after crossing into Chad. 🌍\n\nAccording to Al Jazeera and the UNHCR, Chad now hosts approximately 1.4 million Sudanese refugees, including nearly 994,000 who have arrived since the war between the Sudanese Armed Forces and the Rapid Support Forces erupted in April 2023.\n\nNew arrivals are suffering from critical shortages of food, clean water and medical care, with the World Food Programme warning that food insecurity is expected to worsen significantly.\n\nHumanitarian officials report that funding cuts and limited resources are leaving vulnerable families without adequate shelter, sanitation or medical support as the crisis persists.\n\nHow can the international community better support refugees displaced by prolonged conflicts? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SudanCrisis #Refugees #Chad\n\n📸 SuSanA Secretariat / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T12:56+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 511,
   "decided_at": "2026-12-11T13:12+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187436460988633",
+      "post_id": "790959357430859_122187436484988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187436460988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935311017_122187436466988633_7497696128849931221_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGd2D_lIL89BdjzS6Ll-PXWRf8ri0k2j2lF_yuLSTaPaSfcKycEZ3UVBUou5S7O7Y75E2QvzJt5_Gn9wUdiYihB&_nc_ohc=-Tq9vSEAH1UQ7kNvwEDfkkl&_nc_oc=AdoML_YXuccH6cR5DzpUqihcTrio6qofottI3ji3alFv9yzB2Q-NbeBvH0i9ErdNlw4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=VJfyZh5RlOB1xac2kPVqvQ&_nc_tpa=Q5bMBQL8Ju9xQDUBNZORXeRtXLk6PFWpOuo2QDHq4tkpqQ1MXa70kNKvpQSUZk46FTTnV3PuN3Hd9pbWxA&oh=00_AQUkZcvjXqOhMRJw1-UxrAqwrgK8U8iIC7ZdHCEp2wSHig&oe=6B2183EA"
+    },
+    "instagram": {
+      "media_id": "18079665704768173",
+      "permalink": "https://www.instagram.com/p/DgzbIP5nALa/"
+    },
+    "story": {
+      "media_id": "18102971972408192"
+    }
+  },
+  "published_at": "2026-12-11T14:37+05:00"
 }
