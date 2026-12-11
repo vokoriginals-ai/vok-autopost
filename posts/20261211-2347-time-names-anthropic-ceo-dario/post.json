@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Person of the Year",
   "caption": "Time magazine has named Anthropic chief executive Dario Amodei as its 2026 Person of the Year. 🤖\n\nAccording to Time, Amodei is the main author of the rapidly expanding capabilities of AI, a technology that is raising growing global concerns over cybersecurity and jobs. \n\nAnthropic recently raised its assessment of catastrophic risks from automated AI research from low to uncertain. Amodei has warned that tech leaders misunderstand complex AI systems and called for deep concern regarding safety.\n\nUS President Donald Trump has dismissed the idea of tighter regulation, citing competition with China. Meanwhile, Microsoft has called for urgent global action to reduce AI risks.\n\nWould you trust AI development to self regulate or need strict government control? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #ArtificialIntelligence #DarioAmodei #TechNews\n\n📸 Jernej Furman from Slovenia / Wikimedia Commons (CC BY 2.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T23:47+05:00",
@@ -44,5 +44,21 @@
   ],
   "issue": 524,
   "decided_at": "2026-12-12T00:07+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187489326988633",
+      "post_id": "790959357430859_122187489350988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187489326988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935831938_122187489332988633_8819242084106916607_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFMTizH0Wyb0dhdCIv5Fqbf0UQFUzIs7VTRRAVTMiztVNiBq5_Zkc--3maQJQCrR25MKlLRn90f2aKUg4thyl22&_nc_ohc=jX9puTW-6OQQ7kNvwG-9w8g&_nc_oc=Adp093nTZ2WkOS_xkc6Hbfg1GB2y9iPGWuTvMgJBrOhnMmSjTLKlizXHTBBICRR4bgw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=MXSHzN0MVYOeKFJ9EgCGVw&_nc_tpa=Q5bMBQKedimEQ1XXGdLx3Re-PwsIU-1aJ47kmdcJI1nwttMnTNtPB4yagavt2hlJB2upbU1GqaNauQpwTw&oh=00_AQUVdHdSheQY01R8gyfSuxXmJhUX0RMX1wlZ4RF1Nll8mw&oe=6B220DD9"
+    },
+    "instagram": {
+      "media_id": "18159010132547722",
+      "permalink": "https://www.instagram.com/p/Dg0g9VSj22S/"
+    },
+    "story": {
+      "media_id": "17943159846406364"
+    }
+  },
+  "published_at": "2026-12-12T00:47+05:00"
 }
