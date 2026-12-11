@@ -2,109 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T15:03:55.763096+05:00",
-   "words": [
-    "africa"
-   ],
-   "headline": "Africa News Reports | Latest News in Africa"
-  },
-  {
-   "at": "2026-12-07T15:03:56.900172+05:00",
-   "words": [
-    "beyond",
-    "chip",
-    "conflict",
-    "core",
-    "crisis",
-    "drama",
-    "focuses",
-    "nvidia",
-    "sridhar",
-    "vembu"
-   ],
-   "headline": "Nvidia crisis: Beyond the drama, Sridhar Vembu focuses on the core chip conflict"
-  },
-  {
-   "at": "2026-12-07T15:03:57.882347+05:00",
-   "words": [
-    "ambitions",
-    "china",
-    "fault",
-    "gambling",
-    "lines",
-    "power",
-    "tibet's"
-   ],
-   "headline": "China is gambling with Tibet's fault lines to power its AI ambitions"
-  },
-  {
-   "at": "2026-12-07T15:03:58.957219+05:00",
-   "words": [
-    "ambassador",
-    "france's",
-    "mayor",
-    "meet",
-    "policies",
-    "refuses",
-    "toulouse",
-    "trump"
-   ],
-   "headline": "France's Toulouse mayor refuses to meet US ambassador over Trump policies"
-  },
-  {
-   "at": "2026-12-07T15:04:00.454682+05:00",
-   "words": [
-    "2027",
-    "aims",
-    "chip",
-    "complete",
-    "infrastructure",
-    "minister",
-    "production",
-    "rkiye"
-   ],
-   "headline": "Türkiye aims to complete new chip production infrastructure by 2027, minister says"
-  },
-  {
-   "at": "2026-12-07T15:04:01.970149+05:00",
-   "words": [
-    "expand",
-    "german",
-    "intelligence",
-    "prepares",
-    "role",
-    "ukraine"
-   ],
-   "headline": "German intelligence prepares to expand role in Ukraine: Report"
-  },
-  {
-   "at": "2026-12-07T15:04:02.917549+05:00",
-   "words": [
-    "conjecture",
-    "decades",
-    "disproved",
-    "math",
-    "model",
-    "old",
-    "openai"
-   ],
-   "headline": "OpenAI says its AI model disproved decades-old math conjecture"
-  },
-  {
-   "at": "2026-12-07T15:04:03.830135+05:00",
-   "words": [
-    "arabian",
-    "celebrates",
-    "dyar",
-    "haram",
-    "inauguration",
-    "makkah",
-    "phase",
-    "project"
-   ],
-   "headline": "Arabian Dyar celebrates inauguration of Phase 1 of Dyar Al-Haram project in Makkah"
-  },
-  {
    "at": "2026-12-07T15:20:15.050570+05:00",
    "words": [
     "2027",
@@ -17287,7 +17184,6 @@
   }
  ],
  "published": [
-  "2026-12-07T15:04+05:00",
   "2026-12-07T16:11+05:00",
   "2026-12-07T17:22+05:00",
   "2026-12-07T18:25+05:00",
@@ -19175,7 +19071,7 @@
    "page": "https://pixabay.com/photos/padlock-castle-old-glittering-2503865/"
   }
  ],
- "drip_until": "2026-12-11T15:21:31.290716+05:00",
+ "drip_until": "2026-12-11T15:26:38.724582+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
