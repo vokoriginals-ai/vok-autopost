@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "multiple victims",
   "caption": "Police are responding to a reported shooting at an Islamic centre in Milwaukee. 🕌\n\nAccording to Al Jazeera and Anadolu, a spokesman for the city mayor office stated that there appear to be multiple victims at the Islamic Dawa Center located in the north of the city.\n\nLive helicopter video from local media showed the centre cordoned off with police tape and a heavy police presence, including a responder wearing an FBI jacket.\n\nMilwaukee police urged residents to stay away from the area in a post on X, but did not provide further details as this is a breaking news story.\n\nWhat more information are you hoping authorities will release about this incident? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Milwaukee #USNews #BreakingNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-12T01:59+05:00",
@@ -35,5 +35,23 @@
     "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajdRLU5GRzh1N2RTeTZHY3BUcUpEaV93cDR2amdzbmNYeEpJcklvSE5maGZTZEw0bGNrVE9wRlFkcERqS3RHakpyb196Q0x2MUpXdmQ3MG5QT25XVFJqekRHZ0ZFRHV0MVVYaXE0TGotOWhVZ2VXZGJHR0Y4U0xRT015eUpzTUw2aTlCNnJwZFpxYVd2YjktWk1Qaw?oc=5"
   ],
-  "issue": 526
+  "issue": 526,
+  "decided_at": "2026-12-12T02:10+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187496580988633",
+      "post_id": "790959357430859_122187496604988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187496580988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934330241_122187496586988633_410275661290385163_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF2QUCCop5iA-tWue509CxyCvp903iaQd0K-n3TeJpB3aq7V5ZyFvS6kQJXqVVxNEU0kHn6-Bki_vNToZL7hq3o&_nc_ohc=A_PAaLC8IZwQ7kNvwEvnuyl&_nc_oc=AdrzjmvXx_Vm_BxvMn1ZLM3iySpf7UmSZxhB6Xu7hdJZbFOw2K7S9MfIeJfg9HNmE3w&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=wMBlZOaJ0Ifu0kMB-q-0Eg&_nc_tpa=Q5bMBQJtGKU7RhMCw-nGmhlp8VKSVweE9WVlQwrPke7tVQpy-TlSWa9h8qTIgC_CvTJ7uYKC-6DJ5hI5aA&oh=00_AQVBAUoh9iLZJy3nBkeV3dDJi1whu7a7Qo7OAAQBFmQSsw&oe=6B223605"
+    },
+    "instagram": {
+      "media_id": "17969020425038068",
+      "permalink": "https://www.instagram.com/p/Dg0qekKDFVe/"
+    },
+    "story": {
+      "media_id": "18172380682490723"
+    }
+  },
+  "published_at": "2026-12-12T02:10+05:00"
 }
