@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "military call up",
   "caption": "People in Eritrea are fleeing into the mountains as authorities intensify a massive military call up. 🏔️\n\nAccording to the BBC, the authorities are targeting school dropouts and elderly residents, with some people in their 70s being taken to the front line.\n\nResidents reported that security forces are picking people up from homes, marketplaces, mosques, and streets, while relatives of those who evade service are reportedly being detained.\n\nHuman rights organisations have long criticised the country's indefinite national service, citing arbitrary detention and forced labour.\n\nHow can governments justify forcing elderly citizens and teenagers into military service? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Eritrea #MilitaryDraft #AfricaNews\n\n📸 EritreanPost / Wikimedia Commons (CC BY-SA 2.5)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T14:27+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 514
+  "issue": 514,
+  "decided_at": "2026-12-11T14:43+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
