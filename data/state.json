@@ -2,133 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-07T13:33:13.433064+05:00",
-   "words": [
-    "access",
-    "actor",
-    "crisis",
-    "damon",
-    "family",
-    "gives",
-    "global",
-    "matt",
-    "money",
-    "partner",
-    "right",
-    "solving",
-    "takes",
-    "uae",
-    "water"
-   ],
-   "headline": "Matt Damon: solving global water crisis takes more than money - and the UAE is the right partner"
-  },
-  {
-   "at": "2026-12-07T13:33:14.646932+05:00",
-   "words": [
-    "backs",
-    "blasts",
-    "buckley",
-    "ceo",
-    "conference",
-    "december",
-    "iran",
-    "nvidia",
-    "pompeo",
-    "resume",
-    "war"
-   ],
-   "headline": "Pompeo blasts Nvidia CEO and backs war in Iran at Buckley conference"
-  },
-  {
-   "at": "2026-12-07T13:33:15.669793+05:00",
-   "words": [
-    "divisions",
-    "interest",
-    "internal",
-    "iran",
-    "lebanon's"
-   ],
-   "headline": "Iran says internal divisions not in Lebanon's interest"
-  },
-  {
-   "at": "2026-12-07T13:33:16.818527+05:00",
-   "words": [
-    "alibaug",
-    "electric",
-    "gateway",
-    "india",
-    "launches",
-    "minutes",
-    "mumbai",
-    "taxi",
-    "water"
-   ],
-   "headline": "From Gateway of India to Alibaug in 25 minutes? Mumbai launches electric water taxi"
-  },
-  {
-   "at": "2026-12-07T13:33:17.773756+05:00",
-   "words": [
-    "agree",
-    "britain",
-    "can't",
-    "powerful",
-    "women"
-   ],
-   "headline": "Why the most powerful women in Britain can't agree"
-  },
-  {
-   "at": "2026-12-07T13:33:18.634765+05:00",
-   "words": [
-    "eisenkot",
-    "government",
-    "sworn",
-    "thursday",
-    "won"
-   ],
-   "headline": "Eisenkot government won’t be sworn in before Thursday, reports say"
-  },
-  {
-   "at": "2026-12-07T13:33:19.525543+05:00",
-   "words": [
-    "hamas",
-    "hayya",
-    "khalil",
-    "leadership",
-    "ranks",
-    "renew"
-   ],
-   "headline": "Hamas can renew its leadership and ranks, Khalil al-Hayya says"
-  },
-  {
-   "at": "2026-12-07T13:33:20.709786+05:00",
-   "words": [
-    "above",
-    "bitcoin",
-    "low",
-    "persist",
-    "risks",
-    "steadies",
-    "worries"
-   ],
-   "headline": "Bitcoin steadies above near-3-year low, but worries over AI risks persist"
-  },
-  {
-   "at": "2026-12-07T13:33:21.588915+05:00",
-   "words": [
-    "apocalypse",
-    "firstpost",
-    "indian",
-    "industry",
-    "job",
-    "jump",
-    "layoffs",
-    "risk",
-    "tech",
-    "workers"
-   ],
-   "headline": "'Job Apocalypse': Tech Industry Layoffs Jump 51%: Indian H-1B Workers at Risk? | Firstpost Live | 4K"
-  },
-  {
    "at": "2026-12-07T13:40:10.032308+05:00",
    "words": [
     "darkens",
@@ -17569,7 +17442,8 @@
   "2026-12-11T09:12+05:00",
   "2026-12-11T09:44+05:00",
   "2026-12-11T12:02+05:00",
-  "2026-12-11T12:35+05:00"
+  "2026-12-11T12:35+05:00",
+  "2026-12-11T13:35+05:00"
  ],
  "photos": [
   {
@@ -19345,7 +19219,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:At_Farchana_refugee_camp_-_L%27int%C3%A9rieur_du_camp_(5389419107).jpg"
   }
  ],
- "drip_until": "2026-12-11T13:50:21.294033+05:00",
+ "drip_until": "2026-12-11T13:55:29.024146+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",

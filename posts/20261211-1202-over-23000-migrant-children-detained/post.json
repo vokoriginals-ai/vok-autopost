@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "23000 migrant children",
   "caption": "More than 23,000 migrant children were held in immigration detention across the European Union and the United Kingdom between 2021 and 2025, according to a new investigation 🌍\n\nAt least 23,076 children were locked up during the five year period according to data collected by the journalism collective Lost in Europe. Out of those minors, 19,517 were held with a parent or guardian while 3,559 were completely unaccompanied.\n\nFrance, Bulgaria and Greece held the highest number of minors overall according to the report. Human Rights Watch and other advocacy groups warned that detention causes severe mental health issues including depression and anxiety.\n\nShould European nations completely ban the detention of children at borders? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #MigrantChildren #EuropeNews #HumanRights\n\n📸 Benjamin Smith / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-11T12:02+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 508,
   "decided_at": "2026-12-11T12:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187431498988633",
+      "post_id": "790959357430859_122187431522988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187431498988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935727391_122187431504988633_3124371952625790905_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHFiJzeHi_3AghXYxMU2lXo7AzYmhwly4PsDNiaHCXLg7dvhIwUutMpELLzJFwMvlejocilTuUMAtC6FxMxdYko&_nc_ohc=wKEhb5kheMAQ7kNvwHC-wRy&_nc_oc=Adq9evGpdnEY8fW-Xn46f3Qh9Pb8bn1cE6HThi8y73kC7vo-LZlqshgNYpcEDan58aA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=I3HRbyL0g8_I2xTC4Fxe-Q&_nc_tpa=Q5bMBQJu8Iyc6uLYyT0GDJYoVPSNq0xmaD30AbMoE5pm9lFLGbPs1isRKQId9Cmx_TYdbngqDRYdbkM_fg&oh=00_AQXZKaplyCiyuThYFawv3YxIX0bopIHDwM-u4IREuW2naQ&oe=6B2171DF"
+    },
+    "instagram": {
+      "media_id": "17955535263054122",
+      "permalink": "https://www.instagram.com/p/DgzUCvJF6aI/"
+    },
+    "story": {
+      "media_id": "18038828645914036"
+    }
+  },
+  "published_at": "2026-12-11T13:35+05:00"
 }
