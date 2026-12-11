@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "repatriates 171 nationals",
   "caption": "Bangladesh brings back dozens of citizens from North Africa 🇱🇾\n\nAccording to TRT World, Bangladesh has repatriated 171 nationals from Libya amid widespread reports of ab*se.\n\nThe returnees arrived home following efforts by diplomatic missions and international authorities.\n\nLibya remains a major transit point for migrants attempting to reach Europe, often facing severe human rights violations along the way.\n\nWhat measures should governments take to protect migrants stranded abroad?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Bangladesh #Libya #Migration\n\n📸 RyanK14 / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-10T16:47+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 492,
   "decided_at": "2026-12-10T17:04+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187401186988633",
+      "post_id": "790959357430859_122187401210988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187401186988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/933500665_122187401192988633_4844959863495731506_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHBW25iefubEOEzIDoSLaB7UDc9EQkE9DRQNz0RCQT0NLPip2aDLw0Ip5mHIPpQdRWeT63WI4wAzWZVAIDkVz2T&_nc_ohc=cM5uJ_2-k6kQ7kNvwEvwa_Z&_nc_oc=AdrMC1GGVsHtYARZBgCWeIb2nIuBOx9CPkFmxe0Xe0okV4MoXOK602ILw7nagzEBdQE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=d8EmvjBhCRUhpRZdkYb3WA&_nc_tpa=Q5bMBQJgUutbFeWuCqN2xFOtMOt7D5goLKVSvhFaE5pHyw2Q9sirQGid4AtCESaQr0Q4_EtcZqceF_volg&oh=00_AQVwqtl8kIbxQkCWxAcCuz3YEpWxrBndseQi_w9b6j-dLA&oe=6B215023"
+    },
+    "instagram": {
+      "media_id": "18178548151457000",
+      "permalink": "https://www.instagram.com/p/Dgyq6bplUNk/"
+    },
+    "story": {
+      "media_id": "18097250066497157"
+    }
+  },
+  "published_at": "2026-12-11T07:36+05:00"
 }
