@@ -1,8 +1,10 @@
-https://www.barrick.com/English/operations/reko-diq/default.aspx OK 107114 bytes, 3 imgs
-  samples/probe/01.jpg 592KB https://s25.q4cdn.com/322814910/files/images/reko_diq/10_reko_diq_transformative_impact.jpg | 
-  samples/probe/02.jpg 417KB https://s25.q4cdn.com/322814910/files/images/reko_diq/11_reko_diq_water_management.jpg | 
-https://www.barrick.com/English/news/default.aspx OK 86282 bytes, 0 imgs
-https://www.pmo.gov.pk/ FAIL <urlopen error _ssl.c:994: The handshake operation timed out>
-https://www.pmo.gov.pk/press_release.php FAIL <urlopen error _ssl.c:994: The handshake operation timed out>
-https://pid.gov.pk/site/photo_gallery FAIL <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-https://ispr.gov.pk/press-release-archive FAIL HTTP Error 403: Forbidden
+tasnim_search: FAIL <urlopen error [Errno -2] Name or service not known>
+tasnim_home: FAIL <urlopen error [Errno -2] Name or service not known>
+ukraine_news: FAIL HTTP Error 403: Forbidden
+idf_flickr_feed: OK 18978 bytes | []
+gpo: FAIL <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail
+state_flickr: OK 597595 bytes | ['https://live.staticflickr.com/65535/55702392861_51317fea20_b.jpg', 'https://live.staticflickr.com/65535/55702392861_51317fea20_b.jpg', 'https://live.staticflickr.com/65535/55702392861_51317fea20_b.jpg', 'https://combo.staticflickr.com/ap/build/images/Storage-300x250.jpg']
+kremlin: OK 48092 bytes | ['http://static.kremlin.ru/media/events/highlight-images/index/n2LBCAJ0xhomZNSYxmBnj5AtczkxtHAx.jpg', 'http://static.kremlin.ru/media/events/highlight-images/index/n2LBCAJ0xhomZNSYxmBnj5AtczkxtHAx.jpg', 'http://static.kremlin.ru/media/events/highlight-images/index2x/3Oa5FSOnJuNTPSjXCeiez0aPgBJ5smJl.jpg']
+number10: OK 614686 bytes | ['https://live.staticflickr.com/65535/55702851324_b0e7938e91_b.jpg', 'https://live.staticflickr.com/65535/55702851324_b0e7938e91_b.jpg', 'https://live.staticflickr.com/65535/55702851324_b0e7938e91_b.jpg', 'https://combo.staticflickr.com/ap/build/images/Storage-300x250.jpg']
+eu_council: FAIL HTTP Error 403: Forbidden
+pmo_pk: FAIL <urlopen error _ssl.c:994: The handshake operation timed out>
