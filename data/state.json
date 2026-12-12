@@ -2,140 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-08T15:36:33.205632+05:00",
-   "words": [
-    "appeal",
-    "asia's",
-    "eat",
-    "explained",
-    "extends",
-    "faces",
-    "hour",
-    "hours",
-    "international",
-    "investors",
-    "liquidity",
-    "markets",
-    "nearly",
-    "open",
-    "overnight",
-    "staying",
-    "stock",
-    "street",
-    "test",
-    "trading",
-    "vantage",
-    "wall"
-   ],
-   "headline": "Wall Street extends trading hours in appeal to international investors"
-  },
-  {
-   "at": "2026-12-08T15:36:35.445048+05:00",
-   "words": [
-    "100",
-    "2025",
-    "766b",
-    "anduril",
-    "arms",
-    "break",
-    "enter",
-    "europe",
-    "firms",
-    "giants",
-    "global",
-    "growth",
-    "join",
-    "leads",
-    "makers",
-    "palantir",
-    "post",
-    "reach",
-    "record",
-    "revenue",
-    "sales",
-    "sipri",
-    "top",
-    "turkish",
-    "two"
-   ],
-   "headline": "US AI giants join top arms makers amid record sales: SIPRI"
-  },
-  {
-   "at": "2026-12-08T15:41:20.359034+05:00",
-   "words": [
-    "actor",
-    "banksy",
-    "british",
-    "caine",
-    "cameras",
-    "central",
-    "eyes",
-    "late",
-    "london",
-    "michael",
-    "paying",
-    "security",
-    "sees",
-    "tribute",
-    "unveils",
-    "work"
-   ],
-   "headline": "Banksy unveils central London work paying tribute to Michael Caine"
-  },
-  {
-   "at": "2026-12-08T15:41:21.388178+05:00",
-   "words": [
-    "awards",
-    "globes",
-    "golden",
-    "hollywood's",
-    "past",
-    "picks",
-    "stuck",
-    "system",
-    "top"
-   ],
-   "headline": "Golden Globes: Is Hollywood's awards system stuck in the past?"
-  },
-  {
-   "at": "2026-12-08T15:41:42.962860+05:00",
-   "words": [
-    "appointed",
-    "bet",
-    "chiefs",
-    "coming",
-    "dismiss",
-    "eager",
-    "eisenkot",
-    "heads",
-    "mossad",
-    "netanyahu",
-    "plans",
-    "replace",
-    "shin"
-   ],
-   "headline": "Eisenkot plans to dismiss Shin Bet and Mossad chiefs in coming weeks"
-  },
-  {
-   "at": "2026-12-08T15:42:05.732752+05:00",
-   "words": [
-    "abu",
-    "big",
-    "coming",
-    "dhabi",
-    "drums",
-    "dune",
-    "excitement",
-    "happening",
-    "israel",
-    "part",
-    "something",
-    "teaser",
-    "three"
-   ],
-   "headline": "Is Something Big Happening in Israel?"
-  },
-  {
    "at": "2026-12-08T15:46:52.199682+05:00",
    "words": [
     "all",
@@ -19068,6 +18934,111 @@
     "strengthen"
    ],
    "headline": "Baltic states strengthen borders with Baltic Defence Line"
+  },
+  {
+   "at": "2026-12-12T15:41:27.042546+05:00",
+   "words": [
+    "117",
+    "age",
+    "aged",
+    "british",
+    "caterham",
+    "crowned",
+    "died",
+    "dies",
+    "ethel",
+    "grandma",
+    "grandmother",
+    "great",
+    "oldest",
+    "person",
+    "researchers",
+    "woman",
+    "world",
+    "world's"
+   ],
+   "headline": "World's oldest person, Ethel Caterham, dies aged 117"
+  },
+  {
+   "at": "2026-12-12T15:41:42.258174+05:00",
+   "words": [
+    "army",
+    "demolition",
+    "israeli",
+    "launches",
+    "lebanon",
+    "operations",
+    "renewed",
+    "southern",
+    "strikes"
+   ],
+   "headline": "Israeli army launches renewed strikes, demolition operations in southern Lebanon"
+  },
+  {
+   "at": "2026-12-12T15:41:56.778639+05:00",
+   "words": [
+    "climbs",
+    "death",
+    "houthi",
+    "mideast",
+    "prison",
+    "run",
+    "strike",
+    "toll"
+   ],
+   "headline": "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news"
+  },
+  {
+   "at": "2026-12-12T15:41:58.693363+05:00",
+   "words": [
+    "author",
+    "breaking",
+    "international",
+    "today",
+    "top",
+    "world"
+   ],
+   "headline": "Author | World News, Latest and Breaking News, Top International News Today"
+  },
+  {
+   "at": "2026-12-12T15:41:59.716131+05:00",
+   "words": [
+    "decide",
+    "duterte",
+    "impeachment",
+    "philippines",
+    "sara"
+   ],
+   "headline": "How the Philippines will decide Sara Duterte’s impeachment"
+  },
+  {
+   "at": "2026-12-12T15:42:00.713646+05:00",
+   "words": [
+    "1st",
+    "australia",
+    "early",
+    "runs",
+    "strike",
+    "test",
+    "trail",
+    "zealand"
+   ],
+   "headline": "New Zealand strike early as Australia trail by 26 runs in 1st Test"
+  },
+  {
+   "at": "2026-12-12T15:42:22.760653+05:00",
+   "words": [
+    "bus",
+    "holiday",
+    "kill",
+    "russian",
+    "shape",
+    "strikes",
+    "takes",
+    "truce",
+    "ukraine"
+   ],
+   "headline": "Russian bus strikes kill 25 in Ukraine, as holiday truce takes shape"
   }
  ],
  "published": [
@@ -21015,6 +20986,10 @@
   {
    "at": "2026-12-12T05:42:12.188920+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Beirut,_2018.jpg"
+  },
+  {
+   "at": "2026-12-12T15:42:35.104340+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Bus_in_Kharkiv_after_Russian_attack,_2026-12-01_(01).jpg"
   }
  ],
  "drip_until": "2026-12-12T15:56:10.151624+05:00",
