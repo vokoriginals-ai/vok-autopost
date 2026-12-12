@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "far right AfD wins",
   "caption": "Tens of thousands hit the streets in Germany to protest against the far right.\n\nAccording to AP News and Anadolu, demonstrators rallied near the Brandenburg Gate in Berlin and other cities following the AfD party winning in the state of Saxony Anhalt.\n\nWhile critics and protesters warn against the rise of fascism, Al Jazeera reports that some segments have welcomed the political shift with disdain for the opposition.\n\nThis marks a new political reality as Germany faces the rise of its first far right state government since 1945.\n\nHow should governments respond to the rise of far right political parties? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Germany #AfD #Protests\n\n📸 Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-13T03:11+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 544,
   "decided_at": "2026-12-13T03:28+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187615260988633",
+      "post_id": "790959357430859_122187615284988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187615260988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/928765883_122187615266988633_8388756231860826309_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEmTY6dnfouA5Hdu3XZgBXrckZjwUCKPCJyRmPBQIo8IvLMJKVIrj2gMF1athyyd09fHkbczy4_dRcbRauis57r&_nc_ohc=FFh82qUZtVAQ7kNvwHGMbY7&_nc_oc=Adoqelm6RMFm3ECyOnSyVSQ2dniXYhStucpKbYjw6aTTE5iqUdF9PMkLiKJBjRYXVww&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=gPg9cCzYM3tUAJu0suEKew&_nc_tpa=Q5bMBQK9AhftCIW_2rf_Judxm7YdOyAdKXrwgpZEKJknvRLtfwsUpyu-qW3fl92-WdjxGEckoO1DIrmLPg&oh=00_AQUuZBKJecS8CeDycGbk81cWdtAIf8V3YlB6q7qhhkDs0w&oe=6B239087"
+    },
+    "instagram": {
+      "media_id": "18345656377274154",
+      "permalink": "https://www.instagram.com/p/Dg3eaCMIDw1/"
+    },
+    "story": {
+      "media_id": "18130419106907352"
+    }
+  },
+  "published_at": "2026-12-13T04:23+05:00"
 }
