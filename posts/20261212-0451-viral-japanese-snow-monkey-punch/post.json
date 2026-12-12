@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "d!es from infection",
   "caption": "Millions are mourning the loss of a very special internet star. 🐵\n\nPunch, the orphaned Japanese snow monkey who captured global hearts by clinging to a stuffed orangutan toy, has d!ed from a parasitic infection according to reports.\n\nThe beloved macaque became a viral sensation for his heartwarming attachment to the plush toy at the zoo.\n\nFans worldwide are now sharing tributes to remember the gentle animal.\n\nWhat is your favourite viral animal memory from the internet? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #PunchTheMonkey #ViralAnimals #Japan\n\n📸 Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-12T04:51+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 530,
   "decided_at": "2026-12-12T05:08+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187527666988633",
+      "post_id": "790959357430859_122187527690988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187527666988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/932452377_122187527672988633_7065040567539310666_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHQmucCYqyItIZBiInoBRGRUJc5AzgzNddQlzkDODM117-XJsaLR6JSSKckZBdKFD2v6_n3fPNZsotwcwYFVqN0&_nc_ohc=5KinjrOdQH8Q7kNvwGBfwot&_nc_oc=Adrmkkm-7LvD-7HV2r4pqshKq7TyTj4A9qAGWwMs8WZ2oXnKP2GgwBL30RpKNTrnsxQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=Lstj7gbtYscnzNCgiZhCkQ&_nc_tpa=Q5bMBQK3Qd4Xc5EEmrH5DRZ75AGgUD-N0WEu837-84mi39oe-pOVQK26rA8k3JcxXyHmIXfrbAGWZCV3yQ&oh=00_AQVvsG-G5r6E8y9RtYRHPF8FZeaokm6Kky5l1vs0b5wIcw&oe=6B22998D"
+    },
+    "instagram": {
+      "media_id": "17917859928488061",
+      "permalink": "https://www.instagram.com/p/Dg1dCw-FQC3/"
+    },
+    "story": {
+      "media_id": "18111415259575423"
+    }
+  },
+  "published_at": "2026-12-12T09:32+05:00"
 }
