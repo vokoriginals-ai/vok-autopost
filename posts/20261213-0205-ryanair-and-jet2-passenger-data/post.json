@@ -1,0 +1,48 @@
+{
+  "headline": "Ryanair and Jet2 passenger data stolen in major European airline cyberattacks",
+  "label": "NEWS",
+  "highlight": "passenger data stolen",
+  "caption": "Major European airlines have been hit by cyber security breaches affecting hundreds of thousands of passengers. ✈️\n\nAccording to the BBC, Ryanair stated that a data breach at third party payment service Apexx affected about 500,000 passengers, though no payment information was accessed.\n\nJet2 reported that 75,000 customers had their limited personal data impacted, while 23 customers had their payment details accessed.\n\nApexx confirmed to the BBC that it had identified a security incident affecting Ryanair and Jet2 customers, adding that the issue was quickly contained.\n\nOther companies including Wizz Air, Virgin Atlantic and Gumtree also reported security incidents affecting customer information this week.\n\nHave you checked your travel security settings recently? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Airlines #CyberSecurity #DataBreach\n\n📸 Maxi123ID / Wikimedia Commons (CC BY-SA 4.0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-13T02:06+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Maxi123ID / Wikimedia Commons (CC BY-SA 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Flughafen_Terminal_2,_2026.jpg",
+  "photo_sharpness": 3674.3,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "airline airplane tarmac",
+      "airport terminal interior"
+    ],
+    "ideas": [
+      "airplane on airport tarmac",
+      "passenger boarding plane",
+      "digital security data code"
+    ]
+  },
+  "sources_named": [
+    "Anadolu",
+    "BBC",
+    "Firstpost",
+    "Gulf News",
+    "Reuters",
+    "Sky News",
+    "Times of Israel"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxORWU3aFZmYTlPSlFFOEktZDZPRTlUczZhMFFMWTVzY01pUzZndXVYdGxZaGZ6eTVTUU1BLWxncDQwaE5JSjkzLXpTY09Ybm1KN196Z2FlMmRuMmFKS3NkZS1oWVprRmZ1cUlTNFZjYzNtMGNGNF95aWI5ZGZMUXFYRG5NNzg3eXBhN0tSdTE0eGlzS3p0NEZ2VmphZk5aQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTHBjTEtQTU1IQ2g1aVpTZTRQWXA3MjVDb2NvN280bG1qWDdXU0tWcmdGNzhHb2d0ZlNRRUJpV1IxUDBJTGYwVFExSEgzanhuendpYktZenM5TFRwNzBKX2lnTHE0QzJnb2J5VXFqQjFNdnBYTU5oNExxTm5BbHpvbmZ4amVVSGN3SkdxWlJrVVctZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5",
+    "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUQtenQxR1VyVU1aTVZ4R0YwSTRnYlZOSFhqZGdJUTJHM2c5OXJwTThlVndickhLalBVd0s5ZVUyYV84NEppS25KdGp1T29TdmsxUUhIakE2RlVxS2p5U2hqczFIYjcxMng2NWozZTR0WXZ0cFhCUm1PSU1oN2RBY3E4QnRoenJGU0xqQ3hqajhpQWxmUk1ZYTBGVGxmN0w4d21pTzR3WdIBrAFBVV95cUxPcUpibVdYNllPQmx3RElHVXN6X09XY24zZUFnZ3pGVDN2YlB2XzZUakdXSmVseGUyVW9hM3Y2WGlDc3ljay11cHpxamlIbFRuV3N5bWJkRHh4eHFNVVRIX0djamIxbGJ2UHBKY0dKam1WN3dSN1VkUll6cURhX1VPblhuVnkyTmU5c05rcEZmdTRjLTJ6ZzU1UHRweUlfdmJLaGRXSlo2VTU4RGFf?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMF9CU3BPbXBqZ3VIQ044NUl0ZjBTSm1lYjNwVFlINWJyTEVSbWtnOVZOQ19kdDZJdFZZdUI2VVdpZHQ5bDZHb1lyWkwwRFNlcFk0Z1FiVGNaSXhwbkMxdE5EYXZWaDNpNnZINURxQXU5YWMzdHNXR2RONlpnLWljcGY2SThrSlJSWmR2R2FoZUprTjZweEJfS0FlSjcyZGVNVG1KQmc3d0JEYkpOcFZqeUNVTURRamlwWEc3UU1n0gHQAUFVX3lxTE83R05hdFh5Vkx6eXRRMDRWX1lJRERHNXZVV2Q4ODFtR01IMTIzRmtTYTVfN2UtTWdLQ2Rrc01mT19OaGhSXzFTRjdzY3N5UDdXQk8zUWRKbVpGdnBIVW5JbHdJOEg5UFR4S1d0bHRGVTljMEluVUI4c1pPZjNxZ2xMcDI3SDBEYkx3T25QaGthM2F2cFZmM1BiZndBMVFQWHlTdXNYY2RtcVBkbll5b1l0bzhRYUlpUEJnM2JYclRranpZUTdsSDZCZWpGTGdMbUc?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnFkTFJyUTJYLUo2X1l0TjRxek5sZzlwbEY3eERQcTNIeTloSmF3NVdHdjkteEVGRFdLd1F3cmF4NlNsS0V3Y2o2eEt4Zmt6ZnR4YnRSXzFzamtlV2g1OEoxWU5GdjRBOHloVlQwQTRFaXZBbjdBRDZMMjFMeUxGWHFXQzFVTDI0ekd4NmpKTGZFa2Q2bTBMTmxPQjFjMmpCVWtteGg5R19Fd3gycHJTTGRSLVlYSjVOeGY3NV94ZkJ3cmvSAcgBQVVfeXFMTmJVdzBTR09jMmxxRjlfMzQydl83VmZPLS1FU3FUSC1ub3Znb0kxOTJmTFhZZWFPUGlsVE1ySm1JV18xVEtXT2ZkUWttdEJBeFBDbXpTVjYzUTBJWGVzVjdQamJkZUpPUU40djhyb212b1VMVExRU2t0d0xEbmctcVNDQk00ZlNuWnItbGtpTnRDbVJLbXg2R0FGOTE5SHN6V0tSai1DUG95bUJnTEhFd3BMV0wxb092dmVCbHFRd3ozeHFKQU1RbWo?oc=5"
+  ],
+  "issue": 542
+}
