@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "record 2.9 million dollars",
   "caption": "An iconic print by Japanese artist Hokusai just sold for a massive price at a French auction. 🎨\n\nAccording to Anadolu Agency, the iconic Hokusai print fetched a record 2.9 million dollars at the sale in France.\n\nThe historic art piece pulled in massive bids from global collectors before setting the record price.\n\nWould you spend millions on a historic art piece like this? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Hokusai #ArtNews #AuctionRecord\n\n📸 Utagawa Kuniyoshi / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-13T00:24+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 541,
   "decided_at": "2026-12-13T00:39+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187603836988633",
+      "post_id": "790959357430859_122187603860988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187603836988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/930586034_122187603842988633_1819477023151660614_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG4ZaWKec4vOJ8Amj4XQ88ybZjzeiV1WbNtmPN6JXVZs3hGCi5dxvWbQJtXvJQ_fINs_yJ4eNsVSH-M8p5bTn9v&_nc_ohc=5k2PoVCI6BcQ7kNvwEb6INP&_nc_oc=AdpvgM7W2VNyFYFXyP2hxfdF7usGSfiOUOP9YXKDmKK3n_Lq8eVAOcu3-_7xj16FRM0&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=m8MwTbNDBklOZfgDViLs5A&_nc_tpa=Q5bMBQKINZOpuT6ZHP7GoqH5vs6NjcMlzKs2v9qHKAPUxmysdceig6Q_mNbNz6_dKLivuK4KVH4OqiT2Dw&oh=00_AQWkRCYVAVwBZS--KxMPf-OT-uhn2ML1plYYrG6oVpd_vw&oe=6B2397EE"
+    },
+    "instagram": {
+      "media_id": "18041409623902517",
+      "permalink": "https://www.instagram.com/p/Dg3Lpm-oLCQ/"
+    },
+    "story": {
+      "media_id": "18143436670634556"
+    }
+  },
+  "published_at": "2026-12-13T01:39+05:00"
 }
