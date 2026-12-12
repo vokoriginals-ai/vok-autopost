@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "drone strikes",
   "caption": "Ukraine launched drone strikes targeting a Russian industrial facility involved in missile production 🚁\n\nAccording to Bloomberg and the Ukrainian General Staff, the targeted plant produces components for Russian Iskander and Kinzhal missiles.\n\nUkrainian media reports and public videos confirmed the attack occurred in Veliky Novgorod.\n\nRussian strikes have also recently targeted Ukrainian facilities producing drones and missile fuel according to regional reports.\n\nWhat does this escalation mean for the ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UkraineRussiaWar #Drones #Military",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-13T00:24+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemQ2NHM3aUNDY3JKU1Q4NmVwWktpbm1OU0FtQks4MlcxYVFqSjY1LWZMa1gyN1MyUXUxQ0FUM0ZsSHR0N2RZOG9GVjhPaVZEd1ppQnlQbzNLN0FVUVZralBNOC1lbm95cElrdEotTm5tQ3c3ZE8tMjZ6UkNJbnAwNmZ4V0gyQUZsdVgzZjM3OHB5N3Y1ZW00QnozRE9HSWpZRWZVZWQ3NXlUQWFxT0J2dmVBVzY?oc=5"
   ],
-  "issue": 540
+  "issue": 540,
+  "decided_at": "2026-12-13T00:39+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187599396988633",
+      "post_id": "790959357430859_122187599426988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187599396988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/922950532_122187599402988633_2727890942238018339_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHynljt7KsO79ueWblWRfEnyFShFInzXqHIVKEUifNeoaW-zCDNaxh-I9Ac_xRTrBzB142VKXWtAelG_jL13qGx&_nc_ohc=n0m4JMePBdoQ7kNvwHfpKLY&_nc_oc=Adp2YEWLVfDTbIEUQyzU5t4zg06JoAKeXP7e1y4YQKLBJA3GBVgqSxvbQtlyn8RrD1M&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=U-Cq172XGdvr9_Jd_ugwWA&_nc_tpa=Q5bMBQKREL6XX8vnH05RIeC6sY4oIl39J6unpvGVqSAg8J1GRdCmKQ7-H4HKvdN9E-dirVbakH_5aF7xxA&oh=00_AQV-Bre7IwuPp8SV6PVtIEEvIsyoqdpXZMgrrgEFvfxW4Q&oe=6B2364BF"
+    },
+    "instagram": {
+      "media_id": "17917517571591939",
+      "permalink": "https://www.instagram.com/p/Dg3Exr4IFVN/"
+    },
+    "story": {
+      "media_id": "18167466394498290"
+    }
+  },
+  "published_at": "2026-12-13T00:39+05:00"
 }
