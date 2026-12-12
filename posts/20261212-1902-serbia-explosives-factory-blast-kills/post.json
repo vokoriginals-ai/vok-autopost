@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "1600 injured",
   "caption": "Devastating explosions at an explosives factory in Serbia have left 11 people de@d and over 1,600 injured. 💥\n\nEmergency response official Luka Causic confirmed that at least 1,642 people have been injured and 11 de@ths recorded after powerful blasts ripped through the Prva Iskra factory in Baric, outside Belgrade.\n\nThe early morning explosion shook the area so violently that it registered as a 2.8 magnitude tremor, levelling nearby homes and blowing out doors and windows across the town.\n\nAuthorities ordered the immediate evacuation of Baric, setting up shelters in nearby schools while search teams work to locate anyone trapped beneath the rubble.\n\nCaretaker Defence Minister Bratislav Gasic told reporters that officials are investigating the cause and have not ruled out the possibility of sabotage.\n\nWhat do you think could have caused such a massive industrial disaster? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Serbia #Belgrade #BreakingNews",
-  "status": "pending",
+  "status": "rejected",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-12T19:02+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.dawn.com/news/2050759/serbia-blasts-toll-rises-to-11-dead-more-than-1600-injured"
   ],
-  "issue": 536
+  "issue": 536,
+  "decided_at": "2026-12-12T19:12+05:00",
+  "note": "VOK already posted this story"
 }
