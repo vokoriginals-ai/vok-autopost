@@ -2,124 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-08T09:42:18.362477+05:00",
-   "words": [
-    "airstrike",
-    "bar",
-    "celebration",
-    "city",
-    "death",
-    "demanding",
-    "evanston",
-    "faith",
-    "gaza",
-    "girl",
-    "hamas",
-    "hanukkah",
-    "held",
-    "hostage",
-    "illinois",
-    "israeli",
-    "kills",
-    "kupershtein",
-    "law",
-    "official",
-    "palestinians",
-    "penalty",
-    "protest",
-    "repeal",
-    "shafaq",
-    "shares",
-    "story",
-    "strike",
-    "survival",
-    "teen",
-    "two"
-   ],
-   "headline": "Bar Kupershtein, Israeli hostage held by Hamas in Gaza, shares story of survival, faith at Evanston, Illinois Hanukkah celebration"
-  },
-  {
-   "at": "2026-12-08T09:42:46.743333+05:00",
-   "words": [
-    "330",
-    "acquires",
-    "buy",
-    "community",
-    "film",
-    "letterboxd",
-    "million",
-    "plans",
-    "platform",
-    "review",
-    "site",
-    "times",
-    "york"
-   ],
-   "headline": "New York Times acquires Letterboxd for $330 million"
-  },
-  {
-   "at": "2026-12-08T09:43:08.681543+05:00",
-   "words": [
-    "000",
-    "australia",
-    "back",
-    "backs",
-    "bounce",
-    "drone",
-    "got",
-    "hide",
-    "india",
-    "munir",
-    "nowhere",
-    "range",
-    "ravi",
-    "shahed",
-    "shastri",
-    "style",
-    "take",
-    "tests",
-    "vantage",
-    "wickets",
-    "you've"
-   ],
-   "headline": "Ravi Shastri backs India to bounce back against Australia but 'you've got to take 20 wickets'"
-  },
-  {
-   "at": "2026-12-08T09:43:09.526519+05:00",
-   "words": [
-    "asks",
-    "boss",
-    "dangles",
-    "ends",
-    "first",
-    "g20",
-    "invite",
-    "invited",
-    "leader",
-    "one",
-    "trump",
-    "ukrainian",
-    "war",
-    "who",
-    "zelenskyy"
-   ],
-   "headline": "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war"
-  },
-  {
-   "at": "2026-12-08T09:43:12.362030+05:00",
-   "words": [
-    "iran",
-    "legit",
-    "pushing",
-    "shadow",
-    "tankers",
-    "want",
-    "war",
-    "we"
-   ],
-   "headline": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit"
-  },
-  {
    "at": "2026-12-08T09:43:45.072418+05:00",
    "words": [
     "cathedral",
@@ -18655,6 +18537,95 @@
     "suit"
    ],
    "headline": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety'"
+  },
+  {
+   "at": "2026-12-12T09:43:27.547845+05:00",
+   "words": [
+    "000",
+    "cases",
+    "confirmed",
+    "congo",
+    "declares",
+    "ebola",
+    "end",
+    "nigeria",
+    "outbreak",
+    "tops",
+    "without"
+   ],
+   "headline": "Ebola outbreak in Congo tops 13,000 confirmed cases"
+  },
+  {
+   "at": "2026-12-12T09:43:28.469663+05:00",
+   "words": [
+    "bond",
+    "canada",
+    "finally",
+    "gets",
+    "james",
+    "life",
+    "move",
+    "own",
+    "real",
+    "spies"
+   ],
+   "headline": "Move over, James Bond: Canada finally gets its own real-life spies"
+  },
+  {
+   "at": "2026-12-12T09:43:29.452004+05:00",
+   "words": [
+    "cyber",
+    "dubai",
+    "firm",
+    "gdrfa",
+    "global",
+    "growing",
+    "joins",
+    "tackle",
+    "threats"
+   ],
+   "headline": "GDRFA Dubai joins global firm to tackle growing cyber threats"
+  },
+  {
+   "at": "2026-12-12T09:43:30.570365+05:00",
+   "words": [
+    "bengaluru",
+    "bus",
+    "cinema",
+    "conductor",
+    "global",
+    "indian",
+    "journey",
+    "rajinikanth",
+    "remarkable",
+    "superstar"
+   ],
+   "headline": "Rajinikanth at 76: From Bengaluru bus conductor to global superstar, a remarkable journey in Indian cinema"
+  },
+  {
+   "at": "2026-12-12T09:43:32.021989+05:00",
+   "words": [
+    "ancient",
+    "archaeologists",
+    "church",
+    "details",
+    "inside",
+    "nubian",
+    "rare",
+    "uncover"
+   ],
+   "headline": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church"
+  },
+  {
+   "at": "2026-12-12T09:43:36.679341+05:00",
+   "words": [
+    "armed",
+    "attack",
+    "center",
+    "islamic",
+    "targets"
+   ],
+   "headline": "Armed attack targets Islamic center in US"
   }
  ],
  "published": [
