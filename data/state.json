@@ -2,155 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-08T08:56:31.398885+05:00",
-   "words": [
-    "13b",
-    "2bn",
-    "arabia",
-    "arabia's",
-    "come",
-    "company",
-    "eqtisadiah",
-    "firm",
-    "fisher",
-    "fund",
-    "global",
-    "inevitably",
-    "investment",
-    "investors",
-    "ken",
-    "launches",
-    "logistics",
-    "pif",
-    "ports",
-    "public",
-    "push",
-    "saudi",
-    "set",
-    "tells",
-    "top",
-    "tycoon",
-    "wealth"
-   ],
-   "headline": "Saudi Arabia’s Public Investment Fund launches logistics firm"
-  },
-  {
-   "at": "2026-12-08T08:56:33.107623+05:00",
-   "words": [
-    "again",
-    "ago",
-    "airliner",
-    "airlines",
-    "cling",
-    "deep",
-    "disappearance",
-    "families",
-    "flight",
-    "hope",
-    "malaysia",
-    "mh370",
-    "missing",
-    "plane",
-    "resumes",
-    "sea",
-    "search",
-    "searching",
-    "vanished",
-    "vessel"
-   ],
-   "headline": "Search for missing plane MH370 resumes after 12 years"
-  },
-  {
-   "at": "2026-12-08T08:57:37.756421+05:00",
-   "words": [
-    "101",
-    "aged",
-    "begay",
-    "code",
-    "died",
-    "dies",
-    "last",
-    "navajo",
-    "one",
-    "second",
-    "surviving",
-    "talkers",
-    "thomas",
-    "tracking",
-    "war",
-    "world",
-    "ww2"
-   ],
-   "headline": "One of last surviving second world war Navajo code talkers dies aged (about) 101"
-  },
-  {
-   "at": "2026-12-08T08:57:39.547373+05:00",
-   "words": [
-    "accused",
-    "arrest",
-    "arrested",
-    "australia",
-    "australian",
-    "china",
-    "citizen",
-    "man",
-    "police",
-    "spying"
-   ],
-   "headline": "Australian police arrest citizen accused of spying for China"
-  },
-  {
-   "at": "2026-12-08T08:57:40.648640+05:00",
-   "words": [
-    "agreed",
-    "china",
-    "chip",
-    "conditions",
-    "get",
-    "key",
-    "lawyer's",
-    "non",
-    "nvidia",
-    "public",
-    "sales",
-    "shows",
-    "takeaways",
-    "technology",
-    "testimony"
-   ],
-   "headline": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows"
-  },
-  {
-   "at": "2026-12-08T08:57:47.049631+05:00",
-   "words": [
-    "alleged",
-    "begins",
-    "billionaire",
-    "bollor",
-    "bollore",
-    "charged",
-    "charges",
-    "corruption",
-    "court",
-    "entering",
-    "french",
-    "media",
-    "outside",
-    "paris",
-    "slapped",
-    "stands",
-    "thief",
-    "togo",
-    "trial",
-    "tycoon",
-    "upon",
-    "vincent",
-    "way",
-    "you"
-   ],
-   "headline": "'You are a thief': French billionaire Bollore slapped upon entering court as corruption trial begins"
-  },
-  {
    "at": "2026-12-08T09:19:32.295073+05:00",
    "words": [
     "brazil",
@@ -18652,6 +18503,86 @@
     "uae"
    ],
    "headline": "UAE air taxis: Archer secures first-of-its-kind GCAA approval"
+  },
+  {
+   "at": "2026-12-12T08:58:59.519759+05:00",
+   "words": [
+    "delegation",
+    "force",
+    "gaza",
+    "headquarters",
+    "liberian",
+    "stabilisation",
+    "visits"
+   ],
+   "headline": "Liberian delegation visits Gaza stabilisation force headquarters"
+  },
+  {
+   "at": "2026-12-12T08:59:13.888209+05:00",
+   "words": [
+    "500",
+    "arrive",
+    "back",
+    "malaysia",
+    "migrants",
+    "myanmar",
+    "sent"
+   ],
+   "headline": "1,500 migrants sent back by Malaysia arrive in Myanmar"
+  },
+  {
+   "at": "2026-12-12T08:59:48.583906+05:00",
+   "words": [
+    "asks",
+    "cuban",
+    "exile",
+    "intervention",
+    "leaders",
+    "military",
+    "threats"
+   ],
+   "headline": "US asks Cuban leaders to go into exile amid threats of military intervention"
+  },
+  {
+   "at": "2026-12-12T09:00:00.214938+05:00",
+   "words": [
+    "guarantees",
+    "hajaj",
+    "independent",
+    "life",
+    "millions",
+    "musician",
+    "saudi",
+    "singer",
+    "streams"
+   ],
+   "headline": "Millions of streams, no guarantees: Saudi singer Hajaj on life as an independent musician"
+  },
+  {
+   "at": "2026-12-12T09:01:02.470958+05:00",
+   "words": [
+    "brings",
+    "cello",
+    "concert",
+    "michigan",
+    "surprise",
+    "whiteboard"
+   ],
+   "headline": "Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan"
+  },
+  {
+   "at": "2026-12-12T09:01:03.310211+05:00",
+   "words": [
+    "buy",
+    "dilemma",
+    "gold",
+    "hold",
+    "jewelers",
+    "uae",
+    "wait",
+    "weigh"
+   ],
+   "headline": "Buy, hold or wait? UAE jewelers weigh-in on the gold dilemma"
   }
  ],
  "published": [
