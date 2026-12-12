@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "fatal New York subway attack",
   "caption": "A New York judge decided to keep a teenager in custody following a fatal subway attack. ⚖️\n\nA New York City Family Court judge declined to immediately release a 15 year old girl accused of involvement in a confrontation preceding the fatal beating of Chinese immigrant Liang Jie Cai, according to Al Jazeera.\n\nJudge Raymi Ramseur Usher stated she would reconsider the teenager on Monday if her family can arrange appropriate supervision in Connecticut. The girl faces misdemeanour charges including fare evasion and attempted ass@ult, though she is not accused of the actual beating that caused the de@th.\n\nAccording to reports, Liang d!ed on December 4 after spending over a week in the hospital with severe head injuries. Two boys face m*rder charges in connection with the attack, which has sparked nationwide rallies and international attention.\n\nShould courts release teenagers awaiting trial under family supervision in violent cases? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #NewYork #SubwayAttack #CrimeNews\n\n📸 NevinThompson / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-13T04:39+05:00",
@@ -34,5 +34,7 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ?oc=5",
     "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss"
   ],
-  "issue": 545
+  "issue": 545,
+  "decided_at": "2026-12-13T04:55+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
