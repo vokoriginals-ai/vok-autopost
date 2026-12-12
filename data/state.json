@@ -2,85 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-08T12:06:30.466551+05:00",
-   "words": [
-    "billion",
-    "box",
-    "cinemas",
-    "culture",
-    "hit",
-    "minister",
-    "office",
-    "reopened",
-    "revenues",
-    "saudi",
-    "since",
-    "sr1",
-    "sr1b",
-    "surpass",
-    "time"
-   ],
-   "headline": "Saudi box office revenues surpass SR1 billion for first time since cinemas reopened"
-  },
-  {
-   "at": "2026-12-08T12:07:19.278292+05:00",
-   "words": [
-    "africans",
-    "attack",
-    "australian",
-    "camp",
-    "candlelight",
-    "hold",
-    "killed",
-    "mining",
-    "pakistanis",
-    "south",
-    "vigil"
-   ],
-   "headline": "Pakistanis hold candlelight vigil for Australian and 2 South Africans killed in mining camp attack"
-  },
-  {
-   "at": "2026-12-08T12:07:27.017667+05:00",
-   "words": [
-    "burnham",
-    "call",
-    "did",
-    "envoys",
-    "europea",
-    "everyone",
-    "exclusive",
-    "fake",
-    "kushner",
-    "macron",
-    "peace",
-    "raise",
-    "raised",
-    "real",
-    "shock",
-    "take",
-    "talks",
-    "transcript",
-    "trump",
-    "ukraine",
-    "witkoff"
-   ],
-   "headline": "Did Witkoff, Kushner take fake Macron-Burnham call transcript as real? Trump’s envoys raise this at Europea..."
-  },
-  {
-   "at": "2026-12-08T12:07:37.551870+05:00",
-   "words": [
-    "board",
-    "caused",
-    "damage",
-    "huang",
-    "investor",
-    "nvidia",
-    "rehiring",
-    "sues"
-   ],
-   "headline": "Nvidia investor sues board for damage caused by rehiring Huang"
-  },
-  {
    "at": "2026-12-08T12:12:02.877399+05:00",
    "words": [
     "accept",
@@ -18597,7 +18518,6 @@
   }
  ],
  "published": [
-  "2026-12-08T12:08+05:00",
   "2026-12-08T13:11+05:00",
   "2026-12-08T14:11+05:00",
   "2026-12-08T15:15+05:00",
@@ -20546,7 +20466,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Beirut,_2018.jpg"
   }
  ],
- "drip_until": "2026-12-12T12:24:24.851231+05:00",
+ "drip_until": "2026-12-12T12:31:22.577890+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
