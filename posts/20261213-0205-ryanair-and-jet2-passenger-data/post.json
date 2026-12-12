@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "passenger data stolen",
   "caption": "Major European airlines have been hit by cyber security breaches affecting hundreds of thousands of passengers. ✈️\n\nAccording to the BBC, Ryanair stated that a data breach at third party payment service Apexx affected about 500,000 passengers, though no payment information was accessed.\n\nJet2 reported that 75,000 customers had their limited personal data impacted, while 23 customers had their payment details accessed.\n\nApexx confirmed to the BBC that it had identified a security incident affecting Ryanair and Jet2 customers, adding that the issue was quickly contained.\n\nOther companies including Wizz Air, Virgin Atlantic and Gumtree also reported security incidents affecting customer information this week.\n\nHave you checked your travel security settings recently? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Airlines #CyberSecurity #DataBreach\n\n📸 Maxi123ID / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-13T02:06+05:00",
@@ -44,5 +44,7 @@
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMF9CU3BPbXBqZ3VIQ044NUl0ZjBTSm1lYjNwVFlINWJyTEVSbWtnOVZOQ19kdDZJdFZZdUI2VVdpZHQ5bDZHb1lyWkwwRFNlcFk0Z1FiVGNaSXhwbkMxdE5EYXZWaDNpNnZINURxQXU5YWMzdHNXR2RONlpnLWljcGY2SThrSlJSWmR2R2FoZUprTjZweEJfS0FlSjcyZGVNVG1KQmc3d0JEYkpOcFZqeUNVTURRamlwWEc3UU1n0gHQAUFVX3lxTE83R05hdFh5Vkx6eXRRMDRWX1lJRERHNXZVV2Q4ODFtR01IMTIzRmtTYTVfN2UtTWdLQ2Rrc01mT19OaGhSXzFTRjdzY3N5UDdXQk8zUWRKbVpGdnBIVW5JbHdJOEg5UFR4S1d0bHRGVTljMEluVUI4c1pPZjNxZ2xMcDI3SDBEYkx3T25QaGthM2F2cFZmM1BiZndBMVFQWHlTdXNYY2RtcVBkbll5b1l0bzhRYUlpUEJnM2JYclRranpZUTdsSDZCZWpGTGdMbUc?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnFkTFJyUTJYLUo2X1l0TjRxek5sZzlwbEY3eERQcTNIeTloSmF3NVdHdjkteEVGRFdLd1F3cmF4NlNsS0V3Y2o2eEt4Zmt6ZnR4YnRSXzFzamtlV2g1OEoxWU5GdjRBOHloVlQwQTRFaXZBbjdBRDZMMjFMeUxGWHFXQzFVTDI0ekd4NmpKTGZFa2Q2bTBMTmxPQjFjMmpCVWtteGg5R19Fd3gycHJTTGRSLVlYSjVOeGY3NV94ZkJ3cmvSAcgBQVVfeXFMTmJVdzBTR09jMmxxRjlfMzQydl83VmZPLS1FU3FUSC1ub3Znb0kxOTJmTFhZZWFPUGlsVE1ySm1JV18xVEtXT2ZkUWttdEJBeFBDbXpTVjYzUTBJWGVzVjdQamJkZUpPUU40djhyb212b1VMVExRU2t0d0xEbmctcVNDQk00ZlNuWnItbGtpTnRDbVJLbXg2R0FGOTE5SHN6V0tSai1DUG95bUJnTEhFd3BMV0wxb092dmVCbHFRd3ozeHFKQU1RbWo?oc=5"
   ],
-  "issue": 542
+  "issue": 542,
+  "decided_at": "2026-12-13T02:24+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
