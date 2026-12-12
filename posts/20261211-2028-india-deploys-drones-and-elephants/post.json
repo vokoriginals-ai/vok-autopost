@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "drones and elephants",
   "caption": "Wild tiger T37 is still on the loose in India after escaping from an enclosure and evading wildlife officials.\n\nAccording to Al Jazeera, authorities deployed thermal imaging drones, sniffer dogs, baited cages and two trained elephants to track down the 12 year old male tiger.\n\nChief Conservator of Forests R V Ranjithkumar told reporters that officials managed to hit the animal with a tranquiliser dart, but it slipped away into a dense thicket before it could be captured.\n\nOfficials warned the public to ignore fake artificial intelligence images flooding social media, noting that the rumours only spread needless panic and distract search teams.\n\nWould you join a search party for this escaped tiger or stay indoors? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #India #Tiger #Wildlife\n\n📸 Tisha Mukherjee / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T20:28+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 522,
   "decided_at": "2026-12-11T20:44+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187520736988633",
+      "post_id": "790959357430859_122187520760988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187520736988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933742298_122187520742988633_1949703146394921437_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE7eVOGRUY1LoSOssv3Sp_8ohmloMpJk5CiGaWgykmTkDavSuyuvU99OwwAueV4-6JWGrBAXDH1AT3cCvr5VpP4&_nc_ohc=bHPFitE-dzoQ7kNvwG1O6-2&_nc_oc=AdrkJxauWHLFbjhd4z3NURAU6LLbhxV-EkzMz5bZyCdopAIxmb9Z7xt2SXVtXNdbwpQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=wUEvpa6tG8Hrnto83vSvyA&_nc_tpa=Q5bMBQLbyiF96OZXTcumIk1xL-cSWCltF-IgU1sDzVVqgS8aS3_8qJO4bB72jFHOBj2m-86cZ00jl9sp7A&oh=00_AQVsTE-OW86c2nVRKFdRxWRunS2Tdlagtd8prSOySN24ow&oe=6B228D46"
+    },
+    "instagram": {
+      "media_id": "18106069115552859",
+      "permalink": "https://www.instagram.com/p/Dg1U4-2kft-/"
+    },
+    "story": {
+      "media_id": "18100836011689947"
+    }
+  },
+  "published_at": "2026-12-12T08:21+05:00"
 }
