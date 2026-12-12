@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-08T12:02:39.521439+05:00",
-   "words": [
-    "2027",
-    "author",
-    "blue",
-    "breaking",
-    "canada",
-    "canada's",
-    "canadian",
-    "college",
-    "columbus",
-    "current",
-    "defence",
-    "international",
-    "jackets",
-    "junior",
-    "juniors",
-    "named",
-    "pair",
-    "prospects",
-    "roster",
-    "snubbed",
-    "takeaways",
-    "team",
-    "teammates",
-    "today",
-    "top",
-    "whlers",
-    "world"
-   ],
-   "headline": "Canadian world junior roster takeaways: College teammates could pair up on defence"
-  },
-  {
-   "at": "2026-12-08T12:02:46.849011+05:00",
-   "words": [
-    "breach",
-    "breached",
-    "confirms",
-    "cybersecurity",
-    "department",
-    "global",
-    "hack",
-    "nbc",
-    "overseas",
-    "payment",
-    "platform",
-    "security",
-    "shifts",
-    "shuts",
-    "state",
-    "system",
-    "tool"
-   ],
-   "headline": "US State Department confirms cybersecurity breach in overseas payment system"
-  },
-  {
-   "at": "2026-12-08T12:04:22.922923+05:00",
-   "words": [
-    "afd",
-    "afd's",
-    "back",
-    "becoming",
-    "block",
-    "candidate",
-    "consensus",
-    "era",
-    "far",
-    "german",
-    "germany's",
-    "govern",
-    "growing",
-    "hunt",
-    "leader",
-    "nazi",
-    "parties",
-    "party",
-    "prepares",
-    "resistance",
-    "right",
-    "siegmund",
-    "since",
-    "state",
-    "time",
-    "unified",
-    "vote"
-   ],
-   "headline": "A far-right party could govern a German state for the first time since the Nazi era"
-  },
-  {
    "at": "2026-12-08T12:06:17.980027+05:00",
    "words": [
     "belgium",
@@ -18606,6 +18517,47 @@
     "targets"
    ],
    "headline": "Armed attack targets Islamic center in US"
+  },
+  {
+   "at": "2026-12-12T12:04:33.961259+05:00",
+   "words": [
+    "2027",
+    "bin",
+    "festival",
+    "hamdan",
+    "inaugurates",
+    "international",
+    "liwa",
+    "zayed"
+   ],
+   "headline": "Hamdan bin Zayed Inaugurates Liwa International Festival 2027"
+  },
+  {
+   "at": "2026-12-12T12:04:34.970374+05:00",
+   "words": [
+    "clauses",
+    "crore",
+    "economics",
+    "india",
+    "multi",
+    "nda",
+    "palaces",
+    "weddings"
+   ],
+   "headline": "From palaces to NDA clauses: The economics of India’s multi-crore weddings"
+  },
+  {
+   "at": "2026-12-12T12:04:36.510686+05:00",
+   "words": [
+    "area",
+    "explosions",
+    "industrial",
+    "powerful",
+    "rip",
+    "serbia",
+    "through"
+   ],
+   "headline": "Powerful explosions rip through industrial area in Serbia"
   }
  ],
  "published": [
