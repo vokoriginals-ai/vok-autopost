@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Overturns Lashing Sentence",
   "caption": "A Kenyan mother has finally returned home after a Saudi court overturned her lashing sentence 🇸🇦\n\nAccording to The New York Times, the reversal of the sentence allowed the woman to leave Saudi Arabia and reunite with her family in Kenya.\n\nNo further details about the original charges or the court proceedings were provided in the report.\n\nWhat are your thoughts on this legal outcome? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Kenya #SaudiArabia #LegalNews\n\n📸 Fawaz.tairou / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-11T17:00+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 518,
   "decided_at": "2026-12-11T17:21+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187516260988633",
+      "post_id": "790959357430859_122187516290988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187516260988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/930142434_122187516266988633_890974062389815329_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFZzz9lNlGv7LYsRoYV3H3o8NfCbiXRc_Pw18JuJdFz8y5bSXyfgRF04yxPq7cikH03r2sjSJkumXVHSCmYENX7&_nc_ohc=OleKQGQipoUQ7kNvwFH2MwU&_nc_oc=AdrCM8ESnDxzu6rwdbJT4HthGc644z9815gz6vOykCvk2xw5tJzWRLypJIL1kNSZ_wI&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=cwnvNT1goC0j-gbn7AkXrg&_nc_tpa=Q5bMBQJqv7XGMoeS5DactmJKd5pHA2dLIOzzoFZF7Za4sRRSGp4Y2ZE_AFMSI7Fp-qA_BsQdlRLrc-_twA&oh=00_AQVkv4gyPTS2QNgaHHh8f-y2wWo44etby0-gUGCBYcPa6Q&oe=6B228501"
+    },
+    "instagram": {
+      "media_id": "17933147712430889",
+      "permalink": "https://www.instagram.com/p/Dg1Nk6poDhe/"
+    },
+    "story": {
+      "media_id": "18103396262455279"
+    }
+  },
+  "published_at": "2026-12-12T07:17+05:00"
 }
