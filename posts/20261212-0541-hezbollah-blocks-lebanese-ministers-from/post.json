@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "blocks Lebanese ministers",
   "caption": "Tensions have flared in Beirut as government ministers were blocked from meeting. 🚨\n\nHezbollah has escalated its standoff with the Lebanese government by stopping ministers from reaching a scheduled cabinet meeting in central Beirut, according to Middle East Eye.\n\nThe session at the Grand Serail was the first since officials decided to refer a seized truck carrying Hezbollah explosives to the Judicial Council, which is Lebanon highest court for crimes against state security. The vehicle had been intercepted at Dahr al Baidar in October.\n\nAhead of the gathering, Hezbollah called on supporters to join a day of popular protest against authorities and what it described as unjust decisions against the resistance. Its ally, the Amal Movement, also moved to close ranks alongside the group.\n\nWhat do you think about the escalating political crisis in Lebanon? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Lebanon #Hezbollah #Beirut\n\n📸 Middle East Minorities / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-12T05:42+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 532,
   "decided_at": "2026-12-12T05:57+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187511556988633",
+      "post_id": "790959357430859_122187511580988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187511556988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/961465794_122187511562988633_5714791346649628956_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEBjQIYSvH8asGpJ-PXwvP45uscDTf4iOrm6xwNN_iI6t_Hf-3U_pdMJrpicxCHKnuH0dWbxozsVlS37ghvf5ip&_nc_ohc=OHe9XbhZ4L0Q7kNvwFz4W7O&_nc_oc=AdqnMm8pDY5iKv5O_LyK-tR1Fdc26yYu_oFFWZt8VZZdxECN7YPamdQRbp6aulHFqbA&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=nBbHkDCD5Ddz1oQ5ioOLQg&_nc_tpa=Q5bMBQLWwdQ6JDdmk4eYBC4OYdx86vkrCWgBdDcxoUa-6ngZdkVrtboTaw6PpV5L1PnxCQiq9aiviR2WQQ&oh=00_AQV3QVUEIlDE9N5y_Hze1GUy3D9AjkC-am_MsLFvBnz-mg&oe=6B227B22"
+    },
+    "instagram": {
+      "media_id": "17978429760158490",
+      "permalink": "https://www.instagram.com/p/Dg1FofkmpyT/"
+    },
+    "story": {
+      "media_id": "18134165833829952"
+    }
+  },
+  "published_at": "2026-12-12T06:08+05:00"
 }
