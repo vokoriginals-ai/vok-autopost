@@ -2,23 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-08T09:19:32.295073+05:00",
-   "words": [
-    "brazil",
-    "brazilian",
-    "coast",
-    "discover",
-    "forest",
-    "largest",
-    "map",
-    "marine",
-    "scientists",
-    "tropical",
-    "world"
-   ],
-   "headline": "Scientists map world’s largest tropical marine forest off Brazil’s coast"
-  },
-  {
    "at": "2026-12-08T09:42:18.362477+05:00",
    "words": [
     "airstrike",
@@ -18583,10 +18566,98 @@
     "weigh"
    ],
    "headline": "Buy, hold or wait? UAE jewelers weigh-in on the gold dilemma"
+  },
+  {
+   "at": "2026-12-12T09:22:16.387610+05:00",
+   "words": [
+    "academy",
+    "britain",
+    "cadets",
+    "emirati",
+    "graduate",
+    "military",
+    "officers",
+    "royal",
+    "sandhurst",
+    "uae"
+   ],
+   "headline": "Emirati officers graduate from Sandhurst Royal Military Academy"
+  },
+  {
+   "at": "2026-12-12T09:22:17.197978+05:00",
+   "words": [
+    "does",
+    "face",
+    "hikes",
+    "indian",
+    "levels",
+    "major",
+    "mean",
+    "requirements",
+    "salary",
+    "setback",
+    "workers"
+   ],
+   "headline": "US Hikes H-1B Salary Requirements By Up To 33%: Why Indian IT Workers Could Face Major Setback"
+  },
+  {
+   "at": "2026-12-12T09:22:18.228943+05:00",
+   "words": [
+    "award",
+    "documentary",
+    "naza",
+    "nears",
+    "views",
+    "winning",
+    "youtube"
+   ],
+   "headline": "Award-winning documentary ‘NAZA’ nears 6M YouTube views in 4 days"
+  },
+  {
+   "at": "2026-12-12T09:22:19.179324+05:00",
+   "words": [
+    "deal",
+    "diplomacy",
+    "driven",
+    "funds",
+    "miami",
+    "put",
+    "sovereign",
+    "spotlight",
+    "test",
+    "wealth"
+   ],
+   "headline": "Sovereign wealth funds in Miami spotlight as 'deal-driven diplomacy' put to the test"
+  },
+  {
+   "at": "2026-12-12T09:22:20.084824+05:00",
+   "words": [
+    "china",
+    "mainland",
+    "openai",
+    "sets",
+    "subsidiary"
+   ],
+   "headline": "OpenAI sets up first mainland China subsidiary"
+  },
+  {
+   "at": "2026-12-12T09:22:21.132970+05:00",
+   "words": [
+    "10m",
+    "anxiety",
+    "doechii",
+    "gotye",
+    "hasn't",
+    "paid",
+    "sample",
+    "singer",
+    "sued",
+    "suit"
+   ],
+   "headline": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety'"
   }
  ],
  "published": [
-  "2026-12-08T09:20+05:00",
   "2026-12-08T09:54+05:00",
   "2026-12-08T12:08+05:00",
   "2026-12-08T13:11+05:00",
