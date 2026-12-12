@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "burial chamber",
   "caption": "Archaeologists in Egypt have made a massive discovery from ancient history 🏛️\n\nAccording to Anadolu, researchers have discovered the burial chamber of King Sahure which dates back over 4500 years.\n\nThis important find sheds new light on the ancient pharaoh and the history of the Fifth Dynasty.\n\nWhat is your favourite ancient historical site to visit in the Middle East? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Egypt #Archaeology #History\n\n📸 ArchaiOptix / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-12T03:02+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 529,
   "decided_at": "2026-12-12T03:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187524252988633",
+      "post_id": "790959357430859_122187524276988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187524252988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935396478_122187524258988633_6969710408773511289_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGKwUTw3YhKNMucC30AuK5I0gnfSUkSG3fSCd9JSRIbd0YgsluENpd9so8uTWCrp3XogldB6hl4jgV5CmsRdWWg&_nc_ohc=gh9aQ1r2pjwQ7kNvwE71Z4B&_nc_oc=AdqOk9KMfLLK4YspNEnZ7aNQEhPRXUeOEpAnXMBXJHO1FIR6m-xMTGUX-gemYJjgIJs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=e0ayqE50H5g4mem4B99nfQ&_nc_tpa=Q5bMBQLpRYCxlpT4_LNJXq3cVhCQnTDqjQNwiYBcurTe1Wdcy5HUM3OyaZ76TqimeVJ-HeTxO-mDKmGTrA&oh=00_AQVUNgX2F42MNo4ru4g6-9QnE9NctannHiVC1XQY_5xrhA&oe=6B22968E"
+    },
+    "instagram": {
+      "media_id": "18141019351563984",
+      "permalink": "https://www.instagram.com/p/Dg1ZbfQj2Qm/"
+    },
+    "story": {
+      "media_id": "18106925198387099"
+    }
+  },
+  "published_at": "2026-12-12T09:01+05:00"
 }
