@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "Massive Explosions",
   "caption": "Massive explosions have shaken a Serbian industrial area near the capital, leaving multiple people injured and forcing immediate evacuations. 💥\n\nAccording to Reuters and international media reports, powerful blasts ripped through a facility that manufactures explosives, located about 50 miles away from Belgrade.\n\nEmergency services rushed to the scene as thick smoke filled the area and residents living nearby were ordered to evacuate for their safety.\n\nAuthorities have not yet released a final casualty count or the exact cause of the massive detonations.\n\nWhat safety measures should be enforced around major explosives plants near populated areas? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Serbia #Explosion #BreakingNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-12T12:04+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5"
   ],
-  "issue": 534
+  "issue": 534,
+  "decided_at": "2026-12-12T12:16+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187540056988633",
+      "post_id": "790959357430859_122187540080988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187540056988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937648997_122187540062988633_8591552444240304046_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFLYL21nWISRUbHS28gD5XitkFA6QL4a8K2QUDpAvhrwrT18tgUAvrrDZr6qgN0ywFHcz0STsh54S82l3TR4RB2&_nc_ohc=cUNElR0jbUAQ7kNvwGlozq5&_nc_oc=AdreSuj__GiDu6eyYK60SYHtMt6f8XZrMddE5muC0PzhbNG3vjxZmYMG7MhVt3dAYfQ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=ZAxkSFEQ78MBDJY5QgKTeg&_nc_tpa=Q5bMBQKw9scwor1BsBO5mv3rD2qzK8Omi08eVAPbRF3Dqj2PbUS2rv39ZnOvEAXcyDjtPlCqBsBYhofoig&oh=00_AQW5L7_0knoPUi5-l9Kx1kOM37Sf9WdkoMZTGa9jkVicCg&oe=6B22B94E"
+    },
+    "instagram": {
+      "media_id": "18397541053227117",
+      "permalink": "https://www.instagram.com/p/Dg1vzhKjFpA/"
+    },
+    "story": {
+      "media_id": "18259258141309419"
+    }
+  },
+  "published_at": "2026-12-12T12:16+05:00"
 }
