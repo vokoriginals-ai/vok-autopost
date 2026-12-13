@@ -2,43 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T01:36:14.408820+05:00",
-   "words": [
-    "agreed",
-    "army's",
-    "calls",
-    "chief",
-    "coalition",
-    "deal",
-    "draft",
-    "eisenkot",
-    "exemptions",
-    "expands",
-    "haredi",
-    "idf",
-    "israel's",
-    "judaism",
-    "mass",
-    "need",
-    "netanyahu",
-    "orthodox",
-    "parties",
-    "party",
-    "protest",
-    "reaches",
-    "reiterates",
-    "secures",
-    "signs",
-    "torah",
-    "troops",
-    "ultra",
-    "united",
-    "utj",
-    "vote"
-   ],
-   "headline": "Eisenkot Secures Coalition Deal With Haredi Parties"
-  },
-  {
    "at": "2026-12-10T01:38:34.494991+05:00",
    "words": [
     "000",
@@ -22523,6 +22486,115 @@
     "yale"
    ],
    "headline": "Mahaney scores 18, UCSB downs Yale 60-51"
+  },
+  {
+   "at": "2026-12-14T01:36:04.566777+05:00",
+   "words": [
+    "balance",
+    "cap",
+    "congress",
+    "final",
+    "following",
+    "house",
+    "last",
+    "louisiana",
+    "midterm",
+    "midterms",
+    "republicans",
+    "results",
+    "runoffs",
+    "seats",
+    "settle",
+    "two",
+    "win"
+   ],
+   "headline": "Republicans win final two seats in US Congress"
+  },
+  {
+   "at": "2026-12-14T01:37:04.962337+05:00",
+   "words": [
+    "attack",
+    "condemn",
+    "countries",
+    "eight",
+    "gaza",
+    "israeli"
+   ],
+   "headline": "Eight countries condemn latest Israeli attack on Gaza"
+  },
+  {
+   "at": "2026-12-14T01:37:07.318631+05:00",
+   "words": [
+    "bill",
+    "chief",
+    "conscription",
+    "draft",
+    "idf",
+    "liberman",
+    "meeting",
+    "plan",
+    "sets",
+    "within"
+   ],
+   "headline": "Meeting IDF chief, Liberman sets plan to draft conscription bill within 60 days"
+  },
+  {
+   "at": "2026-12-14T01:37:08.310281+05:00",
+   "words": [
+    "donation",
+    "ensure",
+    "fundraising",
+    "intended",
+    "laws",
+    "proceeds",
+    "uae",
+    "used"
+   ],
+   "headline": "UAE updates donation laws to ensure fundraising proceeds are used as intended"
+  },
+  {
+   "at": "2026-12-14T01:37:09.128904+05:00",
+   "words": [
+    "belmont",
+    "charleston",
+    "colorado",
+    "following",
+    "haynes",
+    "hosts",
+    "northern",
+    "outing",
+    "point",
+    "stanford",
+    "townsend",
+    "visits"
+   ],
+   "headline": "Charleston (SC) visits Belmont following Haynes’ 21-point outing"
+  },
+  {
+   "at": "2026-12-14T01:37:10.389585+05:00",
+   "words": [
+    "faces",
+    "game",
+    "illinois",
+    "iowa",
+    "road",
+    "skid",
+    "western"
+   ],
+   "headline": "Western Illinois faces Iowa on 3-game road skid"
+  },
+  {
+   "at": "2026-12-14T01:37:12.761250+05:00",
+   "words": [
+    "columbus",
+    "cuylle",
+    "following",
+    "game",
+    "goal",
+    "hosts",
+    "york"
+   ],
+   "headline": "New York hosts Columbus following Cuylle’s 2-goal game"
   }
  ],
  "published": [
