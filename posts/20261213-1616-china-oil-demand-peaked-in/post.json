@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "record amount",
   "caption": "China has hit its peak oil demand earlier than expected, raising big questions for major global exporters. 🛢️\n\nAccording to Al Jazeera, China's largest refiner Sinopec stated that Chinese oil consumption peaked in 2025 and is set to drop by a record 8 percent this year. \n\nSinopec officials told Reuters that the shift was accelerated by high fuel prices and a surge in electric vehicle adoption following disruptions to crude supplies.\n\nAnalysts note that the drop also reflects long term Chinese policies to reduce pollution and cut reliance on foreign energy imports.\n\nHow will this shift impact major oil producing nations in the Middle East? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ChinaOil #EnergyTransition #Sinopec\n\n📸 Whooper Swan / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-13T16:16+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 554,
   "decided_at": "2026-12-13T16:33+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187669362988633",
+      "post_id": "790959357430859_122187669386988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187669362988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/936826047_122187669368988633_3770040212450216779_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEbsEETgrENf0GKDA7IzvTjFax4M4capMgVrHgzhxqkyDnT1fgDVn7Afyj6onPGS2m84rrhfenweiEvXXmeTdMs&_nc_ohc=lB8q0TO6PPcQ7kNvwEkWMZM&_nc_oc=AdpX3q42YpWg5nbAArpqoA59XtNOeNLyrMD644RNrW1b6gQw6XkZ0AxPqDHyXJfc7f4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=FL9gsx5yx4wbR3ityMzShA&_nc_tpa=Q5bMBQKohUCd3WYcFTFZW3QHMqEygVKSlStlhRbX9WGfkfpVzKGZ8yWNWB3tez7vq-au3gNo0uok2aWeuA&oh=00_AQUT5IHW2DpzlIbUSvKrWJq1kdb7SkU5AJQELcEu5RGj_A&oe=6B24541A"
+    },
+    "instagram": {
+      "media_id": "17880303660584881",
+      "permalink": "https://www.instagram.com/p/Dg40Oezlxj7/"
+    },
+    "story": {
+      "media_id": "18219552694359985"
+    }
+  },
+  "published_at": "2026-12-13T16:53+05:00"
 }
