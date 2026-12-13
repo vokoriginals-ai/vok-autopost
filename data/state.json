@@ -2,155 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T02:42:24.519977+05:00",
-   "words": [
-    "ballistic",
-    "china",
-    "doubles",
-    "east",
-    "fires",
-    "jong",
-    "kim",
-    "korea",
-    "leader",
-    "missile",
-    "missiles",
-    "multiple",
-    "north",
-    "nuclear",
-    "projectile",
-    "range",
-    "resumes",
-    "sea",
-    "short",
-    "south",
-    "tests",
-    "toward",
-    "towards",
-    "unidentified",
-    "vantage",
-    "visit",
-    "weapons"
-   ],
-   "headline": "North Korea fires multiple ballistic missiles towards sea, South Korea says"
-  },
-  {
-   "at": "2026-12-10T02:42:51.659971+05:00",
-   "words": [
-    "among",
-    "attempts",
-    "discord",
-    "iran",
-    "iranians",
-    "israel",
-    "israeli",
-    "khamenei",
-    "leader",
-    "message",
-    "nation",
-    "sow",
-    "supreme",
-    "trying",
-    "warns",
-    "within",
-    "written"
-   ],
-   "headline": "Iran’s supreme leader warns of US-Israeli attempts to sow discord among Iranians"
-  },
-  {
-   "at": "2026-12-10T02:42:56.511684+05:00",
-   "words": [
-    "change",
-    "does",
-    "eisenkot",
-    "gadi",
-    "promise",
-    "real",
-    "stand"
-   ],
-   "headline": "Who Is Gadi Eisenkot And What Does He Stand For?"
-  },
-  {
-   "at": "2026-12-10T02:43:04.794458+05:00",
-   "words": [
-    "abbas",
-    "araghchi",
-    "failed",
-    "goals",
-    "military"
-   ],
-   "headline": "Abbas Araghchi says US failed its military goals"
-  },
-  {
-   "at": "2026-12-10T02:43:38.170657+05:00",
-   "words": [
-    "arabia",
-    "commitments",
-    "defense",
-    "keep",
-    "rubio",
-    "saudi"
-   ],
-   "headline": "Rubio: US will keep defense commitments to Saudi Arabia"
-  },
-  {
-   "at": "2026-12-10T02:43:39.109300+05:00",
-   "words": [
-    "deepened",
-    "ground",
-    "home",
-    "november",
-    "pace",
-    "sales",
-    "slowest",
-    "slump"
-   ],
-   "headline": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years"
-  },
-  {
-   "at": "2026-12-10T02:43:40.205124+05:00",
-   "words": [
-    "attacked",
-    "donaldson",
-    "dup",
-    "jeffrey",
-    "lawyer",
-    "leader",
-    "paedophile",
-    "prison"
-   ],
-   "headline": "Paedophile ex-DUP leader Jeffrey Donaldson attacked in prison, lawyer says"
-  },
-  {
-   "at": "2026-12-10T02:43:48.401866+05:00",
-   "words": [
-    "deliberately",
-    "dutch",
-    "fire",
-    "hydrogen",
-    "pipeline",
-    "police",
-    "rotterdam",
-    "started"
-   ],
-   "headline": "Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately"
-  },
-  {
-   "at": "2026-12-10T02:43:49.350562+05:00",
-   "words": [
-    "deputy",
-    "drone",
-    "found",
-    "fragment",
-    "likely",
-    "minister",
-    "northern",
-    "poland",
-    "polish"
-   ],
-   "headline": "Drone fragment found in northern Poland likely Polish, deputy minister says"
-  },
-  {
    "at": "2026-12-10T03:24:59.594217+05:00",
    "words": [
     "000",
@@ -22473,6 +22324,125 @@
     "season"
    ],
    "headline": "Outlook is key for investors this earnings season - Gabriel"
+  },
+  {
+   "at": "2026-12-14T02:42:33.726046+05:00",
+   "words": [
+    "board",
+    "jerusalem",
+    "lapid",
+    "meets",
+    "peace",
+    "representative"
+   ],
+   "headline": "Lapid meets Board of Peace representative in Jerusalem"
+  },
+  {
+   "at": "2026-12-14T02:42:34.447724+05:00",
+   "words": [
+    "attack",
+    "british",
+    "cited",
+    "inspiration",
+    "lawmaker",
+    "mosque",
+    "published",
+    "reportedly",
+    "suspect",
+    "wisconsin"
+   ],
+   "headline": "Wisconsin mosque attack suspect reportedly cited report published by British lawmaker as inspiration"
+  },
+  {
+   "at": "2026-12-14T02:42:59.980445+05:00",
+   "words": [
+    "china",
+    "earthquake",
+    "gansu",
+    "gfz",
+    "hits",
+    "magnitude"
+   ],
+   "headline": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says"
+  },
+  {
+   "at": "2026-12-14T02:43:29.112694+05:00",
+   "words": [
+    "aged",
+    "castronovo",
+    "deen",
+    "dies",
+    "drummer",
+    "journey"
+   ],
+   "headline": "Journey drummer Deen Castronovo dies aged 62"
+  },
+  {
+   "at": "2026-12-14T02:44:20.060133+05:00",
+   "words": [
+    "beyond",
+    "big",
+    "building",
+    "next",
+    "talent",
+    "tech",
+    "top"
+   ],
+   "headline": "Beyond big tech: Where top talent is building next"
+  },
+  {
+   "at": "2026-12-14T02:44:21.018011+05:00",
+   "words": [
+    "browns",
+    "daniel",
+    "falcons",
+    "game",
+    "jones",
+    "put",
+    "roster"
+   ],
+   "headline": "Falcons put QB Daniel Jones on roster ahead of game vs. Browns"
+  },
+  {
+   "at": "2026-12-14T02:44:22.619063+05:00",
+   "words": [
+    "057",
+    "271",
+    "army",
+    "fighters",
+    "houthi",
+    "killed",
+    "strikes",
+    "yemen"
+   ],
+   "headline": "Yemen’s army says it killed 271 Houthi fighters in 1,057 strikes"
+  },
+  {
+   "at": "2026-12-14T02:44:28.253567+05:00",
+   "words": [
+    "among",
+    "december",
+    "factbox",
+    "highlights",
+    "meteor",
+    "showers",
+    "sky",
+    "solstice",
+    "supermoon"
+   ],
+   "headline": "FACTBOX - Meteor showers, solstice and supermoon among December’s sky highlights"
+  },
+  {
+   "at": "2026-12-14T02:44:30.329647+05:00",
+   "words": [
+    "australia",
+    "bondi",
+    "divided",
+    "hope",
+    "looks",
+    "shooting"
+   ],
+   "headline": "A year on from Bondi shooting, a divided Australia looks for hope"
   }
  ],
  "published": [
