@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "struck three cargo ships",
   "caption": "Russia claims it hit three cargo vessels near the Ukrainian port of Odesa.\n\nAccording to Reuters, Russia stated that the strikes targeted the cargo ships in the area.\n\nFurther details regarding casualties or the exact names of the ships were not immediately provided in the report.\n\nWhat do you think this means for regional shipping routes? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Russia #Ukraine #Odesa\n\n📸 Paulo SP / Wikimedia / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-13T12:54+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 552,
   "decided_at": "2026-12-13T13:13+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187653672988633",
+      "post_id": "790959357430859_122187653696988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187653672988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933497905_122187653678988633_725602026036046917_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeH-W6uo8iFch3Zi3fOn5mF9y993GMufo5DL33cYy5-jkKrqTEgiyQeUAcbrFsgGVGAvb3mk7NucEKpFaH1G2TL_&_nc_ohc=t6fbuYXsf4oQ7kNvwGMkGUk&_nc_oc=AdrDEC7j2ZhPsYuOHhZZjm7vbLX9l45JTHpNGTsi1hoemWzoWrWT5fPBghy_U-S-F3I&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=nbAELY5LNGyTUjB1bf92rQ&_nc_tpa=Q5bMBQKuMYb4TFLYu8I1KYXsCt-4zewCLJwKmIxNhu-myAL4Js_hKKTzIw4-B8HwChA81SYMMU98pVwZcQ&oh=00_AQV6srQX4Qzqsxmobjz1Kr014EFxgpnQ-FFCu2-BQXdbwQ&oe=6B242099"
+    },
+    "instagram": {
+      "media_id": "18127007386731034",
+      "permalink": "https://www.instagram.com/p/Dg4cS5nFNls/"
+    },
+    "story": {
+      "media_id": "18096333116705368"
+    }
+  },
+  "published_at": "2026-12-13T13:23+05:00"
 }
