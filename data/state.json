@@ -2,186 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T19:34:03.429929+05:00",
-   "words": [
-    "afghanistan",
-    "airstrikes",
-    "attack",
-    "barrick",
-    "conducts",
-    "conflict",
-    "each",
-    "following",
-    "intelligence",
-    "killed",
-    "launched",
-    "launches",
-    "mine",
-    "other",
-    "pakistan",
-    "retaliatory",
-    "site",
-    "strikes",
-    "they",
-    "worsen",
-    "wounded"
-   ],
-   "headline": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack"
-  },
-  {
-   "at": "2026-12-09T19:34:05.076235+05:00",
-   "words": [
-    "000",
-    "15bn",
-    "2027",
-    "250",
-    "500",
-    "abu",
-    "almost",
-    "asset",
-    "attacks",
-    "beyond",
-    "capital",
-    "com",
-    "cost",
-    "cyber",
-    "cyprus",
-    "daily",
-    "dan",
-    "debut",
-    "deeper",
-    "dhabi",
-    "discipline",
-    "displays",
-    "dubai",
-    "exchange",
-    "eyes",
-    "finance",
-    "fireworks",
-    "foreign",
-    "grand",
-    "hanwha",
-    "hours",
-    "hub",
-    "investment",
-    "jarvis",
-    "land",
-    "launches",
-    "level",
-    "management",
-    "measured",
-    "minister",
-    "official",
-    "opportunity",
-    "paper",
-    "prix",
-    "reach",
-    "real",
-    "reveals",
-    "securities",
-    "security",
-    "subject",
-    "ties",
-    "time",
-    "uae",
-    "unprecedented",
-    "white"
-   ],
-   "headline": "UAE cyber security hub reveals almost 500,000 attacks in 14 hours"
-  },
-  {
-   "at": "2026-12-09T19:34:39.237984+05:00",
-   "words": [
-    "000",
-    "ads",
-    "advertisement",
-    "deny",
-    "dh18",
-    "fake",
-    "fujairah",
-    "job",
-    "monthly",
-    "offering",
-    "police",
-    "residents",
-    "salary",
-    "uae",
-    "warned"
-   ],
-   "headline": "UAE residents warned against fake job ads offering monthly salary of Dh18,000"
-  },
-  {
-   "at": "2026-12-09T19:34:42.484767+05:00",
-   "words": [
-    "belgian",
-    "calls",
-    "confidential",
-    "defense",
-    "documents",
-    "leak",
-    "minister",
-    "probe"
-   ],
-   "headline": "Belgian defense minister calls for probe into leak of confidential documents"
-  },
-  {
-   "at": "2026-12-09T19:34:43.750295+05:00",
-   "words": [
-    "balance",
-    "changing",
-    "global",
-    "good",
-    "india",
-    "interests",
-    "jaishankar",
-    "must",
-    "national",
-    "order",
-    "world"
-   ],
-   "headline": "Jaishankar says India must balance national interests with global good amid changing world order"
-  },
-  {
-   "at": "2026-12-09T19:34:44.645475+05:00",
-   "words": [
-    "68bn",
-    "africa",
-    "expansion",
-    "man",
-    "plan",
-    "richest",
-    "unveils"
-   ],
-   "headline": "Africa’s richest man unveils $68bn expansion plan"
-  },
-  {
-   "at": "2026-12-09T19:34:45.730935+05:00",
-   "words": [
-    "2027",
-    "billiards",
-    "championships",
-    "european",
-    "host",
-    "rkiye",
-    "world"
-   ],
-   "headline": "Türkiye to host world and European billiards championships in 2027"
-  },
-  {
-   "at": "2026-12-09T19:35:07.461967+05:00",
-   "words": [
-    "000",
-    "barley",
-    "buys",
-    "feed",
-    "jordan",
-    "tender",
-    "tonnes",
-    "traders"
-   ],
-   "headline": "Jordan buys about 60,000 tonnes feed barley in tender, traders say"
-  },
-  {
    "at": "2026-12-09T19:51:45.261578+05:00",
    "words": [
     "accusations",
@@ -22022,7 +21842,6 @@
   }
  ],
  "published": [
-  "2026-12-09T19:35+05:00",
   "2026-12-09T20:04+05:00",
   "2026-12-09T20:15+05:00",
   "2026-12-09T21:13+05:00",
@@ -24023,7 +23842,7 @@
    "page": "library:netanyahu-2.png"
   }
  ],
- "drip_until": "2026-12-13T19:49:17.049993+05:00",
+ "drip_until": "2026-12-13T19:56:00.917259+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
