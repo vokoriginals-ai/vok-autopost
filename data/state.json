@@ -2,28 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T12:09:22.788009+05:00",
-   "words": [
-    "business",
-    "globally",
-    "uae"
-   ],
-   "headline": "Latest Business News in UAE & Globally"
-  },
-  {
-   "at": "2026-12-09T12:09:25.083034+05:00",
-   "words": [
-    "airstrikes",
-    "coalition",
-    "damaged",
-    "hospital",
-    "saudi",
-    "steps",
-    "yemen"
-   ],
-   "headline": "Hospital damaged in Yemen as Saudi coalition steps up airstrikes"
-  },
-  {
    "at": "2026-12-09T12:27:24.199608+05:00",
    "words": [
     "agrees",
@@ -21248,10 +21226,93 @@
     "votes"
    ],
    "headline": "US Congress passes funding bill to avert Christmas shutdown"
+  },
+  {
+   "at": "2026-12-13T12:08:19.631234+05:00",
+   "words": [
+    "averts",
+    "avoid",
+    "bill",
+    "country",
+    "deadline",
+    "desk",
+    "funding",
+    "g20",
+    "government",
+    "keep",
+    "keeps",
+    "march",
+    "meassure",
+    "next",
+    "open",
+    "passes",
+    "prepares",
+    "senate",
+    "sends",
+    "shutdown",
+    "signature",
+    "signs",
+    "stopgap",
+    "trump"
+   ],
+   "headline": "Trump signs stopgap funding meassure to avoid US government shutdown as country prepares for G20"
+  },
+  {
+   "at": "2026-12-13T12:09:02.695100+05:00",
+   "words": [
+    "americans",
+    "behind",
+    "community",
+    "muslim",
+    "rally",
+    "rising",
+    "threats"
+   ],
+   "headline": "Americans rally behind Muslim community amid rising threats"
+  },
+  {
+   "at": "2026-12-13T12:09:45.421362+05:00",
+   "words": [
+    "barrel",
+    "explodes",
+    "hormuz",
+    "oil",
+    "supertanker"
+   ],
+   "headline": "Supertanker with 2m-barrel oil explodes in Hormuz"
+  },
+  {
+   "at": "2026-12-13T12:12:03.542815+05:00",
+   "words": [
+    "attacks",
+    "enabled",
+    "fraud",
+    "party",
+    "scaling",
+    "third",
+    "visa",
+    "worldwide"
+   ],
+   "headline": "Visa Report: AI-enabled fraud and third-party attacks are scaling worldwide"
+  },
+  {
+   "at": "2026-12-13T12:12:04.668333+05:00",
+   "words": [
+    "belgian",
+    "cats",
+    "celebrates",
+    "fect",
+    "getaway",
+    "museum",
+    "past",
+    "present",
+    "purr",
+    "weekend"
+   ],
+   "headline": "A Belgian museum celebrates cats past and present for a purr-fect weekend getaway"
   }
  ],
  "published": [
-  "2026-12-09T12:10+05:00",
   "2026-12-09T12:21+05:00",
   "2026-12-09T13:21+05:00",
   "2026-12-09T13:53+05:00",
