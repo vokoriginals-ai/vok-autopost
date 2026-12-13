@@ -2,29 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T12:06:37.638533+05:00",
-   "words": [
-    "clinic",
-    "dead",
-    "dental",
-    "found",
-    "gunfire",
-    "hiroshima",
-    "japan",
-    "japan's",
-    "killed",
-    "like",
-    "men",
-    "object",
-    "recovered",
-    "shooting",
-    "suspected",
-    "two",
-    "weapon"
-   ],
-   "headline": "2 dead at Japan dental clinic after reports of gunfire"
-  },
-  {
    "at": "2026-12-09T12:07:30.942724+05:00",
    "words": [
     "agents",
@@ -21294,6 +21271,72 @@
     "woad"
    ],
    "headline": "Lottie Woad and Alex Fitzpatrick tie foursomes record of 64 and build 3-shot lead in mixed team"
+  },
+  {
+   "at": "2026-12-13T12:05:07.148891+05:00",
+   "words": [
+    "ambassador",
+    "appoints",
+    "diplomat",
+    "diplomatic",
+    "eisenkot",
+    "experience",
+    "israel",
+    "israel's",
+    "leiter's",
+    "names",
+    "next",
+    "prosor",
+    "resignation",
+    "ron",
+    "taps",
+    "veteran"
+   ],
+   "headline": "Eisenkot appoints Ron Prosor Israel's next ambassador to US"
+  },
+  {
+   "at": "2026-12-13T12:06:04.521188+05:00",
+   "words": [
+    "declares",
+    "government",
+    "israel's",
+    "israeli",
+    "netanyahu",
+    "protests",
+    "rival",
+    "start",
+    "street",
+    "struggle"
+   ],
+   "headline": "Netanyahu declares start of 'struggle' against new Israeli government amid rival protests"
+  },
+  {
+   "at": "2026-12-13T12:06:45.957647+05:00",
+   "words": [
+    "alive",
+    "capture",
+    "center",
+    "centre",
+    "elusive",
+    "escape",
+    "escaped",
+    "escaping",
+    "frustrating",
+    "india",
+    "loose",
+    "nadu",
+    "recaptured",
+    "rehabilitation",
+    "rescue",
+    "rescuers",
+    "search",
+    "southern",
+    "tamil",
+    "tiger",
+    "vandalur",
+    "wildlife"
+   ],
+   "headline": "Tiger recaptured alive after escaping wildlife rehabilitation center in southern India"
   }
  ],
  "published": [
@@ -23274,9 +23317,13 @@
   {
    "at": "2026-12-13T08:16:35.357408+05:00",
    "page": "library:jd-vance.png"
+  },
+  {
+   "at": "2026-12-13T12:07:03.226760+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_15.jpg"
   }
  ],
- "drip_until": "2026-12-13T10:18:05.367109+05:00",
+ "drip_until": "2026-12-13T11:34:32.223966+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
