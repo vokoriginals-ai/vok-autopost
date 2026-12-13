@@ -2,109 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T07:39:38.928181+05:00",
-   "words": [
-    "chili",
-    "confidence",
-    "formation",
-    "government",
-    "israeli",
-    "knesset",
-    "lawmaker",
-    "opposition",
-    "party",
-    "resigns",
-    "tropper",
-    "vote",
-    "yashar"
-   ],
-   "headline": "Yashar party lawmaker resigns from Israeli Knesset ahead of confidence vote"
-  },
-  {
-   "at": "2026-12-09T07:39:40.740082+05:00",
-   "words": [
-    "advance",
-    "alliance",
-    "arab",
-    "coalition",
-    "deal",
-    "eisenkot",
-    "israel",
-    "key",
-    "opposition",
-    "orthodox",
-    "parties",
-    "party",
-    "paving",
-    "rabbi",
-    "reach",
-    "resigns",
-    "talks",
-    "tells",
-    "top",
-    "ultra",
-    "utj",
-    "way"
-   ],
-   "headline": "Eisenkot party MP resigns over opposition to alliance with Arab, ultra-Orthodox parties"
-  },
-  {
-   "at": "2026-12-09T07:39:41.546540+05:00",
-   "words": [
-    "blogs",
-    "israel",
-    "leaders",
-    "letter",
-    "open",
-    "political"
-   ],
-   "headline": "The Blogs: An Open Letter to Israel’s Political Leaders"
-  },
-  {
-   "at": "2026-12-09T07:39:42.310079+05:00",
-   "words": [
-    "deterrent",
-    "invest",
-    "nuclear",
-    "rise",
-    "second",
-    "threats",
-    "urged"
-   ],
-   "headline": "UK urged to invest in second nuclear deterrent as threats rise"
-  },
-  {
-   "at": "2026-12-09T07:39:43.308998+05:00",
-   "words": [
-    "american",
-    "china's",
-    "cia",
-    "classified",
-    "companies",
-    "gives",
-    "insights",
-    "race",
-    "tech"
-   ],
-   "headline": "CIA gives American AI companies classified insights into China's tech race: Report"
-  },
-  {
-   "at": "2026-12-09T07:39:44.703981+05:00",
-   "words": [
-    "air",
-    "airlines",
-    "disruption",
-    "faces",
-    "fresh",
-    "major",
-    "outage",
-    "system",
-    "travel",
-    "united"
-   ],
-   "headline": "United Airlines reports major system outage as US air travel faces fresh disruption"
-  },
-  {
    "at": "2026-12-09T08:01:20.897547+05:00",
    "words": [
     "attack",
@@ -21686,7 +21583,8 @@
   "2026-12-13T02:18+05:00",
   "2026-12-13T03:22+05:00",
   "2026-12-13T04:23+05:00",
-  "2026-12-13T05:27+05:00"
+  "2026-12-13T05:27+05:00",
+  "2026-12-13T07:43+05:00"
  ],
  "photos": [
   {
@@ -23578,7 +23476,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Vlastimil_V%C3%A1lek_2024_portrait_crop.jpg"
   }
  ],
- "drip_until": "2026-12-13T07:58:08.219593+05:00",
+ "drip_until": "2026-12-13T08:03:15.202428+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
