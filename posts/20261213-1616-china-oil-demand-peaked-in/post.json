@@ -1,0 +1,36 @@
+{
+  "headline": "China oil demand peaked in 2025 and will fall by record amount",
+  "label": "NEWS",
+  "highlight": "record amount",
+  "caption": "China has hit its peak oil demand earlier than expected, raising big questions for major global exporters. 🛢️\n\nAccording to Al Jazeera, China's largest refiner Sinopec stated that Chinese oil consumption peaked in 2025 and is set to drop by a record 8 percent this year. \n\nSinopec officials told Reuters that the shift was accelerated by high fuel prices and a surge in electric vehicle adoption following disruptions to crude supplies.\n\nAnalysts note that the drop also reflects long term Chinese policies to reduce pollution and cut reliance on foreign energy imports.\n\nHow will this shift impact major oil producing nations in the Middle East? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ChinaOil #EnergyTransition #Sinopec\n\n📸 Whooper Swan / Wikimedia Commons (CC0)",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-13T16:16+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Whooper Swan / Wikimedia Commons (CC0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:A_NIO_ET5_electric_vehicle_in_Hangzhou,_China.jpg",
+  "photo_sharpness": 3349.3,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "oil refinery",
+      "electric vehicles China"
+    ],
+    "ideas": [
+      "modern electric cars charging station",
+      "oil refinery storage tanks at sunset",
+      "solar panels farm landscape"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss"
+  ],
+  "issue": 554
+}
