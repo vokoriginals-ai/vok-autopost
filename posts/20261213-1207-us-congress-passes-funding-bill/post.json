@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "avert government shutdown",
   "caption": "US leaders race to keep the government open just hours before a midnight deadline. 🏛️\n\nAccording to Dawn, the US Congress passed legislation to avert a holiday season government shutdown after days of acrimonious negotiations. The Senate approved the measure to keep most federal agencies funded until March 19.\n\nPresident Donald Trump confirmed that the government would remain funded and that there would be no shutdown. The Senate vote was 82 to 14 after the House approved the bill by 344 votes to 74 with support from both parties.\n\nAccording to sources, the package includes full year funding for veterans programmes and military construction while extending other government funding at existing levels. The move prevents a disruptive shutdown barely a year after a record 43 day closure.\n\nWhat are your thoughts on last minute government funding deals? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #USPolitics #GovernmentShutdown #Washington",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-13T12:08+05:00",
@@ -38,5 +38,23 @@
     "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmM0X3pVLTJfajI0NFRhbWFYdDJmMThNRmpsQ2ZuRnZ6ZFBvbXo0bV9TekF0TWNpUWZKZ0RIdXJuVlB0YUNhVjAzNkxYbXNNT3AwUVRMY25KNHY1S2pQbmZ5X1VncHFmbEZZWVZXRjRldWNXQlZ2Yl9OZ1NfODdxeGFlb3hIaU1WZzJVTlRVNkZ4cml2ZFZ3WGU1SWoyNl9QdDRF?oc=5"
   ],
-  "issue": 550
+  "issue": 550,
+  "decided_at": "2026-12-13T12:23+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187648740988633",
+      "post_id": "790959357430859_122187648764988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187648740988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/933669520_122187648746988633_3497226906940828150_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEzEknNEV77yfuFdNmB1kz4nHtqXNmD9QWce2pc2YP1BTx_MTL0gkiwfVemMkFL7xImMd_1k9eHNKKL_2FRoTgk&_nc_ohc=cBLftvdPtXUQ7kNvwEIagTk&_nc_oc=Adov9OkHtLewnJFA3ekw4k1AlHz4TecFRMhuvXyMeZqUYOzfr6tvkskBz8LsYGivBRo&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=YQAbcScsLJWPsPcrw6JrQQ&_nc_tpa=Q5bMBQL34178Nq6wdXI1B5CxGpRqRvLoLqpbpaogzfRsaU2hKRFyrzBOCoX6cs7JWERmJ5177xo7tMuQWg&oh=00_AQWSB_B2UoXqxnQjV0_xNupTnknlpuByunMwEUpkqPRM-A&oe=6B241444"
+    },
+    "instagram": {
+      "media_id": "18123396593587362",
+      "permalink": "https://www.instagram.com/p/Dg4VVh4lGmb/"
+    },
+    "story": {
+      "media_id": "18142225939642719"
+    }
+  },
+  "published_at": "2026-12-13T12:23+05:00"
 }
