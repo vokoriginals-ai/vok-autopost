@@ -1,0 +1,42 @@
+{
+  "headline": "Elon Musks X platform amplified millions of views for Milwaukee mosque shooting video",
+  "label": "BREAKING",
+  "highlight": "millions of views",
+  "caption": "A deadly attack on a Milwaukee mosque sparked international concern as footage spread rapidly online. 🕌\n\nAccording to Al Jazeera and research by the Institute of Strategic Dialogue, videos of the shooting at the Islamic Dawah Center gained millions of views on X within hours of the incident. The attack left a 21 year old volunteer security guard de@d and another person injured.\n\nInvestigators are probing a 14 page manifesto attributed to the 19 year old gunman, Kaiden Fitterer, which contained white nationalist and anti Muslim rhetoric. Research noted that X's algorithm actively recommended the attack footage and related material to users, including newly created accounts.\n\nExperts pointed out that platform changes and relaxed content moderation under Elon Musk have impacted how such violent material is handled. Google also blocked the manifesto document for violating its terms of service.\n\nHow can major platforms better prevent the spread of violent extremist content? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Milwaukee #SocialMedia #Islamophobia",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-13T20:57+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Islamic Dawah Center Milwaukee",
+      "police tape street"
+    ],
+    "ideas": [
+      "police tape cordoning off street",
+      "smartphone screen scrolling social media feed",
+      "night street exterior of mosque"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Al Jazeera",
+    "Dawn",
+    "Times of Israel"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto?traffic_source=rss",
+    "https://www.dawn.com/news/2050889/investigators-probe-white-nationalist-manifesto-of-milwaukee-mosque-gunman",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbEp3d2l5a0tjMC1rMGxvQ3VmQmU1V0cwQUJWVFIzTVRaR0dDLW1lcFgtdmFWT2l2Yk1RX0FEU2cwTVAtRmQ5M3Etbm1STVBFNUdxb21uMDc2R3J0WkVxclhDUjE2NUwyYTFlZ08yU2VHckVVOVJfeEZMdURaVGVqbTBZbTlOU2ZVeDh2QjlhYnB5eUU5QlpROVNsSFJlSEtqd2FkaXliVVZsUmty0gGyAUFVX3lxTE1LMnhSNElJa21LMHZYeTFpeDU5a1FEckZPWXBxejRadUJmYjBWM1ZKRHZ1am9OQ1U1RTEySjY1aWw5SFA3c1lqLXpabVd5TXd2TjZXLXRPb3dISnhQS3dja3JqYWoyMEk3QnBCWEpZZ0JNQnk1RTl4MVRHcG5YNnA0cFo5cFhLbUlXNzFEbnhKcU42SzM3ZzU5anJzVzZuYUtNQ2lybm15c1BOM2xPRjkxQnc?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5"
+  ],
+  "issue": 556
+}
