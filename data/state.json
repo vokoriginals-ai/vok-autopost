@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T15:30:34.306607+05:00",
-   "words": [
-    "ai's",
-    "anthropic",
-    "assisted",
-    "attacks",
-    "bars",
-    "break",
-    "breaking",
-    "claude",
-    "concerns",
-    "crack",
-    "cryptography",
-    "development",
-    "encryption",
-    "expands",
-    "mount",
-    "prohibits",
-    "rapid",
-    "real",
-    "restrict",
-    "restricts",
-    "safeguards",
-    "use",
-    "used",
-    "users",
-    "using",
-    "widely",
-    "work",
-    "world"
-   ],
-   "headline": "Anthropic Restricts Claude AI From Breaking Real World Encryption"
-  },
-  {
-   "at": "2026-12-09T15:31:36.857129+05:00",
-   "words": [
-    "anthropic",
-    "breaking",
-    "code",
-    "developing",
-    "improved",
-    "methods",
-    "stop",
-    "users"
-   ],
-   "headline": "Anthropic to stop users from developing new or improved code-breaking methods"
-  },
-  {
-   "at": "2026-12-09T15:31:37.744725+05:00",
-   "words": [
-    "2026",
-    "brief",
-    "daily",
-    "december",
-    "iran"
-   ],
-   "headline": "Iran News in Brief – December 9, 2026"
-  },
-  {
-   "at": "2026-12-09T15:31:39.957576+05:00",
-   "words": [
-    "2026",
-    "dialogues",
-    "economies",
-    "empowering",
-    "energising",
-    "firstpost",
-    "g20",
-    "people"
-   ],
-   "headline": "Firstpost G20 Dialogues 2026 | Energising Economies, Empowering People"
-  },
-  {
-   "at": "2026-12-09T15:31:40.812117+05:00",
-   "words": [
-    "affairs",
-    "army",
-    "druze",
-    "israel",
-    "management",
-    "office",
-    "plans",
-    "premier",
-    "syrian",
-    "transfer"
-   ],
-   "headline": "Israel plans to transfer management of Syrian Druze affairs from army to premier’s office: Report"
-  },
-  {
    "at": "2026-12-09T15:32:02.462242+05:00",
    "words": [
     "2bn",
@@ -21296,6 +21207,65 @@
     "wants"
    ],
    "headline": "Israel's new foreign minister wants to 'repair' ties with UK"
+  },
+  {
+   "at": "2026-12-13T15:30:14.831637+05:00",
+   "words": [
+    "arrests",
+    "call",
+    "fans",
+    "fight",
+    "flames",
+    "government",
+    "heed",
+    "israel",
+    "last",
+    "leads",
+    "mideast",
+    "netanyahu",
+    "protest",
+    "stand",
+    "thousands",
+    "unrest",
+    "vows"
+   ],
+   "headline": "Video: Thousands Protest Israel’s New Government After Netanyahu’s Call"
+  },
+  {
+   "at": "2026-12-13T15:30:53.517342+05:00",
+   "words": [
+    "attack",
+    "establish",
+    "expected",
+    "failures",
+    "government",
+    "inquiry",
+    "israel",
+    "launch",
+    "monday",
+    "october"
+   ],
+   "headline": "New Israel PM says to establish inquiry on October 7 attack failures Monday"
+  },
+  {
+   "at": "2026-12-13T15:31:40.220474+05:00",
+   "words": [
+    "begin",
+    "begins",
+    "blast",
+    "deadly",
+    "explosives",
+    "factory",
+    "following",
+    "killed",
+    "know",
+    "mourning",
+    "national",
+    "people",
+    "serbia",
+    "three"
+   ],
+   "headline": "Serbia begins national mourning after deadly factory blast"
   }
  ],
  "published": [
@@ -23286,6 +23256,10 @@
   {
    "at": "2026-12-13T12:54:19.258606+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Embarca%C3%A7%C3%A3o_de_pesca_de_casco_azul_ao_largo_da_Madeira_-_2023-05-07_-_DSC04711.jpg"
+  },
+  {
+   "at": "2026-12-13T15:31:52.661589+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Gudauta,_%D0%93%D1%83%D0%B4%D0%B0%D1%83%D1%82%D0%B0,_%D0%90%D0%B1%D0%B0%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F,_2_-_%D0%9F%D0%B0%D0%BD%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D1%82_%C2%AB%D0%93%D1%83%D0%B4%D0%B0%D1%83%D1%82%D0%B0%C2%BB_(%D0%93%D1%83%D0%B4%D0%B0%D1%83%D1%82%D0%B0)_WMID5532839.jpg"
   }
  ],
  "drip_until": "2026-12-13T15:44:25.609788+05:00",
