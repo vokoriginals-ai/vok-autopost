@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "biggest worry",
   "caption": "Rising costs are weighing heavily on people right now 📉\n\nAccording to a new survey by Firstpost, the cost of living has emerged as the biggest worry for Israelis.\n\nThe survey shows that economic concerns have taken priority ahead of traditional worries like security and crime.\n\nWhat is the biggest financial worry in your daily life right now? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Israel #Economy #CostOfLiving\n\n📸 Rakoon / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-13T12:30+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 551,
   "decided_at": "2026-12-13T12:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187663056988633",
+      "post_id": "790959357430859_122187663080988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187663056988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/932475259_122187663062988633_3512732849538259664_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEVqkEnH1OkpEpYFaa-o7-neHvtWlIGkuR4e-1aUgaS5N6IwSwXGpWXHBAjSlllxo6ksfu8nC3wqXDaBHRUBXUl&_nc_ohc=QBRdCsO3tHgQ7kNvwFORrL3&_nc_oc=AdrjDXKyCzA28DWfxsamdODj6Ij3T7jMO2g4Mh1wZ717Wom8bEK5ozsJRm5ZD_KGOUc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=dYIdxs8qQMcJfsCyxFIHgw&_nc_tpa=Q5bMBQK6_I9LmHdQ0M_qGmYvoOUgSCKekTjJ3CbHu4oRc4V1_33rN0b81O93BQKBHRVmCnEZRgW648hB7g&oh=00_AQUW3VPhAsfotqVc0ZFJoSO1edG2KQdGehKWGaEqckGhgQ&oe=6B242F63"
+    },
+    "instagram": {
+      "media_id": "18117019523465581",
+      "permalink": "https://www.instagram.com/p/Dg4qGY4FCkh/"
+    },
+    "story": {
+      "media_id": "18135119782699844"
+    }
+  },
+  "published_at": "2026-12-13T15:24+05:00"
 }
