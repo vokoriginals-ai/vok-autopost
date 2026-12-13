@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T12:31:35.929155+05:00",
-   "words": [
-    "drifts",
-    "fed",
-    "flow",
-    "heading",
-    "higher",
-    "outcome",
-    "rupee",
-    "support"
-   ],
-   "headline": "Rupee drifts higher on flow support heading into Fed outcome"
-  },
-  {
    "at": "2026-12-09T12:52:32.680436+05:00",
    "words": [
     "2026",
@@ -21308,6 +21294,21 @@
     "worry"
    ],
    "headline": "Cost of living is Israelis' biggest worry, ahead of security and crime: Survey"
+  },
+  {
+   "at": "2026-12-13T12:30:52.221346+05:00",
+   "words": [
+    "atmosphere",
+    "condemns",
+    "dangerous",
+    "israel",
+    "joint",
+    "list",
+    "protests",
+    "racist",
+    "slogans"
+   ],
+   "headline": "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests"
   }
  ],
  "published": [
