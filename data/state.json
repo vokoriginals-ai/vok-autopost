@@ -2,136 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T13:59:05.457216+05:00",
-   "words": [
-    "ambassador",
-    "charged",
-    "charges",
-    "dual",
-    "foreign",
-    "iranian",
-    "man",
-    "national",
-    "office",
-    "spy",
-    "spying",
-    "staff",
-    "summons"
-   ],
-   "headline": "UK summons Iranian ambassador after man charged with spying on Foreign Office staff"
-  },
-  {
-   "at": "2026-12-09T13:59:58.770629+05:00",
-   "words": [
-    "000",
-    "cases",
-    "congo",
-    "eastern",
-    "ebola",
-    "escalating",
-    "fighting",
-    "flare",
-    "hampers",
-    "parts",
-    "response",
-    "warns"
-   ],
-   "headline": "Escalating fighting hampers Ebola response in DR Congo as cases near 13,000: WHO"
-  },
-  {
-   "at": "2026-12-09T13:59:59.866317+05:00",
-   "words": [
-    "abolition",
-    "additional",
-    "army",
-    "defense",
-    "israeli",
-    "minister",
-    "post",
-    "seek"
-   ],
-   "headline": "Israeli army to seek abolition of additional defense minister post: Report"
-  },
-  {
-   "at": "2026-12-09T14:00:01.462334+05:00",
-   "words": [
-    "iranians",
-    "israeli",
-    "minister",
-    "prime",
-    "prospect",
-    "view"
-   ],
-   "headline": "How Iranians view the prospect of a new Israeli prime minister"
-  },
-  {
-   "at": "2026-12-09T14:00:26.352615+05:00",
-   "words": [
-    "business",
-    "family",
-    "mindset",
-    "needs",
-    "shift",
-    "succession"
-   ],
-   "headline": "Why Family Business Succession Needs A Mindset Shift"
-  },
-  {
-   "at": "2026-12-09T14:00:27.994109+05:00",
-   "words": [
-    "400",
-    "deaths",
-    "india",
-    "nipah",
-    "outbreak",
-    "people",
-    "quarantines"
-   ],
-   "headline": "India quarantines over 400 people after Nipah outbreak deaths"
-  },
-  {
-   "at": "2026-12-09T14:01:00.587059+05:00",
-   "words": [
-    "flu",
-    "gas",
-    "iran",
-    "outbreak",
-    "public",
-    "shortages",
-    "shutdown"
-   ],
-   "headline": "Iran in public shutdown over flu outbreak and gas shortages"
-  },
-  {
-   "at": "2026-12-09T14:01:09.654473+05:00",
-   "words": [
-    "ballistic",
-    "fires",
-    "korea",
-    "missile",
-    "north",
-    "possible",
-    "sea"
-   ],
-   "headline": "North Korea fires possible ballistic missile into the sea"
-  },
-  {
-   "at": "2026-12-09T14:01:45.738670+05:00",
-   "words": [
-    "000",
-    "airev",
-    "collaboration",
-    "deal",
-    "forge",
-    "license",
-    "perpetual",
-    "strategic",
-    "tenstorrent",
-    "uae"
-   ],
-   "headline": "UAE’s AIREV and Tenstorrent forge strategic AI collaboration with 1,000 perpetual license deal"
-  },
-  {
    "at": "2026-12-09T14:23:19.876176+05:00",
    "words": [
     "afd",
@@ -21345,10 +21215,147 @@
     "volcano"
    ],
    "headline": "Philippines' Kanlaon volcano erupts for 17 minutes, alert level 2 remains"
+  },
+  {
+   "at": "2026-12-13T13:56:55.232639+05:00",
+   "words": [
+    "atiku's",
+    "attack",
+    "candidate",
+    "convoy",
+    "gunmen",
+    "kill",
+    "nigerian",
+    "opposition",
+    "presidential",
+    "supporters"
+   ],
+   "headline": "Gunmen attack Nigerian opposition presidential candidate Atiku's convoy, kill 2 supporters"
+  },
+  {
+   "at": "2026-12-13T13:56:56.242665+05:00",
+   "words": [
+    "act",
+    "bibi",
+    "eisenkot",
+    "fail",
+    "last",
+    "make",
+    "political",
+    "trying"
+   ],
+   "headline": "Bibi’s Last Political Act: Trying to Make Eisenkot Fail"
+  },
+  {
+   "at": "2026-12-13T13:56:57.565166+05:00",
+   "words": [
+    "capable",
+    "combat",
+    "duty",
+    "missile",
+    "nuclear",
+    "puts",
+    "russia",
+    "sarmat"
+   ],
+   "headline": "Russia puts nuclear-capable Sarmat missile on combat duty"
+  },
+  {
+   "at": "2026-12-13T14:03:44.682004+05:00",
+   "words": [
+    "100",
+    "accuracy",
+    "achieves",
+    "dubai",
+    "inspection",
+    "magnetic",
+    "metro",
+    "tram",
+    "trials",
+    "vehicle"
+   ],
+   "headline": "Dubai Metro and Tram: Magnetic inspection vehicle achieves 100% accuracy in trials"
+  },
+  {
+   "at": "2026-12-13T14:03:45.795629+05:00",
+   "words": [
+    "chatgpt",
+    "consume",
+    "does",
+    "electricity",
+    "figures",
+    "much",
+    "openai",
+    "really",
+    "reveals",
+    "water"
+   ],
+   "headline": "How much water and electricity does ChatGPT really consume? OpenAI reveals new figures"
+  },
+  {
+   "at": "2026-12-13T14:04:47.738998+05:00",
+   "words": [
+    "1979",
+    "built",
+    "egyptian",
+    "israeli",
+    "model",
+    "peace",
+    "regional",
+    "sisi",
+    "stability",
+    "treaty"
+   ],
+   "headline": "Sisi says regional peace and stability can be built on model of 1979 Egyptian-Israeli peace treaty"
+  },
+  {
+   "at": "2026-12-13T14:04:48.741149+05:00",
+   "words": [
+    "advocacy",
+    "community",
+    "condemns",
+    "deport",
+    "group",
+    "ice's",
+    "leader",
+    "muslim",
+    "palestinian",
+    "vow"
+   ],
+   "headline": "US Muslim advocacy group condemns ICE's vow to deport Palestinian community leader"
+  },
+  {
+   "at": "2026-12-13T14:04:49.717881+05:00",
+   "words": [
+    "investors",
+    "iran",
+    "know",
+    "now",
+    "takeover",
+    "talk",
+    "want",
+    "war",
+    "weathered",
+    "windfall"
+   ],
+   "headline": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall"
+  },
+  {
+   "at": "2026-12-13T14:04:50.780302+05:00",
+   "words": [
+    "between",
+    "caught",
+    "hope",
+    "israel",
+    "leadership",
+    "leaves",
+    "palestinians",
+    "resignation"
+   ],
+   "headline": "Israel’s new leadership leaves Palestinians caught between hope and resignation"
   }
  ],
  "published": [
-  "2026-12-09T13:53+05:00",
   "2026-12-09T14:12+05:00",
   "2026-12-09T15:14+05:00",
   "2026-12-09T16:19+05:00",
