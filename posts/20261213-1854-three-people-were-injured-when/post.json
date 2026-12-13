@@ -1,0 +1,36 @@
+{
+  "headline": "Three people were injured when a vehicle struck a crowd outside a Milwaukee mosque",
+  "label": "BREAKING",
+  "highlight": "Three people",
+  "caption": "Three people were injured after a vehicle struck a crowd outside a mosque in Milwaukee 🚨\n\nAccording to Anadolu Agency, the incident left three individuals with injuries following the vehicle impact outside the place of worship.\n\nLocal authorities and emergency services responded to the scene to assist the victims and investigate the circumstances surrounding the crash.\n\nFurther details regarding the suspect and the exact motive behind the vehicle strike have not yet been fully released by officials.\n\nWhat safety measures should be increased around places of worship globally right now? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Milwaukee #Mosque #BreakingNews",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-13T18:55+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "text-card",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "police tape street",
+      "city mosque exterior"
+    ],
+    "ideas": [
+      "police lights at night",
+      "city mosque exterior",
+      "emergency vehicles street"
+    ]
+  },
+  "sources_named": [
+    "Anadolu"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNMzU3ZktnOWhaOVdhXzNfMWx6NTRyb19hLUw1UjB4TkNVQzVpVEowWmYwbE15MmtLTGdOVThjbHdqaHJDU3VHc3JkTm9hNXk2T2w0d0dSanFhRU9DS0k2Qk5HOHBFd1lWN2F6Vnd0UUpkT01WUFVBZ2hxdG01WDVfajNlZDBmYkl2QURha1B0VlQycWJGYV9PVVp1UG5Ub2lFZDBFejV4MkpO?oc=5"
+  ],
+  "issue": 555
+}
