@@ -2,90 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T15:13:50.149748+05:00",
-   "words": [
-    "calls",
-    "conduct",
-    "conference",
-    "india",
-    "international",
-    "iwt",
-    "law",
-    "pakistan",
-    "serial",
-    "violator"
-   ],
-   "headline": "At UN conference, Pakistan calls India 'serial violator' of international law over IWT conduct"
-  },
-  {
-   "at": "2026-12-09T15:13:51.268512+05:00",
-   "words": [
-    "closes",
-    "gurnoor",
-    "pbks",
-    "player",
-    "seal",
-    "suryansh",
-    "swap",
-    "switch",
-    "teams",
-    "trade",
-    "window"
-   ],
-   "headline": "PBKS and GT seal player swap before trade window closes; Gurnoor & Suryansh switch teams"
-  },
-  {
-   "at": "2026-12-09T15:13:52.428588+05:00",
-   "words": [
-    "attacks",
-    "deadliest",
-    "one",
-    "russia's",
-    "tracing",
-    "ukraine",
-    "victims"
-   ],
-   "headline": "Tracing the victims of one of Russia's deadliest attacks on Ukraine"
-  },
-  {
-   "at": "2026-12-09T15:13:53.428475+05:00",
-   "words": [
-    "fed",
-    "global",
-    "jitters",
-    "persist",
-    "steady",
-    "stocks"
-   ],
-   "headline": "Global stocks steady ahead of Fed, AI jitters persist"
-  },
-  {
-   "at": "2026-12-09T15:13:54.574401+05:00",
-   "words": [
-    "bbc",
-    "cost",
-    "funding",
-    "living",
-    "ministers",
-    "up",
-    "weighing"
-   ],
-   "headline": "Ministers 'weighing up' funding BBC with cost of living"
-  },
-  {
-   "at": "2026-12-09T15:13:55.547190+05:00",
-   "words": [
-    "admits",
-    "another",
-    "double",
-    "killer",
-    "licence",
-    "murder",
-    "released"
-   ],
-   "headline": "Double killer admits another murder after being released on licence"
-  },
-  {
    "at": "2026-12-09T15:30:34.306607+05:00",
    "words": [
     "ai's",
@@ -21383,7 +21299,6 @@
   }
  ],
  "published": [
-  "2026-12-09T15:14+05:00",
   "2026-12-09T16:19+05:00",
   "2026-12-09T17:19+05:00",
   "2026-12-09T18:22+05:00",
@@ -23372,7 +23287,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Embarca%C3%A7%C3%A3o_de_pesca_de_casco_azul_ao_largo_da_Madeira_-_2023-05-07_-_DSC04711.jpg"
   }
  ],
- "drip_until": "2026-12-13T15:26:30.727366+05:00",
+ "drip_until": "2026-12-13T15:34:05.633394+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
