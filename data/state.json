@@ -2,80 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T01:57:54.160295+05:00",
-   "words": [
-    "admits",
-    "big",
-    "economy",
-    "iran",
-    "military",
-    "missing",
-    "opinion",
-    "something",
-    "squeezing",
-    "trump",
-    "war"
-   ],
-   "headline": "Opinion | The U.S. military admits something big is missing in Trump’s war with Iran"
-  },
-  {
-   "at": "2026-12-10T01:57:56.429653+05:00",
-   "words": [
-    "gadagkar",
-    "india",
-    "raghavendra",
-    "reading",
-    "today",
-    "wasp",
-    "world"
-   ],
-   "headline": "What We Are Reading Today: ‘The World of a Wasp’ by Raghavendra Gadagkar"
-  },
-  {
-   "at": "2026-12-10T01:57:57.374810+05:00",
-   "words": [
-    "advise",
-    "babies",
-    "early",
-    "measles",
-    "pediatricians",
-    "spreading",
-    "vaccinating"
-   ],
-   "headline": "With measles spreading, US pediatricians advise vaccinating more babies early"
-  },
-  {
-   "at": "2026-12-10T01:57:58.686304+05:00",
-   "words": [
-    "gunmen",
-    "kidnap",
-    "kill",
-    "kogi",
-    "least",
-    "nigeria's",
-    "nigerian",
-    "police",
-    "raid",
-    "school",
-    "students",
-    "teacher"
-   ],
-   "headline": "Gunmen kidnap at least 25 students, kill teacher in Nigeria's Kogi"
-  },
-  {
-   "at": "2026-12-10T01:58:00.059396+05:00",
-   "words": [
-    "attack",
-    "colombia",
-    "killed",
-    "one",
-    "person",
-    "president",
-    "target"
-   ],
-   "headline": "Colombia president says he was target in attack which killed one person"
-  },
-  {
    "at": "2026-12-10T01:58:37.102716+05:00",
    "words": [
     "cyclonic",
@@ -22463,6 +22389,77 @@
     "york"
    ],
    "headline": "New York hosts Columbus following Cuylle’s 2-goal game"
+  },
+  {
+   "at": "2026-12-14T01:57:58.783976+05:00",
+   "words": [
+    "anti",
+    "burn",
+    "girl",
+    "hondurans",
+    "palestinian",
+    "protest",
+    "sculpture",
+    "war"
+   ],
+   "headline": "Hondurans burn sculpture of a Palestinian girl in anti-war protest"
+  },
+  {
+   "at": "2026-12-14T01:58:07.376091+05:00",
+   "words": [
+    "deadlock",
+    "despite",
+    "iraq",
+    "member",
+    "oil",
+    "opec",
+    "quotas",
+    "remain"
+   ],
+   "headline": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock"
+  },
+  {
+   "at": "2026-12-14T01:58:08.400145+05:00",
+   "words": [
+    "bring",
+    "downpours",
+    "florida",
+    "georgia",
+    "heavy",
+    "parts",
+    "possible",
+    "south",
+    "thunderstorms",
+    "tornadoes"
+   ],
+   "headline": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia"
+  },
+  {
+   "at": "2026-12-14T01:58:09.473686+05:00",
+   "words": [
+    "matthew",
+    "playing",
+    "rams",
+    "sprain",
+    "stafford",
+    "through",
+    "ucl"
+   ],
+   "headline": "Report: Rams QB Matthew Stafford playing through UCL sprain"
+  },
+  {
+   "at": "2026-12-14T01:58:13.958331+05:00",
+   "words": [
+    "blow",
+    "city",
+    "held",
+    "hopes",
+    "man",
+    "palace",
+    "title",
+    "wsl"
+   ],
+   "headline": "Man City held by Palace in blow to WSL title hopes"
   }
  ],
  "published": [
