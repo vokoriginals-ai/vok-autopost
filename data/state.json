@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T21:37:10.498813+05:00",
-   "words": [
-    "goes",
-    "menorah",
-    "people"
-   ],
-   "headline": "The Menorah Goes Where the People Are"
-  },
-  {
-   "at": "2026-12-09T21:37:44.005735+05:00",
-   "words": [
-    "blogs",
-    "chabad",
-    "learn",
-    "natalists"
-   ],
-   "headline": "The Blogs: What Natalists Can Learn From Chabad"
-  },
-  {
-   "at": "2026-12-09T21:37:46.457633+05:00",
-   "words": [
-    "blogs",
-    "everything",
-    "gold",
-    "touched",
-    "turned"
-   ],
-   "headline": "The Blogs: Everything he touched turned to gold"
-  },
-  {
-   "at": "2026-12-09T21:38:16.345257+05:00",
-   "words": [
-    "action",
-    "activist",
-    "appeal",
-    "heartbreaking",
-    "it",
-    "jailed",
-    "mother",
-    "palestine",
-    "speaks",
-    "terrorist"
-   ],
-   "headline": "'It was heartbreaking’: Mother of Palestine Action activist jailed as terrorist speaks before appeal"
-  },
-  {
-   "at": "2026-12-09T21:39:12.354304+05:00",
-   "words": [
-    "attack",
-    "client",
-    "cyber",
-    "data",
-    "hargreaves",
-    "lansdown",
-    "obtained",
-    "sees",
-    "some"
-   ],
-   "headline": "Hargreaves Lansdown cyber attack sees 'some client data obtained'"
-  },
-  {
-   "at": "2026-12-09T21:39:34.912891+05:00",
-   "words": [
-    "cards",
-    "collectibles",
-    "dollar",
-    "inside",
-    "market",
-    "multibillion",
-    "pokemon",
-    "valuable"
-   ],
-   "headline": "Why are Pokemon cards so valuable? Inside the multibillion-dollar collectibles market"
-  },
-  {
-   "at": "2026-12-09T21:39:36.255997+05:00",
-   "words": [
-    "air",
-    "billion",
-    "control",
-    "faa",
-    "funding",
-    "lawmakers",
-    "propose",
-    "traffic"
-   ],
-   "headline": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control"
-  },
-  {
    "at": "2026-12-09T21:50:18.164901+05:00",
    "words": [
     "atlantic",
@@ -22003,6 +21914,133 @@
     "willis"
    ],
    "headline": "Willis’ 19 lead Kent State over UMass 75-71"
+  },
+  {
+   "at": "2026-12-13T21:39:29.175703+05:00",
+   "words": [
+    "actor",
+    "aged",
+    "dies",
+    "dollar",
+    "fall",
+    "guy",
+    "lee",
+    "majors",
+    "man",
+    "million",
+    "six",
+    "star",
+    "television"
+   ],
+   "headline": "Television actor Lee Majors dies aged 87"
+  },
+  {
+   "at": "2026-12-13T21:40:49.363393+05:00",
+   "words": [
+    "arrives",
+    "chinese",
+    "g20",
+    "media",
+    "meeting",
+    "miami",
+    "state"
+   ],
+   "headline": "Xi arrives in Miami for G20 meeting: Chinese state media"
+  },
+  {
+   "at": "2026-12-13T21:41:16.106528+05:00",
+   "words": [
+    "blast",
+    "rebuild",
+    "serbian",
+    "shatters",
+    "shocked",
+    "suburb",
+    "survivors"
+   ],
+   "headline": "Shocked survivors rebuild after blast shatters Serbian suburb"
+  },
+  {
+   "at": "2026-12-13T21:41:30.651565+05:00",
+   "words": [
+    "360",
+    "agency",
+    "displaces",
+    "gedaref",
+    "insecurity",
+    "migration",
+    "people",
+    "state",
+    "sudan"
+   ],
+   "headline": "Insecurity displaces 360 people in Sudan’s Gedaref state, UN migration agency says"
+  },
+  {
+   "at": "2026-12-13T21:41:31.509992+05:00",
+   "words": [
+    "gone",
+    "netanyahu",
+    "occupation",
+    "remains",
+    "system"
+   ],
+   "headline": "Netanyahu is gone, but the system—and the occupation—remains!"
+  },
+  {
+   "at": "2026-12-13T21:41:32.300815+05:00",
+   "words": [
+    "cases",
+    "cctv",
+    "crack",
+    "criminal",
+    "dubai",
+    "footage",
+    "police",
+    "reveal"
+   ],
+   "headline": "Dubai Police reveal how CCTV footage can crack criminal cases"
+  },
+  {
+   "at": "2026-12-13T21:41:33.102288+05:00",
+   "words": [
+    "000",
+    "140",
+    "countries",
+    "draws",
+    "dubai",
+    "participants",
+    "police",
+    "summit"
+   ],
+   "headline": "Dubai police summit draws 60,000 participants from 140 countries"
+  },
+  {
+   "at": "2026-12-13T21:41:33.835285+05:00",
+   "words": [
+    "announces",
+    "eisenkot",
+    "failures",
+    "inquiry",
+    "israeli",
+    "mideast",
+    "oct",
+    "other",
+    "security"
+   ],
+   "headline": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news"
+  },
+  {
+   "at": "2026-12-13T21:41:35.091262+05:00",
+   "words": [
+    "china",
+    "dialogue",
+    "hits",
+    "impasse",
+    "meeting",
+    "miami",
+    "trump"
+   ],
+   "headline": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report"
   }
  ],
  "published": [
