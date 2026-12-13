@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "millions of views",
   "caption": "A deadly attack on a Milwaukee mosque sparked international concern as footage spread rapidly online. 🕌\n\nAccording to Al Jazeera and research by the Institute of Strategic Dialogue, videos of the shooting at the Islamic Dawah Center gained millions of views on X within hours of the incident. The attack left a 21 year old volunteer security guard de@d and another person injured.\n\nInvestigators are probing a 14 page manifesto attributed to the 19 year old gunman, Kaiden Fitterer, which contained white nationalist and anti Muslim rhetoric. Research noted that X's algorithm actively recommended the attack footage and related material to users, including newly created accounts.\n\nExperts pointed out that platform changes and relaxed content moderation under Elon Musk have impacted how such violent material is handled. Google also blocked the manifesto document for violating its terms of service.\n\nHow can major platforms better prevent the spread of violent extremist content? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Milwaukee #SocialMedia #Islamophobia",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-13T20:57+05:00",
@@ -38,5 +38,23 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbEp3d2l5a0tjMC1rMGxvQ3VmQmU1V0cwQUJWVFIzTVRaR0dDLW1lcFgtdmFWT2l2Yk1RX0FEU2cwTVAtRmQ5M3Etbm1STVBFNUdxb21uMDc2R3J0WkVxclhDUjE2NUwyYTFlZ08yU2VHckVVOVJfeEZMdURaVGVqbTBZbTlOU2ZVeDh2QjlhYnB5eUU5QlpROVNsSFJlSEtqd2FkaXliVVZsUmty0gGyAUFVX3lxTE1LMnhSNElJa21LMHZYeTFpeDU5a1FEckZPWXBxejRadUJmYjBWM1ZKRHZ1am9OQ1U1RTEySjY1aWw5SFA3c1lqLXpabVd5TXd2TjZXLXRPb3dISnhQS3dja3JqYWoyMEk3QnBCWEpZZ0JNQnk1RTl4MVRHcG5YNnA0cFo5cFhLbUlXNzFEbnhKcU42SzM3ZzU5anJzVzZuYUtNQ2lybm15c1BOM2xPRjkxQnc?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5"
   ],
-  "issue": 556
+  "issue": 556,
+  "decided_at": "2026-12-13T21:07+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187692774988633",
+      "post_id": "790959357430859_122187692798988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187692774988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/961467541_122187692780988633_762184570300830761_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGFdK2YkmpBw-vWyQcaQPZLkFihPQd3DPuQWKE9B3cM-99ecwP806GDiRi2HeN8xTWBAfgeHfqnkuxgBny98jL4&_nc_ohc=1IJKiSW1q2oQ7kNvwF8tlU3&_nc_oc=AdpgDQSG7q354eWdymtj8L6xOHkWT1lJVnCmaYu3FCjvDiObE_jyOHsDVGz9KZARma4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=_JrCoEBbIsxx6VMpygwuug&_nc_tpa=Q5bMBQIWD3NVbZav-P43vI2re_Asjs6WdiNIm3bfXR8bOynXWZNF1Eoz-Rx0B9i7zHmBDDc964WG0OzI8A&oh=00_AQVPdPlprzP2psoiA6WVtQsxUx9zu0Qe4AK1HV_Q8xzMgA&oe=6B248DA2"
+    },
+    "instagram": {
+      "media_id": "18123789682762202",
+      "permalink": "https://www.instagram.com/p/Dg5RYR5DGrU/"
+    },
+    "story": {
+      "media_id": "17962431378272464"
+    }
+  },
+  "published_at": "2026-12-13T21:07+05:00"
 }
