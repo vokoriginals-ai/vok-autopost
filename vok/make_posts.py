@@ -152,36 +152,39 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
             rounds.append(([q for q in (w.get("photo_ideas") or [])[:3] if isinstance(q, str)], True))
         photo, why = None, "no safe photo found"
         folder.mkdir(parents=True, exist_ok=True)
+        # up to 4 candidates per round: a rejected photo is excluded and the next best one is
+        # checked (12 Dec: Eisenkot, Merz, De Wever stories were dropped after ONE group photo
+        # failed the face check although good portraits had been found)
         for queries, generic in rounds:
-            if not any(queries):
+            if photo or not any(queries):
                 continue
-            cand = images.best_photo(queries, person="" if generic else w.get("photo_person", ""),
-                                     exclude=used, workdir=str(folder / "_candidates"), generic=generic,
-                                     fresh_only=w["label"] != "VIRAL")
-            if not cand:
-                continue
-            try:
-                shutil.copy(cand["path"], folder / "photo.jpg")
-                render(str(folder / "photo.jpg"), headline, str(folder / "render.jpg"), w["label"],
-                       highlight=highlight)
-            except Exception as e:
-                print(f"render failed: {e}")
-                continue
-            from vok.render import face_visible
-            if not generic and w.get("photo_person") and not cand["page"].startswith("library:") \
-                    and not face_visible(str(folder / "render.jpg")):
-                print("  photo REJECTED: the person's face is not fully visible in the post")
-                used.add(cand["page"])
-                continue
-            from vok.write import check_photo
-            ok, why = check_photo(str(folder / "photo.jpg"), headline, w["caption"][:600], cfg["gemini_models"])
-            print(f"  photo check ({'generic' if generic else 'main'}): {'OK' if ok else 'REJECTED'} ({why})")
-            if ok:
-                photo = cand
-                break
-            used.add(cand["page"])
-            (folder / "render.jpg").unlink(missing_ok=True)
-            (folder / "photo.jpg").unlink(missing_ok=True)
+            for _attempt in range(4):
+                cand = images.best_photo(queries, person="" if generic else w.get("photo_person", ""),
+                                         exclude=used, workdir=str(folder / "_candidates"), generic=generic,
+                                         fresh_only=w["label"] != "VIRAL")
+                if not cand:
+                    break                      # nothing more in this round
+                used.add(cand["page"])         # never offer the same picture twice
+                try:
+                    shutil.copy(cand["path"], folder / "photo.jpg")
+                    render(str(folder / "photo.jpg"), headline, str(folder / "render.jpg"), w["label"],
+                           highlight=highlight)
+                except Exception as e:
+                    print(f"render failed: {e}")
+                    continue
+                from vok.render import face_visible
+                if not generic and w.get("photo_person") and not cand["page"].startswith("library:") \
+                        and not face_visible(str(folder / "render.jpg")):
+                    print("  photo REJECTED: the person's face is not fully visible in the post")
+                    continue
+                from vok.write import check_photo
+                ok, why = check_photo(str(folder / "photo.jpg"), headline, w["caption"][:600], cfg["gemini_models"])
+                print(f"  photo check ({'generic' if generic else 'main'}): {'OK' if ok else 'REJECTED'} ({why})")
+                if ok:
+                    photo = cand
+                    break
+                (folder / "render.jpg").unlink(missing_ok=True)
+                (folder / "photo.jpg").unlink(missing_ok=True)
         shutil.rmtree(folder / "_candidates", ignore_errors=True)
 
         if not photo and w["label"] == "BREAKING":
