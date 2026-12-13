@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "fired by Iran",
   "caption": "New security concerns emerge in the region following a recent drone incident.\n\nAccording to the Times of Israel, defense officials suspect that a drone shot down last week over Syria was fired by Iran.\n\nAuthorities have not yet released further details regarding the exact flight path or the specific target of the aerial vehicle.\n\nWhat does this mean for stability in the region? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Iran #MiddleEast\n\n📸 U.S. Army photo by Sgt. Luis Garcia / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-14T00:50+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU1o5RHItZkpSd3h6am9WM285YlVwQ1VraXhub0tHNXNQYVhHM18teFZ6OFFSbXpuZnF2Y19OZy1hMVFJYmZ6eFhteFhqMWhRaGFvdjc3QVo3NmhIWi1jOWRBSWY5ZEk3b3p1T2hRQVQ0UEJlWFZtVmFoUXFuZnJVTWZTNjNNMFhnX1p5aE5leDQ3Si1KdnpxQ1F0N2xkMXVLakdEWTNnYUFrZmRWV3FNNlpBMjZ5N09LLTFzUXJLZ2NhX1Vw?oc=5"
   ],
-  "issue": 558
+  "issue": 558,
+  "decided_at": "2026-12-14T01:07+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187711698988633",
+      "post_id": "790959357430859_122187711722988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187711698988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938189525_122187711704988633_2942630228583736211_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGNXZuARuJmNxANzswdjleWcDkcKdNVm9pwORwp01Wb2rijH21G8llQY5Kx7H_roKZP7Aij6MFankwuWAw5iGCj&_nc_ohc=a8u5miU95nAQ7kNvwHGVx2b&_nc_oc=Adr5g-ekNGWynEqI8Xz-dP76HqhRNMjaezNCaNF3QG0zh5LKkvTrzDI61aaeLe67lGs&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=w31OUGa9PlEgE0I9JWTU8w&_nc_tpa=Q5bMBQIZ5l6ReD-J35YclzFvGEFWV5G5NkRifIx30PcVEOCbj1tbswsxddr8Lpfd_ZvmmxN_OEWqPSw3JQ&oh=00_AQXsgfRlZe_8YhsrmLtctUUMSgALq5gOvZXL3X8bUFBhMQ&oe=6B24D7BD"
+    },
+    "instagram": {
+      "media_id": "18083131799409331",
+      "permalink": "https://www.instagram.com/p/Dg5s0rGjOrS/"
+    },
+    "story": {
+      "media_id": "17960687463277387"
+    }
+  },
+  "published_at": "2026-12-14T01:07+05:00"
 }
