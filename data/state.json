@@ -2,65 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T20:57:30.175445+05:00",
-   "words": [
-    "bank",
-    "country",
-    "director",
-    "discuss",
-    "energy",
-    "housing",
-    "president",
-    "projects",
-    "social",
-    "transport",
-    "turkish",
-    "vice",
-    "world"
-   ],
-   "headline": "Turkish vice president, World Bank country director discuss transport, energy, social housing projects"
-  },
-  {
-   "at": "2026-12-09T20:58:13.876460+05:00",
-   "words": [
-    "business",
-    "eisenkot",
-    "gadi",
-    "gaza",
-    "genocide",
-    "order",
-    "whitewash"
-   ],
-   "headline": "The first order of business for Gadi Eisenkot will be to whitewash the genocide in Gaza"
-  },
-  {
-   "at": "2026-12-09T20:59:17.840297+05:00",
-   "words": [
-    "fire",
-    "indonesia",
-    "massive",
-    "torches",
-    "warehouses"
-   ],
-   "headline": "Massive fire torches 21 warehouses in Indonesia"
-  },
-  {
-   "at": "2026-12-09T20:59:58.480456+05:00",
-   "words": [
-    "airbus",
-    "design",
-    "engine",
-    "finds",
-    "flight",
-    "jet",
-    "killed",
-    "problems",
-    "switch",
-    "zealand"
-   ],
-   "headline": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight"
-  },
-  {
    "at": "2026-12-09T21:37:10.498813+05:00",
    "words": [
     "goes",
@@ -23941,7 +23882,7 @@
    "page": "library:netanyahu-2.png"
   }
  ],
- "drip_until": "2026-12-13T21:16:54.272338+05:00",
+ "drip_until": "2026-12-13T21:22:31.414843+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
