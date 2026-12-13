@@ -2,40 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T14:23:19.876176+05:00",
-   "words": [
-    "afd",
-    "anhalt's",
-    "became",
-    "becomes",
-    "dangerous",
-    "far",
-    "german",
-    "germany",
-    "germany's",
-    "government",
-    "lead",
-    "man",
-    "party",
-    "power",
-    "premier",
-    "right",
-    "saxony",
-    "siegmund",
-    "since",
-    "state",
-    "takes",
-    "time",
-    "two",
-    "ulrich",
-    "war",
-    "world",
-    "ww2",
-    "wwii"
-   ],
-   "headline": "Far-right party takes power in German state for the first time since WW2"
-  },
-  {
    "at": "2026-12-09T14:23:50.632028+05:00",
    "words": [
     "across",
@@ -21564,7 +21530,8 @@
   "2026-12-13T07:43+05:00",
   "2026-12-13T08:43+05:00",
   "2026-12-13T12:23+05:00",
-  "2026-12-13T13:23+05:00"
+  "2026-12-13T13:23+05:00",
+  "2026-12-13T14:23+05:00"
  ],
  "photos": [
   {
@@ -23472,7 +23439,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Embarca%C3%A7%C3%A3o_de_pesca_de_casco_azul_ao_largo_da_Madeira_-_2023-05-07_-_DSC04711.jpg"
   }
  ],
- "drip_until": "2026-12-13T14:35:11.751391+05:00",
+ "drip_until": "2026-12-13T14:40:21.970026+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
