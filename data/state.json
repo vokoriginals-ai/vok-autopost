@@ -2,44 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T13:42:09.036484+05:00",
-   "words": [
-    "australia",
-    "cyberattacks",
-    "enabled",
-    "grocer",
-    "hacks",
-    "hit",
-    "mount",
-    "top"
-   ],
-   "headline": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount"
-  },
-  {
-   "at": "2026-12-09T13:42:48.753350+05:00",
-   "words": [
-    "bans",
-    "blogs",
-    "book",
-    "calling",
-    "curriculum",
-    "standards",
-    "stop"
-   ],
-   "headline": "The Blogs: Stop Calling Curriculum Standards “Book Bans”"
-  },
-  {
-   "at": "2026-12-09T13:42:49.580701+05:00",
-   "words": [
-    "blogs",
-    "does",
-    "fascism",
-    "fascists",
-    "wait"
-   ],
-   "headline": "The Blogs: Fascism Does Not Wait for Fascists"
-  },
-  {
    "at": "2026-12-09T13:59:05.457216+05:00",
    "words": [
     "ambassador",
@@ -23376,7 +23338,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Embarca%C3%A7%C3%A3o_de_pesca_de_casco_azul_ao_largo_da_Madeira_-_2023-05-07_-_DSC04711.jpg"
   }
  ],
- "drip_until": "2026-12-13T14:01:14.058671+05:00",
+ "drip_until": "2026-12-13T14:06:24.272591+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
