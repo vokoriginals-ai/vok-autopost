@@ -2,104 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T08:43:27.732603+05:00",
-   "words": [
-    "along",
-    "auto",
-    "counter",
-    "decision",
-    "dollar",
-    "drop",
-    "fed",
-    "financials",
-    "high",
-    "indian",
-    "month",
-    "pause",
-    "rise",
-    "shares",
-    "stocks",
-    "tech"
-   ],
-   "headline": "Stocks rise along with tech shares; US dollar up before Fed decision"
-  },
-  {
-   "at": "2026-12-09T08:43:29.100863+05:00",
-   "words": [
-    "chatbots",
-    "health",
-    "mental",
-    "perilous",
-    "proposition",
-    "substitute",
-    "support",
-    "using"
-   ],
-   "headline": "Using AI chatbots as a substitute for mental health support is a perilous proposition"
-  },
-  {
-   "at": "2026-12-09T08:43:30.153603+05:00",
-   "words": [
-    "ancient",
-    "art",
-    "azzawi",
-    "dia",
-    "heritage",
-    "iraq",
-    "modern",
-    "qassemi",
-    "sooud",
-    "sultan",
-    "transformed"
-   ],
-   "headline": "Sultan Sooud Al Qassemi on art: How Dia al-Azzawi transformed Iraq’s ancient heritage into modern art"
-  },
-  {
-   "at": "2026-12-09T08:43:31.145715+05:00",
-   "words": [
-    "almonds",
-    "eat",
-    "every",
-    "explains",
-    "happens",
-    "morning",
-    "nutritionist",
-    "soaked",
-    "you"
-   ],
-   "headline": "What happens when you eat soaked almonds every morning? A nutritionist explains"
-  },
-  {
-   "at": "2026-12-09T08:43:32.276919+05:00",
-   "words": [
-    "case",
-    "classified",
-    "department",
-    "fbi",
-    "files",
-    "involved",
-    "justice",
-    "officials",
-    "rescinds",
-    "subpoenas",
-    "trump"
-   ],
-   "headline": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case"
-  },
-  {
-   "at": "2026-12-09T08:43:33.068833+05:00",
-   "words": [
-    "announces",
-    "conservation",
-    "envoy",
-    "gulf",
-    "push",
-    "uae",
-    "waters"
-   ],
-   "headline": "UAE envoy announces new conservation push for Gulf waters"
-  },
-  {
    "at": "2026-12-09T09:04:49.052312+05:00",
    "words": [
     "2028",
@@ -21627,7 +21529,8 @@
   "2026-12-13T03:22+05:00",
   "2026-12-13T04:23+05:00",
   "2026-12-13T05:27+05:00",
-  "2026-12-13T07:43+05:00"
+  "2026-12-13T07:43+05:00",
+  "2026-12-13T08:43+05:00"
  ],
  "photos": [
   {
@@ -23523,7 +23426,7 @@
    "page": "library:jd-vance.png"
   }
  ],
- "drip_until": "2026-12-13T08:57:09.306353+05:00",
+ "drip_until": "2026-12-13T09:03:03.159690+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu my responsibility as a leader obligates me to put everything aside, including the principle of the la",
