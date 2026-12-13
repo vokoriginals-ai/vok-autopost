@@ -2,158 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T12:52:32.680436+05:00",
-   "words": [
-    "2026",
-    "8th",
-    "9th",
-    "bulletin",
-    "cartoon",
-    "december",
-    "evening",
-    "morning"
-   ],
-   "headline": "Video. Latest news bulletin | December 9th, 2026 – Morning"
-  },
-  {
-   "at": "2026-12-09T12:52:35.220122+05:00",
-   "words": [
-    "alarm",
-    "anthropic",
-    "bells",
-    "corporate",
-    "cracks",
-    "critical",
-    "cybersecurity",
-    "delays",
-    "encryption",
-    "executives",
-    "fear",
-    "force",
-    "host",
-    "infrastructure",
-    "leaders",
-    "meet",
-    "model",
-    "next",
-    "nsa",
-    "official",
-    "roundtable",
-    "safety",
-    "sounds",
-    "task",
-    "trump"
-   ],
-   "headline": "Trump’s AI task force to meet corporate leaders as NSA sounds alarm over AI and encryption"
-  },
-  {
-   "at": "2026-12-09T12:52:44.118054+05:00",
-   "words": [
-    "deployment",
-    "firstpost",
-    "hokkaido",
-    "hypersonic",
-    "japan",
-    "japan's",
-    "missile",
-    "move",
-    "planned",
-    "protests",
-    "putin",
-    "russia",
-    "seethes",
-    "systems",
-    "unacceptable"
-   ],
-   "headline": "'Unacceptable': Putin Seethes Over Japan's Hypersonic Missile Move Near Russia | Firstpost Live | 4K"
-  },
-  {
-   "at": "2026-12-09T12:52:45.642780+05:00",
-   "words": [
-    "autonomy",
-    "india",
-    "needs",
-    "power",
-    "prestige",
-    "strategic"
-   ],
-   "headline": "India’s strategic autonomy needs power, not just prestige"
-  },
-  {
-   "at": "2026-12-09T12:52:51.719717+05:00",
-   "words": [
-    "allegedly",
-    "canadian",
-    "chatgpt",
-    "conversations",
-    "evade",
-    "helped",
-    "inside",
-    "safeguards",
-    "teen"
-   ],
-   "headline": "Inside ChatGPT conversations that allegedly helped a Canadian teen evade AI safeguards"
-  },
-  {
-   "at": "2026-12-09T12:52:52.875290+05:00",
-   "words": [
-    "340",
-    "cities",
-    "cut",
-    "exit",
-    "firstpost",
-    "instamart",
-    "jobs",
-    "losses",
-    "plans",
-    "swiggy"
-   ],
-   "headline": "340 Jobs Cut as Swiggy Instamart Plans Exit From 10 Cities Amid Losses | Firstpost | 4K"
-  },
-  {
-   "at": "2026-12-09T12:52:54.764410+05:00",
-   "words": [
-    "anniversary",
-    "challenges",
-    "huge",
-    "mark",
-    "remain",
-    "revolution",
-    "second",
-    "syrians"
-   ],
-   "headline": "Syrians mark second anniversary of revolution, but huge challenges remain"
-  },
-  {
-   "at": "2026-12-09T12:54:01.811749+05:00",
-   "words": [
-    "changed",
-    "crude",
-    "little",
-    "oil",
-    "prices",
-    "rise",
-    "risks",
-    "shipping",
-    "stocks"
-   ],
-   "headline": "Oil prices little changed amid US crude stocks rise, shipping risks"
-  },
-  {
-   "at": "2026-12-09T12:54:03.187018+05:00",
-   "words": [
-    "injure",
-    "official",
-    "people",
-    "russian",
-    "seven",
-    "strikes",
-    "ukraine's",
-    "zaporizhzhia"
-   ],
-   "headline": "Russian strikes injure seven people in Ukraine's Zaporizhzhia, official says"
-  },
-  {
    "at": "2026-12-09T13:15:40.846003+05:00",
    "words": [
     "attacks",
@@ -21309,6 +21157,116 @@
     "slogans"
    ],
    "headline": "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests"
+  },
+  {
+   "at": "2026-12-13T12:52:48.855923+05:00",
+   "words": [
+    "airstrikes",
+    "among",
+    "attacks",
+    "calls",
+    "ceasefire",
+    "claim",
+    "condemns",
+    "continued",
+    "despite",
+    "district",
+    "financial",
+    "gaza",
+    "houthis",
+    "hundreds",
+    "husband",
+    "international",
+    "israeli",
+    "jeddah",
+    "kill",
+    "killed",
+    "nine",
+    "oil",
+    "palestinian",
+    "pipeline",
+    "port",
+    "pregnant",
+    "pressure",
+    "pro",
+    "protesters",
+    "rally",
+    "riyadh",
+    "saudi",
+    "shafaq",
+    "stockholm",
+    "turkiye",
+    "woman",
+    "yemen"
+   ],
+   "headline": "Nine killed in Saudi attacks in Yemen"
+  },
+  {
+   "at": "2026-12-13T12:52:55.201709+05:00",
+   "words": [
+    "alexandra",
+    "beau",
+    "become",
+    "becomes",
+    "brilliant",
+    "championship",
+    "darts",
+    "dominates",
+    "eighth",
+    "ever",
+    "greaves",
+    "james",
+    "match",
+    "opponent",
+    "palace",
+    "reach",
+    "round",
+    "second",
+    "seed",
+    "stuns",
+    "wade",
+    "whitewash",
+    "win",
+    "woman",
+    "world"
+   ],
+   "headline": "Greaves becomes first woman to whitewash opponent at World Darts Championship"
+  },
+  {
+   "at": "2026-12-13T12:53:07.051199+05:00",
+   "words": [
+    "2027",
+    "g20",
+    "rockier",
+    "seek",
+    "sidelines",
+    "stability",
+    "trump"
+   ],
+   "headline": "On G20 sidelines, Trump and Xi to seek stability ahead of rockier 2027"
+  },
+  {
+   "at": "2026-12-13T12:53:47.406650+05:00",
+   "words": [
+    "blogs",
+    "declaration",
+    "democracy",
+    "war"
+   ],
+   "headline": "The Blogs: A Declaration of War on Democracy"
+  },
+  {
+   "at": "2026-12-13T12:53:48.718323+05:00",
+   "words": [
+    "cargo",
+    "odesa",
+    "russia",
+    "ships",
+    "struck",
+    "three",
+    "ukraine's"
+   ],
+   "headline": "Russia says it struck three cargo ships near Ukraine's Odesa"
   }
  ],
  "published": [
@@ -23296,6 +23254,10 @@
   {
    "at": "2026-12-13T12:30:48.023497+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:20260803_150448_August_2026_in_Tel_Aviv-Yafo.jpg"
+  },
+  {
+   "at": "2026-12-13T12:54:19.258606+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Embarca%C3%A7%C3%A3o_de_pesca_de_casco_azul_ao_largo_da_Madeira_-_2023-05-07_-_DSC04711.jpg"
   }
  ],
  "drip_until": "2026-12-13T13:07:24.800370+05:00",
