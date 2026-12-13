@@ -2,64 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-09T21:52:30.920620+05:00",
-   "words": [
-    "attacks",
-    "countries",
-    "iraq",
-    "launch",
-    "neighboring",
-    "rejects",
-    "territory",
-    "use"
-   ],
-   "headline": "Iraq rejects use of its territory to launch attacks on neighboring countries"
-  },
-  {
-   "at": "2026-12-09T21:52:32.041658+05:00",
-   "words": [
-    "agents",
-    "close",
-    "deals",
-    "gains",
-    "journey",
-    "learn",
-    "lineup",
-    "models",
-    "robot",
-    "sber",
-    "three"
-   ],
-   "headline": "Sber at AI Journey: AI agents learn to close deals; robot lineup gains three new models"
-  },
-  {
-   "at": "2026-12-09T21:53:19.957957+05:00",
-   "words": [
-    "backs",
-    "france's",
-    "pen",
-    "presidential",
-    "return",
-    "term"
-   ],
-   "headline": "France's Le Pen backs return to 7-year presidential term"
-  },
-  {
-   "at": "2026-12-09T21:53:27.504139+05:00",
-   "words": [
-    "2027",
-    "aims",
-    "defense",
-    "drone",
-    "minister",
-    "outpace",
-    "production",
-    "russia",
-    "ukraine"
-   ],
-   "headline": "Ukraine aims to outpace Russia in drone production in 2027: Defense minister"
-  },
-  {
    "at": "2026-12-09T22:36:26.452507+05:00",
    "words": [
     "billion",
@@ -23933,7 +23875,7 @@
    "page": "library:netanyahu-2.png"
   }
  ],
- "drip_until": "2026-12-13T22:12:25.249193+05:00",
+ "drip_until": "2026-12-13T22:17:32.151060+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
