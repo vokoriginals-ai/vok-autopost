@@ -2,94 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T09:02:00.001229+05:00",
-   "words": [
-    "claims",
-    "detect",
-    "dubai",
-    "health",
-    "insurance",
-    "pilot",
-    "project",
-    "suspicious",
-    "unusual",
-    "uses"
-   ],
-   "headline": "How Dubai uses AI to detect suspicious health insurance claims"
-  },
-  {
-   "at": "2026-12-10T09:02:12.018120+05:00",
-   "words": [
-    "bomb",
-    "calls",
-    "mosques",
-    "mount",
-    "probe",
-    "series",
-    "threats"
-   ],
-   "headline": "Calls mount for probe into series of bomb threats against mosques in US"
-  },
-  {
-   "at": "2026-12-10T09:02:42.504403+05:00",
-   "words": [
-    "defence",
-    "drones",
-    "ever",
-    "expo",
-    "grown",
-    "home",
-    "largest",
-    "showcases",
-    "vietnam",
-    "weapons"
-   ],
-   "headline": "Vietnam showcases home-grown weapons, drones at largest-ever defence expo"
-  },
-  {
-   "at": "2026-12-10T09:03:34.010889+05:00",
-   "words": [
-    "aged",
-    "approves",
-    "changing",
-    "gene",
-    "life",
-    "older",
-    "patients",
-    "therapy",
-    "two",
-    "uae"
-   ],
-   "headline": "UAE approves life-changing gene therapy for patients aged two and older"
-  },
-  {
-   "at": "2026-12-10T09:03:34.960568+05:00",
-   "words": [
-    "change",
-    "cusp",
-    "democrats",
-    "generational",
-    "leaders",
-    "make",
-    "pelosi",
-    "schumer",
-    "way"
-   ],
-   "headline": "Democrats are on the cusp of generational change as Schumer, Pelosi make way for new leaders"
-  },
-  {
-   "at": "2026-12-10T09:03:36.336797+05:00",
-   "words": [
-    "across",
-    "adoption",
-    "advances",
-    "banking",
-    "dib",
-    "operations"
-   ],
-   "headline": "DIB advances AI adoption across banking operations"
-  },
-  {
    "at": "2026-12-10T09:24:21.226684+05:00",
    "words": [
     "2026",
@@ -22831,6 +22743,164 @@
     "taipei"
    ],
    "headline": "Nonagenarian becomes inspiration at elderly’s gym fun competition in Taipei City"
+  },
+  {
+   "at": "2026-12-14T09:06:59.040589+05:00",
+   "words": [
+    "anyone",
+    "attacks",
+    "bank",
+    "coming",
+    "end",
+    "foreign",
+    "game",
+    "gazans",
+    "human",
+    "in",
+    "israel's",
+    "lapid",
+    "minister",
+    "palestinian",
+    "palestinians",
+    "relations",
+    "rules",
+    "state",
+    "statehood",
+    "suffering",
+    "sum",
+    "tragedy",
+    "violence",
+    "vows",
+    "west",
+    "yair",
+    "years",
+    "zero"
+   ],
+   "headline": "'Anyone Who Attacks Palestinians...': Israel's New Foreign Minister Vows To End Violence In West Bank"
+  },
+  {
+   "at": "2026-12-14T09:07:35.074907+05:00",
+   "words": [
+    "burnham",
+    "call",
+    "g20",
+    "joins",
+    "out",
+    "putin",
+    "respect",
+    "russia",
+    "trump",
+    "uk's",
+    "ukraine",
+    "urges",
+    "via",
+    "vows"
+   ],
+   "headline": "Burnham will call out Putin if he joins G20 via video"
+  },
+  {
+   "at": "2026-12-14T09:08:03.855385+05:00",
+   "words": [
+    "2026",
+    "another",
+    "beats",
+    "breaking",
+    "championship",
+    "chess",
+    "crown",
+    "defeat",
+    "final",
+    "gukesh",
+    "javokhir",
+    "liberation",
+    "losing",
+    "record",
+    "sindarov",
+    "strange",
+    "uzbekistan",
+    "wasn't",
+    "world"
+   ],
+   "headline": "The strange liberation of D Gukesh: Why losing his world chess crown wasn't just another defeat"
+  },
+  {
+   "at": "2026-12-14T09:08:04.896699+05:00",
+   "words": [
+    "ambassador",
+    "declines",
+    "floats",
+    "ivanka",
+    "next",
+    "she",
+    "trump"
+   ],
+   "headline": "Trump floats Ivanka as next UN ambassador, she declines"
+  },
+  {
+   "at": "2026-12-14T09:08:06.001293+05:00",
+   "words": [
+    "arrives",
+    "delegation",
+    "g2o",
+    "khaled",
+    "lead",
+    "miami",
+    "sheikh",
+    "summit",
+    "uae"
+   ],
+   "headline": "Sheikh Khaled arrives in Miami to lead UAE delegation at G2O summit"
+  },
+  {
+   "at": "2026-12-14T09:08:07.763257+05:00",
+   "words": [
+    "albanese",
+    "australia",
+    "calls",
+    "cyberattacks",
+    "escalate",
+    "human",
+    "oversight"
+   ],
+   "headline": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate"
+  },
+  {
+   "at": "2026-12-14T09:08:45.949062+05:00",
+   "words": [
+    "air",
+    "base",
+    "center",
+    "communications",
+    "destroyed",
+    "drone",
+    "iran",
+    "kuwaiti"
+   ],
+   "headline": "Iran says it destroyed US drone communications center at Kuwaiti air base"
+  },
+  {
+   "at": "2026-12-14T09:09:31.301163+05:00",
+   "words": [
+    "china",
+    "china's",
+    "diversification",
+    "eu's",
+    "excluding",
+    "mean",
+    "push",
+    "should",
+    "trade"
+   ],
+   "headline": "China's Xi says EU's trade diversification push should not mean excluding China"
+  },
+  {
+   "at": "2026-12-14T09:09:31.994081+05:00",
+   "words": [
+    "america",
+    "americas",
+    "latin"
+   ],
+   "headline": "Americas News ‚ US & Latin America Reports"
   }
  ],
  "published": [
