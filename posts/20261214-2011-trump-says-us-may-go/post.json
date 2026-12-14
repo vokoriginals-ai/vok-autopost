@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "go offensive",
   "caption": "US President Donald Trump warns that the United States may go offensive against Iran and finish it all off.\n\nAccording to Anadolu and Firstpost, the remarks come amid reports that Iran shot down US drones.\n\nTrump also threatened to veto any defense spending bill that includes restrictions regarding a war with Iran, according to The Hill and Around Prague.\n\nHow will this escalation impact the region in the coming weeks?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Trump #Iran #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-14T20:12+05:00",
@@ -43,5 +43,23 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVFFOTjhIb2RKN0Jzb1FheEZHSVVyNjZMZHA4MHF1dzNlZFNqZHc1dTVhdmlIOUI2emo1YlBaTlM4UU9SZmJsenhsWWVIU1pleG95Q213SU40WnUxelBBYl9hQXFPN0ZwbUtfNmZSWGxmRkhDTUh1cTZHZTJ5NFZSaW50dy1ReUwyRTFPaUZSSEQ1WmNmd2poTzlHMzhmb3dP?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVFFOTjhIb2RKN0Jzb1FheEZHSVVyNjZMZHA4MHF1dzNlZFNqZHc1dTVhdmlIOUI2emo1YlBaTlM4UU9SZmJsenhsWWVIU1pleG95Q213SU40WnUxelBBYl9hQXFPN0ZwbUtfNmZSWGxmRkhDTUh1cTZHZTJ5NFZSaW50dy1ReUwyRTFPaUZSSEQ1WmNmd2poTzlHMzhmb3dP?oc=5"
   ],
-  "issue": 574
+  "issue": 574,
+  "decided_at": "2026-12-14T20:23+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187795866988633",
+      "post_id": "790959357430859_122187795890988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187795866988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938277145_122187795872988633_4823419883812329444_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEYtZub6ueebubnaeslGk8zDuV-W21d2z4O5X5bbV3bPmip0C2cfFWAVLfDun76V-a8XiABZFno0BffIBmH8HUj&_nc_ohc=fLVTDWX0My0Q7kNvwH4-p-C&_nc_oc=AdpdH0l1zsKwjW0wjw2C3Wsu3OfifmXIqa14OnjYG16-jndoofIop2C4WGVLaKzucBE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Ms0wAT1gWTmH9XJqhYp_YA&_nc_tpa=Q5bMBQKj0U_Dq2ac6uOQ2sBVTwt-BHJMgb6QcsQ4Im4aANVpcBIqPIFNeSAskJ-hjo2NLjdOtql5lhQHAQ&oh=00_AQWuqxmP6yBuOYdcji5Cu1jhogaR0oCcLbxXj6r988KosA&oe=6B25F37C"
+    },
+    "instagram": {
+      "media_id": "17893094529689724",
+      "permalink": "https://www.instagram.com/p/Dg7xJi_l4YE/"
+    },
+    "story": {
+      "media_id": "18093511883285455"
+    }
+  },
+  "published_at": "2026-12-14T20:23+05:00"
 }
