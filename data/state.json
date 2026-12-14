@@ -2,154 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T14:13:14.827255+05:00",
-   "words": [
-    "abduct",
-    "attack",
-    "central",
-    "gunmen",
-    "kidnap",
-    "kidnapped",
-    "kill",
-    "killed",
-    "kogi",
-    "least",
-    "nigeria",
-    "nigeria's",
-    "nigerian",
-    "north",
-    "police",
-    "raid",
-    "school",
-    "students",
-    "teacher"
-   ],
-   "headline": "Teacher killed, at least 25 students kidnapped in Nigeria school attack"
-  },
-  {
-   "at": "2026-12-10T14:14:33.659479+05:00",
-   "words": [
-    "action",
-    "arrested",
-    "fairford",
-    "four",
-    "further",
-    "incident",
-    "men",
-    "police",
-    "raf",
-    "released",
-    "taken"
-   ],
-   "headline": "UK police say no action will be taken against four men arrested near RAF Fairford"
-  },
-  {
-   "at": "2026-12-10T14:15:17.036386+05:00",
-   "words": [
-    "000",
-    "astronaut",
-    "beyond",
-    "blasts",
-    "dh15",
-    "experience",
-    "flight",
-    "khaimah",
-    "led",
-    "like",
-    "ras",
-    "space",
-    "train",
-    "training"
-   ],
-   "headline": "To Ras Al Khaimah and beyond: Train like an astronaut in new Dh15,000 space flight experience"
-  },
-  {
-   "at": "2026-12-10T14:15:17.922363+05:00",
-   "words": [
-    "agricultural",
-    "months",
-    "products",
-    "record",
-    "rural",
-    "sales",
-    "saudi"
-   ],
-   "headline": "Saudi rural agricultural products record more than $79.9m in sales in under 6 months"
-  },
-  {
-   "at": "2026-12-10T14:15:19.273217+05:00",
-   "words": [
-    "550",
-    "600",
-    "britain",
-    "companies",
-    "create",
-    "indian",
-    "invest",
-    "jobs",
-    "million"
-   ],
-   "headline": "UK says Indian companies will invest £550 million in Britain, create over 2,600 jobs"
-  },
-  {
-   "at": "2026-12-10T14:15:20.300476+05:00",
-   "words": [
-    "empathy",
-    "israel",
-    "stockholm",
-    "suicidal",
-    "syndrome",
-    "trap"
-   ],
-   "headline": "The Israel Trap: Stockholm Syndrome and Suicidal Empathy"
-  },
-  {
-   "at": "2026-12-10T14:15:21.569231+05:00",
-   "words": [
-    "care",
-    "cooper",
-    "health",
-    "maternity",
-    "priority",
-    "secretary",
-    "yvette"
-   ],
-   "headline": "Health Secretary Yvette Cooper says maternity care has to be a priority"
-  },
-  {
-   "at": "2026-12-10T14:15:22.490433+05:00",
-   "words": [
-    "camps",
-    "cultivation",
-    "devastate",
-    "floods",
-    "gaza",
-    "resumes",
-    "strawberry",
-    "winter"
-   ],
-   "headline": "Video. Gaza: Winter floods devastate camps as strawberry cultivation resumes"
-  },
-  {
-   "at": "2026-12-10T14:15:23.471198+05:00",
-   "words": [
-    "canadian",
-    "deadly",
-    "exercise",
-    "failed",
-    "fire",
-    "implement",
-    "inquiry",
-    "military",
-    "recommendations",
-    "risks",
-    "safety",
-    "training",
-    "warned"
-   ],
-   "headline": "Canadian military inquiry warned of safety risks years before deadly fire: Report"
-  },
-  {
    "at": "2026-12-10T14:34:18.918036+05:00",
    "words": [
     "2027",
@@ -22907,6 +22759,134 @@
     "shiloh"
    ],
    "headline": "Angelina Jolie and Brad Pitt's daughter Shiloh Jolie makes her debut"
+  },
+  {
+   "at": "2026-12-14T14:17:29.749276+05:00",
+   "words": [
+    "chance",
+    "gone",
+    "israel",
+    "must",
+    "netanyahu",
+    "now",
+    "polarizing",
+    "reset"
+   ],
+   "headline": "With polarizing Netanyahu gone, Israel must now reset"
+  },
+  {
+   "at": "2026-12-14T14:17:51.672134+05:00",
+   "words": [
+    "2027",
+    "domestic",
+    "incentives",
+    "industry",
+    "plans",
+    "rkiye",
+    "support",
+    "tech"
+   ],
+   "headline": "Türkiye plans new incentives to support domestic tech industry in 2027"
+  },
+  {
+   "at": "2026-12-14T14:17:53.217328+05:00",
+   "words": [
+    "envoy",
+    "g20",
+    "meets",
+    "officials",
+    "russian",
+    "sidelines",
+    "summit"
+   ],
+   "headline": "Russian envoy says he meets US officials on sidelines of G20 summit"
+  },
+  {
+   "at": "2026-12-14T14:17:54.254206+05:00",
+   "words": [
+    "falls",
+    "fears",
+    "gold",
+    "hike",
+    "oil",
+    "prices",
+    "rate",
+    "rising",
+    "stoke"
+   ],
+   "headline": "Gold falls as rising oil prices stoke rate hike fears"
+  },
+  {
+   "at": "2026-12-14T14:18:58.419357+05:00",
+   "words": [
+    "australia",
+    "australians",
+    "compromised",
+    "cyberattack",
+    "data",
+    "million",
+    "post"
+   ],
+   "headline": "Data of over 5 million Australians compromised in cyberattack on Australia Post"
+  },
+  {
+   "at": "2026-12-14T14:20:08.761383+05:00",
+   "words": [
+    "affairs",
+    "attempt",
+    "chief",
+    "damaged",
+    "foreign",
+    "israel",
+    "mend",
+    "relations",
+    "soon",
+    "very",
+    "visit"
+   ],
+   "headline": "EU foreign affairs chief to visit Israel 'very soon' in attempt to mend damaged relations"
+  },
+  {
+   "at": "2026-12-14T14:20:28.624140+05:00",
+   "words": [
+    "arab",
+    "champions",
+    "designers",
+    "maxima",
+    "qatar",
+    "queen",
+    "state",
+    "visit"
+   ],
+   "headline": "Queen Maxima champions Arab designers during state visit to Qatar"
+  },
+  {
+   "at": "2026-12-14T14:20:30.885175+05:00",
+   "words": [
+    "attacked",
+    "cemeteries",
+    "dead",
+    "even",
+    "palestinian",
+    "safe",
+    "settlers"
+   ],
+   "headline": "Even the dead are not safe from settlers as Palestinian cemeteries attacked"
+  },
+  {
+   "at": "2026-12-14T14:21:52.170329+05:00",
+   "words": [
+    "lawyer",
+    "marriage",
+    "murder",
+    "old",
+    "outrage",
+    "proposal",
+    "rejecting",
+    "sparks",
+    "syria"
+   ],
+   "headline": "Syria: Murder of 23-year-old lawyer after rejecting marriage proposal sparks outrage"
   }
  ],
  "published": [
