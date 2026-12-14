@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "October 7 probe",
   "caption": "Families of the bereaved and former hostages are speaking out after a major government decision. 🙌\n\nAccording to the Times of Israel, bereaved families and former hostages have expressed deep relief as an official October 7 probe is set to be approved.\n\nParticipants described the upcoming investigation as the moment they have been waiting for since the tragic events occurred.\n\nWhat kind of accountability do you think this investigation should bring to light? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Israel #October7 #MiddleEastNews\n\n📸 יעקב / Wikimedia Commons (CC0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T13:54+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 568,
   "decided_at": "2026-12-14T14:11+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187782150988633",
+      "post_id": "790959357430859_122187782174988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187782150988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938150277_122187782156988633_7108018955888969717_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHE69pjUAIEy-QWAjr4CBEMviT_SF3ussu-JP9IXe6yyzZdJ1GmsQas2uJJNrdZ51srEjbb3x10pcjvITN20aPr&_nc_ohc=sPI8VKO6wfQQ7kNvwGG1XMk&_nc_oc=Adp16-Jvjju0j6QKhZ4KINu5yHL-eGyIVxtfiNamCA2xlRIjyzrOu8VyhwSTDhMg6Rc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=WGqsCTa7i0OBV9FURHBAhg&_nc_tpa=Q5bMBQI6BSNTSfbNPMDlpJWMt6ajuOPPUcSX7NPJLafAwByn9EQlyVML7uftysnSZMRWDXUK01eukEBuGg&oh=00_AQUAYiWC8nA06m6HVSQfIj7vp3PD5Z8PS2gWCl_1llIlGg&oe=6B25A250"
+    },
+    "instagram": {
+      "media_id": "18142215097652636",
+      "permalink": "https://www.instagram.com/p/Dg7ckv3FxmP/"
+    },
+    "story": {
+      "media_id": "18042388481893481"
+    }
+  },
+  "published_at": "2026-12-14T17:24+05:00"
 }
