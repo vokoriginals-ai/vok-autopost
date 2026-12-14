@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "not guilty",
   "caption": "A teenager has pleaded not guilty to m*rder over a subway attack in New York. 🚇\n\nAccording to the BBC, 17 year old Naizaya Gaddist will face trial at the Brooklyn Criminal Court after a judge ruled the case will not be moved to family court.\n\nThe attack on 42 year old restaurant chef Liang Jie Cai occurred last month as he was heading home from work, leading to his de@th in hospital days later from brain injuries.\n\nProsecutors stated that Gaddist was at the centre of the attack and smashed Liang to the ground, while a 13 year old has also been charged with m*rder in connection to the case.\n\nWhat justice should be served in youth violent crime cases? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #NewYork #SubwayAttack #CrimeNews\n\n📸 Alex Lozupone / Wikimedia Commons (CC BY 4.0)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T23:41+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 576
+  "issue": 576,
+  "decided_at": "2026-12-15T00:02+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
