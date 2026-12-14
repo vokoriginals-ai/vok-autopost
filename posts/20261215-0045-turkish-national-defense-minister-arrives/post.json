@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "official diplomatic visit",
   "caption": "A major diplomatic visit is underway in the region. 🇹🇷\n\nAccording to Anadolu Agency, the Turkish national defense minister has arrived in Egypt for an official visit.\n\nThis high level trip marks a significant step in diplomatic relations between the two countries.\n\nFurther details on the official meetings and agenda are expected to be released soon.\n\nWhat do you think this visit means for regional stability? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Turkey #Egypt #Diplomacy",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T00:45+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 580,
   "decided_at": "2026-12-15T01:03+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187830204988633",
+      "post_id": "790959357430859_122187830228988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187830204988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938735501_122187830210988633_214442783798984910_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFEDBRx29z1Ni1aAKNK1RGc_ygwV0OxJbD_KDBXQ7ElsEn0LYTEBDf9hC-qWFgGUjocsQAjZgvlQBCn2dbFzb8S&_nc_ohc=DtmWWe3KD2kQ7kNvwGpPIQd&_nc_oc=AdpP921Ry495AT5RCTXdhBiRGSk2zRqnDLzBuQE-EzpsQy9LkOMGEjzz96acVrZ2RR0&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=-Rt_w-fEtF2X5wpBlIKNLQ&_nc_tpa=Q5bMBQKTJZgHar8CjWJud3HxoCcffqwxjJOjvDl8lxDBtF7fqdhkay6_rnXhHr6E4Yl_7144EsiAyRbj8w&oh=00_AQXn56sbSVtMq2fwiOt5X-VNHldgOuwbRCR2BTFeQwZWhQ&oe=6B2633CE"
+    },
+    "instagram": {
+      "media_id": "18110151083148169",
+      "permalink": "https://www.instagram.com/p/Dg8dyI9l0F-/"
+    },
+    "story": {
+      "media_id": "18082399073753524"
+    }
+  },
+  "published_at": "2026-12-15T02:53+05:00"
 }
