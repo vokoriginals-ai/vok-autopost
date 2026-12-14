@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T06:59:33.870088+05:00",
-   "words": [
-    "drop",
-    "expected",
-    "exports",
-    "fall",
-    "forecasts",
-    "german",
-    "market",
-    "missing",
-    "october"
-   ],
-   "headline": "German exports fall more than expected in October"
-  },
-  {
-   "at": "2026-12-10T06:59:34.825121+05:00",
-   "words": [
-    "ablaze",
-    "homes",
-    "israel",
-    "lebanon",
-    "sets",
-    "shells",
-    "southern",
-    "towns"
-   ],
-   "headline": "Israel shells 4 towns, sets homes ablaze in southern Lebanon"
-  },
-  {
-   "at": "2026-12-10T06:59:35.967067+05:00",
-   "words": [
-    "attacks",
-    "hit",
-    "least",
-    "offline",
-    "portals",
-    "source",
-    "states",
-    "systems",
-    "take",
-    "unemployment"
-   ],
-   "headline": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says"
-  },
-  {
-   "at": "2026-12-10T06:59:37.625551+05:00",
-   "words": [
-    "andean",
-    "cases",
-    "countries",
-    "dengue",
-    "including",
-    "increase",
-    "percent",
-    "peru"
-   ],
-   "headline": "Cases of dengue increase by 40 percent in Andean countries, including Peru"
-  },
-  {
-   "at": "2026-12-10T06:59:38.339204+05:00",
-   "words": [
-    "15th",
-    "american",
-    "became",
-    "century",
-    "choir",
-    "favourite",
-    "song",
-    "telugu"
-   ],
-   "headline": "How a 15th-century Telugu song became an American choir favourite"
-  },
-  {
-   "at": "2026-12-10T06:59:39.283496+05:00",
-   "words": [
-    "centcom",
-    "chief",
-    "iran",
-    "more",
-    "nyt",
-    "planning",
-    "required",
-    "rigorous",
-    "war",
-    "warned"
-   ],
-   "headline": "Days before war with Iran, CENTCOM chief warned 'more rigorous planning' was required -- NYT"
-  },
-  {
    "at": "2026-12-10T07:20:37.937527+05:00",
    "words": [
     "australia",
@@ -24942,7 +24853,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:52D_ADA_BDE_Supports_LANDEURO_2026_(10139291).jpg"
   }
  ],
- "drip_until": "2026-12-14T07:14:37.118354+05:00",
+ "drip_until": "2026-12-14T07:20:34.831845+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
