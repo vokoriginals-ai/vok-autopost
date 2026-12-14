@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "lowest point",
   "caption": "UK defence capabilities will soon hit their lowest point according to the head of the armed forces.\n\nAir Chief Marshall Sir Richard Knighton warned there will be gaps as old equipment is retired before replacements are ready to be deployed. He also stated that Russia is highly likely to soon step up its hybrid warfare campaign against Europe.\n\nAccording to a declassified intelligence assessment, hybrid attacks are expected to intensify. The UK government previously stated Russia carried out a cyber attack on the British energy sector in June, a claim the Kremlin denied.\n\nSir Richard noted that cooperation has deepened between Moscow and other adversaries like Iran, China and North Korea since the full scale invasion of Ukraine.\n\nHow should European nations best prepare for rising security threats from Russia? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UKDefence #RussiaThreat #MilitaryNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T00:45+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 579,
   "decided_at": "2026-12-15T01:03+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187834986988633",
+      "post_id": "790959357430859_122187835010988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187834986988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/961467790_122187834992988633_5812821893995236634_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE5pqnqz6Xwn_gBfADcuuMGkAoLx4XC9BSQCgvHhcL0FC3gQvxWexhwkEs8Ox6cB3fF3yTRx9YvhPNlNz5s0FPt&_nc_ohc=NfxM6jHqQUAQ7kNvwGsIjeG&_nc_oc=AdrLYaeldi5wtSrqO6VEblDw8yYn2Lan92U5AgQO389q8yeXA1NDAvGn-VaTwQ-hsHE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=yhdAuDeCGKj8vXm8tsIQ4w&_nc_tpa=Q5bMBQIhs6qawXjYDv1wmJjLpyQw0zCLJ0klioeI3k0DyNzXk0TKu3OtbbmqeRd4bf909ynK-LsvI-VQ4w&oh=00_AQW8I_fKwu_2yfSYbXjMc4aqazLIUSLwUIxynQrLBm69Tg&oe=6B2644A7"
+    },
+    "instagram": {
+      "media_id": "18157834279559018",
+      "permalink": "https://www.instagram.com/p/Dg8l54-Fzix/"
+    },
+    "story": {
+      "media_id": "18139508599708397"
+    }
+  },
+  "published_at": "2026-12-15T04:04+05:00"
 }
