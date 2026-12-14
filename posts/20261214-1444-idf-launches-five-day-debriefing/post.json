@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "entire war",
   "caption": "The Israeli military is taking a hard look back at the conflict.\n\nAccording to the Times of Israel, the IDF has launched a five day debriefing into the entire war starting from after the October 7 onslaught.\n\nThe review aims to examine military operations and strategies used throughout the ongoing conflict.\n\nWhat lessons do you think military leaders will learn from this comprehensive review?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #IDF #Israel #MilitaryDebrief\n\n📸 Spc. Julian Padua / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T14:46+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 570,
   "decided_at": "2026-12-14T15:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187791942988633",
+      "post_id": "790959357430859_122187791972988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187791942988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/962316667_122187791948988633_911077392989511433_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFFk38TwCAUy_U6TZmjDjhfmmZBMS1I-DKaZkExLUj4Mg3OXFsPz_t56AyJKOOytqRxUsYeoKpYvnlH3a-CEpjo&_nc_ohc=EDZq44wCzT8Q7kNvwGrYyMn&_nc_oc=AdpXuB8T0cnNVjlN1DF0VRQhi7-9uJ4E5fipPH2vjFD99YatXksh7np4UJAScW0M53c&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=fFzF4-K5EeL97skFVm7IPQ&_nc_tpa=Q5bMBQKV5At19LLOPZomm0TszCpiaPaFAegsFjzQS-_VshSRWzKcvBK3b2Xs2vcYm6EgudjEuTRgRkJd8g&oh=00_AQW-9GyxGtKf0MdWlo8Fb09IpNHeZ_cq_t1lzmGL4fFtXg&oe=6B25D5F2"
+    },
+    "instagram": {
+      "media_id": "18658087027023782",
+      "permalink": "https://www.instagram.com/p/Dg7rdfdlxD0/"
+    },
+    "story": {
+      "media_id": "17939116305143163"
+    }
+  },
+  "published_at": "2026-12-14T19:34+05:00"
 }
