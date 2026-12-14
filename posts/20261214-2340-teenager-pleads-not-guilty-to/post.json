@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "not guilty",
   "caption": "A teenager has pleaded not guilty to m*rder over a subway attack in New York. 🚇\n\nAccording to the BBC, 17 year old Naizaya Gaddist will face trial at the Brooklyn Criminal Court after a judge ruled the case will not be moved to family court.\n\nThe attack on 42 year old restaurant chef Liang Jie Cai occurred last month as he was heading home from work, leading to his de@th in hospital days later from brain injuries.\n\nProsecutors stated that Gaddist was at the centre of the attack and smashed Liang to the ground, while a 13 year old has also been charged with m*rder in connection to the case.\n\nWhat justice should be served in youth violent crime cases? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #NewYork #SubwayAttack #CrimeNews\n\n📸 Alex Lozupone / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T23:41+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 576,
   "decided_at": "2026-12-15T00:02+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187819242988633",
+      "post_id": "790959357430859_122187819266988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187819242988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/929420837_122187819248988633_8967867033443568730_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF_ho3zNBfH2c2Vrljr5Pe7mi0MlBXHvfmaLQyUFce9-am_fVnz9A4OAOx1Dz7bBVg28CIMroPMALdXeeiZBy0z&_nc_ohc=M2jwzluYQTcQ7kNvwHiZtHb&_nc_oc=Adr6o-d18xa-cq8g5BSD-eEjzsPgUreJwwzlu-5gXlWbtgEepTkRq3jP7zEf9ew01uo&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=m71pxJCBq6xsCxqyjF-eTA&_nc_tpa=Q5bMBQLkpXgju_Oo27BR3vw-7Nz_oLsxUgFZx35aW0jkmOZE-OwXBI3S5zwj85eYEOk23hi9Q6ga5tnJvQ&oh=00_AQWAXWChZb4OEaG6qiwKNtSlVaVkyf_xzIFHOY7slUfD2A&oe=6B2601C8"
+    },
+    "instagram": {
+      "media_id": "18086131910722710",
+      "permalink": "https://www.instagram.com/p/Dg8POJ6DbWE/"
+    },
+    "story": {
+      "media_id": "18145890202715521"
+    }
+  },
+  "published_at": "2026-12-15T00:46+05:00"
 }
