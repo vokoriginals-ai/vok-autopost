@@ -2,145 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T16:03:42.272878+05:00",
-   "words": [
-    "abu",
-    "arrakis",
-    "bitter",
-    "brooding",
-    "dhabi's",
-    "dune",
-    "end",
-    "farewell",
-    "finest",
-    "liwa",
-    "movie",
-    "part",
-    "reaches",
-    "review",
-    "scattered",
-    "sci",
-    "spectacle",
-    "spicy",
-    "star",
-    "three",
-    "villeneuve's"
-   ],
-   "headline": "Movie Review: In 'Dune: Part Three,' Villeneuve's sci-fi spectacle reaches a spicy but scattered end"
-  },
-  {
-   "at": "2026-12-10T16:03:43.088669+05:00",
-   "words": [
-    "000",
-    "airbus",
-    "aircraft",
-    "alert",
-    "engines",
-    "faulty",
-    "fire",
-    "firstpost",
-    "safety",
-    "shut",
-    "switches"
-   ],
-   "headline": "Airbus Safety Alert: Faulty Fire Switches Could Shut Down Engines on 13,000 Aircraft |Firstpost Live"
-  },
-  {
-   "at": "2026-12-10T16:03:44.077976+05:00",
-   "words": [
-    "attack",
-    "baidoa",
-    "casualty",
-    "claims",
-    "forces",
-    "involvement",
-    "market",
-    "refutes",
-    "rejects",
-    "somalia",
-    "turkish"
-   ],
-   "headline": "Somalia rejects casualty claims in Baidoa market attack, refutes involvement of Turkish forces"
-  },
-  {
-   "at": "2026-12-10T16:07:41.222585+05:00",
-   "words": [
-    "lunar",
-    "missions",
-    "moon",
-    "recreates",
-    "rehearse",
-    "rovers",
-    "surface",
-    "test",
-    "uae",
-    "virtually"
-   ],
-   "headline": "UAE recreates Moon’s surface virtually to test rovers and rehearse lunar missions"
-  },
-  {
-   "at": "2026-12-10T16:08:28.498664+05:00",
-   "words": [
-    "1888",
-    "2026",
-    "240",
-    "doors",
-    "drone",
-    "dubai's",
-    "fireworks",
-    "hatta",
-    "homes",
-    "light",
-    "shows",
-    "winter"
-   ],
-   "headline": "Dubai's Hatta Winter 2026: New Year fireworks, 240 light and drone shows and doors of homes from 1888"
-  },
-  {
-   "at": "2026-12-10T16:08:29.128919+05:00",
-   "words": [
-    "bank",
-    "banking",
-    "financial",
-    "future",
-    "hanwha",
-    "life",
-    "road",
-    "silk",
-    "vision"
-   ],
-   "headline": "From Bank 3.0 to a Financial Silk Road: Hanwha Life’s vision for the future of banking"
-  },
-  {
-   "at": "2026-12-10T16:08:29.822957+05:00",
-   "words": [
-    "adgm",
-    "approval",
-    "bank",
-    "branch",
-    "establish",
-    "pave",
-    "principle",
-    "receives",
-    "uae"
-   ],
-   "headline": "Pave Bank receives In-Principle approval to establish bank branch in UAE’s ADGM"
-  },
-  {
-   "at": "2026-12-10T16:08:31.343915+05:00",
-   "words": [
-    "award",
-    "dollar",
-    "fintech",
-    "regional",
-    "registered",
-    "stablecoin",
-    "uae",
-    "wins"
-   ],
-   "headline": "UAE’s first registered dollar stablecoin wins regional fintech award"
-  },
-  {
    "at": "2026-12-10T16:24:07.666999+05:00",
    "words": [
     "adx",
@@ -22635,6 +22496,120 @@
     "skirt"
    ],
    "headline": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions"
+  },
+  {
+   "at": "2026-12-14T16:05:43.772892+05:00",
+   "words": [
+    "gaza",
+    "idf",
+    "iran",
+    "lebanon",
+    "review",
+    "three",
+    "war"
+   ],
+   "headline": "IDF to review three years of war in Gaza, Lebanon, and Iran"
+  },
+  {
+   "at": "2026-12-14T16:05:47.341800+05:00",
+   "words": [
+    "ap's",
+    "photojournalists",
+    "photos",
+    "top"
+   ],
+   "headline": "The top photos of the day by AP's photojournalists"
+  },
+  {
+   "at": "2026-12-14T16:06:09.331573+05:00",
+   "words": [
+    "797",
+    "arabia",
+    "arrests",
+    "border",
+    "labour",
+    "residency",
+    "saudi",
+    "security",
+    "violators"
+   ],
+   "headline": "Saudi Arabia"
+  },
+  {
+   "at": "2026-12-14T16:10:07.435137+05:00",
+   "words": [
+    "awaited",
+    "government",
+    "inquest",
+    "israel's",
+    "launches",
+    "long",
+    "october"
+   ],
+   "headline": "Israel's new government launches long-awaited October 7 inquest"
+  },
+  {
+   "at": "2026-12-14T16:10:10.235435+05:00",
+   "words": [
+    "eisenkot",
+    "extreme",
+    "less",
+    "old",
+    "palestinian",
+    "policy",
+    "themes"
+   ],
+   "headline": "Less extreme on the old themes: Eisenkot’s Palestinian policy"
+  },
+  {
+   "at": "2026-12-14T16:10:11.268417+05:00",
+   "words": [
+    "claims",
+    "famous",
+    "hypothesis",
+    "including",
+    "major",
+    "maths",
+    "openai",
+    "problems",
+    "riemann",
+    "solve"
+   ],
+   "headline": "OpenAI claims to solve 12 major maths problems, including the famous Riemann hypothesis"
+  },
+  {
+   "at": "2026-12-14T16:10:12.224305+05:00",
+   "words": [
+    "builder",
+    "buyer",
+    "climb",
+    "defence",
+    "export",
+    "fold",
+    "global",
+    "india",
+    "leap"
+   ],
+   "headline": "From buyer to builder: India’s 56-fold defence export leap and the global climb ahead"
+  },
+  {
+   "at": "2026-12-14T16:10:13.689653+05:00",
+   "words": [
+    "catches",
+    "dubai",
+    "fire",
+    "indian",
+    "inju",
+    "missile",
+    "missing",
+    "oman",
+    "registered",
+    "reported",
+    "sailors",
+    "ship",
+    "strike"
+   ],
+   "headline": "Dubai-registered ship catches fire off Oman after reported missile strike, 2 Indian sailors missing, 3 inju..."
   }
  ],
  "published": [
