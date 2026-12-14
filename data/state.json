@@ -2,78 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T08:46:20.410052+05:00",
-   "words": [
-    "110",
-    "action",
-    "better",
-    "cent",
-    "emirati",
-    "fighter",
-    "hammadi",
-    "i'm",
-    "per",
-    "pfl",
-    "returns",
-    "zamzam"
-   ],
-   "headline": "Zamzam Al Hammadi: 'I'm 110 per cent better' as Emirati fighter returns to PFL action"
-  },
-  {
-   "at": "2026-12-10T08:46:21.404796+05:00",
-   "words": [
-    "baer",
-    "chief",
-    "double",
-    "down",
-    "good",
-    "gulf",
-    "julius",
-    "market",
-    "now",
-    "time"
-   ],
-   "headline": "Now is a good time to 'double down' on Gulf market, Julius Baer chief says"
-  },
-  {
-   "at": "2026-12-10T08:46:22.205741+05:00",
-   "words": [
-    "colder",
-    "death",
-    "gaza's",
-    "mounts",
-    "onset",
-    "toll",
-    "weather",
-    "winter"
-   ],
-   "headline": "Gaza's winter death toll mounts before onset of colder weather"
-  },
-  {
-   "at": "2026-12-10T08:46:23.241967+05:00",
-   "words": [
-    "2026",
-    "best",
-    "games",
-    "ps5"
-   ],
-   "headline": "The 10 best PS5 games of 2026"
-  },
-  {
-   "at": "2026-12-10T08:46:24.481409+05:00",
-   "words": [
-    "challenge",
-    "christmas",
-    "codebreakers",
-    "gchq's",
-    "puzzles",
-    "secret",
-    "set",
-    "solve"
-   ],
-   "headline": "GCHQ's Christmas challenge - solve the puzzles set by its secret codebreakers"
-  },
-  {
    "at": "2026-12-10T09:02:00.001229+05:00",
    "words": [
     "claims",
@@ -22906,7 +22834,6 @@
   }
  ],
  "published": [
-  "2026-12-10T08:51+05:00",
   "2026-12-10T09:24+05:00",
   "2026-12-10T12:36+05:00",
   "2026-12-10T12:57+05:00",
@@ -24918,7 +24845,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ukraine,_Krym,_Yalta_-_Anchorage_%E2%84%96_393_WMID2237010.jpg"
   }
  ],
- "drip_until": "2026-12-14T09:05:51.863144+05:00",
+ "drip_until": "2026-12-14T09:11:22.143606+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
