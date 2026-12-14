@@ -2,135 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T15:41:46.504765+05:00",
-   "words": [
-    "disease",
-    "eradicate",
-    "guinea",
-    "help",
-    "million",
-    "pledges",
-    "uae",
-    "worm"
-   ],
-   "headline": "UAE pledges $13 million to help eradicate Guinea worm disease"
-  },
-  {
-   "at": "2026-12-10T15:41:47.374785+05:00",
-   "words": [
-    "beijing",
-    "bill",
-    "chinese",
-    "countries",
-    "models",
-    "other",
-    "seeking",
-    "slams",
-    "suppress",
-    "track",
-    "users"
-   ],
-   "headline": "'Suppress other countries': Beijing slams US bill seeking to track users of Chinese AI models"
-  },
-  {
-   "at": "2026-12-10T15:41:48.799269+05:00",
-   "words": [
-    "250",
-    "billion",
-    "deepseek",
-    "eyes",
-    "february",
-    "filing",
-    "ipo",
-    "targets",
-    "valuation"
-   ],
-   "headline": "DeepSeek eyes $250 billion IPO valuation, targets February filing"
-  },
-  {
-   "at": "2026-12-10T15:41:50.584791+05:00",
-   "words": [
-    "bodies",
-    "crocodiles",
-    "drug",
-    "ecuadorean",
-    "fed",
-    "gang",
-    "officials"
-   ],
-   "headline": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials"
-  },
-  {
-   "at": "2026-12-10T15:42:29.923744+05:00",
-   "words": [
-    "across",
-    "android",
-    "apps",
-    "arrests",
-    "crackdown",
-    "cyber",
-    "fake",
-    "fraud",
-    "india",
-    "network",
-    "states",
-    "using"
-   ],
-   "headline": "India arrests 49 in crackdown on cyber fraud network using fake Android apps across 8 states"
-  },
-  {
-   "at": "2026-12-10T15:42:31.429132+05:00",
-   "words": [
-    "elephants",
-    "indian",
-    "join",
-    "loose",
-    "search",
-    "six",
-    "tiger"
-   ],
-   "headline": "Elephants join search for Indian tiger on the loose for six days"
-  },
-  {
-   "at": "2026-12-10T15:42:55.626333+05:00",
-   "words": [
-    "commits",
-    "debt",
-    "jumps",
-    "maker's",
-    "refinance",
-    "tencent",
-    "ubisoft",
-    "videogame"
-   ],
-   "headline": "Ubisoft jumps as Tencent commits to refinance videogame maker's debt"
-  },
-  {
-   "at": "2026-12-10T15:42:56.210450+05:00",
-   "words": [
-    "adjust",
-    "innocence",
-    "life",
-    "loss",
-    "saudis",
-    "shadow",
-    "war"
-   ],
-   "headline": "'Loss of innocence': Saudis adjust to life in the shadow of war"
-  },
-  {
-   "at": "2026-12-10T15:42:57.493842+05:00",
-   "words": [
-    "alleged",
-    "crocodiles",
-    "ecuador",
-    "found",
-    "gang",
-    "property"
-   ],
-   "headline": "Crocodiles found at alleged gang property in Ecuador"
-  },
-  {
    "at": "2026-12-10T16:03:42.272878+05:00",
    "words": [
     "abu",
@@ -22749,6 +22620,21 @@
     "trump"
    ],
    "headline": "Trump to host new Israeli PM in Florida next week"
+  },
+  {
+   "at": "2026-12-14T15:43:35.885285+05:00",
+   "words": [
+    "arms",
+    "boycotts",
+    "expand",
+    "factories",
+    "firms",
+    "israeli",
+    "overseas",
+    "sanctions",
+    "skirt"
+   ],
+   "headline": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions"
   }
  ],
  "published": [
