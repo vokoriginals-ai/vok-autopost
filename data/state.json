@@ -2,157 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T15:19:05.826915+05:00",
-   "words": [
-    "backs",
-    "caveats",
-    "closer",
-    "congress",
-    "deleted",
-    "drops",
-    "elements",
-    "israel",
-    "israeli",
-    "kept",
-    "merge",
-    "military",
-    "money",
-    "paper",
-    "plan",
-    "ties",
-    "trail"
-   ],
-   "headline": "Congress Kept the Israel Money and Deleted the Paper Trail"
-  },
-  {
-   "at": "2026-12-10T15:19:27.617953+05:00",
-   "words": [
-    "across",
-    "bloc",
-    "deal",
-    "europe",
-    "fast",
-    "military",
-    "movements",
-    "reaches",
-    "speed",
-    "strikes",
-    "track",
-    "troop"
-   ],
-   "headline": "EU reaches deal to fast-track military movements across Europe"
-  },
-  {
-   "at": "2026-12-10T15:19:28.562073+05:00",
-   "words": [
-    "athletes",
-    "betting",
-    "break",
-    "deals",
-    "embrace",
-    "laws",
-    "lucrative",
-    "pro",
-    "sports"
-   ],
-   "headline": "Pro sports embrace lucrative betting deals as athletes break laws"
-  },
-  {
-   "at": "2026-12-10T15:19:29.324749+05:00",
-   "words": [
-    "administration",
-    "axios",
-    "ban",
-    "bidding",
-    "canadian",
-    "companies",
-    "contracts",
-    "cybersecurity",
-    "engineers",
-    "federal",
-    "moves",
-    "protect",
-    "seeks",
-    "systems",
-    "trump"
-   ],
-   "headline": "Trump administration moves to ban Canadian companies from bidding on U.S. federal contracts"
-  },
-  {
-   "at": "2026-12-10T15:19:50.883904+05:00",
-   "words": [
-    "abbas",
-    "accidental",
-    "calls",
-    "check",
-    "following",
-    "hamas",
-    "hayya",
-    "health",
-    "injury",
-    "leader"
-   ],
-   "headline": "Hamas leader Al-Hayya calls Abbas to check on his health following accidental injury"
-  },
-  {
-   "at": "2026-12-10T15:19:51.998844+05:00",
-   "words": [
-    "beyond",
-    "career",
-    "choices",
-    "degrees",
-    "emerging",
-    "finance",
-    "gaming",
-    "sports",
-    "traditional"
-   ],
-   "headline": "Beyond traditional degrees: Why AI, finance, sports and gaming are emerging career choices"
-  },
-  {
-   "at": "2026-12-10T15:19:52.844066+05:00",
-   "words": [
-    "ancient",
-    "arabian",
-    "chemical",
-    "coated",
-    "sands",
-    "saudi",
-    "weapons",
-    "yield"
-   ],
-   "headline": "Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons"
-  },
-  {
-   "at": "2026-12-10T15:19:53.538853+05:00",
-   "words": [
-    "continues",
-    "falter",
-    "hoodoo",
-    "kathmandu",
-    "national",
-    "nepal",
-    "team",
-    "uae"
-   ],
-   "headline": "Nepal hoodoo continues for UAE as national team falter in Kathmandu"
-  },
-  {
-   "at": "2026-12-10T15:19:54.489651+05:00",
-   "words": [
-    "agencies",
-    "attacks",
-    "commercial",
-    "condemn",
-    "conditions",
-    "seafarers",
-    "vessels",
-    "warn",
-    "worsening"
-   ],
-   "headline": "UN agencies condemn attacks on commercial vessels, warn of worsening conditions for seafarers"
-  },
-  {
    "at": "2026-12-10T15:41:46.504765+05:00",
    "words": [
     "disease",
@@ -22839,6 +22688,17 @@
     "tonic"
    ],
    "headline": "Techie Tonic: Why business resilience matters amid rising cyber threats"
+  },
+  {
+   "at": "2026-12-14T15:21:21.825219+05:00",
+   "words": [
+    "accuses",
+    "cyberattack",
+    "energy",
+    "russia",
+    "sector"
+   ],
+   "headline": "UK accuses Russia of cyberattack on energy sector"
   }
  ],
  "published": [
@@ -24877,9 +24737,13 @@
   {
    "at": "2026-12-14T14:46:15.422955+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Allied_Spirit_X_190409-A-JS379-2010.jpg"
+  },
+  {
+   "at": "2026-12-14T15:21:26.302250+05:00",
+   "page": "library:andy-burnham.png"
   }
  ],
- "drip_until": "2026-12-14T15:19:59.782387+05:00",
+ "drip_until": "2026-12-14T15:36:59.666899+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
