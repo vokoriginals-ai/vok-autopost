@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "second deadliest",
   "caption": "Nigeria has been ranked as the second deadliest country for armed conflict in the world after Ukraine. \n\nAccording to a report by the Armed Conflict Location and Event Data project, more than 15,400 people were k!lled in Nigeria in the year leading up to November. Researchers estimate that someone was k!lled in conflict related violence every 34 minutes.\n\nThe rising violence has been driven by expanding jihadist activity, armed banditry and intercommunal clashes across different regions. Nearly half of the country population lives near areas affected by violence, raising serious concerns ahead of the upcoming presidential election.\n\nUS Secretary of State Marco Rubio revealed that Nigeria had asked the United States for help tackling armed groups, and Washington expressed willingness to provide support.\n\nWhat measures do you think can finally bring lasting peace to the region? \n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Nigeria #Conflict #GlobalNews\n\n📸 U.S. Army photo by Spc. Megan Herte / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T13:55+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 569,
   "decided_at": "2026-12-14T14:11+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187786758988633",
+      "post_id": "790959357430859_122187786782988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187786758988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/939068026_122187786764988633_116372871607539149_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE4q2hfuUNfP4d2bwYbrOmM8rbmWiK3MTjytuZaIrcxOEl7WsOtr7WUtAwYyycEXRSovubsU1BZFqTJU0E9ZQJX&_nc_ohc=emH95hESK68Q7kNvwFQKKeq&_nc_oc=Adq7zDq7XtLLQQJKFPMwuKC9RLKfT6hG2fRIf8dOgGG-X4_1jNfNOQ16UqhlFJh4kZ4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=ILVYJtwa5jw9YE0halrNqg&_nc_tpa=Q5bMBQIMsZva-K4F_q8Kw12CH0Xj7MzOsMtnFQi62meo06eTZvgFj6-0ZiS-L3dxlmj4OQrWd7ItcQPbNA&oh=00_AQWHGH6R0_zhH3eLukjDKtm1P64zNgFlSgtOG0RVoP0GPw&oe=6B25D917"
+    },
+    "instagram": {
+      "media_id": "18082850327770559",
+      "permalink": "https://www.instagram.com/p/Dg7j9F4l5Cy/"
+    },
+    "story": {
+      "media_id": "18122781940791426"
+    }
+  },
+  "published_at": "2026-12-14T18:28+05:00"
 }
