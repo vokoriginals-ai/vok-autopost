@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "cancel public media",
   "caption": "Germany is seeing a major political shift over public broadcasting 📺\n\nAccording to Anadolu Agency, the right wing AfD secured support from the left populist BSW in the eastern state of Saxony Anhalt for a motion to cancel key media state pacts.\n\nThomas Schulze, group leader of the Alliance for Social Justice and Economic Reason, stated that the move is necessary for long overdue reforms rather than dismantling public broadcasting completely.\n\nThe proposal would cancel the agreements at the end of 2029 and create a commission to prepare an orderly reorganization of public broadcasters.\n\nWhat do you think about mandatory broadcasting fees and public media funding? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Germany #Media #AfD",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T01:11+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjB1Yi1nY0MzWmRKY0NuWURHenJaTk1qSU16WF9uNGEtTHhLOUhPWVRBNEEtRmJKYjNxOThNeWpGUEdIbFU4NVB6UnJpTUFEVmVvUmxhY25Qc1ZiS1ZNS1FhYjhPd3NNQl82WXZFcS1QU1N3N1R1SG1RMi1lbThBOFg0MXY2TjJPUlNjeVdXcXJRbzVSRGEwWTR3TTIxTHVjVmxoUDdEdFNvX0IxNUFDWWl6WUI?oc=5"
   ],
-  "issue": 583
+  "issue": 583,
+  "decided_at": "2026-12-15T01:29+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
