@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T16:48:33.993798+05:00",
-   "words": [
-    "bank",
-    "central",
-    "continues",
-    "disinflation",
-    "keeps",
-    "policy",
-    "rate",
-    "turkish"
-   ],
-   "headline": "Turkish Central Bank keeps policy rate at 36% as disinflation continues"
-  },
-  {
    "at": "2026-12-10T17:33:17.721245+05:00",
    "words": [
     "16s",
@@ -24649,7 +24635,7 @@
    "page": "library:andy-burnham.png"
   }
  ],
- "drip_until": "2026-12-14T17:07:12.713477+05:00",
+ "drip_until": "2026-12-14T17:13:29.181338+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
