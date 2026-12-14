@@ -2,38 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T20:52:24.800835+05:00",
-   "words": [
-    "badly",
-    "centcom",
-    "chief",
-    "commander",
-    "extreme",
-    "fall",
-    "got",
-    "iran",
-    "israel",
-    "message",
-    "more",
-    "needed",
-    "note",
-    "nyt",
-    "planning",
-    "predicted",
-    "pushed",
-    "regime",
-    "required",
-    "rigorous",
-    "secret",
-    "shows",
-    "top",
-    "war",
-    "warned",
-    "wrong"
-   ],
-   "headline": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong"
-  },
-  {
    "at": "2026-12-10T20:53:16.123460+05:00",
    "words": [
     "backs",
@@ -23670,6 +23638,139 @@
     "wright"
    ],
    "headline": "A damaged Frank Lloyd Wright home to debut publicly after major restorations"
+  },
+  {
+   "at": "2026-12-14T20:52:01.372820+05:00",
+   "words": [
+    "commercial",
+    "earth",
+    "india",
+    "magnet",
+    "opens",
+    "plant",
+    "rare",
+    "scale"
+   ],
+   "headline": "India opens first commercial-scale rare earth magnet plant"
+  },
+  {
+   "at": "2026-12-14T20:52:06.662114+05:00",
+   "words": [
+    "challenges",
+    "commandments",
+    "court",
+    "laws",
+    "public",
+    "rebuffs",
+    "requiring",
+    "schools",
+    "states",
+    "supreme",
+    "ten"
+   ],
+   "headline": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools"
+  },
+  {
+   "at": "2026-12-14T20:52:09.371084+05:00",
+   "words": [
+    "authentication",
+    "brands",
+    "bypass",
+    "checks",
+    "email",
+    "fixes",
+    "flaw",
+    "hackers",
+    "impersonate",
+    "let",
+    "microsoft",
+    "softseal"
+   ],
+   "headline": "Microsoft fixes SoftSeal flaw that let hackers impersonate brands and bypass email authentication checks: R..."
+  },
+  {
+   "at": "2026-12-14T20:52:21.236648+05:00",
+   "words": [
+    "diplomat",
+    "g20",
+    "job",
+    "oppose",
+    "push",
+    "stance",
+    "top",
+    "uae"
+   ],
+   "headline": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20"
+  },
+  {
+   "at": "2026-12-14T20:52:22.268559+05:00",
+   "words": [
+    "county",
+    "death",
+    "decades",
+    "measles",
+    "ohio",
+    "wayne"
+   ],
+   "headline": "Ohio reports first measles death in decades, in Wayne County"
+  },
+  {
+   "at": "2026-12-14T20:52:23.189327+05:00",
+   "words": [
+    "2027",
+    "american",
+    "cut",
+    "early",
+    "nine",
+    "north",
+    "plants",
+    "production",
+    "stellantis"
+   ],
+   "headline": "Stellantis to cut production at nine North American plants in early 2027"
+  },
+  {
+   "at": "2026-12-14T20:52:24.559454+05:00",
+   "words": [
+    "cook",
+    "criminal",
+    "fed",
+    "hearing",
+    "house",
+    "investigation",
+    "there",
+    "white"
+   ],
+   "headline": "White House says there is no criminal investigation of the Fed’s Cook before hearing"
+  },
+  {
+   "at": "2026-12-14T20:52:25.957090+05:00",
+   "words": [
+    "2027",
+    "cut",
+    "india",
+    "lng",
+    "petronet",
+    "qatarenergy",
+    "supplies",
+    "third"
+   ],
+   "headline": "QatarEnergy to cut LNG supplies to India’s Petronet by a third in 2027"
+  },
+  {
+   "at": "2026-12-14T20:52:27.356781+05:00",
+   "words": [
+    "chief",
+    "deepening",
+    "departing",
+    "division",
+    "greatest",
+    "major",
+    "obstacle",
+    "peace",
+    "powers"
+   ],
+   "headline": "Departing UN chief to AP: Deepening division of major powers is the greatest obstacle to peace"
   }
  ],
  "published": [
@@ -25722,7 +25823,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Eli_Cohen_Trail_Station_7_Golan_Heights_Avney_Moreshet_190afb61.jpg"
   }
  ],
- "drip_until": "2026-12-14T21:03:11.242758+05:00",
+ "drip_until": "2026-12-14T21:09:40.049227+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
