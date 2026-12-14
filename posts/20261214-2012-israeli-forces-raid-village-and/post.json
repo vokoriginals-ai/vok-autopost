@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raid village",
   "caption": "Israeli forces have raided a village and searched homes inside southwestern Syria according to recent reports.\n\nAccording to Anadolu Ajansa and The National, Israeli forces and police carried out the raids in the area.\n\nFurther details about the operation and any potential casualties or arrests have not yet been fully detailed in the initial reports.\n\nWhat are the wider implications of these ongoing military actions in the region?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Israel #MiddleEast\n\n📸 Shlomo Rodad (שלמה רודד) / Wikimedia Commons (CC BY 2.5)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T20:13+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 575,
   "decided_at": "2026-12-14T20:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187807044988633",
+      "post_id": "790959357430859_122187807068988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187807044988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/929318565_122187807050988633_4133033638587862682_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE8kEdvB_YO_D9h_uA0gXGBUtJe3u93pVNS0l7e73elUzwIaflY-yAI5X_LHn4JrbHKE422k5v_KJazNGsvrjR7&_nc_ohc=7FyzQX7zTMQQ7kNvwEJFeKZ&_nc_oc=Adpa2yfcEt-Bw9fs7siB3MZbVpCKr9V9U9bVBpJitTuq_4AfHuG6xuuK1XjGsYXotdA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=pTl7mDUswEuoJKDY51T1zg&_nc_tpa=Q5bMBQJNxUcnDQU83JzLCmla5V915xYvgiTOCFYA6f7sQcwmu8arbwwzwCieNdl9xMffD5HRUr5GE6EfRw&oh=00_AQW59b_F5f6L10RaKOv5TS367dmfzpCkOBPdCksgkN_RcQ&oe=6B260918"
+    },
+    "instagram": {
+      "media_id": "18449233993181932",
+      "permalink": "https://www.instagram.com/p/Dg8ANVXjWBv/"
+    },
+    "story": {
+      "media_id": "18118456750859616"
+    }
+  },
+  "published_at": "2026-12-14T22:35+05:00"
 }
