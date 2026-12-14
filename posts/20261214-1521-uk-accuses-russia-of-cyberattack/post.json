@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "accuses Russia",
   "caption": "Britain just accused Moscow of launching a dangerous cyberattack against its energy infrastructure. 🚨\n\nThe Prime Minister's Office said the Russian Federal Security Service almost certainly carried out the offensive cyber operation in June. Officials noted that the attack had only a limited impact and did not threaten the actual energy supply.\n\nIn direct response to the incident, London announced sanctions against FSB Centre 16, a unit dedicated to electronic communications and technical penetration. The same Russian unit was previously linked by the UK and the European Union to a cyberattack on Poland's energy system in December 2025.\n\nPrime Minister Andy Burnham stated that state backed attacks on critical infrastructure will not be tolerated. He added that the Kremlin is willing to go to extreme lengths and Russian aggression does not stop at Ukraine's borders.\n\nHow should European nations respond to rising cyber warfare from Moscow? 👇\n\nFollow Vok for more stories like this.\n\nNote: Image enhanced using AI.\n#Vok #VokOriginals #UKRussia #CyberAttack #Sanctions\n\n📸 VOK",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T15:21+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
   ],
-  "issue": 571
+  "issue": 571,
+  "decided_at": "2026-12-14T15:36+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
