@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "official diplomatic visit",
   "caption": "A major diplomatic visit is underway in the region. 🇹🇷\n\nAccording to Anadolu Agency, the Turkish national defense minister has arrived in Egypt for an official visit.\n\nThis high level trip marks a significant step in diplomatic relations between the two countries.\n\nFurther details on the official meetings and agenda are expected to be released soon.\n\nWhat do you think this visit means for regional stability? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Turkey #Egypt #Diplomacy",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T00:45+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcDVpTmU0clJYX1pIamJnSVF0T0pMcnFWSUFvZTk3RkNLSUszR21pTFliQWE0dHEtRVR6Y3ptUnY2TVoxSmxoMnc3SHV5Q2J2bkI0TGlzX2lpNTgxODF3SUNrU2ZFVW95UVdNeGFubFBUb2dGdWxQLUZqRDRvX1VtOS1ReU5hd3M4d0FNNDhYTnRLc0MxN19UMUlvWEdyWjJqbHlON3RzSUxPQQ?oc=5"
   ],
-  "issue": 580
+  "issue": 580,
+  "decided_at": "2026-12-15T01:03+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

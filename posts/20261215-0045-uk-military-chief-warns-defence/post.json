@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "lowest point",
   "caption": "UK defence capabilities will soon hit their lowest point according to the head of the armed forces.\n\nAir Chief Marshall Sir Richard Knighton warned there will be gaps as old equipment is retired before replacements are ready to be deployed. He also stated that Russia is highly likely to soon step up its hybrid warfare campaign against Europe.\n\nAccording to a declassified intelligence assessment, hybrid attacks are expected to intensify. The UK government previously stated Russia carried out a cyber attack on the British energy sector in June, a claim the Kremlin denied.\n\nSir Richard noted that cooperation has deepened between Moscow and other adversaries like Iran, China and North Korea since the full scale invasion of Ukraine.\n\nHow should European nations best prepare for rising security threats from Russia? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UKDefence #RussiaThreat #MilitaryNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T00:45+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 579
+  "issue": 579,
+  "decided_at": "2026-12-15T01:03+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
