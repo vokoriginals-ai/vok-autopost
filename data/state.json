@@ -2,141 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T19:40:03.185860+05:00",
-   "words": [
-    "answering",
-    "asked",
-    "directly",
-    "don",
-    "end",
-    "ending",
-    "escalating",
-    "five",
-    "give",
-    "iran's",
-    "minutes",
-    "position",
-    "president",
-    "putin",
-    "refuses",
-    "responsible",
-    "sky",
-    "spoke",
-    "strength",
-    "tells",
-    "time",
-    "timeline",
-    "ukraine",
-    "vladimir",
-    "want",
-    "war",
-    "waste",
-    "without"
-   ],
-   "headline": "Putin refuses to give timeline for ending Ukraine war"
-  },
-  {
-   "at": "2026-12-10T19:40:04.262270+05:00",
-   "words": [
-    "2027",
-    "again",
-    "all",
-    "archie",
-    "championship",
-    "check",
-    "chess",
-    "contenders",
-    "darts",
-    "gukesh",
-    "irish",
-    "littler",
-    "luke",
-    "nailed",
-    "next",
-    "own",
-    "path",
-    "remaining",
-    "scenarios",
-    "self",
-    "sets",
-    "win",
-    "world"
-   ],
-   "headline": "World Darts Championship 2027: Who are the Irish contenders and is Luke Littler nailed on to win again?"
-  },
-  {
-   "at": "2026-12-10T19:40:05.842547+05:00",
-   "words": [
-    "2028",
-    "2034",
-    "budget",
-    "cannot",
-    "clash",
-    "government",
-    "january",
-    "negotiate",
-    "postpones",
-    "pushed",
-    "spain",
-    "talks",
-    "unable",
-    "until",
-    "without"
-   ],
-   "headline": "EU budget talks pushed to January after Spain says it cannot negotiate without a new government"
-  },
-  {
-   "at": "2026-12-10T19:40:07.384440+05:00",
-   "words": [
-    "asylum",
-    "deportation",
-    "eritrean",
-    "nationals",
-    "row",
-    "seeker",
-    "suspends",
-    "visas",
-    "visit"
-   ],
-   "headline": "UK suspends visit visas for Eritrean nationals over asylum seeker row"
-  },
-  {
-   "at": "2026-12-10T19:40:30.159980+05:00",
-   "words": [
-    "announces",
-    "centre",
-    "centres",
-    "changes",
-    "data",
-    "gives",
-    "law",
-    "major",
-    "oversee",
-    "powers",
-    "regulation",
-    "regulator",
-    "renames",
-    "tdra",
-    "telecoms",
-    "uae"
-   ],
-   "headline": "UAE renames telecoms regulator and gives it powers to oversee data centres"
-  },
-  {
-   "at": "2026-12-10T19:40:52.536391+05:00",
-   "words": [
-    "amodei",
-    "anthropic",
-    "ceo",
-    "dario",
-    "magazine",
-    "names",
-    "person",
-    "time"
-   ],
-   "headline": "TIME magazine names Anthropic CEO Dario Amodei as Person of the Year"
-  },
-  {
    "at": "2026-12-10T19:41:50.426434+05:00",
    "words": [
     "confirms",
@@ -23297,25 +23162,7 @@
    "headline": "India's inflation stays above tolerance band, backing RBI’s steep rate hike"
   },
   {
-   "at": "2026-12-14T19:25:47.202814+05:00",
-   "words": [
-    "disrupted",
-    "hit",
-    "instagram",
-    "issue",
-    "meta",
-    "other",
-    "outages",
-    "platforms",
-    "resolved",
-    "restored",
-    "service",
-    "whatsapp"
-   ],
-   "headline": "Meta says issue resolved after platforms WhatsApp and Instagram disrupted"
-  },
-  {
-   "at": "2026-12-14T19:27:35.159721+05:00",
+   "at": "2026-12-14T19:39:23.120146+05:00",
    "words": [
     "accuses",
     "attack",
@@ -23331,7 +23178,7 @@
    "headline": "Ben Gvir accuses Eisenkot of hiding recent Iranian attempts to attack Israel"
   },
   {
-   "at": "2026-12-14T19:28:29.885065+05:00",
+   "at": "2026-12-14T19:40:06.155523+05:00",
    "words": [
     "100m",
     "billion",
@@ -23350,7 +23197,7 @@
    "headline": "Donors pull $100M from billion-dollar charitable funds that froze Southern Poverty Law Center gifts"
   },
   {
-   "at": "2026-12-14T19:28:56.821218+05:00",
+   "at": "2026-12-14T19:40:07.411996+05:00",
    "words": [
     "2027",
     "according",
@@ -23364,7 +23211,7 @@
    "headline": "These are Americans’ top priorities for the government in 2027, according to a new AP-NORC poll"
   },
   {
-   "at": "2026-12-14T19:29:05.146177+05:00",
+   "at": "2026-12-14T19:40:08.992504+05:00",
    "words": [
     "activities",
     "africa",
@@ -23380,21 +23227,24 @@
    "headline": "24 young men die in South Africa’s initiation activities including botched circumcisions"
   },
   {
-   "at": "2026-12-14T19:33:00.988084+05:00",
+   "at": "2026-12-14T19:40:11.739156+05:00",
    "words": [
-    "briefing",
+    "bereaved",
     "commission",
-    "daily",
-    "dec",
-    "diplomacy",
-    "israel",
+    "establishment",
+    "gvili",
+    "inquiry",
+    "likud",
+    "mother",
     "oct",
-    "reboots"
+    "slams",
+    "state",
+    "talik"
    ],
-   "headline": "Live! Daily Briefing Dec. 14 – Israel reboots with new diplomacy, Oct. 7 commission"
+   "headline": "Talik Gvili, Likud MK and bereaved mother, slams establishment of Oct. 7 state commission of inquiry"
   },
   {
-   "at": "2026-12-14T19:33:24.450250+05:00",
+   "at": "2026-12-14T19:40:33.554758+05:00",
    "words": [
     "bbc",
     "demands",
@@ -23409,7 +23259,7 @@
    "headline": "UK MP demands BBC explain why it hosted Herzog after UN inquiry found he incited genocide"
   },
   {
-   "at": "2026-12-14T19:33:59.335783+05:00",
+   "at": "2026-12-14T19:40:55.254190+05:00",
    "words": [
     "busy",
     "futures",
@@ -23419,6 +23269,62 @@
     "wall"
    ],
    "headline": "US futures tick higher ahead of busy week for Wall Street"
+  },
+  {
+   "at": "2026-12-14T19:40:56.047551+05:00",
+   "words": [
+    "changed",
+    "conflict",
+    "era",
+    "ministers",
+    "name",
+    "netanyahu",
+    "request",
+    "revival",
+    "war"
+   ],
+   "headline": "Ministers said to request 'War of Revival,' the Netanyahu-era name for the conflict, be changed"
+  },
+  {
+   "at": "2026-12-14T19:40:56.941147+05:00",
+   "words": [
+    "australia's",
+    "corporate",
+    "credit",
+    "funds",
+    "private",
+    "proposes",
+    "regulator",
+    "rules",
+    "tougher"
+   ],
+   "headline": "Australia's corporate regulator proposes tougher rules for private credit funds"
+  },
+  {
+   "at": "2026-12-14T19:40:58.161816+05:00",
+   "words": [
+    "advanced",
+    "assessment",
+    "college",
+    "cyst",
+    "dubai",
+    "hospital",
+    "introduce",
+    "king",
+    "london",
+    "mena",
+    "pancreatic",
+    "tech"
+   ],
+   "headline": "King’s College Hospital London – Dubai first in MENA to introduce advanced tech for pancreatic cyst assessment"
+  },
+  {
+   "at": "2026-12-14T19:40:59.072491+05:00",
+   "words": [
+    "know",
+    "start"
+   ],
+   "headline": "What to know to start your day"
   }
  ],
  "published": [
