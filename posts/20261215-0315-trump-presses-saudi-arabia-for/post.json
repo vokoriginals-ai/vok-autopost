@@ -1,0 +1,48 @@
+{
+  "headline": "Trump presses Saudi Arabia for Israel normalisation while resisting help against Houthis",
+  "label": "NEWS",
+  "highlight": "Israel normalisation",
+  "caption": "Saudi Arabia faces mounting pressure from the US over regional normalisation and security. 🇸🇦\n\nAccording to Middle East Eye, Saudi Defence Minister Khalid bin Salman secured little support from US President Donald Trump to help stem Houthi attacks on the kingdom during a meeting in Miami.\n\nTrump reiterated his call for the Gulf state to join the Abraham Accords and publicly tied a potential twenty billion dollar nuclear reactor deal to Saudi Arabia establishing formal ties to Israel.\n\nDiplomats noted an ongoing misalignment between Riyadh and Washington, as Saudi Arabia maintains that normalisation is a non starter without irreversible steps toward a Palestinian state.\n\nDo you think Saudi Arabia should normalise ties with Israel without a Palestinian state? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SaudiArabia #Trump #Houthis",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-15T03:16+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "map:Saudi Arabia:20261215-0315-trump-presses-saudi-arabia-for",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Donald Trump",
+    "event": [
+      "Donald Trump",
+      "Riyadh skyline"
+    ],
+    "ideas": [
+      "white house exterior view",
+      "riyadh city street aerial",
+      "oil tanker at sea"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "Al-Monitor",
+    "Anadolu",
+    "Breakingthenews.net",
+    "Middle East Eye",
+    "Middle East Monitor",
+    "شفق نيوز"
+  ],
+  "source_links": [
+    "https://www.middleeasteye.net/news/disappointment-saudi-arabia-wants-help-against-houthis-trump-presses-israel-normalisation",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNam1Mam1QTDI0WkhkMEY3TjZFTGxNclEyQTlYdTdoNGtZTXpBdDV2UEZoS2tQb0pvcjVMSHpiRFlGV0I5UU5va2tXNGVVcTJVZ015VXRCUFBkMG5yblNaeTRTd2NoMDV3bk00WmNFd0N6SHNTU1RMQUNhMDFuZVgzbGN6NVVDcElTcm84OGFrZGtaZV8wdmFzZ3FlTUVYdktmMWp0dmpzTEZQYlc1c045S3BQQzhVN1Yx?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVptRXVOclJaM2g3Z2tTcDAweDJLU2NwNTdVWnNfX1VoREN1TVpKOUlpTDFpWXdRUHpfNG5zSWtaclFlbVdJYVQyZHFCZzItMFdoNUs3QzVySzA1azlvbTJiWUhTUDdQQS0tVVUxcXlNZHZTMHI5Smhjc092MjR2NHZwemQ3VVVVYzkyWU0yV2RqY2c?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzNCREIwOS1ZWDdXUm0zTG5jdWltdndjeW9tN2ZjU1JjZjhXZGZERkpyRHlkZjFIVEhNYzloNGZUeGl6a1UxM2lMTjV0LTB5V3VjWl8ySldsNHJnYlF0M2RvU2NVOHRlWW1Ma0VYUXdaWk1DbHliM0tGc1ItYS02RTlaNjhIUUdJUmlVWjhlS0hqY21iREFUM0x1TW5tSFBXcEF2VnNmYUtyMktCZkRV0gG0AUFVX3lxTE5Jd01CN2xwa2FSemFZWGhHOWVtTG9CYmJCeWlpWWszcExYMWVpcUlNS3RjUTBuNmtRZUNOZDFnNl94U3NVUE0xQ1VIVHh1aU4xMkZhVlkzZGF4c1lvWFdFWEZ4TnRmZ29OYzNxN1hBN01mb0ZQTUZmekxoYmVsS1NaVTJSdGdSUWpZNF9wXzAxQk11WmZPRmxaMGxISDJGelByZDNDYlpDaFBCWFl6SE05VVVPRA?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc19LQXcxU2lfc2xCSzNtWjlZaFVZRVE4X1lkYnRNeHdHa2lQZGFQZ3B5N0RjbExhc2czNEFoS2ZMank2UGpGUGlBVDIwNUFHcGxzcV9RN1FvZjFlUGo4dzlDTVl5c1cyeXVFaW1aTnE3QkxKTWtyTTI3R1FCcWhtMG00TnVmaUhOZDhoSVBTQnRXZjVQcm50TTdDbW5mckUyel9hZzJDQmVRWmxQTURuMXpn?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2JoZlpIWHRna1R3ME9XMV9xTXRtOHNsMHNFbzFkNElSQmthRFVfMF9iSEEyNkptNEd5eDZVYkZFbTF1eGRaRk5rUC0yUElRNkU0LThVU1loUG5KclNDZG5GODBRRE9hWDdYS21lMm12RGJWLWN4ZnJPcUtBWHZrV3d1UGxlSFF6UlVxQjFHOHhBemJoYUxBSHZB?oc=5"
+  ],
+  "issue": 586
+}
