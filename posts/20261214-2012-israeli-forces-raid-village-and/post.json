@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raid village",
   "caption": "Israeli forces have raided a village and searched homes inside southwestern Syria according to recent reports.\n\nAccording to Anadolu Ajansa and The National, Israeli forces and police carried out the raids in the area.\n\nFurther details about the operation and any potential casualties or arrests have not yet been fully detailed in the initial reports.\n\nWhat are the wider implications of these ongoing military actions in the region?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Syria #Israel #MiddleEast\n\n📸 Shlomo Rodad (שלמה רודד) / Wikimedia Commons (CC BY 2.5)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T20:13+05:00",
@@ -34,5 +34,7 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFpLQjF2MDE5RlRGdmo1U0J5VTdxTC1uTEFiMnJDV0todTNIRExUei02dGdiZGNRVDRvLVBwMlF0QjdBY3N4bmxFUWVJeHJEYkEwNkFCemlwU1dCeFhma25HbnEyWnZoZXhyM2h2UGdrSG5UUHlZY3pRZ0ZfOS1XS2U2LWJHbk5ITWtOU2VmNmM0MTdaNlNJZEFld3pNV3ZTYlFvZlZR?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2JBMUtzRl9aTWhFZlMxQW9QcTlEcWg4dlBPMkhNbnZaMHJuRElLZEstcGtpNTY3dXJSVENhS3VFb3c0R3FaWWRNX2ROVnNfZ1JmMG5jQnRWejhPbFpSVGtQclpxbXF1U3Niemw4YzJYcXhlY0Z1MVhuWjdTQVRBdUloQ0JMTEUyRkhtVnF3WQ?oc=5"
   ],
-  "issue": 575
+  "issue": 575,
+  "decided_at": "2026-12-14T20:29+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
