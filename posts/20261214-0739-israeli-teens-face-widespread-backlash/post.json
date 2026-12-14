@@ -1,0 +1,36 @@
+{
+  "headline": "Israeli teens face widespread backlash after spitting at a historic Armenian monastery in Jerusalem",
+  "label": "NEWS",
+  "highlight": "spitting at a historic",
+  "caption": "Video footage shows Israeli teenagers spitting at the historic St James Monastery in Jerusalem.\n\nAccording to Al Jazeera, the video captures two Israeli teenagers carrying out the act at the monastery.\n\nWhat are your thoughts on this incident? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Jerusalem #ArmenianMonastery #MiddleEast\n\n📸 Chris06 / Wikimedia Commons (CC BY-SA 4.0)",
+  "status": "pending",
+  "priority": 1,
+  "ai_image": false,
+  "created_at": "2026-12-14T07:39+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "Chris06 / Wikimedia Commons (CC BY-SA 4.0)",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:2019_Interior_of_the_Monastery_of_the_Cross_Jerusalem_(05).jpg",
+  "photo_sharpness": 470.8,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Jerusalem monastery",
+      "Old City Jerusalem"
+    ],
+    "ideas": [
+      "historic stone monastery gate",
+      "ancient Jerusalem alleyway",
+      "old stone church exterior"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss"
+  ],
+  "issue": 559
+}
