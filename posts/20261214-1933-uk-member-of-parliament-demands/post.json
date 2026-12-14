@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demands BBC explain",
   "caption": "A British politician has challenged the BBC over a recent broadcast guest. 📢\n\nAccording to Middle East Monitor, a UK Member of Parliament is demanding that the BBC explain why it hosted Isaac Herzog. The demand follows a United Nations inquiry finding that found he incited gen0cide.\n\nThe development has sparked renewed debate over media accountability and coverage of Middle East officials in British broadcasting.\n\nWhat are your thoughts on this UK political demand? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #BBC #UKPolitics #Gaza\n\n📸 Matt Brown / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-14T19:33+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 573,
   "decided_at": "2026-12-14T19:54+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187814604988633",
+      "post_id": "790959357430859_122187814628988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187814604988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/930527815_122187814610988633_6860014593456063289_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFfnSfPC5zEPaJt88nkLS7FOcMs1iftoac5wyzWJ-2hpxTpPMJjVXvx-yAZOgKGVoedpKiFC4UBR-VkbCMCrFed&_nc_ohc=Dwqtffu0R-gQ7kNvwEGcTQC&_nc_oc=Adq9A-lspwuQxwsnRKvm8VtdQ1e3rfzOxUyGVn6SXRnWV5dVWTS3eF5ZJg1aDQp5gps&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=GPKcd2DK0bqtELbSdyghUg&_nc_tpa=Q5bMBQKe9tmLp0drBy8k4jrkbWYtNbcz7O8egiMqFa99XE9opNQEhTckoI94r3ANuEyBIZmjEP7I0dqdQQ&oh=00_AQUr7c6-otMm4ZBoDEnfPph9mJgTqAQpphzXW7cwq4EXAw&oe=6B260211"
+    },
+    "instagram": {
+      "media_id": "17962156917272250",
+      "permalink": "https://www.instagram.com/p/Dg8H3zDjdp1/"
+    },
+    "story": {
+      "media_id": "17999303330844814"
+    }
+  },
+  "published_at": "2026-12-14T23:42+05:00"
 }
