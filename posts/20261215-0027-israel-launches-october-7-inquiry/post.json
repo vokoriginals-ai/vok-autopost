@@ -1,0 +1,37 @@
+{
+  "headline": "Israel launches October 7 inquiry investigating security failures and Benjamin Netanyahu actions",
+  "label": "NEWS",
+  "highlight": "October 7 inquiry",
+  "caption": "Israel has officially opened an inquiry into the October 7 attacks ⚖️\n\nIsrael new government has launched an official commission of inquiry into the failures surrounding the October 7 Hamas attack that started the war, according to reports from The New York Times and CNN.\n\nThe decision marks a major shift after three years of refusal under former prime minister Benjamin Netanyahu, whose own actions leading up to the ass@ult will be scrutinized as part of the probe.\n\nMajor international outlets including NPR and The Washington Post report that the commission will review government and security decisions, though specific details on witness hearings and final timelines are not yet confirmed.\n\nDo you think this inquiry will hold Israeli leadership accountable? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Israel #Netanyahu #MiddleEast",
+  "status": "hold",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-15T00:28+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "map:Israel:20261215-0027-israel-launches-october-7-inquiry",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Benjamin Netanyahu",
+    "event": [
+      "Knesset Jerusalem",
+      "Israeli government Jerusalem"
+    ],
+    "ideas": [
+      "government press room",
+      "courtroom gavel desk",
+      "parliament building exterior"
+    ]
+  },
+  "sources_named": [
+    "The New York Times"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHlPS2FSSUtjSGh0OF9keEhqMDVOQTdpT25rR25zNW01VzZfTDIzaURtMlh0SDB3N1M3VDl5Vi00MHFFSDVoWkZRVENHMUZ4Z0R5TXExUzhTX2JNaGZVQVVyQll3Z2RRQ0VNWE9vLThfcTN1eXYzbFNNLVhzUWd1cUQzOEFYQ0N5WkI5RFJMdk55WFVr?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHlPS2FSSUtjSGh0OF9keEhqMDVOQTdpT25rR25zNW01VzZfTDIzaURtMlh0SDB3N1M3VDl5Vi00MHFFSDVoWkZRVENHMUZ4Z0R5TXExUzhTX2JNaGZVQVVyQll3Z2RRQ0VNWE9vLThfcTN1eXYzbFNNLVhzUWd1cUQzOEFYQ0N5WkI5RFJMdk55WFVr?oc=5"
+  ],
+  "note": "held for review (no email); set status to approved to release"
+}
