@@ -197,14 +197,44 @@ def _gemini(prompt: str, models: list[str], budget_s: int = 180) -> dict:
     raise WriteError("Gemini is busy right now (all models refused).")
 
 
-def _article_text(story: dict) -> tuple[str, str] | None:
-    """Read the body of one real article about the story (direct outlet links only;
-    Google News links are redirects we can't follow cheaply)."""
-    import html as _html
-    for it in story["items"]:
-        link = it.get("link", "")
-        if not link or "news.google.com" in link:
+def _bing_links(title: str) -> list[tuple[str, str]]:
+    """Direct outlet links for a headline from Bing News RSS (free, no key). 15 Dec: many
+    stories only came as Google News links, so the writer saw just a headline and skipped
+    big news as 'too thin'."""
+    from urllib.parse import quote, urlparse, parse_qs, unquote
+    try:
+        rss = net.get(f"https://www.bing.com/news/search?q={quote(title[:150])}&format=rss&cc=us",
+                      timeout=15).decode("utf-8", "replace")
+    except Exception:
+        return []
+    out = []
+    for item in re.findall(r"<item>(.*?)</item>", rss, re.S)[:6]:
+        link = re.search(r"<link>(.*?)</link>", item, re.S)
+        src = re.search(r"<News:Source>(.*?)</News:Source>", item, re.S | re.I)
+        if not link:
             continue
+        url = link.group(1).replace("&amp;", "&")
+        q = parse_qs(urlparse(url).query)
+        if "url" in q:
+            url = unquote(q["url"][0])
+        if "bing.com" not in url:
+            out.append((src.group(1) if src else urlparse(url).netloc, url))
+    return out
+
+
+def _article_text(story: dict) -> tuple[str, str] | None:
+    """Read the body of one real article about the story: direct outlet links first, then
+    links found on Bing News for the headline (Google News links are redirects)."""
+    import html as _html
+    links = [(it.get("source", ""), it.get("link", "")) for it in story["items"]]
+    links = [l for l in links if l[1] and "news.google.com" not in l[1]][:4]
+
+    def _all():
+        yield from links
+        if story.get("items"):
+            yield from _bing_links(story["items"][0]["title"])[:4]
+    for src, link in _all():
+        it = {"source": src}
         try:
             raw = net.get(link, timeout=20).decode("utf-8", "replace")
         except Exception:
