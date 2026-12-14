@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "K!lls at Least 61",
   "caption": "A powerful earthquake has hit northwestern China, leaving dozens de@d and many more trapped in freezing weather. 🏔️\n\nAt least 61 people have d!ed and more than 100 others were injured after a magnitude 5.8 earthquake struck Gansu province, according to state media reports. Thousands of buildings and homes have been damaged or collapsed across the rural region.\n\nEmergency responders have been dispatched to the scene, but snowy weather and icy roads are complicating search and rescue operations. Chinese President Xi Jinping has called for all out search and rescue efforts to minimise casualties.\n\nDisaster relief teams are sending housing units, tents, stoves and clothes to help survivors withstand the subzero temperatures. Authorities in Gansu have allocated 20 million Chinese yuan for rescue and disaster relief efforts.\n\nHow should governments better prepare vulnerable regions for extreme weather disasters? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #China #Earthquake #Gansu",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-15T02:53+05:00",
@@ -39,5 +39,23 @@
     "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
     "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121"
   ],
-  "issue": 585
+  "issue": 585,
+  "decided_at": "2026-12-15T03:04+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187831146988633",
+      "post_id": "790959357430859_122187831170988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187831146988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/933502445_122187831152988633_2886150762062714912_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE62djsg23522DYdrAKnNU_WwVu3hg04N1bBW7eGDTg3SMFMrKnE5LV1B3hq3kW9Sj_qvifak5vrS5TastDfqx4&_nc_ohc=W0fqoKvXp6sQ7kNvwFsWcz3&_nc_oc=AdpG3St2wxy3hUuB4mXvCDT3gqIS_WJyZqrirLcj7pSSaqvPnajxdqFNbZhxaX3TtXM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=NvqtHdUGJoJc4Goea4Ldbg&_nc_tpa=Q5bMBQIa54XTI2Nl0hH6UQ4Z3mdAi-MyoAgMzEYOXN8S-TOwhAqxqW2yjU4zukSS-M2mfoD5utSbG5BtkQ&oh=00_AQWYQD5PGuEyYWPSSYSGYNBm1-U5-8e5CMI0cSqMWXGv_A&oe=6B2628B4"
+    },
+    "instagram": {
+      "media_id": "18402966193166114",
+      "permalink": "https://www.instagram.com/p/Dg8fBs6DtLN/"
+    },
+    "story": {
+      "media_id": "18082612721738981"
+    }
+  },
+  "published_at": "2026-12-15T03:04+05:00"
 }
