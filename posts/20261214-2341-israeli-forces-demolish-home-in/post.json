@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demolish home in Hebron",
   "caption": "Israeli forces have demolished a home in Hebron, leaving twenty Palestinians displaced according to Arab News.\n\nThe demolition adds to rising tensions and ongoing housing struggles in the area.\n\nLocal families face severe challenges following the sudden loss of their property.\n\nWhat are your thoughts on this situation? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Hebron #Palestine #WestBank\n\n📸 Middle East Minorities / Wikimedia Commons (CC BY 4.0)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T23:42+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 577,
   "decided_at": "2026-12-15T00:02+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187823856988633",
+      "post_id": "790959357430859_122187823880988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187823856988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938566945_122187823862988633_992874273703559514_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE91_PDNpGFU6NW7FhgbHjFB50M9yfxGlsHnQz3J_EaW8cNfvEeZUYjYmt1EET7N80Zhgg4nhc0dIECKiKyj-vZ&_nc_ohc=8GaHSJdie7gQ7kNvwGFhrsg&_nc_oc=AdrJUjKNXtbIJich4PcKMznydib9W9qQkwBJTHqzcOTcOJIINY6JKMX-tPlsKj7irUw&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=gk0LvjkyplMS_c8bEiVGNw&_nc_tpa=Q5bMBQJZGRM26wF-hqsafa6RXtLnF1cDIh-msGLrHroE8ydoRjAZR57gYfydz8hlfMUuGRT_Ahy64xv_nA&oh=00_AQUovSItmxfzeNnyBPxfefqn2TwSNdl2KRCzoADycsLqIg&oe=6B26198F"
+    },
+    "instagram": {
+      "media_id": "18450950149183862",
+      "permalink": "https://www.instagram.com/p/Dg8WhejF6xi/"
+    },
+    "story": {
+      "media_id": "18132681634633206"
+    }
+  },
+  "published_at": "2026-12-15T01:50+05:00"
 }
