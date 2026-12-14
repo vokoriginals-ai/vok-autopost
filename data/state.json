@@ -2,132 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T13:29:56.112236+05:00",
-   "words": [
-    "2026",
-    "brief",
-    "cartoon",
-    "daily",
-    "december",
-    "iran"
-   ],
-   "headline": "Daily News Brief | December 10"
-  },
-  {
-   "at": "2026-12-10T13:29:57.246127+05:00",
-   "words": [
-    "access",
-    "better",
-    "business",
-    "dialogue",
-    "economic",
-    "india",
-    "market",
-    "opportunities",
-    "sitharaman",
-    "unlock"
-   ],
-   "headline": "India-UK economic dialogue: Sitharaman says better market access will unlock new business opportunities"
-  },
-  {
-   "at": "2026-12-10T13:30:20.041704+05:00",
-   "words": [
-    "case",
-    "hadi",
-    "matar",
-    "rushdie",
-    "salman",
-    "sentenced",
-    "stabbed",
-    "terrorism",
-    "today"
-   ],
-   "headline": "Hadi Matar who stabbed Salman Rushdie to be sentenced today in terrorism case"
-  },
-  {
-   "at": "2026-12-10T13:30:39.402772+05:00",
-   "words": [
-    "2027",
-    "hill",
-    "jackson",
-    "janet",
-    "jean",
-    "lauryn",
-    "nights",
-    "perform",
-    "saadiyat",
-    "wyclef"
-   ],
-   "headline": "Janet Jackson, Lauryn Hill and Wyclef Jean to perform at Saadiyat Nights 2027"
-  },
-  {
-   "at": "2026-12-10T13:30:40.140552+05:00",
-   "words": [
-    "battle",
-    "europe",
-    "future",
-    "palestine",
-    "political",
-    "setback",
-    "spanish"
-   ],
-   "headline": "The Spanish setback: Palestine and the battle for Europe’s political future"
-  },
-  {
-   "at": "2026-12-10T13:30:40.969750+05:00",
-   "words": [
-    "beer",
-    "blogs",
-    "chicken",
-    "nuggets",
-    "sandwiches"
-   ],
-   "headline": "The Blogs: Beer, Sandwiches and Chicken Nuggets"
-  },
-  {
-   "at": "2026-12-10T13:30:42.186721+05:00",
-   "words": [
-    "annual",
-    "conference",
-    "end",
-    "hold",
-    "putin",
-    "set"
-   ],
-   "headline": "Putin is set to hold his annual year-end news conference"
-  },
-  {
-   "at": "2026-12-10T13:30:43.309142+05:00",
-   "words": [
-    "actor's",
-    "every",
-    "he's",
-    "job",
-    "laughs",
-    "memes",
-    "pattinson",
-    "robert",
-    "supposed",
-    "taking",
-    "what"
-   ],
-   "headline": "Robert Pattinson laughs off memes that he's taking every actor's job: 'What am I supposed to do, say no?'"
-  },
-  {
-   "at": "2026-12-10T13:30:44.200216+05:00",
-   "words": [
-    "cancers",
-    "care",
-    "collaborative",
-    "needed",
-    "ordinated",
-    "patients",
-    "rare",
-    "suffering"
-   ],
-   "headline": "Co-ordinated, collaborative care is needed for patients suffering from rare cancers"
-  },
-  {
    "at": "2026-12-10T13:51:31.608521+05:00",
    "words": [
     "amoc",
@@ -22945,6 +22819,74 @@
     "taiz"
    ],
    "headline": "GCC denounces Houthi assaults in Taiz amid escalating humanitarian crisis"
+  },
+  {
+   "at": "2026-12-14T13:29:26.648919+05:00",
+   "words": [
+    "face",
+    "farmers",
+    "next",
+    "perfect",
+    "storm",
+    "ukraine's"
+   ],
+   "headline": "Ukraine's farmers face 'perfect storm' for next year"
+  },
+  {
+   "at": "2026-12-14T13:29:27.783108+05:00",
+   "words": [
+    "again",
+    "bank",
+    "england",
+    "inflation",
+    "iran",
+    "raise",
+    "rates",
+    "risks",
+    "set",
+    "tackle",
+    "war"
+   ],
+   "headline": "Bank of England set to raise rates again to tackle Iran war inflation risks"
+  },
+  {
+   "at": "2026-12-14T13:31:13.410208+05:00",
+   "words": [
+    "accelerate",
+    "congress",
+    "microsoft",
+    "president",
+    "regulation",
+    "urges"
+   ],
+   "headline": "Microsoft’s president urges US Congress to accelerate AI regulation"
+  },
+  {
+   "at": "2026-12-14T13:31:14.603501+05:00",
+   "words": [
+    "anti",
+    "hatred",
+    "made",
+    "muslim",
+    "respectable"
+   ],
+   "headline": "How anti-Muslim hatred was made respectable in the US"
+  },
+  {
+   "at": "2026-12-14T13:31:16.194334+05:00",
+   "words": [
+    "businesses",
+    "china",
+    "competitive",
+    "edge",
+    "gain",
+    "global",
+    "poured",
+    "six",
+    "study",
+    "trillion"
+   ],
+   "headline": "China poured up to $5 trillion into businesses in six years to gain global competitive edge: Study"
   }
  ],
  "published": [
@@ -24967,6 +24909,10 @@
   {
    "at": "2026-12-14T13:29:23.202960+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Old_City_of_Taiz.jpg"
+  },
+  {
+   "at": "2026-12-14T13:31:32.402808+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:CR200J3-J-9101@BJI_(20261127103700).jpg"
   }
  ],
  "drip_until": "2026-12-14T13:43:44.714283+05:00",
