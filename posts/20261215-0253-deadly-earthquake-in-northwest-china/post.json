@@ -1,0 +1,43 @@
+{
+  "headline": "Deadly Earthquake in Northwest China K!lls at Least 61 People and Destroys Thousands of Homes",
+  "label": "NEWS",
+  "highlight": "K!lls at Least 61",
+  "caption": "A powerful earthquake has hit northwestern China, leaving dozens de@d and many more trapped in freezing weather. 🏔️\n\nAt least 61 people have d!ed and more than 100 others were injured after a magnitude 5.8 earthquake struck Gansu province, according to state media reports. Thousands of buildings and homes have been damaged or collapsed across the rural region.\n\nEmergency responders have been dispatched to the scene, but snowy weather and icy roads are complicating search and rescue operations. Chinese President Xi Jinping has called for all out search and rescue efforts to minimise casualties.\n\nDisaster relief teams are sending housing units, tents, stoves and clothes to help survivors withstand the subzero temperatures. Authorities in Gansu have allocated 20 million Chinese yuan for rescue and disaster relief efforts.\n\nHow should governments better prepare vulnerable regions for extreme weather disasters? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #China #Earthquake #Gansu",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-15T02:53+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "map:People's Republic of China:20261215-0253-deadly-earthquake-in-northwest-china",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "collapsed building earthquake China",
+      "earthquake rescue Gansu"
+    ],
+    "ideas": [
+      "earthquake rescue workers in snow",
+      "collapsed rural brick houses",
+      "emergency tents after disaster"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "BBC",
+    "Dawn",
+    "Reuters"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+    "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121"
+  ],
+  "issue": 585
+}
