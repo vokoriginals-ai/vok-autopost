@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T16:24:07.666999+05:00",
-   "words": [
-    "adx",
-    "analyses",
-    "dfm",
-    "financial",
-    "index",
-    "investors",
-    "launches",
-    "market",
-    "markets",
-    "stock",
-    "uae",
-    "unified"
-   ],
-   "headline": "UAE Financial Markets - Stock Market News and Analyses"
-  },
-  {
-   "at": "2026-12-10T16:24:08.901954+05:00",
-   "words": [
-    "empire",
-    "fetch",
-    "france",
-    "millions",
-    "must",
-    "napoleon",
-    "napoleon's",
-    "now",
-    "outlived",
-    "stay",
-    "sword"
-   ],
-   "headline": "Napoleon's sword outlived his empire. Now it could fetch millions"
-  },
-  {
-   "at": "2026-12-10T16:24:09.966294+05:00",
-   "words": [
-    "industrial",
-    "mining",
-    "output",
-    "production",
-    "rebounds",
-    "rises",
-    "saudi"
-   ],
-   "headline": "Saudi industrial production rises 2.1% as mining output rebounds"
-  },
-  {
-   "at": "2026-12-10T16:24:12.048729+05:00",
-   "words": [
-    "arab",
-    "became",
-    "future",
-    "own",
-    "spectator",
-    "world"
-   ],
-   "headline": "How the Arab world became a spectator in its own future"
-  },
-  {
-   "at": "2026-12-10T16:24:14.880136+05:00",
-   "words": [
-    "angry",
-    "embarrassed",
-    "him",
-    "hoax",
-    "left",
-    "life",
-    "real",
-    "show",
-    "subject",
-    "truman"
-   ],
-   "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed"
-  },
-  {
-   "at": "2026-12-10T16:24:53.008771+05:00",
-   "words": [
-    "belgravia",
-    "derelict",
-    "eaton",
-    "financier",
-    "property",
-    "rebate",
-    "square",
-    "tax",
-    "wins"
-   ],
-   "headline": "Financier wins £1.7m tax rebate on derelict property in Belgravia’s Eaton Square"
-  },
-  {
-   "at": "2026-12-10T16:24:53.824729+05:00",
-   "words": [
-    "figures",
-    "flu",
-    "high",
-    "hospital",
-    "nhs",
-    "patients",
-    "record",
-    "show",
-    "time"
-   ],
-   "headline": "NHS figures show record high flu patients in hospital for this time of year"
-  },
-  {
-   "at": "2026-12-10T16:24:54.791730+05:00",
-   "words": [
-    "investigative",
-    "journalist",
-    "months",
-    "prison",
-    "russian",
-    "sentenced"
-   ],
-   "headline": "Russian investigative journalist sentenced to 5 years and 10 months in prison"
-  },
-  {
-   "at": "2026-12-10T16:24:55.608534+05:00",
-   "words": [
-    "confirms",
-    "court",
-    "data",
-    "dispute",
-    "fight",
-    "loses",
-    "meta",
-    "power",
-    "regulatory"
-   ],
-   "headline": "Meta loses fight in EU data dispute, court confirms EU regulatory power"
-  },
-  {
    "at": "2026-12-10T16:46:22.614728+05:00",
    "words": [
     "among",
@@ -22610,10 +22477,144 @@
     "strike"
    ],
    "headline": "Dubai-registered ship catches fire off Oman after reported missile strike, 2 Indian sailors missing, 3 inju..."
+  },
+  {
+   "at": "2026-12-14T16:26:54.522468+05:00",
+   "words": [
+    "artificial",
+    "best",
+    "discuss",
+    "experts",
+    "friend",
+    "future",
+    "innovation",
+    "intelligence",
+    "regulation"
+   ],
+   "headline": "Artificial intelligence"
+  },
+  {
+   "at": "2026-12-14T16:26:55.479771+05:00",
+   "words": [
+    "accountability",
+    "ago",
+    "communities",
+    "families",
+    "hail",
+    "inquiry",
+    "long",
+    "oct",
+    "should",
+    "southern",
+    "step",
+    "taken",
+    "toward",
+    "victims",
+    "welcome"
+   ],
+   "headline": "Oct. 7 Victims' Families Hail Inquiry as First Step Toward Accountability"
+  },
+  {
+   "at": "2026-12-14T16:27:57.373113+05:00",
+   "words": [
+    "burnham's",
+    "five",
+    "flashpoints",
+    "g20",
+    "looming",
+    "summit",
+    "trump's"
+   ],
+   "headline": "Burnham's G20 flashpoints"
+  },
+  {
+   "at": "2026-12-14T16:27:58.832047+05:00",
+   "words": [
+    "action",
+    "burnham",
+    "chooses",
+    "gaza",
+    "genocide",
+    "real",
+    "take"
+   ],
+   "headline": "Burnham could take real action against Gaza genocide. He chooses not to"
+  },
+  {
+   "at": "2026-12-14T16:28:00.000793+05:00",
+   "words": [
+    "bid",
+    "carnival",
+    "fancy",
+    "guinness",
+    "holds",
+    "lagos",
+    "pet",
+    "pictures",
+    "record",
+    "world"
+   ],
+   "headline": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record"
+  },
+  {
+   "at": "2026-12-14T16:28:01.183323+05:00",
+   "words": [
+    "advanced",
+    "analysis",
+    "astra",
+    "audio",
+    "capabilities",
+    "gpt",
+    "openai",
+    "unveils"
+   ],
+   "headline": "OpenAI unveils GPT-6.3 Astra with advanced audio, video analysis capabilities"
+  },
+  {
+   "at": "2026-12-14T16:31:50.272538+05:00",
+   "words": [
+    "carriers",
+    "drop",
+    "indian",
+    "international",
+    "see",
+    "share",
+    "traffic"
+   ],
+   "headline": "Indian carriers see a 4.6% drop in its share of international traffic"
+  },
+  {
+   "at": "2026-12-14T16:31:51.166240+05:00",
+   "words": [
+    "accrediting",
+    "american",
+    "association",
+    "bar",
+    "despite",
+    "keep",
+    "law",
+    "move",
+    "predict",
+    "schools",
+    "trump"
+   ],
+   "headline": "Despite Trump’s move, law schools predict American Bar Association will keep accrediting"
+  },
+  {
+   "at": "2026-12-14T16:31:52.164845+05:00",
+   "words": [
+    "engagement",
+    "eu's",
+    "israel",
+    "kallas",
+    "priorities",
+    "suggests",
+    "visit"
+   ],
+   "headline": "EU's Kallas to visit Israel, suggests priorities for engagement"
   }
  ],
  "published": [
-  "2026-12-10T16:25+05:00",
   "2026-12-10T17:27+05:00",
   "2026-12-10T18:31+05:00",
   "2026-12-10T19:33+05:00",
