@@ -2,68 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-10T08:24:34.377149+05:00",
-   "words": [
-    "absolutely",
-    "attack",
-    "behind",
-    "billions",
-    "britain",
-    "company",
-    "cyber",
-    "cyberattack",
-    "defences",
-    "devices",
-    "firm",
-    "highly",
-    "hit",
-    "hitting",
-    "industrial",
-    "iran",
-    "july",
-    "life",
-    "likely",
-    "minister",
-    "nhs",
-    "risk",
-    "security",
-    "spent",
-    "upgrading"
-   ],
-   "headline": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister"
-  },
-  {
-   "at": "2026-12-10T08:24:35.533774+05:00",
-   "words": [
-    "alert",
-    "criminals",
-    "cyber",
-    "fed",
-    "financial",
-    "kevin",
-    "risks",
-    "system",
-    "warsh"
-   ],
-   "headline": "US Fed on alert for AI risks to financial system, Kevin Warsh says"
-  },
-  {
-   "at": "2026-12-10T08:24:37.035610+05:00",
-   "words": [
-    "avert",
-    "bill",
-    "dec",
-    "funding",
-    "govt",
-    "house",
-    "passes",
-    "shutdown",
-    "stopgap",
-    "votes"
-   ],
-   "headline": "US House votes to avert govt shutdown"
-  },
-  {
    "at": "2026-12-10T08:24:58.730963+05:00",
    "words": [
     "build",
@@ -22828,6 +22766,80 @@
     "win"
    ],
    "headline": "Maple Leafs in action against the Ducks after overtime win"
+  },
+  {
+   "at": "2026-12-14T08:24:31.283602+05:00",
+   "words": [
+    "2026",
+    "asia",
+    "global",
+    "gold",
+    "prices",
+    "search",
+    "stories",
+    "top",
+    "trends"
+   ],
+   "headline": "Latest Asia News & Top Stories"
+  },
+  {
+   "at": "2026-12-14T08:24:33.284572+05:00",
+   "words": [
+    "dollar",
+    "headwind",
+    "oil",
+    "rupee's",
+    "strength",
+    "support",
+    "trend",
+    "underlying"
+   ],
+   "headline": "Oil to support rupee's underlying trend, dollar strength a headwind"
+  },
+  {
+   "at": "2026-12-14T08:24:34.650184+05:00",
+   "words": [
+    "2027",
+    "allows",
+    "duty",
+    "free",
+    "imports",
+    "india",
+    "july",
+    "raw",
+    "sugar",
+    "unrestricted",
+    "until"
+   ],
+   "headline": "India allows unrestricted duty-free raw sugar imports until July 2027"
+  },
+  {
+   "at": "2026-12-14T08:24:35.757594+05:00",
+   "words": [
+    "balochistan",
+    "now",
+    "reach",
+    "remain",
+    "resources",
+    "strategic",
+    "value"
+   ],
+   "headline": "Balochistan’s resources and strategic value remain out of reach – for now"
+  },
+  {
+   "at": "2026-12-14T08:24:37.381725+05:00",
+   "words": [
+    "black",
+    "hormuz",
+    "interconnected",
+    "official",
+    "romanian",
+    "sea",
+    "security",
+    "threats",
+    "warns"
+   ],
+   "headline": "From the Black Sea to Hormuz, Romanian official warns of interconnected security threats"
   }
  ],
  "published": [
@@ -24837,6 +24849,10 @@
   {
    "at": "2026-12-14T08:03:05.555761+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:CNS_20261204_Dajiang_CSVN3_Norinco_UGV.png"
+  },
+  {
+   "at": "2026-12-14T08:24:49.937498+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukraine,_Krym,_Yalta_-_Anchorage_%E2%84%96_393_WMID2237010.jpg"
   }
  ],
  "drip_until": "2026-12-14T08:39:11.669696+05:00",
