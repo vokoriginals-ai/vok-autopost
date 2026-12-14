@@ -1,14 +1,6 @@
-Marco Rubio: 6
-   https://www.flickr.com/photos/statephotos/55702392861 | Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards | U.S. Department of State / Flickr (free licence) | 5/55702392861_569351c830_k.jpg
-   https://www.flickr.com/photos/statephotos/55702578234 | Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards | U.S. Department of State / Flickr (free licence) | 5/55702578234_212ec7c47b_k.jpg
-   https://www.flickr.com/photos/statephotos/55702578229 | Secretary Rubio Delivers Remarks at Fox Nation Patriot Awards | U.S. Department of State / Flickr (free licence) | 5/55702578229_1aabf4e0e9_k.jpg
-Donald Trump: 6
-   https://www.flickr.com/photos/whitehouse/55696755772 | P20261204DT-2433 | The White House / Flickr (free licence) | 5/55696755772_2de72781d0_k.jpg
-   https://www.flickr.com/photos/whitehouse/55697744091 | P20261204DT-2385 | The White House / Flickr (free licence) | 5/55697744091_f4e88eb939_k.jpg
-   https://www.flickr.com/photos/whitehouse/55696755747 | P20261204DT-2364 | The White House / Flickr (free licence) | 5/55696755747_5af6a9e82f_k.jpg
-Hegseth: 6
-   https://www.flickr.com/photos/secdef/55686378169 | 261202-D-XO220-2973 | U.S. Department of Defense / Flickr (free licence) | 5/55686378169_d087864f09_k.jpg
-   https://www.flickr.com/photos/secdef/55686378179 | 261202-D-XO220-2730 | U.S. Department of Defense / Flickr (free licence) | 5/55686378179_27f61fd9d8_k.jpg
-   https://www.flickr.com/photos/secdef/55685210312 | 261202-D-XO220-2408 | U.S. Department of Defense / Flickr (free licence) | 5/55685210312_ada228f9bf_k.jpg
-Zelensky: 0
-Gaza: 0
+France seeks UN vote this week on reduce: 2 links [('Reuters on MSN', 'https://www.msn.com/en-us/news/other/france-seeks-un-vote-this-week-on-reduced-lebanon-peacekeeper-role-diplomats-say/ar-AA2jweFP'), ('LBCI Lebanon', 'https://www.lbcgroup.tv/news/lebanon-news/972504/france-seeks-un-vote-this-week-on-reduced-lebanon-peacekeeper-role-reu/en')]
+   article: None
+Meta sought to scan up to 20 million boo: 6 links [('The Verge', 'https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning'), ('Mashable', 'https://mashable.com/tech/meta-project-vellum-book-buying-scanning-destruction')]
+   article: ('The Verge', 2350, 'AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books.\ufeff AI companie')
+Amazon leader Raoni Metuktire: 6 links [('Associated Press News', 'https://apnews.com/article/chief-raoni-indigenous-leader-brazil-obit-f9e7fe8baa98ff1c2910696f55925dcf'), ('Hawai‘i Public Radio', 'https://www.hawaiipublicradio.org/national-international/2026-12-14/brazils-chief-raoni-who-took-the-fight-for-the-amazon-global-dies-at-94')]
+   article: ('Hawai‘i Public Radio', 4413, "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94")
