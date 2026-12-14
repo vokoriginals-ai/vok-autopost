@@ -152,6 +152,14 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
             rounds.append(([q for q in (w.get("photo_ideas") or [])[:3] if isinstance(q, str)], True))
         photo, why = None, "no safe photo found"
         folder.mkdir(parents=True, exist_ok=True)
+        # words a real photo of this story must carry in its title/description
+        from vok import mapcard
+        place = mapcard.find_country(w.get("country") or "", headline, w["caption"][:300])
+        anchors = [k for k in (w.get("photo_keywords") or []) if isinstance(k, str)]
+        anchors += [w.get("country") or ""] + ([place["name"]] + place["names"] if place else [])
+        anchors += [k for k, v in mapcard.ALIASES.items()
+                    if place and v == place["name"] and len(k) > 3]
+        anchors = list(dict.fromkeys(a.strip() for a in anchors if a and a.strip()))
         # up to 4 candidates per round: a rejected photo is excluded and the next best one is
         # checked (12 Dec: Eisenkot, Merz, De Wever stories were dropped after ONE group photo
         # failed the face check although good portraits had been found)
@@ -161,7 +169,8 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
             for _attempt in range(4):
                 cand = images.best_photo(queries, person="" if generic else w.get("photo_person", ""),
                                          exclude=used, workdir=str(folder / "_candidates"), generic=generic,
-                                         fresh_only=w["label"] != "VIRAL")
+                                         fresh_only=w["label"] != "VIRAL",
+                                         anchors=None if generic else anchors)
                 if not cand:
                     break                      # nothing more in this round
                 used.add(cand["page"])         # never offer the same picture twice
@@ -186,6 +195,27 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
                 (folder / "render.jpg").unlink(missing_ok=True)
                 (folder / "photo.jpg").unlink(missing_ok=True)
         shutil.rmtree(folder / "_candidates", ignore_errors=True)
+
+        def _maps_this_cycle():
+            import json as _j
+            start = now().replace(hour=12, minute=0, second=0, microsecond=0)
+            if now().hour < 12:
+                start -= timedelta(days=1)
+            n = 0
+            for pj in POSTS.glob(f"{start:%Y%m%d}*/post.json"):
+                try:
+                    n += _j.loads(pj.read_text()).get("photo_page", "").startswith("map:")
+                except Exception:
+                    pass
+            return n
+        if not photo and place and w["label"] in ("NEWS", "BREAKING") and \
+                (w["label"] == "BREAKING" or int(w.get("priority") or 1) >= 2 or _maps_this_cycle() < 6):
+            # Saad, 15 Dec: no wrong pictures. No verified photo of the story: an accurate VOK
+            # map of where it happened instead of a random picture from the same country.
+            mapcard.render_map_card(place, headline, str(folder / "render.jpg"), w["label"], highlight)
+            photo = {"credit": "", "page": f"map:{place['name']}:{post_id}", "sharpness": 0,
+                     "text_card": True, "map_card": True}
+            print(f"  no verified photo ({why}): map card of {place['name']}")
 
         if not photo and w["label"] == "BREAKING":
             # hard news never waits for a photo: clean VOK headline card instead

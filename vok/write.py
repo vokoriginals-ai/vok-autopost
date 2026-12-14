@@ -80,6 +80,11 @@ PHOTO (who or what the picture shows)
 - "image_query": 1–4 words for a backup photo of the place or object (e.g. "Strait of Hormuz",
   "Gaza City", "US Capitol").
 - "image_query_backup": a second, different backup query.
+- "country": the country WHERE the story happens, in English (Israeli raid in Syria → "Syria";
+  Iran's FM visits Libya → "Libya"; a global story with no single place → "").
+- "photo_keywords": 3 to 6 specific words that the title or description of a REAL photo of this
+  story would contain: the named place, city, ship, organisation, event or person (e.g.
+  ["Taiz", "Yemen", "Houthi"], ["Serbia", "factory", "explosion"]). No generic words.
 - "photo_ideas": 3 short stock-photo searches that fit the story's mood WITHOUT showing any
   specific real person or brand (e.g. "exam hall students", "landmine warning sign",
   "night city street Hanoi", "hospital corridor", "oil tanker at sea"). Never anything
@@ -87,7 +92,7 @@ PHOTO (who or what the picture shows)
 
 Return ONLY JSON with these keys:
 {"publishable": true/false, "reason": "...", "label": "NEWS|VIRAL", "headline": "...",
- "caption": "...", "highlight": "...", "photo_person": "...", "priority": 1, "image_query": "...", "image_query_backup": "...", "photo_ideas": ["...", "...", "..."], "is_pakistan_story": true/false}
+ "caption": "...", "highlight": "...", "photo_person": "...", "priority": 1, "image_query": "...", "image_query_backup": "...", "country": "...", "photo_keywords": ["..."], "photo_ideas": ["...", "...", "..."], "is_pakistan_story": true/false}
 """
 
 
@@ -273,8 +278,12 @@ Reject the photo (ok=false) if ANY of these is true:
   (readers may think those people are involved)
 - it is blurry, distorted, or the main subject is cut off
 - it could mislead readers about what happened
-Otherwise ok=true. A general photo of the right place, the right type of object or the right
-person is fine. Return ONLY JSON: {{"ok": true/false, "reason": "short reason"}}"""
+- it shows a person who is not named in the story, as the main subject (a random soldier,
+  official, man or woman standing in for the people in the story)
+- it only shows a building, street, vehicle, weapon or landscape from the same country that
+  has nothing to do with this specific event
+Otherwise ok=true. Accept ONLY a photo of the story's named person, of this actual event, or
+of the specific named place, ship, building or organisation in the story. When in doubt, reject. Return ONLY JSON: {{"ok": true/false, "reason": "short reason"}}"""
 
 
 def check_photo(image_path: str, headline: str, summary: str, models: list[str]) -> tuple[bool, str]:

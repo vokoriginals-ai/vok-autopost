@@ -22,10 +22,17 @@ def _ig_posts(hours: int) -> list[dict]:
         reach = saves = shares = None
         try:
             ins = net.get_json(f"{GRAPH}/{m['id']}/insights",
-                               {"metric": "reach,saved,shares", "access_token": _token()}).get("data", [])
-            v = {i["name"]: (i.get("values") or [{}])[0].get("value", i.get("total_value", {}).get("value"))
-                 for i in ins}
-            reach, saves, shares = v.get("reach"), v.get("saved"), v.get("shares")
+                               {"metric": "reach,saved,shares,views", "metric_type": "total_value",
+                                "access_token": _token()}).get("data", [])
+            def _val(i):
+                vals = [x.get("value") for x in (i.get("values") or []) if isinstance(x.get("value"), int)]
+                tv = (i.get("total_value") or {}).get("value")
+                return max(vals + ([tv] if isinstance(tv, int) else []), default=None)
+            v = {i["name"]: _val(i) for i in ins}
+            # 14 Dec: reach came back 0 on every post (even ones with likes); views is the
+            # metric Meta now fills, so it stands in when reach is empty
+            reach = v.get("reach") or v.get("views")
+            saves, shares = v.get("saved"), v.get("shares")
         except Exception as e:
             print(f"insights failed for {m['id']}: {str(e)[:100]}")
         title = ((m.get("caption") or "").strip().splitlines() or [""])[0][:80]

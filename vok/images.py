@@ -446,6 +446,9 @@ def _parse(data: dict, newest_first: bool = False) -> list[dict]:
         if re.search(r"20(2[3-9])", title):        # recent photo: a little boost
             rank -= 2
         out.append({
+            "text": " ".join([title, _strip(meta.get("ImageDescription", {}).get("value", ""))[:600],
+                              _strip(meta.get("Categories", {}).get("value", ""))[:400],
+                              _strip(meta.get("ObjectName", {}).get("value", ""))]),
             "url": info.get("thumburl") or info["url"],
             "credit": f"{artist[:60]} / Wikimedia Commons ({lic})",
             "page": info.get("descriptionurl", ""),
@@ -567,8 +570,27 @@ def library_photo(person: str, queries: list[str], recent: set) -> dict | None:
             "ai_enhanced": e.get("ai") == "enhanced"}
 
 
+def _about(c: dict) -> str:
+    from urllib.parse import unquote
+    return re.sub(r"[_\-]+", " ", " ".join([c.get("text", ""), c.get("title", ""),
+                                            unquote(c.get("page", ""))])).lower()
+
+
+def relevant(c: dict, person: str, anchors: list[str]) -> bool:
+    """Saad, 15 Dec: only photos that are really OF the story. The photo's own title /
+    description must name the person (person photos) or the story's place or subject
+    (event photos). A Chinese army truck is never used for a Kuwait story again."""
+    about = _about(c)
+    if person and c.get("query") == person:
+        sur = re.sub(r"[^a-z]", "", person.lower().split()[-1])
+        return len(sur) >= 3 and sur[:6] in re.sub(r"[^a-z ]", "", about)
+    words = [a.lower() for a in anchors if a and len(a) >= 3]
+    return any(re.search(r"\b" + re.escape(a), about) for a in words)
+
+
 def best_photo(queries: list[str], exclude: set, workdir: str, person: str = "",
-               generic: bool = False, fresh_only: bool = False) -> dict | None:
+               generic: bool = False, fresh_only: bool = False,
+               anchors: list[str] | None = None) -> dict | None:
     """Return the best checked photo (with 'path' to the downloaded file), or None.
     Saad's photo library first; then photos of the person; then the event/place."""
     lib = None if generic else library_photo(person, queries, exclude)
@@ -598,6 +620,11 @@ def best_photo(queries: list[str], exclude: set, workdir: str, person: str = "",
         if len(cands) >= MAX_DOWNLOADS:
             break          # enough from the first (most fitting) queries
 
+    if anchors is not None and not generic:
+        kept = [c for c in cands if relevant(c, person, anchors)]
+        if len(kept) < len(cands):
+            print(f"  {len(cands) - len(kept)} photos dropped: their description does not name the story")
+        cands = kept
     order = {q: i for i, q in enumerate([q for q in queries if q])}
     for c in cands:
         c["rank"] += order.get(c["query"], 0) * 50    # person photo beats a sharper backup
@@ -623,6 +650,11 @@ def best_photo(queries: list[str], exclude: set, workdir: str, person: str = "",
             print("    no face in it: not a photo of the person")
             continue
         if c["sharpness"] < MIN_SHARPNESS:
+            continue
+        if anchors is not None and not generic and c.get("query") != person and _has_face(path):
+            # an event photo built around one unnamed person's face misleads readers
+            # (15 Dec: a random US soldier on an Iran story, a man on a story about women)
+            print("    close-up of an unnamed person: not used for an event story")
             continue
         # earlier search results fit the story better; sharpness breaks ties
         score = min(c["sharpness"], 600) / 50 - c["rank"] * 2
