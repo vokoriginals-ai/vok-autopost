@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "interconnected security threats",
   "caption": "Security risks are crossing borders and connecting critical regions. 🌊\n\nAccording to The National, a Romanian official has issued a warning regarding interconnected security threats stretching all the way from the Black Sea to the Strait of Hormuz.\n\nThe official highlighted how instability and conflicts in one key transit area can directly impact global security and shipping lanes in other vital regions.\n\nAuthorities are closely monitoring these overlapping tensions as geopolitical friction continues to rise across multiple maritime corridors.\n\nHow should international coalitions respond to overlapping global security crises? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #BlackSea #Hormuz #SecurityThreats\n\n📸 Wels / Wikimedia Commons (CC BY-SA 3.0)",
-  "status": "approved",
+  "status": "failed",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-14T08:24+05:00",
@@ -34,5 +34,6 @@
   ],
   "issue": 561,
   "decided_at": "2026-12-14T08:40+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "error": "Meta API: HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A2SkxxtH9wfRnyPcanYXMfo\"}}"
 }
