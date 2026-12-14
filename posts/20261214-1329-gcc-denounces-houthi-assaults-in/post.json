@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Houthi ass@ults",
   "caption": "Gulf nations have strongly condemned the recent attacks in Taiz.\n\nAccording to Arab News, the Gulf Cooperation Council denounced the ongoing Houthi ass@ults in Taiz as the humanitarian situation worsens in the region.\n\nOfficials expressed deep concern over the escalating crisis and the impact on civilians.\n\nWhat steps should international b0dies take to resolve the crisis in Yemen?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #GCC #Yemen #Taiz\n\n📸 David G. Cooper / Wikimedia Commons (Public domain)",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T13:29+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 566,
   "decided_at": "2026-12-14T13:47+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187768860988633",
+      "post_id": "790959357430859_122187768884988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187768860988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935474132_122187768866988633_5024180231624687382_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEyl6Qziy5CJ_Zc_iGr1MSJ7j0pi0QmQOXuPSmLRCZA5QSahfAMMlqujstm9yNFasuWxZBbSOZ_BHKTkdDhDp-H&_nc_ohc=_ZQEcYTyYM0Q7kNvwHksoG6&_nc_oc=AdoSYWHIh_kViNb4JnrMGsGlVuvStOJSnLUdpoPf55--xVGprhxk9gPbis3LEwQB6NY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=sXudIe1PT6OSnJpp-5GWeg&_nc_tpa=Q5bMBQJbqNhmrFZWqqnn2MgwlRhGC_UzN0P4DzzgV1tm1hIQVQb9WfMRuDykvPEkNNluOen6m9I8KuLM3A&oh=00_AQWbG66iuhi84qjIoTY__STJf22XVkvWqtHDD8ciQikltg&oe=6B2591E4"
+    },
+    "instagram": {
+      "media_id": "17926935279451914",
+      "permalink": "https://www.instagram.com/p/Dg7NNw2jKvz/"
+    },
+    "story": {
+      "media_id": "18105459500186215"
+    }
+  },
+  "published_at": "2026-12-14T15:09+05:00"
 }

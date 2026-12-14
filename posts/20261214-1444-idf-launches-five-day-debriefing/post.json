@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "entire war",
   "caption": "The Israeli military is taking a hard look back at the conflict.\n\nAccording to the Times of Israel, the IDF has launched a five day debriefing into the entire war starting from after the October 7 onslaught.\n\nThe review aims to examine military operations and strategies used throughout the ongoing conflict.\n\nWhat lessons do you think military leaders will learn from this comprehensive review?\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #IDF #Israel #MilitaryDebrief\n\n📸 Spc. Julian Padua / Wikimedia Commons (Public domain)",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-14T14:46+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUotanNDbXdCVjQ3TkZCcnJlVEdrZExJc0c5blZoVmVFbWNWeFYzZ2ZYbjJudmVhUzJrN1dPRk1vckttbEgyaHVndXE2eFMzNUtDem80UFNIZWNHRjJ5NkVjeEVZZmFKcVd0bE9jVnduUk1VTkJmTlBoNWpTYTJsaUpYWHM3aTlCQkdHWGVqV2JxdHcxekFUT1FLMm0zdlRWS0g0eGtULXoydEk1YUF6TUJmVGpmNjlXd0E?oc=5"
   ],
-  "issue": 570
+  "issue": 570,
+  "decided_at": "2026-12-14T15:09+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
