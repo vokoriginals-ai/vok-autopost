@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "spitting at a historic",
   "caption": "Video footage shows Israeli teenagers spitting at the historic St James Monastery in Jerusalem.\n\nAccording to Al Jazeera, the video captures two Israeli teenagers carrying out the act at the monastery.\n\nWhat are your thoughts on this incident? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Jerusalem #ArmenianMonastery #MiddleEast\n\n📸 Chris06 / Wikimedia Commons (CC BY-SA 4.0)",
-  "status": "pending",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-14T07:39+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss"
   ],
-  "issue": 559
+  "issue": 559,
+  "decided_at": "2026-12-14T07:55+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187741884988633",
+      "post_id": "790959357430859_122187741908988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187741884988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938101143_122187741890988633_6346581732738279397_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeESpu3gc0uRMJ2RVCspWCwRit0fhyqR1iaK3R-HKpHWJr1xch5W3QcOHwFADBB5te3mue0eD05TbYEaAaG8E_Fc&_nc_ohc=hB8CXdtzCjQQ7kNvwGT2HAh&_nc_oc=AdpxEH3jPwQlE8XTEHQlTvUsOy28nM66UKpYiJwp44ODsMtLiaQ4LauxJeY4_2MB3tY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=JrDAvBbfssQi-ES2vGlnfw&_nc_tpa=Q5bMBQKtqPBhp7hdcE4GAhYvuaUl_7o5KFhQga3WWgMyH0-Pz4puFE4Ix2ZWmp0mULK_zPWkUe4ApuQcQg&oh=00_AQVIiehoXF4q6XA_NmftQw-OwvqUPla3_ljuBuaKowIP6w&oe=6B2548B1"
+    },
+    "instagram": {
+      "media_id": "18132114833313775",
+      "permalink": "https://www.instagram.com/p/Dg6bjpSF969/"
+    },
+    "story": {
+      "media_id": "18116943044579759"
+    }
+  },
+  "published_at": "2026-12-14T07:55+05:00"
 }
