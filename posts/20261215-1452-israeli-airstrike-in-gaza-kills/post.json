@@ -53,5 +53,8 @@
       "media_id": "18023615036959613"
     }
   },
-  "published_at": "2026-12-15T19:50+05:00"
+  "published_at": "2026-12-15T19:50+05:00",
+  "reel": {
+    "skipped": "headline card post"
+  }
 }
