@@ -80,6 +80,10 @@ PHOTO (who or what the picture shows)
 - "image_query": 1–4 words for a backup photo of the place or object (e.g. "Strait of Hormuz",
   "Gaza City", "US Capitol").
 - "image_query_backup": a second, different backup query.
+- "ai_scene": one sentence describing a realistic photo of THIS story's scene that an AI could
+  draw: the place, objects and action (e.g. "a burning oil tanker at sea in the Strait of Hormuz
+  at dusk with a navy patrol boat nearby", "Israeli soldiers seen from behind searching a stone
+  village in southern Syria"). Never a real person's face or likeness, no text, no gore.
 - "country": the country WHERE the story happens, in English (Israeli raid in Syria → "Syria";
   Iran's FM visits Libya → "Libya"; a global story with no single place → "").
 - "photo_keywords": 3 to 6 specific words that the title or description of a REAL photo of this
@@ -92,7 +96,7 @@ PHOTO (who or what the picture shows)
 
 Return ONLY JSON with these keys:
 {"publishable": true/false, "reason": "...", "label": "NEWS|VIRAL", "headline": "...",
- "caption": "...", "highlight": "...", "photo_person": "...", "priority": 1, "image_query": "...", "image_query_backup": "...", "country": "...", "photo_keywords": ["..."], "photo_ideas": ["...", "...", "..."], "is_pakistan_story": true/false}
+ "caption": "...", "highlight": "...", "photo_person": "...", "priority": 1, "image_query": "...", "image_query_backup": "...", "ai_scene": "...", "country": "...", "photo_keywords": ["..."], "photo_ideas": ["...", "...", "..."], "is_pakistan_story": true/false}
 """
 
 

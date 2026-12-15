@@ -64,6 +64,30 @@ def _faces(img: Image.Image) -> list:
 _LAST_FACE = None      # (x, y, w, h) of the face found by the last _subject() call, 0..1
 
 
+def face_zoom(photo_path: str) -> bool:
+    """Crop the photo around its largest face (portrait framing: face about a quarter of the
+    width, in the upper third) so a person photo reads as a person photo."""
+    try:
+        im = Image.open(photo_path).convert("RGB")
+        faces = _faces(im)
+        if not len(faces):
+            return False
+        x, y, w, h = max(((int(b[0]), int(b[1]), int(b[2]), int(b[3])) for b in faces), key=lambda b: b[2])
+        cw = min(im.width, max(int(w / 0.26), 400))
+        ch = min(im.height, int(cw * 1.25))
+        cw = min(cw, int(ch / 1.25))
+        cx, cy = x + w / 2, y + h / 2
+        left = int(min(max(cx - cw / 2, 0), im.width - cw))
+        top = int(min(max(cy - ch * 0.30, 0), im.height - ch))
+        crop = im.crop((left, top, left + cw, top + ch))
+        if crop.width < 500:
+            return False
+        crop.save(photo_path, "JPEG", quality=94)
+        return True
+    except Exception:
+        return False
+
+
 def face_visible(render_path: str) -> bool:
     """Hard check on the FINISHED post: a clear face (at least 8% of the width) that is
     fully inside the frame and above the headline area. Used for every story about a

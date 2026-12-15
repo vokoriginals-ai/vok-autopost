@@ -181,11 +181,19 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
                 except Exception as e:
                     print(f"render failed: {e}")
                     continue
-                from vok.render import face_visible
-                if not generic and w.get("photo_person") and not cand["page"].startswith("library:") \
+                from vok.render import face_visible, face_zoom
+                is_person = not generic and w.get("photo_person") and cand.get("query") == w.get("photo_person")
+                if is_person and not cand["page"].startswith("library:") \
                         and not face_visible(str(folder / "render.jpg")):
-                    print("  photo REJECTED: the person's face is not fully visible in the post")
-                    continue
+                    # 16 Dec: official portraits (Comey, Guterres, Pashinyan) failed only because the
+                    # face was small in a wide photo. Zoom in on the face and try once more.
+                    if face_zoom(str(folder / "photo.jpg")):
+                        render(str(folder / "photo.jpg"), headline, str(folder / "render.jpg"), w["label"],
+                               highlight=highlight)
+                    if not face_visible(str(folder / "render.jpg")):
+                        print("  photo REJECTED: the person's face is not fully visible in the post")
+                        continue
+                    print("  face zoomed in: person now clearly visible")
                 from vok.write import check_photo
                 ok, why = check_photo(str(folder / "photo.jpg"), headline, w["caption"][:600], cfg["gemini_models"])
                 print(f"  photo check ({'generic' if generic else 'main'}): {'OK' if ok else 'REJECTED'} ({why})")
@@ -208,7 +216,18 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
                 except Exception:
                     pass
             return n
-        if not photo and place and w["label"] in ("NEWS", "BREAKING") and \
+        if not photo and w["label"] in ("NEWS", "BREAKING") and (w.get("ai_scene") or "").strip():
+            # Saad, 16 Dec: no real verified photo -> AI illustration of the scene (tagged + noted)
+            from vok import ai_image
+            if ai_image.generate(w["ai_scene"], str(folder / "photo.jpg")):
+                render(str(folder / "photo.jpg"), headline, str(folder / "render.jpg"), w["label"],
+                       highlight=highlight)
+                ai_image.tag(str(folder / "render.jpg"))
+                photo = {"credit": "", "page": f"ai:{post_id}", "sharpness": 0, "ai_generated": True,
+                         "path": str(folder / "photo.jpg")}
+                print(f"  no verified photo ({why}): AI image of the scene: {w['ai_scene'][:90]}")
+
+        if False and not photo and place and w["label"] in ("NEWS", "BREAKING") and \
                 (w["label"] == "BREAKING" or int(w.get("priority") or 1) >= 2 or _maps_this_cycle() < 6):
             # Saad, 15 Dec: no wrong pictures. No verified photo of the story: an accurate VOK
             # map of where it happened instead of a random picture from the same country.
