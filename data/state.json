@@ -2,165 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T01:58:48.958338+05:00",
-   "words": [
-    "100",
-    "accuse",
-    "arabia",
-    "areas",
-    "attacks",
-    "china",
-    "civilian",
-    "houthi",
-    "houthis",
-    "launching",
-    "nonmilitary",
-    "saudi",
-    "speaks",
-    "strikes",
-    "targets"
-   ],
-   "headline": "Houthis accuse Saudi Arabia of launching more than 100 strikes on civilian areas"
-  },
-  {
-   "at": "2026-12-12T01:58:55.016273+05:00",
-   "words": [
-    "abu",
-    "access",
-    "back",
-    "banquet",
-    "basquiat",
-    "becoming",
-    "declaration",
-    "dhabi",
-    "eighty",
-    "events",
-    "global",
-    "guggenheim",
-    "hub",
-    "jean",
-    "leaders",
-    "michel",
-    "nearly",
-    "netflix",
-    "nobel",
-    "opening",
-    "opens",
-    "photos",
-    "pictures",
-    "prize",
-    "secure",
-    "spotlight",
-    "sweden",
-    "tourism",
-    "water",
-    "world"
-   ],
-   "headline": "The Guggenheim Abu Dhabi opens after nearly 20 years, in photos"
-  },
-  {
-   "at": "2026-12-12T01:58:56.031763+05:00",
-   "words": [
-    "change",
-    "ending",
-    "israeli",
-    "leadership",
-    "mamdani",
-    "priority",
-    "takes",
-    "war"
-   ],
-   "headline": "Mamdani says ending war takes priority over Israeli leadership change"
-  },
-  {
-   "at": "2026-12-12T01:58:57.600717+05:00",
-   "words": [
-    "agree",
-    "athletes",
-    "banks",
-    "banning",
-    "bulgaria",
-    "combatants",
-    "envoys",
-    "lifts",
-    "russia",
-    "russian",
-    "sanctions",
-    "soldiers",
-    "veto"
-   ],
-   "headline": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes"
-  },
-  {
-   "at": "2026-12-12T01:59:11.696155+05:00",
-   "words": [
-    "center",
-    "centre",
-    "islamic",
-    "milwaukee",
-    "police",
-    "reported",
-    "respond",
-    "responding",
-    "shooting"
-   ],
-   "headline": "Police responding to reported shooting at Milwaukee Islamic centre in US"
-  },
-  {
-   "at": "2026-12-12T01:59:40.223635+05:00",
-   "words": [
-    "bank",
-    "detention",
-    "government",
-    "israel",
-    "military",
-    "reinstates",
-    "settlers",
-    "violent",
-    "west"
-   ],
-   "headline": "New Israel government reinstates military detention for violent West Bank settlers"
-  },
-  {
-   "at": "2026-12-12T02:00:16.346788+05:00",
-   "words": [
-    "burnham",
-    "city",
-    "club",
-    "criticism",
-    "details",
-    "events",
-    "links",
-    "man"
-   ],
-   "headline": "UK PM Burnham details 54 Man City events after criticism of links to club"
-  },
-  {
-   "at": "2026-12-12T02:00:23.580465+05:00",
-   "words": [
-    "feared",
-    "mass",
-    "milwaukee",
-    "mosque",
-    "multiple",
-    "shooting",
-    "victims"
-   ],
-   "headline": "'Multiple victims' feared in mass shooting at mosque in Milwaukee"
-  },
-  {
-   "at": "2026-12-12T02:00:24.617493+05:00",
-   "words": [
-    "act",
-    "bomb",
-    "it",
-    "kyiv",
-    "terrorist",
-    "zelenskyy"
-   ],
-   "headline": "Zelenskyy on 'terrorist act' in Kyiv: 'It was a bomb'"
-  },
-  {
    "at": "2026-12-12T02:20:12.550077+05:00",
    "words": [
     "clash",
@@ -22706,10 +22547,105 @@
     "warn"
    ],
    "headline": "Turkiye, 7 other countries warn against military escalation in Sudan"
+  },
+  {
+   "at": "2026-12-16T01:53:15.846317+05:00",
+   "words": [
+    "asia",
+    "compounds",
+    "couple",
+    "entities",
+    "fake",
+    "individuals",
+    "job",
+    "led",
+    "offer",
+    "sanctions",
+    "scam",
+    "southeast",
+    "world"
+   ],
+   "headline": "US sanctions 8 entities, individuals over scam compounds in Southeast Asia"
+  },
+  {
+   "at": "2026-12-16T01:58:35.838798+05:00",
+   "words": [
+    "atrocities",
+    "driving",
+    "four",
+    "individuals",
+    "instability",
+    "officials",
+    "sanctions",
+    "south",
+    "sudan",
+    "suspected"
+   ],
+   "headline": "UK sanctions four South Sudan officials for ‘atrocities’"
+  },
+  {
+   "at": "2026-12-16T01:59:51.336454+05:00",
+   "words": [
+    "action",
+    "avert",
+    "global",
+    "leaders",
+    "leo",
+    "pope",
+    "spiral",
+    "urges",
+    "using",
+    "warfare",
+    "warns",
+    "world"
+   ],
+   "headline": "Pope Leo warns world leaders against using AI in warfare"
+  },
+  {
+   "at": "2026-12-16T02:01:01.997348+05:00",
+   "words": [
+    "21m",
+    "attracts",
+    "far",
+    "fewer",
+    "fight",
+    "fury",
+    "global",
+    "joshua",
+    "million",
+    "nearly",
+    "netflix",
+    "paul",
+    "people",
+    "viewers",
+    "watched"
+   ],
+   "headline": "Nearly 21 million people watched Fury v Joshua fight on Netflix"
+  },
+  {
+   "at": "2026-12-16T02:01:10.283796+05:00",
+   "words": [
+    "1st",
+    "dropped",
+    "energy",
+    "fall",
+    "high",
+    "inflation",
+    "june",
+    "last",
+    "month",
+    "plunge",
+    "plunging",
+    "prices",
+    "producer",
+    "remains",
+    "since",
+    "time"
+   ],
+   "headline": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high"
   }
  ],
  "published": [
-  "2026-12-12T01:47+05:00",
   "2026-12-12T02:10+05:00",
   "2026-12-12T02:51+05:00",
   "2026-12-12T03:03+05:00",
