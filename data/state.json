@@ -2,77 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T07:46:06.852791+05:00",
-   "words": [
-    "ai's",
-    "amodei",
-    "anthropic",
-    "centre",
-    "ceo",
-    "dangers",
-    "dario",
-    "leaders",
-    "magazine",
-    "misunderstand",
-    "named",
-    "names",
-    "person",
-    "promise",
-    "risks",
-    "stage",
-    "take",
-    "tech",
-    "time",
-    "vantage"
-   ],
-   "headline": "Anthropic CEO Amodei says tech leaders misunderstand AI risks"
-  },
-  {
-   "at": "2026-12-11T07:46:24.593896+05:00",
-   "words": [
-    "become",
-    "bill",
-    "enforcement",
-    "epstein",
-    "files",
-    "law",
-    "lawmaker",
-    "looking",
-    "signature",
-    "trump",
-    "warns",
-    "without"
-   ],
-   "headline": "US lawmaker warns Trump Epstein bill will become law without signature in 5 days"
-  },
-  {
-   "at": "2026-12-11T07:47:09.662039+05:00",
-   "words": [
-    "britain",
-    "draft",
-    "g20",
-    "publishes",
-    "safety",
-    "standards",
-    "talks"
-   ],
-   "headline": "Britain publishes draft AI safety standards before G20 talks"
-  },
-  {
-   "at": "2026-12-11T07:47:45.597856+05:00",
-   "words": [
-    "bata's",
-    "czech",
-    "gifts",
-    "legacy",
-    "letter",
-    "modi's",
-    "special",
-    "tagore's"
-   ],
-   "headline": "From Bata's legacy to Tagore's letter: PM Modi's special gifts for Czech PM"
-  },
-  {
    "at": "2026-12-11T08:06:43.592299+05:00",
    "words": [
     "bill",
@@ -25959,7 +25888,7 @@
    "page": "library:pezeshkian-1.png"
   }
  ],
- "drip_until": "2026-12-15T08:04:41.459793+05:00",
+ "drip_until": "2026-12-15T08:10:20.656544+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
