@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "74905",
   "caption": "Israeli military operations continue to claim lives in Gaza 🇵🇸\n\nAccording to the health ministry, Israeli forces have k!lled at least two Palestinians in the Gaza Strip in the past 24 hours. This brings the total de@th toll since the conflict began to 74,905 people.\n\nAuthorities report that at least 176,000 people have also been wounded over the past three years of fighting in the region.\n\nIn a separate incident, Israeli forces seized Gaza bound goods worth 750,000 dollars in a Bedouin city according to reports.\n\nWhat are your thoughts on these ongoing developments? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Gaza #Israel #MiddleEastNews",
-  "status": "approved",
+  "status": "rejected",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T18:08+05:00",
@@ -36,5 +36,5 @@
   ],
   "issue": 603,
   "decided_at": "2026-12-15T18:24+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "VOK already posted this story"
 }
