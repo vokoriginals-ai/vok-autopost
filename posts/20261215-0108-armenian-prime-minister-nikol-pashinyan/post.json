@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "credits Donald Trump",
   "caption": "Armenian Prime Minister Nikol Pashinyan credits US President Donald Trump for helping to establish peace between Armenia and Azerbaijan, according to Anadolu.\n\nPashinyan said that their shared border has remained free of gunfire and casualties since an agreement was reached in Washington last year, noting that Armenia had not experienced a single peaceful year since gaining independence. He highlighted the Trump Route for International Peace and Prosperity connectivity project, saying it could create new opportunities for the wider region and help overcome global supply chain issues.\n\nUnder a joint declaration signed at a trilateral summit with Trump at the White House, the nations aimed to end decades of conflict by normalizing relations and reopening transport routes.\n\nDo you think this peace agreement will last for the long term? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Armenia #Azerbaijan #DonaldTrump",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T01:09+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 582,
   "decided_at": "2026-12-15T01:24+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187843854988633",
+      "post_id": "790959357430859_122187843878988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187843854988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938936932_122187843860988633_4974269926241123757_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGI2AdNZLGPxHyTax3SQig4GDY5HGPqfU0YNjkcY-p9TbiScBYkZADuQURyIW8k8LYm7cp0J3wVmPVavLD21HPe&_nc_ohc=pijnMlStsRoQ7kNvwHNsAzu&_nc_oc=Ado91TIwd_PCDx8Pfe6XIdmwO8qs-cLyGdp77fV6qbqg1rwSsBmNL25IYunLuUhBzrc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=0qqOj4zhdvBv9-DYgeFVdw&_nc_tpa=Q5bMBQJyx48T6-rx5By-jMjf8LG3m3k3sqiNbJB53VRabqVUcHPLAouVRX72UV8QkMSka028RQlwwFMZdw&oh=00_AQXXjn2duI2AamXA8iA_x1z1gxeaBH98G-MSzCi-u9MwJw&oe=6B267854"
+    },
+    "instagram": {
+      "media_id": "18094647674705799",
+      "permalink": "https://www.instagram.com/p/Dg80ZdmF7Ip/"
+    },
+    "story": {
+      "media_id": "18002961524826180"
+    }
+  },
+  "published_at": "2026-12-15T06:11+05:00"
 }
