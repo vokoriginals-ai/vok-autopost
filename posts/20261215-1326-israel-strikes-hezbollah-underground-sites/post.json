@@ -1,0 +1,45 @@
+{
+  "headline": "Israel strikes Hezbollah underground sites in Lebanon in first attack under new government",
+  "label": "NEWS",
+  "highlight": "first attack",
+  "caption": "Israel launches military strikes in Lebanon in the first attack under the new administration. 🇱🇧\n\nAccording to Al Jazeera and regional reports, the Israeli military said it attacked underground infrastructure used by Hezbollah in eastern Lebanon's Bekaa Valley on Monday.\n\nThe military stated the operation aimed to prevent the rehabilitation of weapons production capabilities after identifying activity at the sites.\n\nLebanon's official National News Agency reported several strikes in the east of the country with no immediate reports of casualties.\n\nWhat do these new military strikes mean for the region moving forward? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Israel #Lebanon #Hezbollah",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-15T13:27+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "map:Lebanon:20261215-1326-israel-strikes-hezbollah-underground-sites",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Bekaa Valley Lebanon",
+      "Israeli military airstrike smoke"
+    ],
+    "ideas": [
+      "smoke over mountain valley",
+      "military press conference podium",
+      "city street blocked with tires"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "Al-Monitor",
+    "France 24",
+    "Times of Israel"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWdERFJNMHd6dlJsVHFFendEVkJJeGhLWFhvY0R0QTYwRjBhcDYtbWpwd0NEOXN6ZllLblVhcGxUdG1mYmNCZ2hKQ01MZVJqd0pFd3R1WFBPNVRCYXhlemV5UF9iSFlUQzdnWHRhQXEwdTdhdVcxOWRPTGtHak5sb1UtV01TdXlpNkZ3ME1xbzh1cVZpZi14dHRlMnZ6cW1sUHNpc0c3UTlycVRCaURNUkpHcU9HNEdFbmctWnNBWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaU9PMTVldlphSWprMlZyUndMY3ZYZVJ6M2JlMHNoUHpWbnNVSlNSQkRfNjVLM2RsZTZ4YTJUWmhwcEdDRWJ2N0JNR0NVWmtGaDlKaGMwc0dqWWxPc0lMZVVlMnlIYWJYZTlTN1BGYXVITEN3WHZkV2VkTU5wQzMwWE5nRmlJUHgzenYwU21POHRiT3Rycy1Cd1B3?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjd5UkFWcnZMeGFPdkxsdjlTOXN4ZHpReEhkVlR6ckw3bjlveFNKQzFydUM5R3p0bnlvaWNKMVRCZ1Y2ZG91TGwzYU1TcWNzcTNYRTZqV29xby1GanJnSkZCMUpqb2RvUGdjRlBEamRWeDZlUnNYX2NZY0lZT1BRTzlqYllNMDRING51SnA0VllNcWRMTHBqYzJYcDZaVkt3b1dPaE9PbklSV2hoVWRZLTVXckLSAboBQVVfeXFMUGRIZDNBenpXd2xvRDktNkVIY2NNUHdPNnFoQVMyR0VaMUxOdmluLTBubTBHeWlVM1dnMk1Pa3gtYXJsOWl4ZHREeDNPUC1USnRYSFl4MnpWcGI5Smo0ejVrUXZUNG01Z1pRZzctekdfUFNuTWkxNWFiNndTcjlaMUJ6STE1SGJBUXZoSi1FNzFpTG13MGh3ajlTS0wzZDZ2MFFWc0JKd2VUMHRGUDVfNkRkclhyaFB1N3pn?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjd5UkFWcnZMeGFPdkxsdjlTOXN4ZHpReEhkVlR6ckw3bjlveFNKQzFydUM5R3p0bnlvaWNKMVRCZ1Y2ZG91TGwzYU1TcWNzcTNYRTZqV29xby1GanJnSkZCMUpqb2RvUGdjRlBEamRWeDZlUnNYX2NZY0lZT1BRTzlqYllNMDRING51SnA0VllNcWRMTHBqYzJYcDZaVkt3b1dPaE9PbklSV2hoVWRZLTVXckLSAboBQVVfeXFMUGRIZDNBenpXd2xvRDktNkVIY2NNUHdPNnFoQVMyR0VaMUxOdmluLTBubTBHeWlVM1dnMk1Pa3gtYXJsOWl4ZHREeDNPUC1USnRYSFl4MnpWcGI5Smo0ejVrUXZUNG01Z1pRZzctekdfUFNuTWkxNWFiNndTcjlaMUJ6STE1SGJBUXZoSi1FNzFpTG13MGh3ajlTS0wzZDZ2MFFWc0JKd2VUMHRGUDVfNkRkclhyaFB1N3pn?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
+    "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
+  ],
+  "issue": 598
+}
