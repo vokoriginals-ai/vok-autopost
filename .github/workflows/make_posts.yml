@@ -5,7 +5,7 @@ name: Make new posts
 on:
   schedule:
     - cron: "20 7-23 * * *"     # every hour, PKT 12:20 pm to 4:20 am
-    - cron: "20 0-4 * * *"      # PKT 5:20 am to 9:20 am
+    - cron: "20 0-6 * * *"      # PKT 5:20 am to 11:20 am
   workflow_dispatch:
     inputs:
       count:

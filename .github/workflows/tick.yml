@@ -6,7 +6,7 @@ name: Approve & publish
 on:
   schedule:
     - cron: "7,22,37,52 7-23 * * *"   # PKT 12:07 pm to 4:52 am
-    - cron: "7,22,37,52 0-4 * * *"    # PKT 5:07 am to 9:52 am
+    - cron: "7,22,37,52 0-6 * * *"    # PKT 5:07 am to 11:52 am (no break, 16 Dec)
   workflow_dispatch:
     inputs:
       post_id:

@@ -82,7 +82,7 @@ def cycle_day(t=None) -> str:
 
 
 def in_window(t=None) -> bool:
-    """True inside posting hours; [12, 10] means 12 pm until 10 am next day."""
+    """True inside posting hours; [12, 10] means 12 pm until 10 am next day; [12, 12] = all day."""
     t = t or now()
     start, end = config()["posting_hours_pkt"]
     return start <= t.hour < end if start < end else (t.hour >= start or t.hour < end)

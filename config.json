@@ -1,9 +1,9 @@
 {
-  "posts_per_day": 25,
+  "posts_per_day": 30,
   "posts_per_run": 4,
   "posting_hours_pkt": [
     12,
-    10
+    12
   ],
   "min_minutes_between_posts": 30,
   "min_sources": 2,
