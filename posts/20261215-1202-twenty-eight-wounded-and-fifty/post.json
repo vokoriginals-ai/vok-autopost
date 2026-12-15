@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "twenty eight wounded",
   "caption": "A massive fire broke out in a Jerusalem high rise building that had reportedly not passed a fire inspection in a decade. 🔥\n\nAccording to reports, 28 people were wounded and at least 53 were rescued from the blaze in the 20 story building in central Jerusalem. A Jerusalem hospital declared a mass casualty event following the incident.\n\nThe fire service confirmed that the blaze is now under control and all trapped individuals have been successfully rescued. Authorities are continuing to evaluate the situation and treat the injured.\n\nWhat safety measures should be enforced for high rise buildings? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Jerusalem #Israel #FireIncident",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-15T12:02+05:00",
@@ -35,5 +35,7 @@
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2ZqeXExTkJUNnJSUHpwYmtlQ0FNcUR0OHZkQ0dGVEpuU0pCMm01UE5weVhuUDloaHNpTjFBTHpaN0JnWkhmbG9tQ0xNLTl3SzN3ZlhkMURVS1k2RTEwVUhtdVFRY1pEQWtLV2Vrbk9nZ2lVQTVVRFV3TzBUby1SUmREWHota09uQUctS2lsVQ?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTGZKZ2lFWUhKSlMtTTdxSUV0QlQ1SW1fN29zN3JzdlNBQUdicE9pN090TmVtVHZ5SzN2a1kwQjVXSnY2R2pJN3VSNHJ0MTVJaXI5bW9XM3R3aXFrUHVWSGdXZHZ2NXR1Y0hPbGVwT0RSZklwYTF1QlJnTjN3QU1UQ1hvN24tMDlLbjhNWklQSlRkdzlCQnlZU2RCWkkyZ3M4YTk0VHFDMGVBMFZvNy1vSUtTd1lTZENDbEFrUkhPUlJsam5WX0Rr?oc=5"
   ],
-  "issue": 592
+  "issue": 592,
+  "decided_at": "2026-12-15T12:16+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
