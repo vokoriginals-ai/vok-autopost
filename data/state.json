@@ -2,97 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T09:54:58.063415+05:00",
-   "words": [
-    "abbas's",
-    "abu",
-    "artist",
-    "designed",
-    "dhabi",
-    "fell",
-    "finds",
-    "frank",
-    "gehry",
-    "guggenheim",
-    "hamra",
-    "home",
-    "love",
-    "pakistani",
-    "permanent",
-    "work"
-   ],
-   "headline": "How Frank Gehry fell in love with Abu Dhabi and designed its Guggenheim"
-  },
-  {
-   "at": "2026-12-11T09:54:59.286626+05:00",
-   "words": [
-    "85bn",
-    "contract",
-    "fighter",
-    "jet",
-    "less",
-    "likely",
-    "make",
-    "streeting",
-    "uk's",
-    "war"
-   ],
-   "headline": "UK's £3.85bn fighter jet contract will make war 'less likely', says Streeting"
-  },
-  {
-   "at": "2026-12-11T09:55:00.553041+05:00",
-   "words": [
-    "9bn",
-    "covid",
-    "errors",
-    "fraud",
-    "mps",
-    "recovered"
-   ],
-   "headline": "More than £9bn of COVID fraud and errors still not recovered, MPs say"
-  },
-  {
-   "at": "2026-12-11T09:55:01.319742+05:00",
-   "words": [
-    "card",
-    "chain",
-    "filings",
-    "green",
-    "infosys",
-    "kroger",
-    "supermarket",
-    "targets",
-    "tcs",
-    "wipro"
-   ],
-   "headline": "After Infosys, TCS and Wipro, US targets supermarket chain Kroger over green card filings"
-  },
-  {
-   "at": "2026-12-11T09:55:03.096420+05:00",
-   "words": [
-    "government",
-    "here",
-    "know",
-    "shut"
-   ],
-   "headline": "Will the US government shut down? Here’s what to know"
-  },
-  {
-   "at": "2026-12-11T09:55:20.446767+05:00",
-   "words": [
-    "access",
-    "authority",
-    "curtail",
-    "him",
-    "intelligence",
-    "netanyahu",
-    "opposition",
-    "return",
-    "strip"
-   ],
-   "headline": "Netanyahu’s return to opposition to curtail his intelligence access, strip him of authority: Report"
-  },
-  {
    "at": "2026-12-11T12:00:58.785824+05:00",
    "words": [
     "deploys",
@@ -23951,6 +23860,95 @@
     "world"
    ],
    "headline": "Donald Trump tells world leaders what he really thinks of them"
+  },
+  {
+   "at": "2026-12-15T09:55:51.122249+05:00",
+   "words": [
+    "colombia",
+    "cuba",
+    "cuts",
+    "deficit",
+    "diplomats",
+    "leave",
+    "nicaragua",
+    "orders",
+    "severs",
+    "spending",
+    "ties",
+    "widening"
+   ],
+   "headline": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave"
+  },
+  {
+   "at": "2026-12-15T09:55:54.186053+05:00",
+   "words": [
+    "arabia",
+    "concerns",
+    "cuts",
+    "even",
+    "oil",
+    "output",
+    "saudi",
+    "slips",
+    "surplus"
+   ],
+   "headline": "Oil slips on surplus concerns, even as Saudi Arabia cuts output"
+  },
+  {
+   "at": "2026-12-15T09:56:17.665149+05:00",
+   "words": [
+    "agent",
+    "chores",
+    "daily",
+    "gemini",
+    "google",
+    "handled",
+    "thinks"
+   ],
+   "headline": "What if AI handled your daily chores? Google thinks Gemini Agent can do just that"
+  },
+  {
+   "at": "2026-12-15T09:58:07.393817+05:00",
+   "words": [
+    "athens",
+    "evicted",
+    "greek",
+    "home",
+    "israeli",
+    "old",
+    "owner",
+    "woman"
+   ],
+   "headline": "91-year-old Greek woman evicted from Athens home by Israeli owner"
+  },
+  {
+   "at": "2026-12-15T09:58:13.388392+05:00",
+   "words": [
+    "accuses",
+    "burnham",
+    "insists",
+    "johnson",
+    "policy",
+    "remains",
+    "turn",
+    "ukraine",
+    "unchanged",
+    "war"
+   ],
+   "headline": "UK insists Ukraine war policy remains unchanged after Johnson accuses Burnham of U-turn"
+  },
+  {
+   "at": "2026-12-15T09:58:23.663817+05:00",
+   "words": [
+    "asian",
+    "losses",
+    "persistent",
+    "stocks",
+    "track",
+    "wall",
+    "worries"
+   ],
+   "headline": "Asian stocks track Wall St losses on persistent AI worries"
   }
  ],
  "published": [
