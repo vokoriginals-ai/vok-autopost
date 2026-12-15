@@ -2,164 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T04:29:54.639693+05:00",
-   "words": [
-    "adviser",
-    "assassination",
-    "bolton",
-    "bolton's",
-    "due",
-    "high",
-    "impending",
-    "iran",
-    "john",
-    "killing",
-    "land",
-    "loom",
-    "prison",
-    "security",
-    "sentence",
-    "serve",
-    "soleimani",
-    "term",
-    "threat",
-    "threats",
-    "trump",
-    "unit"
-   ],
-   "headline": "Iran assassination threats over Soleimani killing could land Bolton in high-security prison"
-  },
-  {
-   "at": "2026-12-12T04:30:09.842352+05:00",
-   "words": [
-    "coalition",
-    "destroys",
-    "drone",
-    "houthi",
-    "intercepted",
-    "intercepts",
-    "led",
-    "missiles",
-    "region",
-    "riyadh",
-    "saudi",
-    "targeting",
-    "western"
-   ],
-   "headline": "Saudi-led coalition says missiles intercepted near Riyadh"
-  },
-  {
-   "at": "2026-12-12T04:30:10.816151+05:00",
-   "words": [
-    "breakthrough",
-    "brussels",
-    "commitments",
-    "final",
-    "guarantees",
-    "kushner",
-    "made",
-    "security",
-    "talks",
-    "ukraine"
-   ],
-   "headline": "No breakthrough on Ukraine security guarantees after Brussels talks: Kushner"
-  },
-  {
-   "at": "2026-12-12T04:30:12.205638+05:00",
-   "words": [
-    "affecting",
-    "critical",
-    "emergency",
-    "enough",
-    "flaw",
-    "iis",
-    "issues",
-    "microsoft",
-    "microsoft's",
-    "nemesiis",
-    "patching",
-    "security",
-    "vulnerability",
-    "websites"
-   ],
-   "headline": "NemesIIS vulnerability: Why patching Microsoft's critical security flaw may not be enough"
-  },
-  {
-   "at": "2026-12-12T04:30:13.498193+05:00",
-   "words": [
-    "chennai",
-    "continues",
-    "eating",
-    "escaped",
-    "hit",
-    "man",
-    "nadu",
-    "search",
-    "tamil",
-    "tiger",
-    "tranquilised",
-    "tranquilliser"
-   ],
-   "headline": "Tamil Nadu’s escaped tiger tranquilised, but search continues"
-  },
-  {
-   "at": "2026-12-12T04:30:14.531034+05:00",
-   "words": [
-    "cisa",
-    "cybersecurity",
-    "failed",
-    "fully",
-    "general",
-    "inspector",
-    "test",
-    "tools"
-   ],
-   "headline": "CISA failed to fully test cybersecurity tools, Inspector General says"
-  },
-  {
-   "at": "2026-12-12T04:30:15.488685+05:00",
-   "words": [
-    "annual",
-    "british",
-    "carol",
-    "gather",
-    "kate's",
-    "princess",
-    "royals",
-    "service"
-   ],
-   "headline": "British royals gather for Princess Kate's annual carol service"
-  },
-  {
-   "at": "2026-12-12T04:30:16.324460+05:00",
-   "words": [
-    "cdc",
-    "death",
-    "matches",
-    "measles",
-    "now",
-    "reported",
-    "states",
-    "tally"
-   ],
-   "headline": "CDC measles death tally now matches what’s been reported by states"
-  },
-  {
-   "at": "2026-12-12T04:30:17.205545+05:00",
-   "words": [
-    "dengue",
-    "disease",
-    "experts",
-    "florida",
-    "outbreak",
-    "root",
-    "taking",
-    "waning",
-    "worry"
-   ],
-   "headline": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root"
-  },
-  {
    "at": "2026-12-12T04:51:17.691374+05:00",
    "words": [
     "baby",
@@ -22419,6 +22261,109 @@
     "zelenskiy"
    ],
    "headline": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war"
+  },
+  {
+   "at": "2026-12-16T04:29:55.267761+05:00",
+   "words": [
+    "abu",
+    "comprehensive",
+    "dhabi",
+    "engage",
+    "ever",
+    "germany's",
+    "keep",
+    "largest",
+    "launch",
+    "lead",
+    "merz",
+    "peace",
+    "pressure",
+    "prisoner",
+    "russia",
+    "since",
+    "start",
+    "swap",
+    "talks",
+    "ukraine",
+    "urges",
+    "war"
+   ],
+   "headline": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks"
+  },
+  {
+   "at": "2026-12-16T04:29:56.425058+05:00",
+   "words": [
+    "becomes",
+    "controls",
+    "end",
+    "gaza",
+    "hamas",
+    "israel",
+    "opinion",
+    "rule",
+    "stronger"
+   ],
+   "headline": "Opinion | The more Israel controls Gaza, the stronger Hamas becomes"
+  },
+  {
+   "at": "2026-12-16T04:30:21.147438+05:00",
+   "words": [
+    "anti",
+    "arab",
+    "drivers",
+    "government",
+    "jerusalem",
+    "protesters",
+    "target"
+   ],
+   "headline": "Anti-government protesters said to target Arab drivers in Jerusalem"
+  },
+  {
+   "at": "2026-12-16T04:30:26.210656+05:00",
+   "words": [
+    "abuse",
+    "assistant",
+    "coach's",
+    "former",
+    "michigan",
+    "moore's",
+    "saying",
+    "secret",
+    "sherrone",
+    "sues",
+    "was"
+   ],
+   "headline": "Sherrone Moore's former assistant sues Michigan, saying ex-coach's abuse 'was not a secret'"
+  },
+  {
+   "at": "2026-12-16T04:30:29.309477+05:00",
+   "words": [
+    "arrested",
+    "couple",
+    "daycare",
+    "fatally",
+    "florida",
+    "girl",
+    "mauls",
+    "month",
+    "old",
+    "raccoon"
+   ],
+   "headline": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare"
+  },
+  {
+   "at": "2026-12-16T04:30:37.786067+05:00",
+   "words": [
+    "armistice",
+    "ceasefire",
+    "france",
+    "macron",
+    "toward",
+    "turning",
+    "ukraine",
+    "work"
+   ],
+   "headline": "France to work toward turning Ukraine ceasefire into armistice: Macron"
   }
  ],
  "published": [
