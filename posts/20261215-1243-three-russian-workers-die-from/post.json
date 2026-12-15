@@ -1,0 +1,36 @@
+{
+  "headline": "Three Russian workers d!e from cardiovascular conditions at nuclear plant in Bangladesh",
+  "label": "NEWS",
+  "highlight": "d!e from cardiovascular conditions",
+  "caption": "Three Russian workers at Bangladesh's first nuclear power plant have d!ed from cardiovascular conditions over a span of 10 days, according to police. 🌡️\n\nLocal police reported the de@ths from Rooppur village, noting that the b0dies included 46 year old Alexander Volodin and two other Russian men. Authorities confirmed there were no incidents at the nuclear plant itself.\n\nRussian state nuclear corporation Rosatom stated that the de@ths were caused by acute cardiovascular conditions. Rosatom noted that hot weather, high humidity and heavy rainfall pose difficulties for workers, and Moscow plans to send a team of medical specialists to the site.\n\nWhat do you think about workplace safety measures in extreme climates? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Bangladesh #Russia #NuclearPlant",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-15T12:43+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "map:Bangladesh:20261215-1243-three-russian-workers-die-from",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "nuclear power plant",
+      "Bangladesh power plant"
+    ],
+    "ideas": [
+      "industrial cooling towers",
+      "power plant exterior view",
+      "medical team in facility"
+    ]
+  },
+  "sources_named": [
+    "Dawn"
+  ],
+  "source_links": [
+    "https://www.dawn.com/news/2051389/three-russian-workers-at-nuclear-plant-die-in-bangladesh-police"
+  ],
+  "issue": 596
+}
