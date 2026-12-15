@@ -2,89 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T08:06:43.592299+05:00",
-   "words": [
-    "bill",
-    "block",
-    "blocks",
-    "college",
-    "house",
-    "overhaul",
-    "representatives",
-    "republicans",
-    "sports",
-    "sweeping"
-   ],
-   "headline": "US House Republicans block sweeping college sports overhaul bill"
-  },
-  {
-   "at": "2026-12-11T08:06:44.553218+05:00",
-   "words": [
-    "aquifers",
-    "draining",
-    "drying",
-    "food",
-    "land",
-    "supplies",
-    "threaten",
-    "water",
-    "world"
-   ],
-   "headline": "Drying land, draining aquifers threaten world’s food, water supplies"
-  },
-  {
-   "at": "2026-12-11T08:06:45.779093+05:00",
-   "words": [
-    "2bn",
-    "americans",
-    "asian",
-    "dismantle",
-    "east",
-    "lose",
-    "networks",
-    "scam",
-    "south",
-    "tries"
-   ],
-   "headline": "US tries to dismantle South-East Asian scam networks as Americans lose $18.2bn"
-  },
-  {
-   "at": "2026-12-11T08:06:46.644783+05:00",
-   "words": [
-    "chanukah",
-    "judith",
-    "leiber",
-    "light",
-    "meaning",
-    "reclaiming"
-   ],
-   "headline": "Reclaiming the Light: Judith Leiber and the Meaning of Chanukah"
-  },
-  {
-   "at": "2026-12-11T08:06:52.455775+05:00",
-   "words": [
-    "burden",
-    "druze",
-    "lose",
-    "seats",
-    "share"
-   ],
-   "headline": "The Druze Share the Burden, but Lose Seats"
-  },
-  {
-   "at": "2026-12-11T08:06:53.472074+05:00",
-   "words": [
-    "anger",
-    "israel",
-    "netanyahu",
-    "ouster",
-    "purge",
-    "some",
-    "washington"
-   ],
-   "headline": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington"
-  },
-  {
    "at": "2026-12-11T08:28:38.888629+05:00",
    "words": [
     "anthropic",
@@ -23816,6 +23733,107 @@
     "methane"
    ],
    "headline": "King Charles issues call for action on methane emissions"
+  },
+  {
+   "at": "2026-12-15T08:05:54.680113+05:00",
+   "words": [
+    "35s",
+    "400",
+    "agreed",
+    "buy",
+    "claims",
+    "deal",
+    "get",
+    "large",
+    "made",
+    "number",
+    "ongoing",
+    "paving",
+    "rid",
+    "sale",
+    "scale",
+    "sell",
+    "talks",
+    "trump",
+    "turkey",
+    "turkiye",
+    "wants",
+    "way"
+   ],
+   "headline": "Trump claims Turkey made deal to get rid of S-400, paving way to sale of F-35s"
+  },
+  {
+   "at": "2026-12-15T08:05:59.445218+05:00",
+   "words": [
+    "ankara",
+    "jets",
+    "large",
+    "negotiating",
+    "number",
+    "ongoing",
+    "rkiye",
+    "seeks",
+    "sides",
+    "talks",
+    "trump",
+    "wants"
+   ],
+   "headline": "Trump says F-35 talks with Türkiye ongoing, Ankara seeks 'a large number' of jets"
+  },
+  {
+   "at": "2026-12-15T08:06:02.695496+05:00",
+   "words": [
+    "appoints",
+    "conflict",
+    "envoy",
+    "expert",
+    "syria"
+   ],
+   "headline": "UK appoints conflict expert as new Syria envoy"
+  },
+  {
+   "at": "2026-12-15T08:06:06.459116+05:00",
+   "words": [
+    "chief",
+    "heart",
+    "heavy",
+    "impunity",
+    "leaving",
+    "reigns",
+    "world"
+   ],
+   "headline": "UN chief leaving with 'heavy heart' as 'impunity' reigns in the world"
+  },
+  {
+   "at": "2026-12-15T08:06:55.278417+05:00",
+   "words": [
+    "administration",
+    "again",
+    "enforcement",
+    "fema",
+    "grants",
+    "immigration",
+    "judge",
+    "orders",
+    "remove",
+    "rules",
+    "trump"
+   ],
+   "headline": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants"
+  },
+  {
+   "at": "2026-12-15T08:06:58.178826+05:00",
+   "words": [
+    "azerbaijan",
+    "baku's",
+    "bearing",
+    "cepa",
+    "economy",
+    "fruit",
+    "minister",
+    "uae"
+   ],
+   "headline": "UAE-Azerbaijan Cepa is bearing fruit, Baku's Economy Minister says"
   }
  ],
  "published": [
