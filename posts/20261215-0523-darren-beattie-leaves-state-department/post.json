@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "leaves State Department",
   "caption": "A senior State Department advisor with past ties to controversial commentary has left his government post 🇺🇸\n\nAccording to The Bulwark, Darren Beattie departed his role as senior advisor for Western hemisphere affairs on November 20. Beattie previously worked as a White House speechwriter during the first Trump administration before being fired over past appearances at a nationalist conference.\n\nFollowing his departure, Beattie founded Revolver News and later returned to government service in February 2025. Investigations revealed that his marriage connected him to family business links with relatives of high ranking Russian intelligence officers.\n\nA State Department spokesman thanked Beattie for his service, while Beattie dismissed the inquiries about his background and family links as false insinuations.\n\nWhat are your thoughts on this appointment and subsequent exit? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #StateDepartment #USPolitics #DarrenBeattie",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T05:23+05:00",
@@ -41,5 +41,21 @@
   ],
   "issue": 587,
   "decided_at": "2026-12-15T05:40+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187859454988633",
+      "post_id": "790959357430859_122187859478988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187859454988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938189523_122187859460988633_5368671340866943285_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHyE82ySN0EPHHKokM0fDglCvudH1BCKZAK-50fUEIpkBFFhMdV6uprBzj-SSlyPJ2a4LY_V3pn8kslqG848Lpn&_nc_ohc=o1p3_leB2WoQ7kNvwHVbibq&_nc_oc=Adp8n68YfDKDo1-xpIx9wzfGAlJaE2oaQ_Id0BTntC0XRzSyHdMJW2uXhHQ6dk39RoM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=MR8QlQJFvi74RGBPnaamYg&_nc_tpa=Q5bMBQInrhSD6WPDgBTlkNQavrgVrC4WZ-W0tZ5K2TlVlQ7hpOmGFuzvNmsd8zLhtLecv4lmtAjEOowT8A&oh=00_AQVzyoS6XXK5S6F1ICxi0rELSiydOUGLiRyus79ivXXhXg&oe=6B26ADF5"
+    },
+    "instagram": {
+      "media_id": "18383042710240682",
+      "permalink": "https://www.instagram.com/p/Dg9MH7-FyzO/"
+    },
+    "story": {
+      "media_id": "18149501353726488"
+    }
+  },
+  "published_at": "2026-12-15T09:38+05:00"
 }
