@@ -121,8 +121,12 @@ def main(count: int | None = None, auto_approve: bool = False, hold: bool = Fals
 
         week_ago = (now() - timedelta(days=7)).isoformat()
         # web photos: never twice. Saad's library photos: not again within 7 days
+        two_days = (now() - timedelta(days=2)).isoformat()
+        # real-photo bank (8 per leader): may come back after 2 days, so Trump or Netanyahu
+        # stories always get a real photo of them (16 Dec)
         used = {u["page"] for u in st.setdefault("photos", [])
-                if not u["page"].startswith("library:") or u.get("at", "") >= week_ago}
+                if not u["page"].startswith("library:")
+                or u.get("at", "") >= (two_days if u["page"].startswith("library:bank/") else week_ago)}
         post_id = f"{now():%Y%m%d-%H%M}-{slug(w['headline'])}"
         n = 2
         while (POSTS / post_id).exists():          # never overwrite another post
