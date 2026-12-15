@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "guardian",
   "caption": "The world has lost a true voice for nature. 🌿\n\nBrazilian chief Raoni Metuktire, known as the guardian of the Amazon, has d!ed aged 94, according to BBC and Reuters reports. Distinguished by his feather headdress and lip plate, Metuktire was a member of the Kayapó Indigenous group in the eastern Amazon.\n\nHe began advocating for Indigenous rights in Brazil in the 1950s, calling for an end to deforestation in the Amazon. In the 1980s, he took his message to the world when he toured with British rock star Sting.\n\nMetuktire continued his environmental advocacy throughout his life, meeting world leaders, popes and royals to call for the preservation of the world's largest rainforest.\n\nWhat message would you share to honour his legacy? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Amazon #IndigenousRights #Environment",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T12:23+05:00",
@@ -43,5 +43,21 @@
   ],
   "issue": 593,
   "decided_at": "2026-12-15T12:45+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187886952988633",
+      "post_id": "790959357430859_122187886976988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187886952988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935259646_122187886958988633_4187312902627378182_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFmNLmRisELZ27pVoRCOLMCQ_1wuIATPNxD_XC4gBM83PxRkNWPMui8QkG0ZXUUre_pIOMqr13J2MKK2ATiOmk_&_nc_ohc=3oBiBp4gsdEQ7kNvwHW1Qwk&_nc_oc=AdrWTylaR7rLX8G8KrcP6Uki-aeXDElZUdOf7He5xZESXylSSwQ5NNKJor0lig1yZQ4&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=8Ox5SE9ahtaeXQLgA5XxEA&_nc_tpa=Q5bMBQJ5-0cgGnsPtIiYNoHte9jwFfHkOZ4plQ_79HIQWBjdbSZcNDnh1I8x01FMyQVRsWVONgTk7v-MGg&oh=00_AQWCTP2ULtuKylSdIf5zry-AQJsK02vi8XVboLNGkOW6Ug&oe=6B26E8EB"
+    },
+    "instagram": {
+      "media_id": "17923268475466751",
+      "permalink": "https://www.instagram.com/p/Dg912d5jlWy/"
+    },
+    "story": {
+      "media_id": "18205981543384245"
+    }
+  },
+  "published_at": "2026-12-15T15:43+05:00"
 }
