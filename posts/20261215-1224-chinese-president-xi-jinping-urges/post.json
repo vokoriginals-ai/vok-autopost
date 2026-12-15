@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "stronger trade ties",
   "caption": "Chinese President Xi Jinping met with world leaders to push for closer economic cooperation. 🇨🇳\n\nAccording to state media and Xinhua News Agency, Xi held meetings with French President Emmanuel Macron and British Prime Minister Andy Burnham on the sidelines of the G20 Leaders Summit in Miami, Florida.\n\nXi called on China and France to expand cooperation in emerging sectors including energy transition, green development, artificial intelligence, quantum technology and the silver economy. He also stated that China EU relations are at a critical juncture.\n\nIn his meeting with the British Prime Minister, Xi urged China and Britain to deepen trade and investment cooperation, tap potential in biomedicine and new energy, and uphold multilateralism and free trade as permanent members of the UN Security Council.\n\nHow will closer trade ties between China and European powers shape the global economy? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #China #G20Summit #GlobalTrade",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T12:25+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3OXlpbWpFLWlBc0F1U0VPV1JYVE9PVEVRYkZzZkhFV2FIQmlGdGdya052V1h5cTh3MWp5b2h5VEVvMUZTU2oteDk0TFhqRGlxdTNLbDdmV1I?oc=5"
   ],
-  "issue": 595
+  "issue": 595,
+  "decided_at": "2026-12-15T12:45+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
