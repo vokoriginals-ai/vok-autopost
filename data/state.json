@@ -2,55 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T12:02:26.627080+05:00",
-   "words": [
-    "advised",
-    "bowler",
-    "brett",
-    "capitalise",
-    "car",
-    "fast",
-    "india",
-    "lee",
-    "patient",
-    "peak",
-    "siraj",
-    "sports",
-    "stay",
-    "urges"
-   ],
-   "headline": "Siraj advised to stay patient by Brett Lee; urges India to capitalise on his peak: 'Fast bowler is a sports car'"
-  },
-  {
-   "at": "2026-12-11T12:02:27.569422+05:00",
-   "words": [
-    "abu",
-    "cut",
-    "dhabi",
-    "explores",
-    "journeys",
-    "khaimah",
-    "minutes",
-    "plan",
-    "ras",
-    "seaglider"
-   ],
-   "headline": "Ras Al Khaimah explores seaglider plan to cut Abu Dhabi journeys to 55 minutes"
-  },
-  {
-   "at": "2026-12-11T12:02:29.143121+05:00",
-   "words": [
-    "bites",
-    "blockade",
-    "breaking",
-    "cubans",
-    "health",
-    "mental",
-    "point"
-   ],
-   "headline": "Cubans' mental health at breaking point as US blockade bites"
-  },
-  {
    "at": "2026-12-11T12:23:57.409142+05:00",
    "words": [
     "150",
@@ -23897,6 +23848,29 @@
     "welcomes"
    ],
    "headline": "Syria Arrests Senior ISIS Leader Linked to Baghdadi, CENTCOM Welcomes Operation"
+  },
+  {
+   "at": "2026-12-15T12:02:35.531548+05:00",
+   "words": [
+    "blaze",
+    "control",
+    "decade",
+    "fire",
+    "hadn",
+    "high",
+    "injured",
+    "inspection",
+    "jerusalem",
+    "now",
+    "passed",
+    "people",
+    "rescued",
+    "rise",
+    "seriously",
+    "service",
+    "wounded"
+   ],
+   "headline": "28 wounded in fire at Jerusalem high-rise that hadn’t passed fire inspection in a decade; 53 rescued"
   }
  ],
  "published": [
