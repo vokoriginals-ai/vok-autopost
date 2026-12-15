@@ -2,152 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T04:51:17.691374+05:00",
-   "words": [
-    "baby",
-    "beloved",
-    "cause",
-    "death",
-    "dies",
-    "japan",
-    "japan's",
-    "japanese",
-    "macaque",
-    "monkey",
-    "punch",
-    "snow",
-    "vantage",
-    "viral",
-    "zoo"
-   ],
-   "headline": "Punch the monkey dies in Japanese zoo"
-  },
-  {
-   "at": "2026-12-12T04:51:44.523065+05:00",
-   "words": [
-    "alleged",
-    "army",
-    "crime",
-    "crimes",
-    "ethiopian",
-    "hrw",
-    "investigated",
-    "probe",
-    "shelling",
-    "should",
-    "tigray",
-    "towns",
-    "urges",
-    "war"
-   ],
-   "headline": "HRW urges probe into alleged war crimes by Ethiopian army in Tigray"
-  },
-  {
-   "at": "2026-12-12T04:51:47.457365+05:00",
-   "words": [
-    "artificial",
-    "bilge",
-    "homegrown",
-    "intelligence",
-    "launches",
-    "model",
-    "open",
-    "rkiye",
-    "turkish",
-    "weight"
-   ],
-   "headline": "Türkiye launches homegrown BILGE artificial intelligence model"
-  },
-  {
-   "at": "2026-12-12T04:52:04.917715+05:00",
-   "words": [
-    "2028",
-    "alexandria",
-    "announces",
-    "cortez",
-    "democrat",
-    "ocasio",
-    "run",
-    "senate"
-   ],
-   "headline": "Democrat Alexandria Ocasio-Cortez announces run for US Senate in 2028"
-  },
-  {
-   "at": "2026-12-12T04:52:05.929676+05:00",
-   "words": [
-    "agents",
-    "dea",
-    "democrats",
-    "fentanyl",
-    "hearings",
-    "let",
-    "seek",
-    "shipments",
-    "unseized"
-   ],
-   "headline": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized"
-  },
-  {
-   "at": "2026-12-12T04:52:07.085976+05:00",
-   "words": [
-    "attacks",
-    "district",
-    "financial",
-    "houthis",
-    "jeddah",
-    "port",
-    "riyadh",
-    "threaten",
-    "yemen's"
-   ],
-   "headline": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port"
-  },
-  {
-   "at": "2026-12-12T04:52:08.923034+05:00",
-   "words": [
-    "approves",
-    "boost",
-    "house",
-    "maps",
-    "mississippi",
-    "republican",
-    "seats",
-    "senate"
-   ],
-   "headline": "Mississippi approves new House and Senate maps to boost Republican seats"
-  },
-  {
-   "at": "2026-12-12T04:52:10.276752+05:00",
-   "words": [
-    "detained",
-    "end",
-    "government",
-    "incursions",
-    "israel",
-    "south",
-    "syria",
-    "three",
-    "urges"
-   ],
-   "headline": "Syria urges Israel’s new government to end incursions after three detained in south"
-  },
-  {
-   "at": "2026-12-12T04:52:31.634181+05:00",
-   "words": [
-    "america",
-    "barns",
-    "cat",
-    "cats",
-    "crisis",
-    "feral",
-    "help",
-    "housing",
-    "overpopulation",
-    "there"
-   ],
-   "headline": "There’s a cat overpopulation crisis in America. Housing feral cats in barns could help"
-  },
-  {
    "at": "2026-12-12T05:14:12.214302+05:00",
    "words": [
     "canada",
@@ -22364,6 +22218,91 @@
     "work"
    ],
    "headline": "France to work toward turning Ukraine ceasefire into armistice: Macron"
+  },
+  {
+   "at": "2026-12-16T04:54:09.805529+05:00",
+   "words": [
+    "again",
+    "friendly",
+    "here's",
+    "israel",
+    "last",
+    "long",
+    "modern",
+    "wars"
+   ],
+   "headline": "Why Modern Wars Last So Long"
+  },
+  {
+   "at": "2026-12-16T04:54:16.254860+05:00",
+   "words": [
+    "attack",
+    "funeral",
+    "gather",
+    "guard",
+    "killed",
+    "milwaukee",
+    "mosque",
+    "thousands",
+    "volunteer"
+   ],
+   "headline": "Thousands gather in Milwaukee for funeral of volunteer guard killed in mosque attack"
+  },
+  {
+   "at": "2026-12-16T04:54:44.385936+05:00",
+   "words": [
+    "avoid",
+    "back",
+    "ceo",
+    "crisis",
+    "financial",
+    "nvidia",
+    "trump"
+   ],
+   "headline": "Trump says had to back Nvidia CEO to avoid financial crisis"
+  },
+  {
+   "at": "2026-12-16T04:55:11.168721+05:00",
+   "words": [
+    "arms",
+    "british",
+    "company",
+    "firm",
+    "israeli",
+    "links",
+    "protesters",
+    "target"
+   ],
+   "headline": "Protesters target British company with links to Israeli arms firm"
+  },
+  {
+   "at": "2026-12-16T04:55:35.224689+05:00",
+   "words": [
+    "ban",
+    "discipline",
+    "employees",
+    "fire",
+    "seeks",
+    "use"
+   ],
+   "headline": "EU seeks ban on AI use to discipline, fire employees"
+  },
+  {
+   "at": "2026-12-16T04:56:01.647271+05:00",
+   "words": [
+    "driver",
+    "fatally",
+    "feared",
+    "francisco",
+    "incident",
+    "life",
+    "rage",
+    "road",
+    "san",
+    "shooting",
+    "woman"
+   ],
+   "headline": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident"
   }
  ],
  "published": [
