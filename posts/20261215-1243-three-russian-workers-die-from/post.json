@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "d!e from cardiovascular conditions",
   "caption": "Three Russian workers at Bangladesh's first nuclear power plant have d!ed from cardiovascular conditions over a span of 10 days, according to police. 🌡️\n\nLocal police reported the de@ths from Rooppur village, noting that the b0dies included 46 year old Alexander Volodin and two other Russian men. Authorities confirmed there were no incidents at the nuclear plant itself.\n\nRussian state nuclear corporation Rosatom stated that the de@ths were caused by acute cardiovascular conditions. Rosatom noted that hot weather, high humidity and heavy rainfall pose difficulties for workers, and Moscow plans to send a team of medical specialists to the site.\n\nWhat do you think about workplace safety measures in extreme climates? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Bangladesh #Russia #NuclearPlant",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T12:43+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 596,
   "decided_at": "2026-12-15T13:00+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187904628988633",
+      "post_id": "790959357430859_122187904652988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187904628988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/962316660_122187904634988633_4828287048014207938_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHbz94z9bZDds9-jQJqAC2FjqwmI07TwcqOrCYjTtPBypHZzH6kfMBaBlty09oY-sIRYgGE3xbAUEG3Nbx5Ecg6&_nc_ohc=zPaF4k2xhKoQ7kNvwGyFThb&_nc_oc=Ado_Vfo7QzB8RO5sYu5u-Czby7HeLJEaaIPGTYlRXSbWqB2x8TnJRPeEoRS9n8J1Xac&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=gt-7QUm3pfaKe0qW5b9ElQ&_nc_tpa=Q5bMBQKML8Sp9gI3nYgx5F-R3nw77Z8HdaXTRtjNpo4RAmwYKSIaeMmGrIeABbjMcly24Ldnx6-ackRvPA&oh=00_AQVSJf-ORbXgWIkktQEAv1pFhtdT4Umh5QjmmeOmPN7JDA&oe=6B270FBB"
+    },
+    "instagram": {
+      "media_id": "18141527917730484",
+      "permalink": "https://www.instagram.com/p/Dg-K8r0F2m2/"
+    },
+    "story": {
+      "media_id": "18120797615024888"
+    }
+  },
+  "published_at": "2026-12-15T18:47+05:00"
 }
