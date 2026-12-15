@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "leave office on Dec 31",
   "caption": "UN Secretary General Antonio Guterres will step down at the end of December despite continuing uncertainty over who will succeed him.\n\nAccording to UN spokesman Stephane Dujarric, Guterres has made it clear that he will not hold the position on Jan 1. Dujarric stated that the departure date was set five years ago when member states granted him a second mandate.\n\nDujarric expressed confidence that member states and the Security Council will reach a solution before the mandate officially expires. When asked about potential requests for him to stay, the spokesman noted that they do not discuss hypothetical scenarios.\n\nWill member states agree on a successor before the deadline? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #UnitedNations #AntonioGuterres #GlobalNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T00:46+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 581,
   "decided_at": "2026-12-15T01:03+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187839204988633",
+      "post_id": "790959357430859_122187839228988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187839204988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938890524_122187839210988633_7364737341498796852_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHxgnudyDmuxwc091dAuM-ZziuKtWL-r8POK4q1Yv6vw6L69PgCj2dxWJhJ-tv7agJrE5Zr2v-5BbPcUmzdS27A&_nc_ohc=n9RJmqMMdt8Q7kNvwFtONy1&_nc_oc=Ado5kyspUymYgJoxCMRdUxWKf1697dDtTCIAVMP9_USVjFqSSnOzlHqtDUZQIsO-pZg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=-6Ejk64ucPVzsdUVcec_5Q&_nc_tpa=Q5bMBQInfCuhxcGIkAZSUWNwOJMWdMi9BlASlCE70ZOjyS3elZP4lsCk0qOR24_Pzxfn3LVlwReIl7oPBw&oh=00_AQXqPBdEDx15HKqFJKSjxXzGtRRmrjlA9fX1d9e9BE9EKQ&oe=6B264C6A"
+    },
+    "instagram": {
+      "media_id": "18138774403769443",
+      "permalink": "https://www.instagram.com/p/Dg8tECql96p/"
+    },
+    "story": {
+      "error": "Meta API: HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,920,9"
+    }
+  },
+  "published_at": "2026-12-15T05:07+05:00"
 }
