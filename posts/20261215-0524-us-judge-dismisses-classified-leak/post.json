@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "dismisses classified leak",
   "caption": "A US judge has tossed out the criminal case against former FBI director James Comey. ⚖️\n\nAccording to Al Jazeera and Reuters, US District Judge McFadden dismissed the prosecution after finding that prosecutors improperly used criminal information instead of a grand jury indictment to extend the statute of limitations.\n\nComey had been accused of directing a colleague to leak classified defense secrets to a news publication. Following the ruling, Comey's lawyer Patrick Fitzgerald praised the decision and called the prosecution a vindictive attempt by the Department of Justice.\n\nPresident Donald Trump slammed the ruling as very unfair and stated that prosecutors plan to refile the charges.\n\nDo you think the justice system is being used for political battles here? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #JamesComey #DonaldTrump #USNews",
-  "status": "approved",
+  "status": "rejected",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T05:24+05:00",
@@ -38,5 +38,5 @@
   ],
   "issue": 588,
   "decided_at": "2026-12-15T05:40+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "VOK already posted this story"
 }
