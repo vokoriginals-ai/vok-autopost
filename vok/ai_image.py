@@ -39,7 +39,7 @@ def generate(scene: str, out_path: str, seed: int = 0) -> bool:
             return True
         except Exception as e:
             print(f"  AI image attempt {attempt + 1} failed: {str(e)[:90]}")
-            time.sleep(8)
+            time.sleep(30 * (attempt + 1))          # free tier allows only a few images a minute
     return False
 
 
