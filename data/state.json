@@ -2,43 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T14:50:45.684813+05:00",
-   "words": [
-    "around",
-    "baby",
-    "clutching",
-    "cuddly",
-    "dies",
-    "hearts",
-    "ichikawa",
-    "japan's",
-    "monkey",
-    "online",
-    "plush",
-    "punch",
-    "stole",
-    "toy",
-    "vid",
-    "won",
-    "world",
-    "zoo"
-   ],
-   "headline": "Punch the monkey dies, Japan's Ichikawa zoo says"
-  },
-  {
-   "at": "2026-12-11T14:52:34.329087+05:00",
-   "words": [
-    "analyst",
-    "exploited",
-    "flaws",
-    "impact",
-    "real",
-    "security",
-    "very"
-   ],
-   "headline": "Impact 'very real', says security analyst who says he exploited flaws"
-  },
-  {
    "at": "2026-12-11T14:53:52.189386+05:00",
    "words": [
     "cent",
@@ -23183,6 +23146,24 @@
     "morning"
    ],
    "headline": "Iran News in Brief – December 15, 2026"
+  },
+  {
+   "at": "2026-12-15T14:52:52.335638+05:00",
+   "words": [
+    "across",
+    "airstrike",
+    "attacks",
+    "bodyguard",
+    "chief",
+    "gaza",
+    "hamas",
+    "idf",
+    "israeli",
+    "killed",
+    "palestinians",
+    "sinwar"
+   ],
+   "headline": "Bodyguard to Hamas chief Sinwar killed by Israeli airstrike in Gaza, says IDF"
   }
  ],
  "published": [
