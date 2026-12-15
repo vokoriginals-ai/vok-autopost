@@ -59,5 +59,12 @@
       "media_id": "18205981543384245"
     }
   },
-  "published_at": "2026-12-15T15:43+05:00"
+  "published_at": "2026-12-15T15:43+05:00",
+  "reel": {
+    "facebook": {
+      "video_id": "1167886659507685",
+      "permalink": "https://www.facebook.com/reel/1167886659507685/",
+      "source": "https://scontent-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQM-1Uh2uSh575juNMXhO8UqM11uBQvlnSbKggEvdb3j5m2QBs4XRN1VLGEdNjA-BvklOTr_SpRvDsrV1Nv4U5HqgV7pDjVTA8UsuzMpuRUy7Q.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.xx.fbcdn.net&_nc_ohc=ffTcNjpNvroQ7kNvwFCJ7zE&cb=429bb7b8-c5dd2e8a&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5GQUNFQk9PSy4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODMxNzg0MTAwMDcxMzksImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEyNywiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX21jIl19&ccb=17-1&vs=7ecad44da884b07b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMzRCQTI1Mzg4OUI0NDREOTZCNTZCMDdBODczRkFENl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzBEMDA0RkVCRDY0RDRGMkM4NTEzMEUyM0MwQUIxNkVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbG6caz8LX9BRUCKAJDMywXQC0AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUCZZ6eAQA&_nc_gid=oBwaZoAPDjUnxoPF7S06tQ&edm=APRAPSkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQI9Tz1JXj8V7nmmOyydlg2pF50ozSCoRz6Veh9a5GwGlZ8tZOfv7g8PV2vklSu7ss_ZKCmHxMOBuQ&_nc_eui2=AeGXMBezWjb8NweCao8WQc4wvFgWycTvMCy8WBbJxO8wLAT-CYilD7aNhgy2_qmm_IryxQfiqR0apab2XPwHMbAT&_nc_enc=UxE4WWEWIdbJzE1jItAznpP62fDTWK9tBiAlaoRUFlR3-DyI4YutEtiht3NB_9odxJLxSYujAmFYJozy1YP6mV6gVQR3yShl9dwvwcW-uIVT2zKDmMRnvslfHOAuLq0C6n0LccNT0tTfgdA3&oh=00_AQXfp-fSXEBtF8FoxvhGusFB0WoXsc72sGhWEyx5128d_g&oe=6B270C4B&bitrate=539939&tag=dash_h264-basic-gen2_720p"
+    }
+  }
 }
