@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Israel normalisation",
   "caption": "Saudi Arabia faces mounting pressure from the US over regional normalisation and security. 🇸🇦\n\nAccording to Middle East Eye, Saudi Defence Minister Khalid bin Salman secured little support from US President Donald Trump to help stem Houthi attacks on the kingdom during a meeting in Miami.\n\nTrump reiterated his call for the Gulf state to join the Abraham Accords and publicly tied a potential twenty billion dollar nuclear reactor deal to Saudi Arabia establishing formal ties to Israel.\n\nDiplomats noted an ongoing misalignment between Riyadh and Washington, as Saudi Arabia maintains that normalisation is a non starter without irreversible steps toward a Palestinian state.\n\nDo you think Saudi Arabia should normalise ties with Israel without a Palestinian state? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #SaudiArabia #Trump #Houthis",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T03:16+05:00",
@@ -46,5 +46,21 @@
   ],
   "issue": 586,
   "decided_at": "2026-12-15T03:32+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187857180988633",
+      "post_id": "790959357430859_122187857204988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187857180988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938721629_122187857186988633_3877950358468754013_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHtkPEDxx8Oq1eli-MkdIqxMLL24ryYyC4wsvbivJjILiRueykF0YIMqNs-pbUP0g4o75WeDv07sjxjiYtNyPec&_nc_ohc=nacGTjt0PKsQ7kNvwH7vPCf&_nc_oc=AdqcwP-qRSEszEZwnKPnu_A9aCC5yFl--R-L3Rzis5YaxHS9z7eZi8IBKvOmQDKolfg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=OxXIJs6Tj_QvnjZvT6hu_A&_nc_tpa=Q5bMBQIzTUjDl_lIvGeKEZ852BrvZrHoQK5WqLzwfzpYitAJZRiTtOYvVCG45e-e7tWB384FDhn35nq4Ag&oh=00_AQV8E7VNn5RbkWAGDEMwmdjYsqNwBV_UX1cqyYAZrfM4YQ&oe=6B267758"
+    },
+    "instagram": {
+      "media_id": "18499649050128587",
+      "permalink": "https://www.instagram.com/p/Dg9IOq9l_Wh/"
+    },
+    "story": {
+      "media_id": "17894126706620079"
+    }
+  },
+  "published_at": "2026-12-15T09:04+05:00"
 }
