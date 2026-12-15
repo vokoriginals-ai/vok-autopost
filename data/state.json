@@ -2,84 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T19:40:43.853002+05:00",
-   "words": [
-    "aden",
-    "attacked",
-    "boat",
-    "congratulated",
-    "eisenkot",
-    "gulf",
-    "israeli",
-    "leader",
-    "mideast",
-    "other",
-    "shot",
-    "tanker"
-   ],
-   "headline": "Tanker shot at in Gulf of Aden"
-  },
-  {
-   "at": "2026-12-11T19:42:18.092533+05:00",
-   "words": [
-    "began",
-    "bird",
-    "blade",
-    "caused",
-    "city",
-    "crash",
-    "fatal",
-    "find",
-    "finds",
-    "helicopter",
-    "hit",
-    "investigators",
-    "killed",
-    "rotor",
-    "sightseeing",
-    "six",
-    "strike",
-    "york"
-   ],
-   "headline": "Bird strike caused New York helicopter crash that killed six, investigators find"
-  },
-  {
-   "at": "2026-12-11T19:43:43.152916+05:00",
-   "words": [
-    "conserve",
-    "declares",
-    "deepens",
-    "energy",
-    "flu",
-    "holiday",
-    "iran",
-    "outbreak",
-    "public",
-    "saturday",
-    "second",
-    "shortages",
-    "war"
-   ],
-   "headline": "Iran declares second public holiday as war deepens energy shortages, flu outbreak"
-  },
-  {
-   "at": "2026-12-11T19:44:23.051138+05:00",
-   "words": [
-    "ban",
-    "bar",
-    "calling",
-    "hormuz",
-    "iran",
-    "israeli",
-    "know",
-    "month",
-    "ports",
-    "ships",
-    "visiting"
-   ],
-   "headline": "Iran to bar ships calling at Israeli ports from Hormuz for 2 years"
-  },
-  {
    "at": "2026-12-11T19:45:31.000440+05:00",
    "words": [
     "chevron",
@@ -25088,7 +25010,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg"
   }
  ],
- "drip_until": "2026-12-15T20:00:10.000439+05:00",
+ "drip_until": "2026-12-15T20:05:19.725214+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
