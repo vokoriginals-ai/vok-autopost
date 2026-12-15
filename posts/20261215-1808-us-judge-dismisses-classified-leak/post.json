@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "dismisses classified leak",
   "caption": "A US judge has thrown out the criminal case accusing former FBI Director James Comey of leaking classified information. ⚖️\n\nAccording to the BBC and Reuters, US District Judge Trevor McFadden dismissed the case on Monday because the Department of Justice missed a 10 year deadline to bring the charges.\n\nThe case was the third time the administration moved to prosecute Comey, who is a critic of the president. Comey has denied wrongdoing and called the charges an ab*se.\n\nPresident Donald Trump called the decision very unfair and stated that the case will be filed again. Comey lawyer Patrick Fitzgerald described the prosecution as frivolous and vindictive.\n\nDo you think the justice system is being used for political battles in this case? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #JamesComey #USPolitics #DepartmentOfJustice",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T18:08+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 604,
   "decided_at": "2026-12-15T18:24+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187932654988633",
+      "post_id": "790959357430859_122187932678988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187932654988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939100008_122187932660988633_2891986839976030986_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFUxtUCPNdJnLv1TT2OT8RBQzIBFjTVIDJDMgEWNNUgMifb1VkMiMOsAARgnLLUzErF4F9bqRdT-ZM5EM9xW8g3&_nc_ohc=OYxgJGHamiQQ7kNvwHKn2lp&_nc_oc=Adq45-SfWgSL7lC24jbFWVmBplzYhcXDRCbkcqhrYzTU6KY-xFKPShNtuPH0mZvPQUk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Hm7XhXHYkMsvjVAcby_1bQ&_nc_tpa=Q5bMBQL8kWK5NEOgM5pLqI0d9CTWlRR7s72a2PKfMSsnakHDgbeZziRwjcdBKnCmi6zMnc4IC18Zt2xqVA&oh=00_AQUfa_vXiVk97Jg8d1QkqoKIbojF-rziQR1hwFv6qpoXBQ&oe=6B274997"
+    },
+    "instagram": {
+      "media_id": "18225069127351433",
+      "permalink": "https://www.instagram.com/p/Dg-n555l3Mf/"
+    },
+    "story": {
+      "media_id": "18097655522205746"
+    }
+  },
+  "published_at": "2026-12-15T23:00+05:00"
 }
