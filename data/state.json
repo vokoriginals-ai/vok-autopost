@@ -2,93 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T09:12:16.294336+05:00",
-   "words": [
-    "daesh",
-    "ethiopian",
-    "group",
-    "help",
-    "rebuild",
-    "recruits",
-    "somalia"
-   ],
-   "headline": "Ethiopian recruits help Daesh group rebuild in Somalia"
-  },
-  {
-   "at": "2026-12-11T09:12:17.154068+05:00",
-   "words": [
-    "blames",
-    "company",
-    "control",
-    "engineer",
-    "google",
-    "improving",
-    "quits",
-    "rac",
-    "self",
-    "weapons"
-   ],
-   "headline": "AI weapons, self-improving AI: Google engineer quits after 14 years, blames company’s out-of-control AI rac..."
-  },
-  {
-   "at": "2026-12-11T09:12:21.346756+05:00",
-   "words": [
-    "coach",
-    "contract",
-    "dickert",
-    "forest's",
-    "jake",
-    "michigan",
-    "signs",
-    "source",
-    "take",
-    "wake"
-   ],
-   "headline": "Wake Forest's Jake Dickert signs a 6-year contract to take over as coach at Michigan, AP source says"
-  },
-  {
-   "at": "2026-12-11T09:12:22.937023+05:00",
-   "words": [
-    "anutin",
-    "charnvirakul",
-    "confidence",
-    "survives",
-    "thai",
-    "vote"
-   ],
-   "headline": "Thai PM Anutin Charnvirakul survives no-confidence vote"
-  },
-  {
-   "at": "2026-12-11T09:12:23.852196+05:00",
-   "words": [
-    "australia",
-    "ceos",
-    "cyberattack",
-    "economy",
-    "meet",
-    "surge",
-    "threatens"
-   ],
-   "headline": "Australia PM to meet AI CEOs as cyberattack surge threatens economy"
-  },
-  {
-   "at": "2026-12-11T09:12:24.817982+05:00",
-   "words": [
-    "avengers",
-    "build",
-    "cast",
-    "doomsday",
-    "drama",
-    "inside",
-    "marvel's",
-    "reshoots",
-    "scripts",
-    "troubled",
-    "unfinished"
-   ],
-   "headline": "Avengers Doomsday: Unfinished scripts, cast drama, reshoots – inside Marvel's troubled build-up"
-  },
-  {
    "at": "2026-12-11T09:33:37.369763+05:00",
    "words": [
     "eisenkot",
@@ -24039,7 +23952,6 @@
   }
  ],
  "published": [
-  "2026-12-11T09:12+05:00",
   "2026-12-11T09:44+05:00",
   "2026-12-11T12:02+05:00",
   "2026-12-11T12:35+05:00",
@@ -26109,7 +26021,7 @@
    "page": "library:pezeshkian-1.png"
   }
  ],
- "drip_until": "2026-12-15T09:30:21.320198+05:00",
+ "drip_until": "2026-12-15T09:36:11.205397+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
