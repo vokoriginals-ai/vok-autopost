@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "sanctions French lawmaker",
   "caption": "EU parliament sanctions French lawmaker Rima Hassan after she removed Israeli flag 🇪🇺\n\nThe European Parliament imposed disciplinary sanctions on French lawmaker Rima Hassan after she removed Israeli and European Union flags from an exhibition commemorating victims of the Oct. 7 attacks. According to European Parliament President Roberta Metsola, Hassan undermined the dignity and reputation of the assembly.\n\nHassan will be barred from representing the parliament at interinstitutional forums for two months and will lose 15 days of her daily allowance totaling 5250 euros. Hassan admitted to removing the Israeli flag but claimed the EU flag fell accidentally and defended her actions as a protest.\n\nWhat are your thoughts on these sanctions? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #EU #RimaHassan #Israel",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T16:01+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 601,
   "decided_at": "2026-12-15T16:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187920390988633",
+      "post_id": "790959357430859_122187920414988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187920390988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/962624350_122187920396988633_2138369876363919360_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFUbD-MfgYZMuCgZwk8d8_bDGyCaokPtAcMbIJqiQ-0B0It0e1_SfOQjbMiu38lxG_w49T7XMaG2rQNyVrdFmWT&_nc_ohc=pPnJiQvo1zcQ7kNvwG7W4wI&_nc_oc=AdqO-yMzHWm94rScrxDfi7XxLn6_OErkokdpr2PuxRv3oz_2etv1zZbBkP-z3TPcuO4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=dCOSt65AZ2fVSORa_mcyfA&_nc_tpa=Q5bMBQJ-Iw1E7MNCfu4dBeBSMJ92HJWJW4Z_rrv_EHckj-EzXpZVQjWV2Hn8Narb6d2cPymMHquyUoxaSQ&oh=00_AQV8jzLCjl1qKwE6IRM0jT8Jv3kPP8Po8cc1iQP11_X0TA&oe=6B272ECF"
+    },
+    "instagram": {
+      "media_id": "18666789853059812",
+      "permalink": "https://www.instagram.com/p/Dg-ZeB0l3N_/"
+    },
+    "story": {
+      "media_id": "18135986710749160"
+    }
+  },
+  "published_at": "2026-12-15T20:54+05:00"
 }
