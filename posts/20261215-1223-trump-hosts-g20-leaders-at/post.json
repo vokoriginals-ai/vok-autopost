@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "hosts G20 leaders",
   "caption": "US President Donald Trump hosted G20 leaders and their spouses at a banquet at his Mar a Lago resort in Florida 🇺🇸\n\nSeveral world leaders called on Russian President Vladimir Putin to end the war in Ukraine after he addressed the gathering virtually, according to reports. Trump responded to statements from UK Prime Minister Andy Burnham about ending the conflict, stating that it takes two to tango and involving Ukrainian President Volodymyr Zelenskyy as well.\n\nTrump will press G20 leaders for more energy production and make a pitch for artificial intelligence during the meetings. The gathering also featured leaders and officials discussing various global diplomatic issues.\n\nWhat do you think will come out of these G20 meetings? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #G20 #DonaldTrump #UkraineWar",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-15T12:23+05:00",
@@ -41,5 +41,23 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd25PMk5la3c2OFVfQ0pLZFM4ZkM1Z3ZtaVpUbGVUSUhmU3VxUkxsR1J1N3E1UFl3cTZrRHpxUnlXaWpnUHJYdENYeVI0NHJ1NFlmM0VrcktpeTloTnBCQ0V2VmF4S3l1WkNlRU1qU3JDRkRteHF6QUdFa2IzYzViV0d4NEtyUUNOeEtjTm0waFB1TkYwYVV1aGVIakg?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTNJcnZMVlpyRHlvYWZWYWVMc0hLekJLX1R3NDJ3WWVKN3FKTWVnYzlRbjFmMm9KekF6SVBhazFjQ24tNXF5YkY5cmcySkNhTjgzQzIyR1owOVJyaVhjYTlxNHFnZkdiRDNsSVJ0U09wWWh0UUFsTDJoM2hSWU1MOTExVEFnQ2hyWmIxQ3ZuMnp2VGhlbmJkSDVNQkhjTFpOWG9wN1laLWlsZw?oc=5"
   ],
-  "issue": 594
+  "issue": 594,
+  "decided_at": "2026-12-15T12:37+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187870362988633",
+      "post_id": "790959357430859_122187870386988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187870362988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937483040_122187870368988633_1849933284964462581_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG6KHQiktTFxrg36AyL-u2htgeMOSr6GR-2B4w5KvoZH03bLQ0xpbanFPOHMRymbA2XPYa-rJ1i6_nYhH7mAHZx&_nc_ohc=UkU8FBdRj-EQ7kNvwHOUPIW&_nc_oc=AdqtKDJslkGwiF9o2rVcKXib91p-Pq-KYMFufOXAwzcjeVRVHfdIfPIjeYU6dvm4WEE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=PPRW5vkF1L3wxpw0LsnoiA&_nc_tpa=Q5bMBQLkpfNuwBbZ_eJc4eJoUtjTi-NYfpaIJ6hTjB3N-zoh07Iu5qbGTgF3VTRBCl7sp8CB0Fv6yfk5bw&oh=00_AQUIqlwoJEeZnA5bpVumg7nMgekMJQLEP8zLjui6lEB1fg&oe=6B26A4E6"
+    },
+    "instagram": {
+      "media_id": "18350905144249652",
+      "permalink": "https://www.instagram.com/p/Dg9gm-PjvEN/"
+    },
+    "story": {
+      "media_id": "17997997527065431"
+    }
+  },
+  "published_at": "2026-12-15T12:37+05:00"
 }
