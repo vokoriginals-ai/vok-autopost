@@ -2,69 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T07:06:36.705600+05:00",
-   "words": [
-    "bank",
-    "central",
-    "governor",
-    "resignation",
-    "resigns",
-    "tenders",
-    "ukraine",
-    "ukraine's"
-   ],
-   "headline": "Ukraine's central bank governor tenders resignation"
-  },
-  {
-   "at": "2026-12-11T07:06:37.649189+05:00",
-   "words": [
-    "blew",
-    "bolster",
-    "chance",
-    "crush",
-    "hezbollah",
-    "israel",
-    "lebanon",
-    "must",
-    "netanyahu",
-    "opinion",
-    "page",
-    "turn"
-   ],
-   "headline": "Opinion | To crush Hezbollah, Israel must bolster Lebanon - a chance Netanyahu blew"
-  },
-  {
-   "at": "2026-12-11T07:06:42.249521+05:00",
-   "words": [
-    "cyber",
-    "director",
-    "national",
-    "pick",
-    "pressed",
-    "senator",
-    "stock",
-    "transactions",
-    "trump's"
-   ],
-   "headline": "Trump's pick for US national cyber director pressed by senator over stock transactions"
-  },
-  {
-   "at": "2026-12-11T07:06:43.116867+05:00",
-   "words": [
-    "announces",
-    "energy",
-    "gor",
-    "india",
-    "launch",
-    "miami",
-    "modi's",
-    "partnership",
-    "security",
-    "visit"
-   ],
-   "headline": "Ahead of PM Modi's Miami visit, Gor announces launch of US-India Energy Security Partnership"
-  },
-  {
    "at": "2026-12-11T07:06:43.944793+05:00",
    "words": [
     "blackspots",
@@ -25916,7 +25853,7 @@
    "page": "library:pezeshkian-1.png"
   }
  ],
- "drip_until": "2026-12-15T07:21:22.056335+05:00",
+ "drip_until": "2026-12-15T07:26:37.894943+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
