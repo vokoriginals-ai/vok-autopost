@@ -2,35 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T07:06:43.944793+05:00",
-   "words": [
-    "blackspots",
-    "competition",
-    "creating",
-    "fuel",
-    "lottery",
-    "postcode",
-    "price"
-   ],
-   "headline": "Fuel price postcode lottery creating 'competition blackspots'"
-  },
-  {
-   "at": "2026-12-11T07:06:44.798007+05:00",
-   "words": [
-    "advances",
-    "agency",
-    "bipartisanship",
-    "civil",
-    "concerns",
-    "despite",
-    "pick",
-    "pregnancy",
-    "rights",
-    "trump"
-   ],
-   "headline": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship"
-  },
-  {
    "at": "2026-12-11T07:19:37.272919+05:00",
    "words": [
     "blast",
@@ -23853,7 +23824,8 @@
   "2026-12-15T03:04+05:00",
   "2026-12-15T04:04+05:00",
   "2026-12-15T05:07+05:00",
-  "2026-12-15T06:11+05:00"
+  "2026-12-15T06:11+05:00",
+  "2026-12-15T07:11+05:00"
  ],
  "photos": [
   {
@@ -25853,7 +25825,7 @@
    "page": "library:pezeshkian-1.png"
   }
  ],
- "drip_until": "2026-12-15T07:26:37.894943+05:00",
+ "drip_until": "2026-12-15T07:31:45.088697+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
