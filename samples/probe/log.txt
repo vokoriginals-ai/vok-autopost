@@ -1,6 +1,7 @@
-France seeks UN vote this week on reduce: 2 links [('Reuters on MSN', 'https://www.msn.com/en-us/news/other/france-seeks-un-vote-this-week-on-reduced-lebanon-peacekeeper-role-diplomats-say/ar-AA2jweFP'), ('LBCI Lebanon', 'https://www.lbcgroup.tv/news/lebanon-news/972504/france-seeks-un-vote-this-week-on-reduced-lebanon-peacekeeper-role-reu/en')]
-   article: None
-Meta sought to scan up to 20 million boo: 6 links [('The Verge', 'https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning'), ('Mashable', 'https://mashable.com/tech/meta-project-vellum-book-buying-scanning-destruction')]
-   article: ('The Verge', 2350, 'AI companies are pointing to a court decision saying scan-and-destroy qualifies as fair use of print books.\ufeff AI companie')
-Amazon leader Raoni Metuktire: 6 links [('Associated Press News', 'https://apnews.com/article/chief-raoni-indigenous-leader-brazil-obit-f9e7fe8baa98ff1c2910696f55925dcf'), ('Hawai‘i Public Radio', 'https://www.hawaiipublicradio.org/national-international/2026-12-14/brazils-chief-raoni-who-took-the-fight-for-the-amazon-global-dies-at-94')]
-   article: ('Hawai‘i Public Radio', 4413, "RIO DE JANEIRO — Brazil's most influential Indigenous leader, Chief Raoni Metuktire, has died at the estimated age of 94")
+gemini image models: models/gemini-2.5-flash-image, models/gemini-3-pro-image-preview, models/gemini-3-pro-image, models/gemini-3.1-flash-image-preview, models/gemini-3.1-flash-image, models/gemini-3.1-flash-lite-image
+gemini-2.5-flash-image: HTTP Error 429: Too Many Requests
+gemini-3-pro-image-preview: HTTP Error 429: Too Many Requests
+gemini-3-pro-image: HTTP Error 429: Too Many Requests
+gemini-3.1-flash-image-preview: HTTP Error 429: Too Many Requests
+pollinations flux: 55603 bytes 5s
+pollinations turbo: HTTP Error 402: Payment Required
