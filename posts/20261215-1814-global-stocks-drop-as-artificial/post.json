@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "artificial intelligence industry",
   "caption": "Artificial intelligence stocks take a massive hit, pulling major US indexes down after a shaky day of trading. 📉\n\nAccording to AP News, the S&P 500 fell 0.5 percent while the Nasdaq composite dropped 1.5 percent following a sudden fizzle in the AI sector. Analysts report that worries remain over whether artificial intelligence can produce enough profit and productivity to justify massive investments.\n\nNvidia fell 5.9 percent following a previous surge, while CoreWeave tumbled 11.8 percent and Anthropic sank 6.5 percent. Despite the tech slump, stocks outside of artificial intelligence held up better and the Dow Jones Industrial Average rose 423 points.\n\nMeanwhile, international markets saw mixed results as South Korea's Kospi jumped 6.3 percent and Japan's Nikkei 225 rallied 3.9 percent.\n\nDo you think the artificial intelligence market is currently in a bubble? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #StockMarket #ArtificialIntelligence #BusinessNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T18:14+05:00",
@@ -34,5 +34,7 @@
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX0NiZ01ELTk0YjJfSVdNems4Nm9Wb1hOYVhJV2NVT3R4Y3JaV3pyX0pjeVpRNWtqLTRKNFV1OEdJUm1CcEFxbHExMTFST3FfZUozVXllYXk1dlU5eDdjTXdmakcydV9VaEE4WGxuSHlXZWwtcVNtNGROamhjbFVNTk9vSVY2NXNOWWdURFNLM3lYYVhqTkVaZVN0WFJRRGdwa2dqSlNlSFVZckhrZ29YUk9raFdQNlo0WVE?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5"
   ],
-  "issue": 605
+  "issue": 605,
+  "decided_at": "2026-12-15T18:30+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
