@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "takes office",
   "caption": "New leadership in Israel has brought little change for Palestinians on the ground. 🇵🇸\n\nAccording to Al Jazeera, Gadi Eisenkot has taken office as Israel prime minister following a confidence vote, ending Benjamin Netanyahu's time in power. The new cabinet includes right wing figures and has promised some policy shifts, but familiar military raids and closures continue across the occupied West Bank.\n\nIn the Gaza Strip, the pace of k!llings has increased compared with the days before the political transition. According to reports, the coalition guidelines make the reconstruction of Gaza conditional on Hamas disarming and reject the possibility of a Palestinian state.\n\nMeanwhile, protests have swelled across Israel with right wing demonstrators clashing with police and blocking highways. Authorities have also carried out some operations against settler outposts, but detentions and home demolitions persist for Palestinians.\n\nWhat do you think the new government means for the region? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #GadiEisenkot #Israel #Gaza",
-  "status": "approved",
+  "status": "rejected",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T16:02+05:00",
@@ -34,5 +34,5 @@
   ],
   "issue": 602,
   "decided_at": "2026-12-15T16:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "VOK already posted this story"
 }
