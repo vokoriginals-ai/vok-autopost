@@ -1,4 +1,4 @@
-"""Build a bank of REAL photos (8 each) for the people VOK covers most, so person stories
+"""Build a bank of REAL photos (6 each) for the people VOK covers most, so person stories
 always get a real, recognisable photo instead of a card (Saad, 16 Dec)."""
 import json, os, re, shutil, sys, time
 from pathlib import Path
@@ -22,10 +22,10 @@ log = []
 for name in PEOPLE:
     slug = re.sub(r"[^a-z]+", "-", name.lower()).strip("-")
     got = len([e for e in lib if e["file"].startswith(f"bank/{slug}-")])
-    if got >= 8:
+    if got >= 6:
         continue
     used, tries = set(), 0
-    while got < 8 and tries < 18:
+    while got < 6 and tries < 10:
         tries += 1
         c = images.best_photo([name], exclude=used, workdir="/tmp/bank", person=name)
         if not c:
@@ -50,5 +50,7 @@ for name in PEOPLE:
     log.append(f"{name}: {got}")
     print(log[-1], flush=True)
     (LIB / "library.json").write_text(json.dumps(lib, ensure_ascii=False, indent=1))
+    os.system('git add assets/library && git commit -qm "photo bank: %s [skip ci]" && '
+              '(git pull -q --rebase -X ours; git push -q)' % name)
 os.makedirs("samples/probe", exist_ok=True)
 open("samples/probe/log.txt", "w").write("\n".join(log))

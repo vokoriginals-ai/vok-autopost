@@ -1,0 +1,28 @@
+name: Photo bank
+on:
+  workflow_dispatch:
+concurrency:
+  group: vok-bank
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  bank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Build real-photo bank
+        env:
+          FLICKR_API_KEY: ${{ secrets.FLICKR_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          git config user.name "vok-bot"
+          git config user.email "vok-bot@users.noreply.github.com"
+          python3 tools/person_bank.py
