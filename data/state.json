@@ -2,35 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T04:08:18.328254+05:00",
-   "words": [
-    "activists",
-    "animal",
-    "control",
-    "dogs",
-    "georgian",
-    "legislation",
-    "protest",
-    "stray"
-   ],
-   "headline": "Georgian animal activists protest new legislation to control stray dogs"
-  },
-  {
-   "at": "2026-12-12T04:08:19.303507+05:00",
-   "words": [
-    "cooked",
-    "different",
-    "discovering",
-    "food",
-    "home",
-    "lanka",
-    "side",
-    "sri",
-    "through"
-   ],
-   "headline": "Discovering a different side of Sri Lanka through its home-cooked food"
-  },
-  {
    "at": "2026-12-12T04:29:54.639693+05:00",
    "words": [
     "adviser",
@@ -22520,7 +22491,8 @@
   "2026-12-16T01:03+05:00",
   "2026-12-16T02:07+05:00",
   "2026-12-16T02:47+05:00",
-  "2026-12-16T03:11+05:00"
+  "2026-12-16T03:11+05:00",
+  "2026-12-16T04:13+05:00"
  ],
  "photos": [
   {
@@ -24552,7 +24524,7 @@
    "page": "ai:20261216-0300-un-demands-investigation-after-nearly"
   }
  ],
- "drip_until": "2026-12-16T04:26:52.061377+05:00",
+ "drip_until": "2026-12-16T04:33:19.963052+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

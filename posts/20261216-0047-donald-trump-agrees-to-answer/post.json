@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "answer questions under oath",
   "caption": "US President Donald Trump will sit for a deposition starting January 19 in his 10 billion dollar defamation lawsuit against the BBC.\n\nAccording to Al Jazeera and AP News, lawyers for both sides reached an agreement on the date, which was approved by US Federal Judge Jeffrey Kuntz.\n\nThe lawsuit stems from a 2024 documentary about the January 6, 2021 attack on the US Capitol, which Trump alleges used a misleadingly spliced clip of his speech to his supporters.\n\nThe BBC has denied defaming the president while acknowledging it edited together different parts of his speech, though the network remains confident in its defense.\n\nDo you think legal battles between politicians and media outlets achieve justice? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #DonaldTrump #BBC #Lawsuit",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T00:48+05:00",
@@ -37,5 +37,21 @@
     "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
   ],
   "issue": 615,
-  "decided_at": "2026-12-16T01:03+05:00"
+  "decided_at": "2026-12-16T01:03+05:00",
+  "result": {
+    "facebook": {
+      "photo_id": "122187984398988633",
+      "post_id": "790959357430859_122187984422988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187984398988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938795238_122187984404988633_8574864371560262402_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHyfj4lIh1-T2XgSrqz_TDxLl5USBzMObkuXlRIHMw5uSyN_Dl12r3HltCcJupgilyEf5vByNIBRiNhpH4I_Rnb&_nc_ohc=bymZJBAgnqUQ7kNvwHEPFRZ&_nc_oc=AdopryDHoJiMtA2XDLIffTBX-n7RNL2gdvwbrF4E7sgeTS1h6O8vl-da8TNSVtfq1Ko&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=QCXIPBVYVycfN1TDW0rmfQ&_nc_tpa=Q5bMBQJR8LXLCaDCVzgIcB5HCUDDtzITAJtpXJpJrRlj7AMVg6D7VDQIpsJ1YrOiaZTAJ8MrZRlLKJEV4g&oh=00_AQX-SH95mjCKaHvnkyV_ppKkb5LwzO4caCtk-_oyG3-JFQ&oe=6B279446"
+    },
+    "instagram": {
+      "media_id": "18115702568270043",
+      "permalink": "https://www.instagram.com/p/Dg_LrkjD6Et/"
+    },
+    "story": {
+      "media_id": "18508535245099073"
+    }
+  },
+  "published_at": "2026-12-16T04:13+05:00"
 }
