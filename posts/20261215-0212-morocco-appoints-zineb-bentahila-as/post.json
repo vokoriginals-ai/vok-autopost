@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "first ever ambassador",
   "caption": "Morocco takes a historic diplomatic step by appointing its first official ambassador to Israel. 🇲🇦\n\nAccording to the Moroccan government, King Mohammed VI appointed Zineb Bentahila as the country's envoy to Israel on Monday.\n\nIsrael Foreign Minister Yair Lapid hailed the decision, stating that it paves the way for a better future and that Israel would welcome the ambassador with open arms.\n\nMorocco was one of four Arab countries to move towards normalising relations with Israel in 2020 under US engineered accords.\n\nWhat do you think this appointment means for regional diplomacy? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Morocco #Israel #Diplomacy",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T02:12+05:00",
@@ -46,5 +46,21 @@
   ],
   "issue": 584,
   "decided_at": "2026-12-15T02:27+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187853778988633",
+      "post_id": "790959357430859_122187853802988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187853778988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/966372869_122187853784988633_3010004253192469166_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHrpyEsb7EjTcaqhqn2FxgCCcB1HfcsG-IJwHUd9ywb4kaKRkiHymygxmSZJ2Z_JhNCglnrJLLxPdT_vbCGJX15&_nc_ohc=w9bjDC0wNLMQ7kNvwFLIDIZ&_nc_oc=AdpOHjNd9Y1ZBJL7EQtEAEMqq24RPYXXc_YMmqOGkGvTTyZSwBkun-L1SAAo9fFh0dI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Rw6GH71jQ-9Ggx0IFrgZTQ&_nc_tpa=Q5bMBQKEuYbUq6YDuEFiVj8enRK3h9sQwcnZiPNjGi44sNOsWaP2iAGvggGGKLkhqZj7J_3EhpRe74PJdg&oh=00_AQXxF75LinInRClau7AlcHQ4Mq3q40r5rIYr0Lc-w3kpBg&oe=6B26750F"
+    },
+    "instagram": {
+      "media_id": "18141556849710996",
+      "permalink": "https://www.instagram.com/p/Dg9CNlzFwbp/"
+    },
+    "story": {
+      "media_id": "18134086340308867"
+    }
+  },
+  "published_at": "2026-12-15T08:12+05:00"
 }
