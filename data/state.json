@@ -2,68 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T12:02:00.497276+05:00",
-   "words": [
-    "2026",
-    "abc",
-    "broadcast",
-    "david",
-    "dec",
-    "full",
-    "muir",
-    "thursday's",
-    "tonight",
-    "world"
-   ],
-   "headline": "ABC World News Tonight with David Muir Full Broadcast - Dec. 10, 2026"
-  },
-  {
-   "at": "2026-12-11T12:02:01.499601+05:00",
-   "words": [
-    "afghanistan",
-    "border",
-    "cross",
-    "defence",
-    "envoy",
-    "pakistan",
-    "reserves",
-    "right",
-    "self",
-    "tells",
-    "terrorism",
-    "unsc"
-   ],
-   "headline": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC"
-  },
-  {
-   "at": "2026-12-11T12:02:02.353366+05:00",
-   "words": [
-    "advisory",
-    "canada",
-    "caution",
-    "degree",
-    "exercise",
-    "high",
-    "pakistan",
-    "tensions",
-    "travel"
-   ],
-   "headline": "'Exercise a high degree of caution': Canada updates its travel advisory for Pakistan amid tensions"
-  },
-  {
-   "at": "2026-12-11T12:02:04.336715+05:00",
-   "words": [
-    "alone",
-    "children",
-    "detained",
-    "europe",
-    "migrant",
-    "some",
-    "thousands"
-   ],
-   "headline": "Thousands of migrant children were detained in Europe, some alone"
-  },
-  {
    "at": "2026-12-11T12:02:26.627080+05:00",
    "words": [
     "advised",
@@ -23926,10 +23864,42 @@
     "violations"
    ],
    "headline": "Israeli rights groups urge EU to act over violations against Palestinians"
+  },
+  {
+   "at": "2026-12-15T12:02:06.078004+05:00",
+   "words": [
+    "abu",
+    "alive",
+    "arrests",
+    "associate",
+    "baghdadi",
+    "bakr",
+    "burned",
+    "cage",
+    "capture",
+    "centcom",
+    "close",
+    "congratulates",
+    "daesh",
+    "figure",
+    "former",
+    "isis",
+    "jordanian",
+    "killing",
+    "leader",
+    "linked",
+    "operation",
+    "operative",
+    "personnel",
+    "pilot",
+    "senior",
+    "syria",
+    "welcomes"
+   ],
+   "headline": "Syria Arrests Senior ISIS Leader Linked to Baghdadi, CENTCOM Welcomes Operation"
   }
  ],
  "published": [
-  "2026-12-11T12:02+05:00",
   "2026-12-11T12:35+05:00",
   "2026-12-11T13:35+05:00",
   "2026-12-11T14:37+05:00",
