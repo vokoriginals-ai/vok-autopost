@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "stop Iran getting",
   "caption": "US President Donald Trump stated that Israel Prime Minister Gadi Eisenkot shares the view that Iran must never obtain a nuclear weapon.\n\nAccording to Al Monitor, Trump praised Eisenkot as a great warrior and said his Iran policy is similar to his predecessor Benjamin Netanyahu. The leaders are set to meet at Mar a Lago next week to discuss Iran as a top agenda item.\n\nMeanwhile, diplomatic efforts involving Qatar remain stalled as Iranian officials demand the lifting of US naval blockades and the release of frozen assets before reopening the Strait of Hormuz.\n\nWhat do you think will come out of the upcoming meeting between Trump and Eisenkot? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Israel #Iran #DonaldTrump",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T23:00+05:00",
@@ -42,5 +42,7 @@
     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbVlhSWdud29oZDlqc2V5REktMFhyRHQ0djB0T2ZDWEhkRHVmTzY1X3NVUXRzblEtRVA4YTh2VUJyd2pKMUlONzI5RV9BLXBNZTRvMjBxdGpyZC1rMmF1ei1WNHpoSTJnUzFuRHJaSUFsRDQtWVo4S1J5WWlJYkt0TjJhNXFqc3ROSFliZFM1RnU1al8xUklRU3NjT0RsNzhkcDlxQU1sMGN3NExmVy1KR1lXR1RERXhBTDhBZUtoTUsxNXlabHJDZm5Vc2dCOFJtZmE4SnJpemJuM0JrSmJzWEp6RVh6aktxaWd5VGZMYlJEUXBWaC12bktB?oc=5",
     "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss"
   ],
-  "issue": 611
+  "issue": 611,
+  "decided_at": "2026-12-15T23:16+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
