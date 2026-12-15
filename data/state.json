@@ -2,42 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T01:02:42.102618+05:00",
-   "words": [
-    "blockade",
-    "catch",
-    "escalation",
-    "fire",
-    "hitting",
-    "hormuz",
-    "iran",
-    "mines",
-    "naval",
-    "oil",
-    "revenue",
-    "runs",
-    "strait",
-    "tankers",
-    "tehran",
-    "trigger"
-   ],
-   "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue"
-  },
-  {
-   "at": "2026-12-12T01:03:25.164840+05:00",
-   "words": [
-    "army",
-    "commanders",
-    "killed",
-    "kordofan",
-    "operations",
-    "rsf",
-    "sudanese",
-    "west"
-   ],
-   "headline": "Sudanese army says RSF commanders killed in West Kordofan operations"
-  },
-  {
    "at": "2026-12-12T01:03:49.298225+05:00",
    "words": [
     "airport",
@@ -22891,7 +22855,8 @@
   "2026-12-15T20:54+05:00",
   "2026-12-15T21:41+05:00",
   "2026-12-15T23:00+05:00",
-  "2026-12-16T00:03+05:00"
+  "2026-12-16T00:03+05:00",
+  "2026-12-16T01:03+05:00"
  ],
  "photos": [
   {
@@ -24903,7 +24868,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Rima_Hassan_Marseille_21_avril_2024_02.jpg"
   }
  ],
- "drip_until": "2026-12-16T01:17:44.144935+05:00",
+ "drip_until": "2026-12-16T01:22:52.925051+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

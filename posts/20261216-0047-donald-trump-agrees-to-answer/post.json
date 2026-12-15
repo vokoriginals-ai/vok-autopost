@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "answer questions under oath",
   "caption": "US President Donald Trump will sit for a deposition starting January 19 in his 10 billion dollar defamation lawsuit against the BBC.\n\nAccording to Al Jazeera and AP News, lawyers for both sides reached an agreement on the date, which was approved by US Federal Judge Jeffrey Kuntz.\n\nThe lawsuit stems from a 2024 documentary about the January 6, 2021 attack on the US Capitol, which Trump alleges used a misleadingly spliced clip of his speech to his supporters.\n\nThe BBC has denied defaming the president while acknowledging it edited together different parts of his speech, though the network remains confident in its defense.\n\nDo you think legal battles between politicians and media outlets achieve justice? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #DonaldTrump #BBC #Lawsuit",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-16T00:48+05:00",
@@ -36,5 +36,7 @@
     "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 615
+  "issue": 615,
+  "decided_at": "2026-12-16T01:03+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

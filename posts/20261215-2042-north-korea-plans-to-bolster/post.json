@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "bolster nuclear posture",
   "caption": "North Korea is vowing to strengthen its nuclear capabilities amid rising regional tensions. ☢️\n\nAccording to Dawn and Reuters, North Korea announced plans to bolster its nuclear posture in response to growing military threats from the United States, South Korea and Japan. Pyongyang also stated it would designate Japan long range weapons sites as key military targets.\n\nSenior ruling party official Kim Jong Sik said the military policies of its adversaries have prompted a reset of its self defensive posture. The announcements follow Japan deploying long range missiles on its northern island of Hokkaido near Russia.\n\nAccording to the Associated Press and Arab News, North Korean leader Kim Jong Un recently visited a nuclear weapons base as officials signal further build up. The IAEA recently estimated that North Koreas nuclear arsenal is approaching 100 weapons, though North Korean officials disputed the estimate.\n\nHow should international powers respond to these rising nuclear tensions? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #NorthKorea #NuclearWeapons #Japan",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": false,
   "created_at": "2026-12-15T20:42+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 606,
   "decided_at": "2026-12-15T21:00+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187943556988633",
+      "post_id": "790959357430859_122187943580988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187943556988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/962316654_122187943562988633_8778979384842464290_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGwEUAdqZv3SWb1C3WCn3MeYLSAgeN7xbRgtICB43vFtFdkE6ghESBPxWqhuUa2htFb2OKeZzpkC6t-32SVyahJ&_nc_ohc=9Gq_HdEgUeMQ7kNvwHNWd9P&_nc_oc=AdrtqVy4o255oSJvwjXWK1xz3zAxz4VK8UB1MLCRfx4NGTR7C7SoxANV1fkX_dLQvBE&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=aolk8LxT6tvt-y49C5Yseg&_nc_tpa=Q5bMBQKUnuCIbPo01j1z7eaVAglbKnTqabyll84T0yl8mRH67_FFYlioTg46m4QXw2qZ8AXOwWp9J2aZ1g&oh=00_AQX4duPve71hCWYWWPHh8DouBixTGBPYprOwDzT-Dnkwpw&oe=6B277DAE"
+    },
+    "instagram": {
+      "media_id": "18138728569665579",
+      "permalink": "https://www.instagram.com/p/Dg-15iWF5ub/"
+    },
+    "story": {
+      "media_id": "18158680378535841"
+    }
+  },
+  "published_at": "2026-12-16T01:03+05:00"
 }
