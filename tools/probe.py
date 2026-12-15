@@ -1,52 +1,54 @@
-"""Redo the queued map-card posts: real person photo (face zoomed) or an AI scene image."""
-import json, os, shutil, sys
+"""Build a bank of REAL photos (8 each) for the people VOK covers most, so person stories
+always get a real, recognisable photo instead of a card (Saad, 16 Dec)."""
+import json, os, re, shutil, sys, time
 from pathlib import Path
 sys.path.insert(0, os.getcwd())
-from vok import images, ai_image
+from PIL import Image
+from vok import images
 from vok.render import render, face_visible, face_zoom
-from vok.words import add_ai_note
-from vok.write import _gemini
-cfg = json.load(open("config.json"))
-for pj in sorted(Path("posts").glob("2026121[56]*/post.json")):
-    m = json.loads(pj.read_text())
-    if m.get("status") != "hold" or not m.get("photo_page", "").startswith("map:"):
+
+PEOPLE = ["Donald Trump", "Benjamin Netanyahu", "Vladimir Putin", "Volodymyr Zelenskyy", "Xi Jinping",
+          "Recep Tayyip Erdoğan", "Ali Khamenei", "Masoud Pezeshkian", "Abbas Araghchi", "Gadi Eisenkot",
+          "Mohammed bin Salman", "Emmanuel Macron", "Keir Starmer", "Friedrich Merz", "Narendra Modi",
+          "Shehbaz Sharif", "Asim Munir", "Imran Khan", "Marco Rubio", "JD Vance", "Pete Hegseth",
+          "Elon Musk", "Antonio Guterres", "Ursula von der Leyen", "Abdel Fattah el-Sisi", "Tamim bin Hamad Al Thani",
+          "Mohamed bin Zayed Al Nahyan", "King Abdullah II", "Ahmed al-Sharaa", "Kim Jong Un",
+          "Pope Leo XIV", "Andy Burnham", "Mark Carney", "Javier Milei", "Steve Witkoff", "Scott Bessent",
+          "Nikol Pashinyan", "Ilham Aliyev", "Sergey Lavrov", "Ishaq Dar"]
+LIB = Path("assets/library"); BANK = LIB / "bank"; BANK.mkdir(parents=True, exist_ok=True)
+lib = json.loads((LIB / "library.json").read_text())
+have = {e["file"] for e in lib}
+log = []
+for name in PEOPLE:
+    slug = re.sub(r"[^a-z]+", "-", name.lower()).strip("-")
+    got = len([e for e in lib if e["file"].startswith(f"bank/{slug}-")])
+    if got >= 8:
         continue
-    f = pj.parent
-    person = (m.get("photo_queries") or {}).get("person", "")
-    surname = person.split()[-1].lower() if person else ""
-    done = None
-    if person and surname in (m["headline"] + m["caption"]).lower():
-        used = set()
-        for _ in range(4):
-            c = images.best_photo([person], exclude=used, workdir=str(f / "_c"), person=person)
-            if not c:
-                break
-            used.add(c["page"])
-            shutil.copy(c["path"], f / "photo.jpg")
-            render(str(f / "photo.jpg"), m["headline"], str(f / "render.jpg"), m["label"], highlight=m.get("highlight", ""))
-            if not face_visible(str(f / "render.jpg")) and face_zoom(str(f / "photo.jpg")):
-                render(str(f / "photo.jpg"), m["headline"], str(f / "render.jpg"), m["label"], highlight=m.get("highlight", ""))
-            if face_visible(str(f / "render.jpg")):
-                done = c; break
-        shutil.rmtree(f / "_c", ignore_errors=True)
-    if done:
-        m.update(photo_page=done["page"], photo_credit=done["credit"])
-        m["caption"] += f"\n\n📸 {done['credit']}"
-        print(f"{f.name}: person photo {done['page'][-50:]}")
-    else:
+    used, tries = set(), 0
+    while got < 8 and tries < 18:
+        tries += 1
+        c = images.best_photo([name], exclude=used, workdir="/tmp/bank", person=name)
+        if not c:
+            break
+        used.add(c["page"])
         try:
-            scene = _gemini("In ONE sentence, describe a realistic photo scene for this news story that an AI "
-                            "image model could draw: place, objects, action. No real person's face or likeness, "
-                            "no text, no gore. Reply as JSON {\"scene\": \"...\"}.\n\nStory: " + m["headline"] +
-                            "\n" + m["caption"][:500], cfg["gemini_models"])["scene"]
+            shutil.copy(c["path"], "/tmp/bank_p.jpg")
+            face_zoom("/tmp/bank_p.jpg")
+            im = Image.open("/tmp/bank_p.jpg").convert("RGB")
+            if im.width < 650:
+                continue
+            render("/tmp/bank_p.jpg", f"{name} test headline for the photo bank check", "/tmp/bank_r.jpg", "NEWS")
+            if not face_visible("/tmp/bank_r.jpg"):
+                continue
+            got += 1
+            fn = f"bank/{slug}-{got}.jpg"
+            im.save(LIB / fn, "JPEG", quality=92)
+            lib.append({"file": fn, "people": [name], "tags": [], "ai": False, "credit": c["credit"],
+                        "size": list(im.size), "note": f"real photo, source {c['page']}"})
         except Exception as e:
-            scene = f"realistic news scene showing the setting of this story: {m['headline']}"
-        if not ai_image.generate(scene, str(f / "photo.jpg")):
-            print(f"{f.name}: AI image failed, left on hold"); continue
-        render(str(f / "photo.jpg"), m["headline"], str(f / "render.jpg"), m["label"], highlight=m.get("highlight", ""))
-        ai_image.tag(str(f / "render.jpg"))
-        m.update(photo_page=f"ai:{f.name}", photo_credit="", ai_image=True)
-        m["caption"] = add_ai_note(m["caption"])
-        print(f"{f.name}: AI image: {scene[:100]}")
-    m["status"] = "approved"; m.pop("note", None)
-    pj.write_text(json.dumps(m, ensure_ascii=False, indent=2))
+            print("  error", e)
+    log.append(f"{name}: {got}")
+    print(log[-1], flush=True)
+    (LIB / "library.json").write_text(json.dumps(lib, ensure_ascii=False, indent=1))
+os.makedirs("samples/probe", exist_ok=True)
+open("samples/probe/log.txt", "w").write("\n".join(log))
