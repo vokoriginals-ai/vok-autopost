@@ -1,0 +1,40 @@
+{
+  "headline": "Donald Trump agrees to answer questions under oath in defamation lawsuit against BBC",
+  "label": "NEWS",
+  "highlight": "answer questions under oath",
+  "caption": "US President Donald Trump will sit for a deposition starting January 19 in his 10 billion dollar defamation lawsuit against the BBC.\n\nAccording to Al Jazeera and AP News, lawyers for both sides reached an agreement on the date, which was approved by US Federal Judge Jeffrey Kuntz.\n\nThe lawsuit stems from a 2024 documentary about the January 6, 2021 attack on the US Capitol, which Trump alleges used a misleadingly spliced clip of his speech to his supporters.\n\nThe BBC has denied defaming the president while acknowledging it edited together different parts of his speech, though the network remains confident in its defense.\n\nDo you think legal battles between politicians and media outlets achieve justice? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #DonaldTrump #BBC #Lawsuit",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": false,
+  "created_at": "2026-12-16T00:48+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "map:United States of America:20261216-0047-donald-trump-agrees-to-answer",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Donald Trump",
+    "event": [
+      "US Capitol building",
+      "BBC headquarters London"
+    ],
+    "ideas": [
+      "courthouse exterior steps",
+      "television broadcast studio",
+      "legal documents on desk"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Al Jazeera",
+    "BBC"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1ZoTUR2SUFVZUJYTUphekZzaXNqTk9EbmsyQVhGTjRYLWJ5NHYxOGRta3lnQWMzWFpqSDVzMGctY2RGT3VsVk93RmxlT1hwdHFMUkh2MXQtS3lhN3NuUWV0ZUkzQ3RlVHZhaG1hakdORHJCcnZWQ1JTbzhJajNyQVNzcDBfLXhXbEhNWTZDQ2NiN280VGtvZXhn?oc=5",
+    "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+  ],
+  "issue": 615
+}
