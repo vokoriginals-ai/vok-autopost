@@ -2,71 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T19:45:31.000440+05:00",
-   "words": [
-    "chevron",
-    "founder",
-    "iraq",
-    "iraq's",
-    "lukoil",
-    "qurna",
-    "sells",
-    "sold",
-    "stake",
-    "west"
-   ],
-   "headline": "Lukoil says it has sold Iraq's West Qurna 2 stake to Chevron"
-  },
-  {
-   "at": "2026-12-11T19:45:32.685772+05:00",
-   "words": [
-    "allow",
-    "amends",
-    "audits",
-    "boost",
-    "compliance",
-    "law",
-    "penalty",
-    "procedures",
-    "settlements",
-    "simplify",
-    "speed",
-    "tax",
-    "uae"
-   ],
-   "headline": "UAE amends tax procedures law to speed up audits and allow penalty settlements"
-  },
-  {
-   "at": "2026-12-11T19:45:35.941140+05:00",
-   "words": [
-    "africa",
-    "challenge",
-    "exclusion",
-    "g20",
-    "major",
-    "nations",
-    "place",
-    "questions",
-    "raises",
-    "south",
-    "summit",
-    "urges"
-   ],
-   "headline": "South Africa urges G20 nations to challenge its US summit exclusion"
-  },
-  {
-   "at": "2026-12-11T19:45:58.612427+05:00",
-   "words": [
-    "billionaire",
-    "french",
-    "nothing",
-    "old",
-    "regret",
-    "slapped"
-   ],
-   "headline": "'I regret nothing,' says 80-year-old who slapped French billionaire"
-  },
-  {
    "at": "2026-12-11T20:28:19.065806+05:00",
    "words": [
     "again",
@@ -23006,7 +22941,8 @@
   "2026-12-15T15:43+05:00",
   "2026-12-15T16:44+05:00",
   "2026-12-15T17:44+05:00",
-  "2026-12-15T18:47+05:00"
+  "2026-12-15T18:47+05:00",
+  "2026-12-15T19:50+05:00"
  ],
  "photos": [
   {
@@ -25010,7 +24946,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg"
   }
  ],
- "drip_until": "2026-12-15T20:05:19.725214+05:00",
+ "drip_until": "2026-12-15T20:10:29.807751+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
