@@ -2,124 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T03:02:30.787349+05:00",
-   "words": [
-    "abdomen",
-    "aged",
-    "city",
-    "dispute",
-    "east",
-    "ikea",
-    "man",
-    "middle",
-    "options",
-    "point",
-    "rethinking",
-    "stabbed"
-   ],
-   "headline": "Middle-aged man stabbed in abdomen during dispute at IKEA in East Point City"
-  },
-  {
-   "at": "2026-12-12T03:02:32.174347+05:00",
-   "words": [
-    "dead",
-    "gunman",
-    "injured",
-    "killed",
-    "mosque",
-    "one",
-    "shooting",
-    "suspected"
-   ],
-   "headline": "One dead and one injured in shooting at US mosque - as suspected gunman killed"
-  },
-  {
-   "at": "2026-12-12T03:02:36.600101+05:00",
-   "words": [
-    "agents",
-    "federal",
-    "group",
-    "headquarters",
-    "lawyer",
-    "searched",
-    "shen",
-    "york",
-    "yun"
-   ],
-   "headline": "Shen Yun’s lawyer says federal agents searched group’s New York headquarters"
-  },
-  {
-   "at": "2026-12-12T03:02:37.624714+05:00",
-   "words": [
-    "afghanistan",
-    "groups",
-    "militant",
-    "operating",
-    "pakistan",
-    "threat",
-    "warns"
-   ],
-   "headline": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan"
-  },
-  {
-   "at": "2026-12-12T03:02:38.602454+05:00",
-   "words": [
-    "challenge",
-    "columnist",
-    "eisenkot's",
-    "guardian",
-    "impose"
-   ],
-   "headline": "'Eisenkot's challenge will be to impose his will,' says Guardian columnist"
-  },
-  {
-   "at": "2026-12-12T03:02:39.506925+05:00",
-   "words": [
-    "ambassador",
-    "israeli",
-    "plans",
-    "step",
-    "washington"
-   ],
-   "headline": "Israeli ambassador to Washington plans to step down: Report"
-  },
-  {
-   "at": "2026-12-12T03:02:40.846995+05:00",
-   "words": [
-    "500",
-    "back",
-    "burial",
-    "chamber",
-    "dating",
-    "discovers",
-    "egypt",
-    "king",
-    "sahure"
-   ],
-   "headline": "Egypt discovers King Sahure’s burial chamber dating back over 4,500 years"
-  },
-  {
-   "at": "2026-12-12T03:03:08.190719+05:00",
-   "words": [
-    "ambassador",
-    "change",
-    "gov",
-    "israel",
-    "resign"
-   ],
-   "headline": "Israel’s ambassador to the US to resign amid change of gov’t: Reports"
-  },
-  {
-   "at": "2026-12-12T03:03:20.338124+05:00",
-   "words": [
-    "bethlehem",
-    "born",
-    "jesus",
-    "today"
-   ],
-   "headline": "If Jesus Were Born Today, He Could Not Be Born in Bethlehem"
-  },
-  {
    "at": "2026-12-12T03:24:47.601991+05:00",
    "words": [
     "117",
@@ -22628,7 +22510,6 @@
   }
  ],
  "published": [
-  "2026-12-12T03:03+05:00",
   "2026-12-12T04:08+05:00",
   "2026-12-12T05:08+05:00",
   "2026-12-12T06:08+05:00",
@@ -24730,7 +24611,7 @@
    "page": "ai:20261216-0300-un-demands-investigation-after-nearly"
   }
  ],
- "drip_until": "2026-12-16T03:13:23.720911+05:00",
+ "drip_until": "2026-12-16T03:26:06.280916+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
