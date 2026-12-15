@@ -1,0 +1,52 @@
+{
+  "headline": "Iran orders forces to strike US warships and break naval blockade",
+  "label": "BREAKING",
+  "highlight": "strike US warships",
+  "caption": "⚠️ Tensions reach a new high as military orders are issued.\n\nAccording to reports from Reuters and regional outlets, Iran has ordered its forces to strike nearby US warships and break the US naval blockade on Iranian ports.\n\nIranian officials stated that the country continues to sell its oil and has begun breaking the blockade, with plans to send crude oil to China in defiance of US restrictions.\n\nMeanwhile, the US Central Command warned that any vessels participating in ship to ship transfers with Iranian linked tankers will automatically become blockade evasion targets and face interception.\n\nHow will this impact global oil markets and regional stability? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Iran #OilBlockade #USNavy",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": false,
+  "created_at": "2026-12-15T21:30+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "map:Iran:20261215-2130-iran-orders-forces-to-strike",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "US Navy warship",
+      "Persian Gulf tanker"
+    ],
+    "ideas": [
+      "warship at sea patrol",
+      "oil tanker in ocean",
+      "military fleet in water"
+    ]
+  },
+  "sources_named": [
+    "24 News HD",
+    "Al Arabiya",
+    "Breakingthenews.net",
+    "Euronews",
+    "Gulf News",
+    "IranWire",
+    "Kurdistan24",
+    "NewsCord",
+    "The Defense Post",
+    "شفق نيوز"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd3pCZ2J3T2dUT21ET2FsSV9SYTdwQTljdjgwZW9pdG0wT09mRjdScFpTeDduci11RXRvdFdnS0tlUmxrUGlJMFI4dmFPRHBYa2M2WWU1OXA4WURIVkg2QVdMR0U0N3RMNFZVQkRHTFZIREEwU1NiMEZJaVFCZHlNTWNydEtkRlE2emNvRFg0ZW1GVnBIUzh3N3hBNVlFek85Ymc?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFhCSVo0MmZRaWlNUE84aGlNZXpnMldlZzlBWWFEZjlKSTQ4dlUtbVg2RkpvZ0hYak55ZHRhU1dadlN5T1FVLXN1WWhLMXdSWWNhYXZzTzRlZERXczJJcnpmbFFkS2xMRTdVbDV5X1RNUkF0M2s1VnRjSmVYa1kzNnN1a2c5VnNoZzlfYzltc21ZTUVYc2d3Z0dVVGZ0N20wd0RDQWFtYUh5ekFOV1docUtCQkJIbldtTEHSAb8BQVVfeXFMT3dMUVZPaWFzd25qSURwQVRQM2VzMXJqekR3Q2Z5Sk1TYjVqbkN0bERaQzdtQ28zb0swbllvNTV3Y1lyV0Q3aUV0bXZTVTFZYmVoUTZ1VnQ0WjEyTGJoZFNUWDNWS2pWa0JfODRnTy1qZElXZ0hING83VF9SS0xjMlJ4dEh5eWtEM3ZjLTRZXzItbFczbEE5RnVCRGhlal9PSGw3UTgtaVN6WV9EQkt6bUFrd012cFJEbmxRX2NxaTA?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXZ5Q2J1VnIyczlMbmdocHhtSnJmVm5nVy1tUkhRRjI3eV9XWTNlaFRZRmFHMTViUThiV0lxaE4zMzVyb244VTV0ODJFeEtBcG01eGxJcFE1RktERzhBUk0yYTdvTFkwX2lpc3VKYVRacVNobjBfS1JVNElRNHhyT1JPYXVMVzViWE55elFB?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWFNoZHh6aDkxcG96Z3JldTlmSGVUdF9uM0tnTXhsTkVZMnB1UTNOVEU3a3hmWkx1UG5iazBtVFpSYS1CSkFtNWFpc2V3NXd6RmI5X253SDA1SDBhU2FOWUV6WGtIQndxNDNLR3JGVVlhX2JhcGl4VWl2OXQ3UDVkUUxjMHJoeU1sRzc0MDdPcw?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE13aU5NdWQ0VlFBcERLUFNWMnRnSjlXd3lTLVpoeWJQVTc4QlpzNUM4WE56endjUGNxOEhfQjdqbzZXcXByTmlCelFiTEJOUlpNXzBWM0hwYldvcWg3UkxvU0VESUpCQlNzSURHOHMxcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1prRjNHVy1MZGZwZm9mV2NDU0E4Y05aUk5lVmd3b3hCcFl0Y3lCeF9vdVlXeVlJbkVYT2wySXhreG9zMW9JM0Y1bm16RVdJbGMybE1rSDJpcHVOc2piQXF4Ym5NT3U3NE5MdnFrUmRISFhUaDdFMVZJMjZoVFlkNlRZTGl5bmdLajQzMDNpSFdYdXB3OC05ZG5RWXF1OElYOFpn?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdlNCUTEybzk1OVg0OEFFcUUzOF90R3N2bGhKSzQtREMza2dzbFA5bnNOLVRTa0E1a3k0ZW1EZ3pobXNRNzdVSi1BRWY0RGhRUTJqWTI5RFpWbFlHMk5kMTBiSlhfQTlZakllM0FLNkwydi0zLVpGclJMdUFtcmp5LWN6VllOeEpfY3BqWUtmdXdyNU1Pc3Nfa0tR?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNW0tMUxfNkZxc0NHZTNXWkNlUnN1SHRsaWYtUG5xRS1sd25FYk55NGNfZ0U3MFBOUTU4WVVSVlRtV2hqZkVRcGQzNlhaaXlWbDVUY3VoNDhrMU1CZG1FalpBT1M3QVJ2VTVLdE5HRnlMNUk0ZXJva2FKVUhYcjhhNDZNRnozMXFlLUtxUWZYWnpBWjQyMlkwYUlRVVpTSWF1Zk14WERfMkdMMHlu0gG_AUFVX3lxTE5XUHo5WDU3TUtZalZjczRCaXlCOHdUdkpUc3Z4eS02LTNOc0hPSkI2NEFiMnItc09vU1N0MUJUN1dGNXpCZTRUemQtSUdPcUVwN3FVSld3TTBhZnY3c1hqUjVaaHBKWm9kT0VkSDNsSGJfdDMwQURjOUcweWNUdjBIbXlIckt1b01UR2FsQURSSjg4ZUVzOFZEZjdzYjRYSmhtX1ZZRm8tTHRmTGVkakgxaG9qYUd2Rzkyb0ZWbW5v?oc=5"
+  ],
+  "issue": 609
+}
