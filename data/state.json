@@ -2,36 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T04:08:07.244995+05:00",
-   "words": [
-    "believed",
-    "biologist",
-    "bird",
-    "hawaiian",
-    "island",
-    "oldest",
-    "spotted",
-    "wild",
-    "wisdom",
-    "world"
-   ],
-   "headline": "Wisdom, believed to be the world’s oldest wild bird, spotted by biologist on Hawaiian island"
-  },
-  {
-   "at": "2026-12-12T04:08:08.517134+05:00",
-   "words": [
-    "calls",
-    "decision",
-    "lift",
-    "postpone",
-    "rodriguez",
-    "sanctions",
-    "spain",
-    "venezuela's"
-   ],
-   "headline": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez"
-  },
-  {
    "at": "2026-12-12T04:08:10.089948+05:00",
    "words": [
     "air",
@@ -22457,10 +22427,110 @@
     "meddling"
    ],
    "headline": "Iran accuses US envoy of meddling in Lebanon’s affairs"
+  },
+  {
+   "at": "2026-12-16T04:07:08.637124+05:00",
+   "words": [
+    "2030",
+    "arabia",
+    "back",
+    "confirms",
+    "declaration",
+    "doral",
+    "energy",
+    "g20",
+    "guest",
+    "host",
+    "members",
+    "national",
+    "nations",
+    "policies",
+    "saudi",
+    "sovereignty"
+   ],
+   "headline": "Saudi Arabia says it will host G20 in 2030"
+  },
+  {
+   "at": "2026-12-16T04:07:10.793686+05:00",
+   "words": [
+    "aden",
+    "board",
+    "boarding",
+    "cargo",
+    "centre",
+    "gulf",
+    "illegal",
+    "maritime",
+    "pirates",
+    "seen",
+    "ship",
+    "ukmto",
+    "vessel"
+   ],
+   "headline": "UKMTO reports 'illegal boarding' of vessel off Gulf of Aden"
+  },
+  {
+   "at": "2026-12-16T04:07:13.125470+05:00",
+   "words": [
+    "2026",
+    "blames",
+    "election",
+    "markets",
+    "negative",
+    "results",
+    "stock",
+    "territory",
+    "trump",
+    "tumble"
+   ],
+   "headline": "Trump blames election results after stock markets tumble into negative territory for 2026"
+  },
+  {
+   "at": "2026-12-16T04:07:35.838110+05:00",
+   "words": [
+    "advance",
+    "bill",
+    "defense",
+    "doubt",
+    "fails",
+    "house",
+    "prospects"
+   ],
+   "headline": "Prospects for US defense bill in doubt after it fails to advance in House"
+  },
+  {
+   "at": "2026-12-16T04:07:42.565496+05:00",
+   "words": [
+    "deportations",
+    "forward",
+    "government",
+    "iran",
+    "ongoing",
+    "presses",
+    "war"
+   ],
+   "headline": "US government presses forward with deportations to Iran amid ongoing war"
+  },
+  {
+   "at": "2026-12-16T04:08:09.354834+05:00",
+   "words": [
+    "2026",
+    "exclusive",
+    "front",
+    "offensives",
+    "ready",
+    "russia",
+    "step",
+    "stops",
+    "successful",
+    "ukraine's",
+    "war",
+    "zelenskiy"
+   ],
+   "headline": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war"
   }
  ],
  "published": [
-  "2026-12-12T04:08+05:00",
   "2026-12-12T05:08+05:00",
   "2026-12-12T06:08+05:00",
   "2026-12-12T07:17+05:00",
