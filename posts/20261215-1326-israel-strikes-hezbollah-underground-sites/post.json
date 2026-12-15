@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "first attack",
   "caption": "Israel launches military strikes in Lebanon in the first attack under the new administration. 🇱🇧\n\nAccording to Al Jazeera and regional reports, the Israeli military said it attacked underground infrastructure used by Hezbollah in eastern Lebanon's Bekaa Valley on Monday.\n\nThe military stated the operation aimed to prevent the rehabilitation of weapons production capabilities after identifying activity at the sites.\n\nLebanon's official National News Agency reported several strikes in the east of the country with no immediate reports of casualties.\n\nWhat do these new military strikes mean for the region moving forward? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Israel #Lebanon #Hezbollah",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-15T13:27+05:00",
@@ -41,5 +41,23 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
     "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
   ],
-  "issue": 598
+  "issue": 598,
+  "decided_at": "2026-12-15T13:37+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187874184988633",
+      "post_id": "790959357430859_122187874208988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187874184988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/933182008_122187874190988633_7108529561446963140_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHwfNZ8-OAJLAtQiEmrlDd8grD4ptJQz3GCsPim0lDPcdDKc-HxP_NaVUUnVNDHinnhpvhncDpfY7FOLL9HZRmv&_nc_ohc=TW4eQ4B2KqoQ7kNvwGZlYao&_nc_oc=AdoyO5B-AgHeVMwHxulrlLIAEHpMWT35-uE-3Bdf62tg6Khmc2yOhzPBEmaSJV7zWpU&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=BpVEKIFRgpQrCtmgvcm9UA&_nc_tpa=Q5bMBQKjI3uTyX1RW4iqzpUYu7WtZ1BXd2tA2xAMl_o2tHgi5DUmFmb8hIHeh6ao_UZNRQE64Qmc0cak5w&oh=00_AQXr28Y7U5nKrWPV6Pf4rTcCMBpcSfZ1ZJQgyERJKRrXVA&oe=6B26C708"
+    },
+    "instagram": {
+      "media_id": "18457339363125838",
+      "permalink": "https://www.instagram.com/p/Dg9ncexjfh-/"
+    },
+    "story": {
+      "media_id": "18111635437979012"
+    }
+  },
+  "published_at": "2026-12-15T13:37+05:00"
 }
