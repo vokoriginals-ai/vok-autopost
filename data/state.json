@@ -2,60 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T06:22:58.955177+05:00",
-   "words": [
-    "accepts",
-    "attacks",
-    "condemns",
-    "court",
-    "criminal",
-    "defends",
-    "disgraceful",
-    "eisenkot",
-    "gaza",
-    "genocide",
-    "glance",
-    "globe",
-    "international",
-    "laureate",
-    "navi",
-    "netanyahu",
-    "nobel",
-    "peace",
-    "pillay",
-    "prize",
-    "receiving",
-    "replacing",
-    "russian",
-    "she",
-    "slams",
-    "winner"
-   ],
-   "headline": "Globe at a glance: From Eisenkot replacing Netanyahu to Navi Pillay receiving Nobel Peace Prize"
-  },
-  {
-   "at": "2026-12-11T06:23:25.682751+05:00",
-   "words": [
-    "attack",
-    "ballistic",
-    "cities",
-    "forces",
-    "hit",
-    "infrastructure",
-    "injured",
-    "key",
-    "kyiv",
-    "least",
-    "missiles",
-    "other",
-    "reportedly",
-    "rock",
-    "russian",
-    "ukrainian"
-   ],
-   "headline": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit"
-  },
-  {
    "at": "2026-12-11T06:45:17.302183+05:00",
    "words": [
     "blogs",
@@ -26060,7 +26006,7 @@
    "page": "library:pezeshkian-1.png"
   }
  ],
- "drip_until": "2026-12-15T06:38:28.162563+05:00",
+ "drip_until": "2026-12-15T06:43:46.459307+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
