@@ -2,64 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T16:58:36.078471+05:00",
-   "words": [
-    "attack",
-    "iran",
-    "kuwait",
-    "previously",
-    "reported",
-    "troops",
-    "wounded"
-   ],
-   "headline": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report"
-  },
-  {
-   "at": "2026-12-11T16:59:40.110367+05:00",
-   "words": [
-    "change",
-    "chips",
-    "customers",
-    "nvidia",
-    "selling",
-    "some",
-    "stop",
-    "stunning"
-   ],
-   "headline": "Nvidia to stop selling AI chips to some customers in 'stunning' change"
-  },
-  {
-   "at": "2026-12-11T16:59:41.820725+05:00",
-   "words": [
-    "bank",
-    "court",
-    "french",
-    "grants",
-    "landmark",
-    "palestinian",
-    "refugee",
-    "ruling",
-    "status",
-    "west"
-   ],
-   "headline": "French court grants refugee status to West Bank Palestinian in landmark ruling"
-  },
-  {
-   "at": "2026-12-11T17:00:34.193815+05:00",
-   "words": [
-    "court",
-    "home",
-    "kenyan",
-    "lashing",
-    "mother",
-    "overturns",
-    "returns",
-    "saudi",
-    "sentence"
-   ],
-   "headline": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence"
-  },
-  {
    "at": "2026-12-11T17:01:02.092120+05:00",
    "words": [
     "iraq",
@@ -25038,7 +24980,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg"
   }
  ],
- "drip_until": "2026-12-15T17:15:31.291208+05:00",
+ "drip_until": "2026-12-15T17:20:40.408118+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
