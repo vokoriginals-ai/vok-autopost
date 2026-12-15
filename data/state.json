@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-11T12:00:58.785824+05:00",
-   "words": [
-    "deploys",
-    "hyper",
-    "islands",
-    "japan",
-    "long",
-    "missiles",
-    "range",
-    "rising",
-    "russia",
-    "russian",
-    "tensions",
-    "velocity",
-    "weapon"
-   ],
-   "headline": "Japan deploys long-range missiles near Russia amid rising tensions"
-  },
-  {
-   "at": "2026-12-11T12:01:35.504263+05:00",
-   "words": [
-    "bangladesh",
-    "deal",
-    "dry",
-    "expire",
-    "ganga",
-    "india",
-    "lapses",
-    "nation",
-    "neighbouring",
-    "run",
-    "saturday",
-    "set",
-    "sight",
-    "taps",
-    "treaty",
-    "water"
-   ],
-   "headline": "India-Bangladesh’s Ganga Water Treaty lapses on Saturday. Will taps run dry in the neighbouring nation?"
-  },
-  {
    "at": "2026-12-11T12:02:00.497276+05:00",
    "words": [
     "2026",
@@ -23949,6 +23908,24 @@
     "worries"
    ],
    "headline": "Asian stocks track Wall St losses on persistent AI worries"
+  },
+  {
+   "at": "2026-12-15T12:01:42.985758+05:00",
+   "words": [
+    "act",
+    "government",
+    "groups",
+    "israeli",
+    "kallas",
+    "palestinians",
+    "policies",
+    "press",
+    "rights",
+    "toward",
+    "urge",
+    "violations"
+   ],
+   "headline": "Israeli rights groups urge EU to act over violations against Palestinians"
   }
  ],
  "published": [
@@ -26021,7 +25998,7 @@
    "page": "library:pezeshkian-1.png"
   }
  ],
- "drip_until": "2026-12-15T10:14:38.855308+05:00",
+ "drip_until": "2026-12-15T12:10:16.517430+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
