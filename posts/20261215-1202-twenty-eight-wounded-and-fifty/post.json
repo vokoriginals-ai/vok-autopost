@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "twenty eight wounded",
   "caption": "A massive fire broke out in a Jerusalem high rise building that had reportedly not passed a fire inspection in a decade. 🔥\n\nAccording to reports, 28 people were wounded and at least 53 were rescued from the blaze in the 20 story building in central Jerusalem. A Jerusalem hospital declared a mass casualty event following the incident.\n\nThe fire service confirmed that the blaze is now under control and all trapped individuals have been successfully rescued. Authorities are continuing to evaluate the situation and treat the injured.\n\nWhat safety measures should be enforced for high rise buildings? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Jerusalem #Israel #FireIncident",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-15T12:02+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 592,
   "decided_at": "2026-12-15T12:16+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122187869612988633",
+      "post_id": "790959357430859_122187869636988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122187869612988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/936888720_122187869618988633_5623712559432571187_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFksfcMOr06EV3hCgWEs3M-w31YQdYC_fHDfVhB1gL98RF9Lgxum6XhG65SkIKlDFai5O0lBiUFMAjuSvNJG0Px&_nc_ohc=obxWK2f2CYQQ7kNvwHJEZe5&_nc_oc=AdontHBKFBv-czdg2wxtnxcHpviZPlEe3ynYfwoy447CXw61UTJmNniqBl6VVSY4fos&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=llZpTL_OYr9W-KrHpJF6Fg&_nc_tpa=Q5bMBQLfo5Apjp5tBwnlDDAch4ewtMWGqiQJLE5KlD6lIWDqZJGyhFGSH5GbDt4gfrAECArg4_VPC-h1IA&oh=00_AQVMKc9xUeGYtdzmqagKb9uMxYLxLLLkxs2B0oO5eG-T_g&oe=6B26B255"
+    },
+    "instagram": {
+      "media_id": "18123677134991220",
+      "permalink": "https://www.instagram.com/p/Dg9fXx0maCD/"
+    },
+    "story": {
+      "media_id": "18191617627421332"
+    }
+  },
+  "published_at": "2026-12-15T12:27+05:00"
 }
