@@ -1,0 +1,39 @@
+{
+  "headline": "UN warns nearly 300 k!lled in security raids against Haiti gangs",
+  "label": "NEWS",
+  "highlight": "nearly 300 k!lled",
+  "caption": "The United Nations has raised serious concerns after nearly 300 people were k!lled during security operations targeting gangs in Haiti. 🌍\n\nAccording to the BBC, UN human rights chief Volker Turk recorded 297 de@ths and 150 injuries between December 2 and 10 in the Carrefour area near Port au Prince. Türk warned that the true casualty toll is likely much higher.\n\nThe operations involved Haitian police, private contractors, and newly arrived troops from El Salvador, who have intensified efforts against powerful criminal groups. While gangs have terrorised locals with violence and extortion, the UN called for a prompt investigation into the tactics used, including ground and air operations.\n\nHaitian Prime Minister Alix Didier Fils Aimé stated that security forces have taken control of previously gang dominated neighbourhoods, while thousands of locals have supported the military deployment.\n\nShould international security forces face stricter oversight during anti gang raids? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Haiti #UnitedNations #PortAuPrince",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-16T02:59+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261216-0259-un-warns-nearly-300-killed",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Port au Prince street",
+      "Haiti police"
+    ],
+    "ideas": [
+      "street in Port au Prince",
+      "armored vehicle on city street",
+      "police patrol in urban area"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "BBC"
+  ],
+  "source_links": [
+    "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByMkZiam1tT2VBS1FlQVN0OVhBN25xeGhiNk13aGVJX1JDRHMza3Q4blBsb0FVaWRfM1JNLUF0ZjNLend4QTJqYWEtSUg0emlubWFkM3B3MzNDN2M?oc=5",
+    "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss"
+  ],
+  "issue": 620
+}
