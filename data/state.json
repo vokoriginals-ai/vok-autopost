@@ -2,35 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T05:57:14.375464+05:00",
-   "words": [
-    "aged",
-    "american",
-    "behind",
-    "classic",
-    "dies",
-    "don",
-    "drugs",
-    "epic",
-    "folk",
-    "god",
-    "mclean",
-    "mclean's",
-    "meaning",
-    "meanings",
-    "n",
-    "pie",
-    "recording",
-    "rock",
-    "roll",
-    "sang",
-    "singer",
-    "song",
-    "true"
-   ],
-   "headline": "‘American Pie’ — the meaning and recording behind Don McLean’s classic song"
-  },
-  {
    "at": "2026-12-12T06:19:11.840013+05:00",
    "words": [
     "hormuz",
@@ -22190,6 +22161,87 @@
     "world"
    ],
    "headline": "More From World Blogs - Page 9"
+  },
+  {
+   "at": "2026-12-16T06:01:32.194676+05:00",
+   "words": [
+    "case",
+    "corruption",
+    "former",
+    "interior",
+    "minister",
+    "sentenced",
+    "sentences",
+    "spain",
+    "spanish"
+   ],
+   "headline": "Former Spanish interior minister sentenced to 12 years in corruption case"
+  },
+  {
+   "at": "2026-12-16T06:01:34.545339+05:00",
+   "words": [
+    "chat",
+    "defends",
+    "engagement",
+    "lavrov",
+    "mingling",
+    "photos",
+    "pictures",
+    "pointedly",
+    "posts",
+    "rubio",
+    "russia",
+    "show",
+    "vance"
+   ],
+   "headline": "Rubio defends Russia engagement after photos show chat with Lavrov"
+  },
+  {
+   "at": "2026-12-16T06:01:56.356978+05:00",
+   "words": [
+    "confrontation",
+    "corruption",
+    "democrats",
+    "gear",
+    "pardons",
+    "trump"
+   ],
+   "headline": "Democrats gear up for confrontation with Trump over pardons, corruption"
+  },
+  {
+   "at": "2026-12-16T06:02:00.970646+05:00",
+   "words": [
+    "billion",
+    "contributes",
+    "economy",
+    "gabar",
+    "oil",
+    "production"
+   ],
+   "headline": "Oil production in Gabar contributes $6.3 billion to the economy"
+  },
+  {
+   "at": "2026-12-16T06:02:04.428449+05:00",
+   "words": [
+    "china's",
+    "huang",
+    "nvidia's",
+    "spoke",
+    "trump"
+   ],
+   "headline": "Trump says he spoke to China's Xi about Nvidia's Huang"
+  },
+  {
+   "at": "2026-12-16T06:02:11.116490+05:00",
+   "words": [
+    "china",
+    "discuss",
+    "g20",
+    "guardrails",
+    "sidelines",
+    "trump"
+   ],
+   "headline": "Trump says he will discuss AI 'guardrails' with China’s Xi on G20 sidelines"
   }
  ],
  "published": [
