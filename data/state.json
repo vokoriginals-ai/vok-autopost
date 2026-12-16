@@ -2,33 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T21:32:41.595880+05:00",
-   "words": [
-    "automobile",
-    "close",
-    "federation",
-    "fia",
-    "offices",
-    "orders",
-    "russian",
-    "ukraine"
-   ],
-   "headline": "FIA orders Russian Automobile Federation to close offices in Ukraine"
-  },
-  {
-   "at": "2026-12-12T21:32:42.424796+05:00",
-   "words": [
-    "arrears",
-    "bridge",
-    "clears",
-    "idb",
-    "loan",
-    "treasury",
-    "venezuela"
-   ],
-   "headline": "Venezuela clears IDB arrears with US Treasury bridge loan"
-  },
-  {
    "at": "2026-12-12T21:53:26.673869+05:00",
    "words": [
     "000",
@@ -22692,7 +22665,7 @@
    "page": "ai:20261216-1941-saudi-arabia-public-investment-fund"
   }
  ],
- "drip_until": "2026-12-16T21:52:21.632342+05:00",
+ "drip_until": "2026-12-16T21:57:43.579244+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
