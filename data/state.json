@@ -22887,6 +22887,41 @@
     "won"
    ],
    "headline": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon"
+  },
+  {
+   "at": "2026-12-16T13:01:47.038986+05:00",
+   "words": [
+    "2027",
+    "australia's",
+    "cyberattack",
+    "cyberattacks",
+    "delays",
+    "empty",
+    "grocery",
+    "halts",
+    "leaves",
+    "online",
+    "restart",
+    "shelves",
+    "shopping",
+    "stores",
+    "until",
+    "woolworths"
+   ],
+   "headline": "Australia's Woolworths delays online shopping restart until 2027 after cyberattacks"
+  },
+  {
+   "at": "2026-12-16T13:01:51.382553+05:00",
+   "words": [
+    "130",
+    "developers",
+    "gas",
+    "germany",
+    "outpollute",
+    "plan",
+    "plants"
+   ],
+   "headline": "AI developers plan 130 new US gas plants that could outpollute Germany"
   }
  ],
  "published": [
@@ -25016,6 +25051,10 @@
   {
    "at": "2026-12-16T13:01:40.627571+05:00",
    "page": "library:trump-2.png"
+  },
+  {
+   "at": "2026-12-16T13:02:08.890135+05:00",
+   "page": "ai:20261216-1301-ai-developers-plan-130-new"
   }
  ],
  "drip_until": "2026-12-16T13:15:07.178321+05:00",
