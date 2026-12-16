@@ -2,92 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T07:44:37.041114+05:00",
-   "words": [
-    "close",
-    "cost",
-    "deadly",
-    "driving",
-    "tailgating",
-    "too"
-   ],
-   "headline": "Tailgating: The deadly cost of driving too close"
-  },
-  {
-   "at": "2026-12-12T07:44:38.112214+05:00",
-   "words": [
-    "daughter",
-    "escaped",
-    "impersonating",
-    "killer",
-    "prison",
-    "psychiatrist",
-    "she",
-    "vanished"
-   ],
-   "headline": "This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished"
-  },
-  {
-   "at": "2026-12-12T07:44:38.901351+05:00",
-   "words": [
-    "bonds",
-    "drops",
-    "end",
-    "gain",
-    "higher",
-    "mostly",
-    "oil",
-    "stocks"
-   ],
-   "headline": "US stocks end mostly higher and bonds gain as oil drops"
-  },
-  {
-   "at": "2026-12-12T07:44:40.175836+05:00",
-   "words": [
-    "bomb",
-    "colombia",
-    "escalates",
-    "least",
-    "motorcycle",
-    "people",
-    "southern",
-    "violence",
-    "wounds"
-   ],
-   "headline": "Motorcycle bomb wounds at least 12 people in southern Colombia as violence escalates"
-  },
-  {
-   "at": "2026-12-12T07:45:06.045814+05:00",
-   "words": [
-    "auto",
-    "canadian",
-    "despite",
-    "idled",
-    "jeep",
-    "plans",
-    "plant",
-    "production",
-    "reverses",
-    "sale",
-    "shifting",
-    "stellantis"
-   ],
-   "headline": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US"
-  },
-  {
-   "at": "2026-12-12T07:45:06.974877+05:00",
-   "words": [
-    "baltic",
-    "cooperation",
-    "discuss",
-    "leaders",
-    "security",
-    "support",
-    "ukraine"
-   ],
-   "headline": "Baltic leaders discuss security cooperation, support for Ukraine"
-  },
-  {
    "at": "2026-12-12T07:52:42.160823+05:00",
    "words": [
     "assistance",
@@ -22428,6 +22342,99 @@
     "wsj"
    ],
    "headline": "Trump administration to extend Obamacare enrollment period, WSJ reports"
+  },
+  {
+   "at": "2026-12-16T07:48:25.753951+05:00",
+   "words": [
+    "breaks",
+    "calls",
+    "condemns",
+    "consensus",
+    "declaration",
+    "food",
+    "g20",
+    "intelligence",
+    "respect",
+    "statement",
+    "super",
+    "weaponisation"
+   ],
+   "headline": "G20 declaration breaks consensus, condemns ‘food weaponisation’, calls AI ‘Super Intelligence’"
+  },
+  {
+   "at": "2026-12-16T07:48:27.049150+05:00",
+   "words": [
+    "assembly",
+    "author",
+    "breaking",
+    "curated",
+    "december",
+    "headlines",
+    "international",
+    "national",
+    "school",
+    "sports",
+    "today",
+    "top",
+    "world",
+    "you"
+   ],
+   "headline": "Author | World News, Latest and Breaking News, Top International News Today"
+  },
+  {
+   "at": "2026-12-16T07:48:32.141944+05:00",
+   "words": [
+    "arrested",
+    "blast",
+    "killed",
+    "man",
+    "mine",
+    "pike",
+    "river",
+    "zealand"
+   ],
+   "headline": "16 years after Pike River Mine blast killed 29 in New Zealand,1 man arrested"
+  },
+  {
+   "at": "2026-12-16T07:48:55.215429+05:00",
+   "words": [
+    "g20",
+    "little",
+    "progress",
+    "russia",
+    "takeaways",
+    "warm",
+    "welcome",
+    "win"
+   ],
+   "headline": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI"
+  },
+  {
+   "at": "2026-12-16T07:49:01.853614+05:00",
+   "words": [
+    "discussions",
+    "dominate",
+    "energy",
+    "final",
+    "g20",
+    "security",
+    "ukraine"
+   ],
+   "headline": "Ukraine, AI, energy security dominate final day of G20 discussions"
+  },
+  {
+   "at": "2026-12-16T07:51:07.525228+05:00",
+   "words": [
+    "alisyn",
+    "anchor",
+    "camerota",
+    "cnn",
+    "eli",
+    "former",
+    "relationship",
+    "sharabi"
+   ],
+   "headline": "Eli Sharabi in relationship with former CNN anchor Alisyn Camerota"
   }
  ],
  "published": [
