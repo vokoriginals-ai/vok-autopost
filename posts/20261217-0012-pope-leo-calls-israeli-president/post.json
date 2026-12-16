@@ -1,0 +1,51 @@
+{
+  "headline": "Pope Leo calls Israeli president to raise deep concerns over Gaza and West Bank",
+  "label": "NEWS",
+  "highlight": "raise deep concerns",
+  "caption": "Pope Leo held a pre Christmas call with Israeli leaders to address the severe humanitarian crisis in Gaza and rising settler violence in the West Bank.\n\nAccording to reports from multiple outlets, the pontiff and the Israeli president discussed resuming dialogue and the urgent need for peace in the region.\n\nIsaac Herzog also extended an invitation to Pope Leo to visit Israel during their conversation.\n\nWhat are your thoughts on international religious leaders stepping in to address the ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #PopeLeo #Gaza #WestBank",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-17T00:13+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261217-0012-pope-leo-calls-israeli-president",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Isaac Herzog",
+    "event": [
+      "Pope Francis Vatican",
+      "Israeli president office"
+    ],
+    "ideas": [
+      "Vatican interior hall with soft light",
+      "Jerusalem old city street view",
+      "religious leader speaking at a podium"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Al Jazeera",
+    "Al-Monitor",
+    "Anadolu",
+    "Lawfare",
+    "Middle East Monitor",
+    "The Jerusalem Post",
+    "Times of Israel",
+    "WCVB"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEJiMXJpdFJpZ3pDQnFpZVBvSndLMHZfS0MwQXh4NTJfc3dTSFRPR2RwWHVMeENvN2dLcEhFRm5GQnVYUDcxcEx1dVloem5aaUFtNGdOOE90aG5XelNycnFiR01DUUswUGJRc0hOTTU5TGQ5M3h3b2sxSmJHYk1zeWV5NkR2VFdaVWhyXzRvbVBYa3RjVXRtLURGY3V6Sk5OVWxDdEhkWFM0Nkk?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMjdFNTdzSTRTSGF4TUpOa0VwbllsSnJheEVTMUgycld6a1M4aXBvaEJLMFBhS3JOcE95MXQteTltdkRsYW13ZVVubGhVV3lFd29PNnppVUp3OThiZEpFbE9mRmUtYVo4WFlPZ1g2UkVFcVVXTzZQOGdsVFNId002NFpLMVlRdVBwcHoxeA?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR0s1Yk5FMy1vVlc0VUJKTVdlc05FVGFmbjlnN2YtaE1XV05Wckw4dlN2SWR1Rk5kblhHSlo3aTFRa1BsYjh3QkVPeUpsUkFOVzZzZ1AwRWNIV1dMUnlQTm9aSkc1cE9lc2hDMUNDMU94enJwM19yLTd1Y2VRSXhsS0NGWFRPVjZIdVM4RGRFX1JGVmxMbC1YZmhPaVpyZFpMdE9CSFdiNjhLWDl4b0NvOVNtaHZDUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3BRMTlxeVZoRlo4VS1FcVRtQ1BPczZ2UWhOeUVnTDIxcGJwMUtDcDBubHN5cE9ZcmF6Ui1DWE9vRWtLUjRwbU9SQnZfRS1DQmsxOGJheXpzV00wemxGRlN5U3ZPSUk5ZEpUdGh0WG9FMVVhUmlpUDZEUGJ2TE1YemRJNVhLaXA5OVFRVExxczFnbjd3M1R0akxuX0R4WjVVdk1mQXFiallSZkxQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wQThSRzc0SU1ZNlFhTDBFVE5icmF1MHRBbW1ncGZKUjlSOHM0RFh4YlFjX0ZpWUZob0ZKVGtqa3ROTS10dlV3cU5DLVlwMFQ5V3dvZzV6V3JWSUV5?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXZtcDM5X2hTdkxMWnVZSV9kdnNtN1lTelA2UUc4NG82dmVhaVV4UjM5R2M1dXV0bGxGSjZwSnRrVG54cmpTVlNYV2NTdURhcElTX2k5enRwc3dlNVdOTi1ldVdONVZoNTJueWs0S3lFejZfUFl3T0o1ZWhQaWxTcjlGTFdSS2tONl9sMWZORzRFVllEZ1p0OHlhMDFEZklFQXdGVmVwVzdhSWMzRlZMRA?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxONlJYMTNWcHhJZEgtTldueUpaVGVJdnJ0M05mbkhTVU5FMTl0Znc3Mm1hTnAwOWxzbzFLVUluZEhkdE8wcVZPWFk5TU9hZUIwSkV3WHRlNnJDYnJhd3RHRUdPdUZrS2phbXJENjZLV2pfMDRtV1BZdUp4cDlsVnA1ZWpUQ0hnRERManEwZWVQbTRKazBmWDB0aVBsSnhSb1NiRDNfc3B0cVBzNU9MN0JKX2NPcw?oc=5",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss"
+  ],
+  "issue": 648
+}
