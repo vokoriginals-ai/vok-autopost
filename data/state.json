@@ -2,44 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T23:19:40.279862+05:00",
-   "words": [
-    "dangerous",
-    "passed",
-    "threat",
-    "trump",
-    "war",
-    "window"
-   ],
-   "headline": "Trump’s dangerous window. Why the threat of war has not passed"
-  },
-  {
-   "at": "2026-12-12T23:19:41.868854+05:00",
-   "words": [
-    "almost",
-    "apocalyptic",
-    "bbc",
-    "blast",
-    "reporter",
-    "scene",
-    "scenes",
-    "serbian"
-   ],
-   "headline": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast"
-  },
-  {
-   "at": "2026-12-12T23:19:53.792584+05:00",
-   "words": [
-    "attacks",
-    "gaza",
-    "hundreds",
-    "israeli",
-    "rally",
-    "stockholm"
-   ],
-   "headline": "Hundreds rally in Stockholm against Israeli attacks on Gaza"
-  },
-  {
    "at": "2026-12-12T23:20:13.772157+05:00",
    "words": [
     "ceasefire",
@@ -20179,6 +20141,80 @@
     "syria"
    ],
    "headline": "Syria’s foreign ministry condemns Israeli attack on UN site"
+  },
+  {
+   "at": "2026-12-16T23:15:50.440000+05:00",
+   "words": [
+    "150",
+    "192",
+    "all",
+    "andy",
+    "annual",
+    "bbc",
+    "burnham",
+    "confirms",
+    "fee",
+    "full",
+    "fund",
+    "funding",
+    "government",
+    "govt",
+    "household",
+    "households",
+    "interview",
+    "levy",
+    "plans",
+    "proposes",
+    "shakeup",
+    "universal"
+   ],
+   "headline": "UK govt proposes BBC funding shakeup with universal levy"
+  },
+  {
+   "at": "2026-12-16T23:19:56.881031+05:00",
+   "words": [
+    "advance",
+    "agreements",
+    "boost",
+    "chevron",
+    "develop",
+    "exxonmobil",
+    "iraq",
+    "major",
+    "majors",
+    "oil",
+    "oilfield",
+    "oilfields",
+    "output",
+    "projects",
+    "signs"
+   ],
+   "headline": "Iraq signs agreements with Chevron and ExxonMobil to advance major oilfield projects"
+  },
+  {
+   "at": "2026-12-16T23:20:02.946106+05:00",
+   "words": [
+    "activist",
+    "far",
+    "figure",
+    "gets",
+    "handed",
+    "harassing",
+    "harassment",
+    "jail",
+    "journalist",
+    "journalists",
+    "judge",
+    "month",
+    "prison",
+    "right",
+    "robinson",
+    "sentence",
+    "suspended",
+    "term",
+    "tommy"
+   ],
+   "headline": "UK far-right activist Tommy Robinson handed suspended 12-month prison term"
   }
  ],
  "published": [
@@ -22390,9 +22426,13 @@
   {
    "at": "2026-12-16T23:15:41.043829+05:00",
    "page": "ai:20261216-2314-three-un-peacekeepers-killed-in"
+  },
+  {
+   "at": "2026-12-16T23:20:10.072817+05:00",
+   "page": "ai:20261216-2320-british-court-hands-far-right"
   }
  ],
- "drip_until": "2026-12-16T23:34:37.084459+05:00",
+ "drip_until": "2026-12-16T23:23:37.991819+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
