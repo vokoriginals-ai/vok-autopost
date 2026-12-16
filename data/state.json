@@ -2,66 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T03:55:25.800193+05:00",
-   "words": [
-    "117",
-    "age",
-    "aged",
-    "american",
-    "caterham",
-    "died",
-    "dies",
-    "ethel",
-    "oldest",
-    "passes",
-    "person",
-    "recorded",
-    "title",
-    "world",
-    "world's"
-   ],
-   "headline": "World's oldest person Ethel Caterham dies at 117"
-  },
-  {
-   "at": "2026-12-13T03:56:07.704920+05:00",
-   "words": [
-    "closure",
-    "curb",
-    "iraq",
-    "kirkuk",
-    "oil",
-    "orders",
-    "roads",
-    "smuggling",
-    "unofficial"
-   ],
-   "headline": "Iraq orders closure of unofficial roads in Kirkuk to curb oil smuggling"
-  },
-  {
-   "at": "2026-12-13T03:56:08.782433+05:00",
-   "words": [
-    "demonstrators",
-    "march",
-    "palestinians",
-    "paris",
-    "support"
-   ],
-   "headline": "Demonstrators march in Paris in support of Palestinians"
-  },
-  {
-   "at": "2026-12-13T03:56:09.492788+05:00",
-   "words": [
-    "ate",
-    "christmas",
-    "dessert",
-    "family",
-    "grandmother",
-    "inherited",
-    "old"
-   ],
-   "headline": "He inherited his grandmother’s 52-year-old Christmas dessert. This year, his family ate it."
-  },
-  {
    "at": "2026-12-13T04:14:31.793598+05:00",
    "words": [
     "bill",
@@ -21623,7 +21563,7 @@
    "page": "ai:20261217-0343-canada-spy-chief-says-iran"
   }
  ],
- "drip_until": "2026-12-17T04:14:26.909753+05:00",
+ "drip_until": "2026-12-17T04:19:37.220463+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
