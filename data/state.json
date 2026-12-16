@@ -2,44 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T00:37:03.223240+05:00",
-   "words": [
-    "accuses",
-    "ceasefire",
-    "eight",
-    "gaza",
-    "girl",
-    "hamas",
-    "idf",
-    "including",
-    "kill",
-    "kills",
-    "operatives",
-    "strikes",
-    "targeted",
-    "terror",
-    "them",
-    "violating"
-   ],
-   "headline": "Strikes in Gaza said to kill 15, including girl; IDF says terror operatives targeted"
-  },
-  {
-   "at": "2026-12-13T00:38:53.815147+05:00",
-   "words": [
-    "arab",
-    "citizens",
-    "israel",
-    "prize",
-    "rabbi",
-    "rights",
-    "should",
-    "stripped",
-    "voting",
-    "winning"
-   ],
-   "headline": "Israel Prize-winning rabbi says Arab citizens should be stripped of voting rights"
-  },
-  {
    "at": "2026-12-13T01:01:03.296693+05:00",
    "words": [
     "americas",
@@ -19980,7 +19942,6 @@
   }
  ],
  "published": [
-  "2026-12-13T00:39+05:00",
   "2026-12-13T01:39+05:00",
   "2026-12-13T02:18+05:00",
   "2026-12-13T03:22+05:00",
@@ -22204,7 +22165,7 @@
    "page": "library:trump-podium.png"
   }
  ],
- "drip_until": "2026-12-17T00:55:53.664372+05:00",
+ "drip_until": "2026-12-17T01:01:04.047683+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
