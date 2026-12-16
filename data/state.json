@@ -2,36 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T06:40:37.846798+05:00",
-   "words": [
-    "case",
-    "heck",
-    "kerr",
-    "one",
-    "personality",
-    "sports",
-    "states",
-    "year"
-   ],
-   "headline": "Kerr states case for Sports Personality of the Year after 'one heck of a year'"
-  },
-  {
-   "at": "2026-12-12T06:40:38.533191+05:00",
-   "words": [
-    "attacks",
-    "centers",
-    "countries",
-    "islamic",
-    "major",
-    "mosques",
-    "targeting",
-    "terror",
-    "timeline",
-    "western"
-   ],
-   "headline": "TIMELINE – Major terror attacks targeting mosques, Islamic centers in Western countries"
-  },
-  {
    "at": "2026-12-12T07:01:37.847018+05:00",
    "words": [
     "600",
@@ -22294,6 +22264,97 @@
     "timothy"
    ],
    "headline": "New Mexico refiles charges accusing actor Timothy Busfield of criminal sexual contact with a child"
+  },
+  {
+   "at": "2026-12-16T06:46:03.698654+05:00",
+   "words": [
+    "accuses",
+    "carrying",
+    "flights",
+    "iran",
+    "medicine",
+    "sanctioning"
+   ],
+   "headline": "Iran accuses US of sanctioning flights carrying medicine"
+  },
+  {
+   "at": "2026-12-16T06:46:08.552516+05:00",
+   "words": [
+    "canada",
+    "general",
+    "governor",
+    "response",
+    "shooting",
+    "survivor",
+    "synagogue"
+   ],
+   "headline": "A Synagogue Shooting Survivor’s Response to Canada’s Governor General"
+  },
+  {
+   "at": "2026-12-16T06:46:14.374382+05:00",
+   "words": [
+    "controllers",
+    "early",
+    "fired",
+    "jet",
+    "laguardia",
+    "leaving",
+    "memo",
+    "night",
+    "shows",
+    "struck",
+    "truck"
+   ],
+   "headline": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows"
+  },
+  {
+   "at": "2026-12-16T06:46:20.823494+05:00",
+   "words": [
+    "deported",
+    "due",
+    "henry",
+    "killer",
+    "legal",
+    "month",
+    "mother",
+    "next",
+    "nowak's",
+    "papers",
+    "show"
+   ],
+   "headline": "Mother of Henry Nowak's killer due to be deported next month, legal papers show"
+  },
+  {
+   "at": "2026-12-16T06:46:25.903743+05:00",
+   "words": [
+    "brown",
+    "cutting",
+    "democrat",
+    "final",
+    "gop's",
+    "majority",
+    "office",
+    "ohio",
+    "senate",
+    "sherrod",
+    "sworn"
+   ],
+   "headline": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days"
+  },
+  {
+   "at": "2026-12-16T06:46:31.128954+05:00",
+   "words": [
+    "air",
+    "audit",
+    "controllers",
+    "fires",
+    "fraud",
+    "opens",
+    "six",
+    "timecard",
+    "traffic"
+   ],
+   "headline": "US fires six air traffic controllers for timecard fraud, opens audit"
   }
  ],
  "published": [
