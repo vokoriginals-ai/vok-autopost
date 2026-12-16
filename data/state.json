@@ -2,88 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T05:14:12.214302+05:00",
-   "words": [
-    "canada",
-    "isn",
-    "modi",
-    "sikhs",
-    "some",
-    "welcome"
-   ],
-   "headline": "Why some Sikhs say Modi isn’t welcome in Canada"
-  },
-  {
-   "at": "2026-12-12T05:14:13.229479+05:00",
-   "words": [
-    "approves",
-    "brazil",
-    "congress",
-    "limits",
-    "spending",
-    "taxes",
-    "tighter"
-   ],
-   "headline": "Brazil’s Congress approves new taxes and tighter spending limits"
-  },
-  {
-   "at": "2026-12-12T05:14:14.437248+05:00",
-   "words": [
-    "along",
-    "mann",
-    "murphy",
-    "nets",
-    "pelicans",
-    "picks",
-    "poole",
-    "porter",
-    "trade"
-   ],
-   "headline": "Murphy and Poole to Nets, Porter Jr. and Mann to Pelicans in trade along with picks"
-  },
-  {
-   "at": "2026-12-12T05:14:15.318969+05:00",
-   "words": [
-    "bonds",
-    "calm",
-    "drive",
-    "forward",
-    "gcc",
-    "interests",
-    "shared",
-    "times",
-    "war"
-   ],
-   "headline": "Shared interests drive forward GCC-EU bonds in times of war and calm"
-  },
-  {
-   "at": "2026-12-12T05:14:16.053757+05:00",
-   "words": [
-    "become",
-    "buddhist",
-    "climate",
-    "guardians",
-    "himalayan",
-    "monasteries",
-    "monks"
-   ],
-   "headline": "How Buddhist monks have become climate guardians in their Himalayan monasteries"
-  },
-  {
-   "at": "2026-12-12T05:14:17.398433+05:00",
-   "words": [
-    "concession",
-    "france's",
-    "lecornu",
-    "pension",
-    "tax",
-    "threat",
-    "topple",
-    "withdraws"
-   ],
-   "headline": "France's RN withdraws threat to topple Lecornu after new pension tax concession"
-  },
-  {
    "at": "2026-12-12T05:36:00.688754+05:00",
    "words": [
     "aboard",
@@ -22303,6 +22221,93 @@
     "woman"
    ],
    "headline": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident"
+  },
+  {
+   "at": "2026-12-16T05:16:56.627191+05:00",
+   "words": [
+    "15th",
+    "2026",
+    "bulletin",
+    "cartoon",
+    "december",
+    "evening",
+    "midday"
+   ],
+   "headline": "Cartoon for December 16, 2026"
+  },
+  {
+   "at": "2026-12-16T05:17:23.936014+05:00",
+   "words": [
+    "anthropic",
+    "companies",
+    "fight",
+    "firm",
+    "foreign",
+    "foreigners",
+    "lure",
+    "men",
+    "meta",
+    "network",
+    "openai",
+    "recruit",
+    "russian",
+    "ukraine",
+    "used"
+   ],
+   "headline": "OpenAI, Anthropic, Meta say Russian network used AI to recruit foreigners to fight in Ukraine"
+  },
+  {
+   "at": "2026-12-16T05:17:28.690192+05:00",
+   "words": [
+    "almost",
+    "nvidia",
+    "peak",
+    "shares",
+    "trillion"
+   ],
+   "headline": "Nvidia shares down 50%, or almost $2.9 trillion, from peak"
+  },
+  {
+   "at": "2026-12-16T05:17:31.501740+05:00",
+   "words": [
+    "150",
+    "all",
+    "bbc",
+    "burnham",
+    "homes",
+    "levy",
+    "plans",
+    "times",
+    "uk's"
+   ],
+   "headline": "UK's Burnham plans £150 BBC levy for all homes, The Times reports"
+  },
+  {
+   "at": "2026-12-16T05:17:54.907020+05:00",
+   "words": [
+    "differ",
+    "europeans",
+    "global",
+    "rules",
+    "trump"
+   ],
+   "headline": "Trump, Xi and Europeans differ over global AI rules"
+  },
+  {
+   "at": "2026-12-16T05:17:58.424869+05:00",
+   "words": [
+    "castellanos",
+    "cfp",
+    "court",
+    "game",
+    "miami",
+    "ruling",
+    "sideline",
+    "tech",
+    "texas",
+    "thomas"
+   ],
+   "headline": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami"
   }
  ],
  "published": [
