@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "demolitions in Assam",
   "caption": "Thousands of Bengali origin Muslims have been left homeless and vulnerable following an intensified state led eviction drive in India's Assam state. 🏚️\n\nAccording to Al Jazeera, the Hindu nationalist Bharatiya Janata Party government has forcibly displaced thousands since September in a campaign against alleged illegal encroachment. Chief Minister Himanta Biswa Sarma defended the drive, pledging to clear up every encroached inch of land and accusing the community of occupying government and forest areas.\n\nState officials stated that 18,000 hectares of land have been reclaimed, while around 8,000 people have been displaced in the past four months alone. Local residents, including 57 year old Omar Ali, reported that their homes of decades were razed to the ground by authorities using bulldozers.\n\nActivists and legal experts have raised alarms, calling the demolitions unconstitutional and a violation of human rights. Lawyer AR Bhuyan stated that authorities must rehabilitate residents first according to Supreme Court rulings, while community leaders accused the government of selectively targeting Muslims.\n\nWhat are your thoughts on this mass eviction drive? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Assam #India #Muslims",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T13:30+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss"
   ],
-  "issue": 633
+  "issue": 633,
+  "decided_at": "2026-12-16T13:46+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "diplomatic reset",
   "caption": "Israel is moving to restore diplomatic ties with some of its biggest European critics. 🇪🇺\n\nAccording to Al Jazeera, Israeli Prime Minister Gadi Eisenkot and Foreign Minister Yair Lapid announced plans to reopen the embassy in Dublin and return the ambassador to Spain. The diplomatic outreach follows a call between Eisenkot and European Commission President Ursula von der Leyen, who expressed a willingness to reset relations.\n\nIrish Taoiseach Micheal Martin welcomed the announcement that the embassy would reopen after being closed for two years. Meanwhile, analysts told Al Jazeera that the leadership change offers a chance for Israel to repair its international standing without altering its core policies.\n\nHow should European nations handle diplomatic ties during ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Israel #Ireland #Spain",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T13:28+05:00",
@@ -33,5 +33,7 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXF3NG1TWnhoWjZZcUJxTkZzZ203ZVQ4OFBaaGZXbzA2bGIzN2tYNWtGLVRXQWl5Vmh4ZXFhSE82Nk1uZjdEcnljaXF6VEh0UkYyNDlEMi1uUGtKYm9Ca0tUVTJKaFhzeWoya3BkRkZtR3U1Q1FpdEFnNkhreDh2WmxmNUM1Q2tlQVVNWFNwUkN5WlU4eTJZc3NKYzE4SF9hdXBOVVlNRUROWk5CdHBTQ9IBtgFBVV95cUxQTmxPTzJYMXItMFJpMHlSLVBRalVhZnY4M3VXNHh2MFNGZ29PSFRnRFg4NG5oRmJnd1BZSUJ3MXo1cWRLOTFhLVQtWlFoSWhtdnF2NklWRnpwTk5janNTUDBwOVNjTVpzZFQ3OThMS05md1oyWm1sWE1wTTYwTXN1V3RNODVJaU9vQms5UjdPdDcxcVYtRnkzRUViOHZkUVZuZ2JaVTBJbDVqNkFDdURmcGRvVEVzdw?oc=5",
     "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss"
   ],
-  "issue": 632
+  "issue": 632,
+  "decided_at": "2026-12-16T13:46+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
