@@ -1,0 +1,38 @@
+{
+  "headline": "Meta launches Muse AI agent in India days after blocking rival assistants on WhatsApp",
+  "label": "NEWS",
+  "highlight": "blocking rival assistants",
+  "caption": "Meta has brought its AI agent Muse to India just days after cutting off rival AI assistants from WhatsApp. 🤖\n\nAccording to reports, the rollout began with iOS users on December 16, 2026, while Android support is set to follow later. TechCrunch notes that Android holds over 90 percent of the smartphone market share in India, meaning the first wave reaches only a fraction of potential users.\n\nThe AI agent offers features such as shopping help, schedule management, daily briefings and money saving tools. Meta offers two pricing tiers, with the Power plan costing 1799 rupees per month and the Maximum plan costing 8999 rupees per month.\n\nThe launch follows the removal of rival AI agents Instinct and Twin from WhatsApp on December 14, 2026. Developers of those rival agents lost access to a messaging channel owned outright by Meta.\n\nWill you pay for a premium AI assistant on your phone? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Meta #WhatsApp #ArtificialIntelligence",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-16T12:41+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261216-1239-meta-launches-muse-ai-agent",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "WhatsApp logo smartphone",
+      "Meta AI logo"
+    ],
+    "ideas": [
+      "smartphone showing messaging app",
+      "person holding phone with digital assistant",
+      "modern technology office setup"
+    ]
+  },
+  "sources_named": [
+    "TRT World",
+    "Times of Israel"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tM3RZTXNzaTlOdWxoQjBhYkV3NGlUTDFycnBSbXIzTUg4TVlwdGZELV9kTGR0ZUM0b3FNWGs0TUtzRy1BWGhKN1NYRzNoci1ySkZOOWZNT1c?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWhuVVRvbUl1RGwxSE1IMElKZE0zWjBnTUNxN0FZYmlGZVo1OEdrY0ZZS25lTm5XRm55QWw2ZzJUYVdJQVJ6VDVVNDhIOGpOUjcwX1djQUo2T3lETDZyV3JKV2o5SDF1TjNnbm94MU1lb1pGdDA2WGhEcno5MWtFeFFON1Z6SWFCT05XQXhTNjJnX1N5SEgtR01Wa3NkNFh6cDBlaUhVYnlIREJUTU9Z0gG0AUFVX3lxTE9CTmNUNWxCU09JNUdvNzFBaVowOUd1QlpWcjhSc1hQV19BLWVERHVjVzVzaWRmODBEOGRaWmZ6bWF3RmpkR19vOEFZUm1iZ1pNVWdxQWo3aUJ1Sm5RTTBRUDFQOG41QUdvdUFYZEJDUzV3cEtCUDF0azg2UklkV216X1ZmcHB1dEVWSnU3ZlpqZi1La3pCeUxSQTgtd1RpeUhMaTM2NVlPUHd5em5ieS1rcGs3Rg?oc=5"
+  ],
+  "issue": 625
+}
