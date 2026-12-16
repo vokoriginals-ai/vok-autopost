@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!lls 5 people",
   "caption": "A deadly outbreak of anthrax linked to bushmeat has hit a coastal region.\n\nFive people have d!ed and 23 others have been hospitalized after eating hippo meat contaminated with anthrax in Kenya, according to local officials.\n\nKilifi County health official Peter Mwarogo stated that villagers discovered de@d hippos along the Sabaki River and lab tests confirmed the presence of anthrax.\n\nAuthorities estimate that over 1,000 people who consumed the meat are at risk, while health teams monitor dozens of others showing symptoms.\n\nWould you ever try eating wild game meat? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Kenya #HealthNews #Anthrax",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T16:59+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 638,
   "decided_at": "2026-12-16T17:17+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188138904988633",
+      "post_id": "790959357430859_122188138928988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188138904988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/925781437_122188138910988633_1149044876032640913_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEuh0HAlTf7IbnN94v2TapXzirntYSnZajOKue1hKdlqBsGqkzAmEy2SPZmt8VIr-nvXuIDPhcaeJQAtZveTKuU&_nc_ohc=ZeFx5BJHzNAQ7kNvwFj2HDt&_nc_oc=AdrGeZWt1xn0fWHd35optPPNom8VjVu8isJ57L8FAWBCu8IatKytAH4_HCKthXj2twA&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=OYafg3dfF-wascttIO55jw&_nc_tpa=Q5bMBQK5RtuFTolwAsZa2hh64TCK9bM3oxhUKBqHSNo66OiWrt71y0BxtniY-vowDHxEwGQyrVYF6JaGDw&oh=00_AQW4Oeza11DBOZnoibYjRScw4hznMl7q-fMcSoTKNxdO5Q&oe=6B28F31B"
+    },
+    "instagram": {
+      "media_id": "18134520088691187",
+      "permalink": "https://www.instagram.com/p/DhBmD7eGHmQ/"
+    },
+    "story": {
+      "media_id": "18142808164653591"
+    }
+  },
+  "published_at": "2026-12-17T02:42+05:00"
 }
