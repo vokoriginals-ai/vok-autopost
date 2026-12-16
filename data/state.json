@@ -2,156 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T13:10:39.858114+05:00",
-   "words": [
-    "agencies",
-    "becomes",
-    "cyberattacks",
-    "declare",
-    "declares",
-    "driven",
-    "emergency",
-    "funding",
-    "government",
-    "governor",
-    "grant",
-    "hitting",
-    "insurance",
-    "lost",
-    "many",
-    "maryland",
-    "security",
-    "state",
-    "system",
-    "targeting",
-    "unemployment",
-    "web"
-   ],
-   "headline": "Maryland declares State of Emergency over cyberattacks"
-  },
-  {
-   "at": "2026-12-12T13:10:53.729168+05:00",
-   "words": [
-    "former",
-    "inmate",
-    "moment",
-    "notorious",
-    "prison",
-    "release",
-    "reliving",
-    "returns",
-    "syria's",
-    "torture"
-   ],
-   "headline": "A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release"
-  },
-  {
-   "at": "2026-12-12T13:10:54.620782+05:00",
-   "words": [
-    "bid",
-    "costs",
-    "entry",
-    "fia",
-    "global",
-    "kart",
-    "launches",
-    "lower",
-    "motorsport",
-    "president"
-   ],
-   "headline": "FIA president launches Global Kart in bid to lower motorsport entry costs"
-  },
-  {
-   "at": "2026-12-12T13:10:55.346854+05:00",
-   "words": [
-    "it",
-    "morale",
-    "question",
-    "soldiers",
-    "surviving",
-    "ukrainian",
-    "zelenskyy"
-   ],
-   "headline": "'It is a question of surviving': Zelenskyy on the morale of Ukrainian soldiers"
-  },
-  {
-   "at": "2026-12-12T13:10:56.406193+05:00",
-   "words": [
-    "ai",
-    "canada",
-    "hackathon",
-    "india",
-    "jaishankar",
-    "light",
-    "potential",
-    "responsible",
-    "sheds"
-   ],
-   "headline": "Jaishankar sheds light on potential of 'Responsible AI' at Canada-India Hackathon"
-  },
-  {
-   "at": "2026-12-12T13:10:57.226729+05:00",
-   "words": [
-    "ancient",
-    "arson",
-    "craft",
-    "cutting",
-    "damaged",
-    "edge",
-    "melbourne",
-    "restore",
-    "scribe",
-    "tech",
-    "torahs",
-    "uses"
-   ],
-   "headline": "Melbourne scribe uses ancient craft, cutting-edge tech to restore Torahs damaged in arson"
-  },
-  {
-   "at": "2026-12-12T13:10:58.229428+05:00",
-   "words": [
-    "airfield",
-    "army",
-    "defence",
-    "denial",
-    "dispatch",
-    "iaf",
-    "pakistan's",
-    "proxies",
-    "russia's",
-    "seeks",
-    "turn",
-    "weapon",
-    "weekly"
-   ],
-   "headline": "Weekly Defence Dispatch: Pakistan's Proxies Turn on Its Army, IAF Seeks Airfield Denial Weapon, Russia's S ..."
-  },
-  {
-   "at": "2026-12-12T13:10:59.431281+05:00",
-   "words": [
-    "east",
-    "know",
-    "middle",
-    "need",
-    "residents",
-    "things",
-    "today",
-    "uae",
-    "war"
-   ],
-   "headline": "Middle East war: 5 things UAE residents need to know today"
-  },
-  {
-   "at": "2026-12-12T13:11:00.486881+05:00",
-   "words": [
-    "china",
-    "loneliness",
-    "power",
-    "xi's"
-   ],
-   "headline": "The loneliness of power in Xi's China"
-  },
-  {
    "at": "2026-12-12T13:28:01.620495+05:00",
    "words": [
     "diplomacy",
@@ -23006,7 +22856,8 @@
   "2026-12-16T06:24+05:00",
   "2026-12-16T07:29+05:00",
   "2026-12-16T08:37+05:00",
-  "2026-12-16T12:44+05:00"
+  "2026-12-16T12:44+05:00",
+  "2026-12-16T13:11+05:00"
  ],
  "photos": [
   {
@@ -25074,7 +24925,7 @@
    "page": "ai:20261216-1302-china-successfully-launches-six-new"
   }
  ],
- "drip_until": "2026-12-16T13:20:21.163509+05:00",
+ "drip_until": "2026-12-16T13:28:26.067806+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
