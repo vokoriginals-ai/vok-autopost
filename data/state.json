@@ -2,52 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T04:14:31.793598+05:00",
-   "words": [
-    "bill",
-    "decision",
-    "democrats",
-    "iran",
-    "limits",
-    "pass",
-    "spending",
-    "split",
-    "war",
-    "without"
-   ],
-   "headline": "Democrats split over decision to pass spending bill without limits on Iran war"
-  },
-  {
-   "at": "2026-12-13T04:14:51.706657+05:00",
-   "words": [
-    "become",
-    "deployments",
-    "japan's",
-    "korea",
-    "missile",
-    "north",
-    "strategic",
-    "targets",
-    "warns",
-    "weapons"
-   ],
-   "headline": "North Korea warns Japan's missile deployments will become targets for its strategic weapons"
-  },
-  {
-   "at": "2026-12-13T04:15:28.716187+05:00",
-   "words": [
-    "catholic",
-    "city",
-    "converge",
-    "faithful",
-    "guadalupe",
-    "honor",
-    "mexico",
-    "virgin"
-   ],
-   "headline": "Catholic faithful converge on Mexico City to honor the Virgin of Guadalupe"
-  },
-  {
    "at": "2026-12-13T04:39:10.619163+05:00",
    "words": [
     "attack",
@@ -19451,7 +19405,8 @@
   "2026-12-17T00:30+05:00",
   "2026-12-17T01:39+05:00",
   "2026-12-17T02:42+05:00",
-  "2026-12-17T03:43+05:00"
+  "2026-12-17T03:43+05:00",
+  "2026-12-17T04:17+05:00"
  ],
  "photos": [
   {
@@ -21611,7 +21566,7 @@
    "page": "ai:20261217-0406-multiple-oil-tankers-hit-by"
   }
  ],
- "drip_until": "2026-12-17T04:31:45.943425+05:00",
+ "drip_until": "2026-12-17T04:36:56.363783+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
