@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T09:43:27.547845+05:00",
-   "words": [
-    "000",
-    "cases",
-    "confirmed",
-    "congo",
-    "declares",
-    "ebola",
-    "end",
-    "nigeria",
-    "outbreak",
-    "tops",
-    "without"
-   ],
-   "headline": "Ebola outbreak in Congo tops 13,000 confirmed cases"
-  },
-  {
-   "at": "2026-12-12T09:43:28.469663+05:00",
-   "words": [
-    "bond",
-    "canada",
-    "finally",
-    "gets",
-    "james",
-    "life",
-    "move",
-    "own",
-    "real",
-    "spies"
-   ],
-   "headline": "Move over, James Bond: Canada finally gets its own real-life spies"
-  },
-  {
-   "at": "2026-12-12T09:43:29.452004+05:00",
-   "words": [
-    "cyber",
-    "dubai",
-    "firm",
-    "gdrfa",
-    "global",
-    "growing",
-    "joins",
-    "tackle",
-    "threats"
-   ],
-   "headline": "GDRFA Dubai joins global firm to tackle growing cyber threats"
-  },
-  {
-   "at": "2026-12-12T09:43:30.570365+05:00",
-   "words": [
-    "bengaluru",
-    "bus",
-    "cinema",
-    "conductor",
-    "global",
-    "indian",
-    "journey",
-    "rajinikanth",
-    "remarkable",
-    "superstar"
-   ],
-   "headline": "Rajinikanth at 76: From Bengaluru bus conductor to global superstar, a remarkable journey in Indian cinema"
-  },
-  {
-   "at": "2026-12-12T09:43:32.021989+05:00",
-   "words": [
-    "ancient",
-    "archaeologists",
-    "church",
-    "details",
-    "inside",
-    "nubian",
-    "rare",
-    "uncover"
-   ],
-   "headline": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church"
-  },
-  {
-   "at": "2026-12-12T09:43:36.679341+05:00",
-   "words": [
-    "armed",
-    "attack",
-    "center",
-    "islamic",
-    "targets"
-   ],
-   "headline": "Armed attack targets Islamic center in US"
-  },
-  {
    "at": "2026-12-12T12:04:33.961259+05:00",
    "words": [
     "2027",
@@ -22480,6 +22391,97 @@
     "three"
    ],
    "headline": "Kuwaiti citizen jailed for three years over AI-generated sectarian Instagram posts"
+  },
+  {
+   "at": "2026-12-16T09:47:02.699851+05:00",
+   "words": [
+    "blogs",
+    "detractors",
+    "friends",
+    "israel",
+    "like",
+    "reality",
+    "relations",
+    "sound"
+   ],
+   "headline": "The Blogs: When Friends of Israel Sound Like Detractors"
+  },
+  {
+   "at": "2026-12-16T09:49:12.310875+05:00",
+   "words": [
+    "breaks",
+    "fire",
+    "injuries",
+    "reported",
+    "site",
+    "spacex",
+    "test",
+    "texas"
+   ],
+   "headline": "Fire breaks out at SpaceX test site in Texas, no injuries reported"
+  },
+  {
+   "at": "2026-12-16T09:49:35.014869+05:00",
+   "words": [
+    "all",
+    "america",
+    "among",
+    "ap's",
+    "beau",
+    "brungard",
+    "fcs",
+    "picks",
+    "repeat",
+    "state",
+    "team",
+    "youngstown"
+   ],
+   "headline": "Youngstown State QB Beau Brungard is among 3 repeat picks to AP's FCS All-America team"
+  },
+  {
+   "at": "2026-12-16T09:50:54.921425+05:00",
+   "words": [
+    "athletes",
+    "bill",
+    "buyouts",
+    "coaches",
+    "college",
+    "house",
+    "international",
+    "limits",
+    "passes",
+    "revised",
+    "sports"
+   ],
+   "headline": "House passes revised college sports bill with limits on international athletes and coaches’ buyouts"
+  },
+  {
+   "at": "2026-12-16T09:51:16.018209+05:00",
+   "words": [
+    "2026",
+    "biggest",
+    "billion",
+    "chronicle",
+    "donation",
+    "gifts",
+    "griffin",
+    "ken",
+    "list",
+    "philanthropy",
+    "tops"
+   ],
+   "headline": "Ken Griffin’s $3 billion donation tops Chronicle of Philanthropy’s list of 2026’s biggest gifts"
+  },
+  {
+   "at": "2026-12-16T09:51:41.802769+05:00",
+   "words": [
+    "calls",
+    "positive",
+    "putin",
+    "relationship",
+    "trump"
+   ],
+   "headline": "Trump calls his relationship with Putin 'positive’"
   }
  ],
  "published": [
