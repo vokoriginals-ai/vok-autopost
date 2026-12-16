@@ -1,0 +1,44 @@
+{
+  "headline": "Four US states sue OpenAI and Google to demand independent AI safety oversight",
+  "label": "NEWS",
+  "highlight": "demands independent AI safety oversight",
+  "caption": "Four US states have launched legal action against major American and Chinese artificial intelligence developers to demand strict safety oversight. 🤖\n\nAccording to Reuters, a bipartisan coalition of attorneys general from Kentucky, New Mexico, New Hampshire and Rhode Island filed the lawsuit in Rhode Island District Court on Wednesday.\n\nThe legal action targets companies including OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and DeepSeek, seeking a court order to block the development and release of high risk AI systems without independent safety monitoring.\n\nThe complaint alleges that current practices violate public nuisance laws and constitute an abnormally dangerous activity, citing concerns over hacking risks and deceptive behavior.\n\nShould courts be able to regulate artificial intelligence technology if governments fail to act? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #ArtificialIntelligence #OpenAI #TechNews",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-17T01:33+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261217-0133-four-us-states-sue-openai",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "artificial intelligence data center",
+      "US courthouse exterior"
+    ],
+    "ideas": [
+      "server room racks blue light",
+      "court building facade exterior",
+      "laptop screen with code lines"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Anadolu",
+    "Dawn",
+    "Gulf News",
+    "TRT World"
+  ],
+  "source_links": [
+    "https://www.dawn.com/news/2051672/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDUtd1pCZUladHhrMV9Wckp0a0QzaWlYQlcteWNWUVhSMkt3a0dQbVhDUVNULWJlVThCeGQ0cUVtcnBMOF9tX3JKS25ldENJdFFBb28ydGVCVTJhemVvWXlIVWtkeU5qUENzTi1YLVh3N2tsaU51dzRKcC0wTlc5T2d6WVBCVUo1aGxobVpVOGF1eWFHd2phclJad0tLWFprMmItWHAyRlYwWmRNNHZRWGhxT203eFVxTnhENmxqc3lwZjEwT2N3a1M0NzFzQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQU9LZW9aOVZQN1UxUVo0LTA2UGFOeGx6NHNuVlNIWXVfYmJRMEs2WDhOTk9tcXA4aGtWTFVUdzRMX0xPdk5IeFB3WDN6cDhiaVVKQnZqOGtISXdrY0taY2xRNG1RNDdvdjBtUWY5QmtfcTJfOGtSc3RhZk9wUkw4WFlueU1ja0ItbWR3bXhVSXNOS0l0X2xsTUNwWnRIUFhoZm9jTkhKLWdpUHo5aXhIM0ZLLUx1Qk5yTWZiU2RLSzNlUnpET3M4Q2JWVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xTXViVV9ad2ZLbGxDX0FZOUlsM0VCQ1A3REVocUFHRExFRGQyZWJid3VBMzBYUE9SaVBnZ253SFBiSnd6bnFUYVg1M0NCeWJqUGFiekZNMVA?oc=5"
+  ],
+  "issue": 649
+}
