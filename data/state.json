@@ -2,150 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T12:48:23.190257+05:00",
-   "words": [
-    "appeals",
-    "blocks",
-    "chief",
-    "court",
-    "illegal",
-    "kelly",
-    "mark",
-    "military",
-    "orders",
-    "pentagon",
-    "punish",
-    "punishing",
-    "punishment",
-    "refuse",
-    "remarks",
-    "rules",
-    "sen",
-    "senator",
-    "troop",
-    "troops",
-    "urging"
-   ],
-   "headline": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders"
-  },
-  {
-   "at": "2026-12-12T12:49:16.105539+05:00",
-   "words": [
-    "cybersecurity",
-    "memorandum",
-    "signs",
-    "strengthen",
-    "threats",
-    "trump"
-   ],
-   "headline": "Trump signs memorandum to strengthen US cybersecurity against AI threats"
-  },
-  {
-   "at": "2026-12-12T12:49:27.495616+05:00",
-   "words": [
-    "approve",
-    "firm",
-    "outpacing",
-    "pressure",
-    "security",
-    "warns"
-   ],
-   "headline": "Pressure to approve AI is outpacing security, firm warns"
-  },
-  {
-   "at": "2026-12-12T12:49:28.659112+05:00",
-   "words": [
-    "cities",
-    "colorado",
-    "crisis",
-    "long",
-    "murky",
-    "remains",
-    "river",
-    "solution",
-    "stepping",
-    "term"
-   ],
-   "headline": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky"
-  },
-  {
-   "at": "2026-12-12T12:49:29.544891+05:00",
-   "words": [
-    "business",
-    "cinema",
-    "dubai",
-    "gold",
-    "gulf",
-    "prayer",
-    "rate",
-    "time",
-    "travel",
-    "uae"
-   ],
-   "headline": "Gulf News: Latest UAE news, Dubai news, Business, travel news, Dubai Gold rate, prayer time, cinema"
-  },
-  {
-   "at": "2026-12-12T12:49:30.948455+05:00",
-   "words": [
-    "concerns",
-    "daughter",
-    "fighting",
-    "girls",
-    "lawyer",
-    "police",
-    "school",
-    "shooting",
-    "suspect",
-    "took"
-   ],
-   "headline": "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says"
-  },
-  {
-   "at": "2026-12-12T12:49:52.752206+05:00",
-   "words": [
-    "access",
-    "billion",
-    "clears",
-    "completes",
-    "egypt",
-    "final",
-    "gains",
-    "imf",
-    "pakistan",
-    "reviews"
-   ],
-   "headline": "Egypt gains access to $2.3 billion after IMF completes final reviews"
-  },
-  {
-   "at": "2026-12-12T12:49:53.875897+05:00",
-   "words": [
-    "accountability",
-    "economic",
-    "greater",
-    "inclusion",
-    "needs",
-    "recovery",
-    "syria",
-    "transition",
-    "warns"
-   ],
-   "headline": "UN warns Syria’s transition needs greater inclusion, accountability and economic recovery"
-  },
-  {
-   "at": "2026-12-12T12:49:55.245760+05:00",
-   "words": [
-    "all",
-    "feel",
-    "kids",
-    "nine",
-    "old",
-    "pop",
-    "really",
-    "stray"
-   ],
-   "headline": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30"
-  },
-  {
    "at": "2026-12-12T13:10:39.858114+05:00",
    "words": [
     "agencies",
@@ -25113,6 +24969,10 @@
   {
    "at": "2026-12-16T12:43:46.055928+05:00",
    "page": "ai:20261216-1243-cuba-will-pardon-709-prisoners"
+  },
+  {
+   "at": "2026-12-16T12:50:05.438419+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_protest_14_September_2024.jpg"
   }
  ],
  "drip_until": "2026-12-16T12:56:31.528796+05:00",
@@ -25276,6 +25136,10 @@
   {
    "at": "2026-12-15T22:17:37.090403+05:00",
    "post": "20261215-1601-eu-parliament-sanctions-french-lawmaker"
+  },
+  {
+   "at": "2026-12-16T12:48:41.356799+05:00",
+   "post": "20261216-1221-israeli-prime-minister-gadi-eisenkot"
   }
  ]
 }
