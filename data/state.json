@@ -2,134 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T02:05:52.145925+05:00",
-   "words": [
-    "000",
-    "575",
-    "affected",
-    "air",
-    "airlines",
-    "among",
-    "breach",
-    "breaches",
-    "budget",
-    "confirm",
-    "customer",
-    "cyberattacks",
-    "data",
-    "european",
-    "hit",
-    "including",
-    "jet2",
-    "linked",
-    "lot",
-    "party",
-    "passengers",
-    "payment",
-    "ryanair",
-    "stolen",
-    "third",
-    "virgin",
-    "wizz"
-   ],
-   "headline": "European airlines Wizz Air, LOT confirm customer data breaches"
-  },
-  {
-   "at": "2026-12-13T02:06:14.992821+05:00",
-   "words": [
-    "eisenkot",
-    "election",
-    "israelis",
-    "protest",
-    "streets",
-    "support",
-    "take"
-   ],
-   "headline": "Israelis take to streets after election of Eisenkot in support and protest"
-  },
-  {
-   "at": "2026-12-13T02:06:16.213999+05:00",
-   "words": [
-    "arrives",
-    "chef",
-    "chinese",
-    "family",
-    "funeral",
-    "slain",
-    "trump"
-   ],
-   "headline": "Trump says family of slain Chinese chef arrives in US for funeral"
-  },
-  {
-   "at": "2026-12-13T02:06:29.807719+05:00",
-   "words": [
-    "chord",
-    "concert",
-    "dubai",
-    "emotional",
-    "rahman's",
-    "rekhta",
-    "shaam",
-    "strikes",
-    "sufi"
-   ],
-   "headline": "Shaam-e-Rekhta Dubai: AR Rahman's Sufi concert strikes an emotional chord"
-  },
-  {
-   "at": "2026-12-13T02:06:31.812328+05:00",
-   "words": [
-    "asian",
-    "grapple",
-    "jacky",
-    "justice",
-    "liang",
-    "means",
-    "mourning",
-    "yorkers"
-   ],
-   "headline": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means"
-  },
-  {
-   "at": "2026-12-13T02:07:06.340775+05:00",
-   "words": [
-    "dinner",
-    "end",
-    "g20",
-    "host",
-    "summit",
-    "trump"
-   ],
-   "headline": "Trump to host Xi for dinner at end of G20 summit"
-  },
-  {
-   "at": "2026-12-13T02:07:16.720081+05:00",
-   "words": [
-    "belgorod",
-    "drone",
-    "kills",
-    "man",
-    "region",
-    "russia's",
-    "ukrainian"
-   ],
-   "headline": "Ukrainian drone kills man in Russia's Belgorod region"
-  },
-  {
-   "at": "2026-12-13T02:07:36.154283+05:00",
-   "words": [
-    "all",
-    "blood",
-    "cancer",
-    "combo",
-    "drug",
-    "patients",
-    "shrank",
-    "small",
-    "study"
-   ],
-   "headline": "J&J blood cancer drug combo shrank cancer in all patients in small study"
-  },
-  {
    "at": "2026-12-13T02:29:18.798595+05:00",
    "words": [
     "congratulates",
@@ -22008,7 +21880,7 @@
    "page": "ai:20261217-0133-four-us-states-sue-openai"
   }
  ],
- "drip_until": "2026-12-17T02:25:42.360688+05:00",
+ "drip_until": "2026-12-17T02:30:52.604594+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
