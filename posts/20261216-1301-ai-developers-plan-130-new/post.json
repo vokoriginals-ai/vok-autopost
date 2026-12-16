@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "130 new US gas plants",
   "caption": "AI data centre developers are racing to build at least 130 new dedicated gas fired power plants across the US. 🌍\n\nAccording to a watchdog report by the Environmental Integrity Project, these proposed plants could release more climate pollution a year than the entire nation of Germany. The report warns that the emissions could reach up to 864 million US tonnes of greenhouse gases annually.\n\nThe behind the meter power plants are designed to supply energy directly to data centres rather than through the wider grid to bypass long waiting times. Experts note that many of these projects rely on dirtier technology like refurbished turbines and jet engines, which could also emit health damaging air pollutants.\n\nThe proposed plants are heavily concentrated in states like Texas, which has 53 proposed projects, followed by Utah and Ohio. Texas Governor elect Gina Hinojosa has previously stated she would reimpose environmental permit moratoriums once taking office in January.\n\nDo you think the tech industry should be allowed to build private power plants for AI? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #ArtificialIntelligence #ClimateChange #USNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T13:02+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.dawn.com/news/2051621/ai-developers-plan-130-new-us-gas-plants-that-could-outpollute-germany"
   ],
-  "issue": 629
+  "issue": 629,
+  "decided_at": "2026-12-16T13:17+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
