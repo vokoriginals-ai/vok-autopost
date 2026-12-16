@@ -22907,6 +22907,36 @@
     "whatsapp"
    ],
    "headline": "Meta launches Muse AI agent in India days after booting rival agents off WhatsApp"
+  },
+  {
+   "at": "2026-12-16T12:41:45.006757+05:00",
+   "words": [
+    "backed",
+    "bank",
+    "boost",
+    "exports",
+    "facility",
+    "jobs",
+    "launches",
+    "rkiye",
+    "world"
+   ],
+   "headline": "Türkiye launches $2B World Bank-backed facility to boost exports, jobs"
+  },
+  {
+   "at": "2026-12-16T12:41:50.808949+05:00",
+   "words": [
+    "despite",
+    "exchange",
+    "kiev",
+    "kill",
+    "ongoing",
+    "prisoner",
+    "russian",
+    "seven",
+    "strikes"
+   ],
+   "headline": "Russian strikes kill seven in Kiev despite ongoing prisoner exchange"
   }
  ],
  "published": [
@@ -25019,6 +25049,10 @@
   {
    "at": "2026-12-16T12:41:37.268866+05:00",
    "page": "ai:20261216-1239-meta-launches-muse-ai-agent"
+  },
+  {
+   "at": "2026-12-16T12:42:31.091848+05:00",
+   "page": "ai:20261216-1241-russian-missile-strikes-kill-seven"
   }
  ],
  "drip_until": "2026-12-16T12:56:31.519007+05:00",
