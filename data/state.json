@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T21:09:22.464132+05:00",
-   "words": [
-    "attack",
-    "bomb",
-    "ceasefire",
-    "christmas",
-    "full",
-    "interview",
-    "tactics",
-    "zelenskyy"
-   ],
-   "headline": "Christmas ceasefire, bomb attack and tactics: Zelenskyy interview in full"
-  },
-  {
    "at": "2026-12-12T21:32:35.762240+05:00",
    "words": [
     "action",
@@ -20686,7 +20672,8 @@
   "2026-12-16T17:23+05:00",
   "2026-12-16T18:27+05:00",
   "2026-12-16T19:14+05:00",
-  "2026-12-16T20:15+05:00"
+  "2026-12-16T20:15+05:00",
+  "2026-12-16T21:16+05:00"
  ],
  "photos": [
   {
@@ -22802,7 +22789,7 @@
    "page": "ai:20261216-1941-saudi-arabia-public-investment-fund"
   }
  ],
- "drip_until": "2026-12-16T21:28:56.445982+05:00",
+ "drip_until": "2026-12-16T21:34:21.821831+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "130 new US gas plants",
   "caption": "AI data centre developers are racing to build at least 130 new dedicated gas fired power plants across the US. 🌍\n\nAccording to a watchdog report by the Environmental Integrity Project, these proposed plants could release more climate pollution a year than the entire nation of Germany. The report warns that the emissions could reach up to 864 million US tonnes of greenhouse gases annually.\n\nThe behind the meter power plants are designed to supply energy directly to data centres rather than through the wider grid to bypass long waiting times. Experts note that many of these projects rely on dirtier technology like refurbished turbines and jet engines, which could also emit health damaging air pollutants.\n\nThe proposed plants are heavily concentrated in states like Texas, which has 53 proposed projects, followed by Utah and Ohio. Texas Governor elect Gina Hinojosa has previously stated she would reimpose environmental permit moratoriums once taking office in January.\n\nDo you think the tech industry should be allowed to build private power plants for AI? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #ArtificialIntelligence #ClimateChange #USNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T13:02+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 629,
   "decided_at": "2026-12-16T13:17+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188109054988633",
+      "post_id": "790959357430859_122188109078988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188109054988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938410652_122188109060988633_8720205622421733654_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFfZcyhMbarCWvxj8xhTUtC_ZXzZIINyxL9lfNkgg3LErjbnambGf0S5IDY-67CCFnwDl0K7OTFseJLiza4PtaF&_nc_ohc=9VP_edPWy_wQ7kNvwGuU9au&_nc_oc=AdrjH30AUSidekUELKfkQ7D-rn1wymIhiMVcPsVV1JRb-VJIYYHECzge1nFfwMSdKoU&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=VcWKhCR3mI4UDfrIm1BsGw&_nc_tpa=Q5bMBQLmmwejQe0CqMV2S9PLPSJybSRTtvIbEz_iNqrOMdzRzFbMEvie8m90ZAexpfW-8OWlPZCUTVzoGA&oh=00_AQVor3ae6_UVuK-l7Pix2C8c5_-B78rACv4jQTLpoeBbzw&oe=6B287F6F"
+    },
+    "instagram": {
+      "media_id": "18076445393623873",
+      "permalink": "https://www.instagram.com/p/DhBAwm0jiCN/"
+    },
+    "story": {
+      "media_id": "18005584068029458"
+    }
+  },
+  "published_at": "2026-12-16T21:16+05:00"
 }
