@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "step down",
   "caption": "Ukraine President Volodymyr Zelenskyy says he would leave power if it brings peace. 🕊️\n\nAccording to an exclusive report by Reuters, President Volodymyr Zelenskyy announced that he would step down from office if doing so meant Russia would end the ongoing war.\n\nZelenskyy also claimed in the interview that Russian forces had achieved no successful offensives on the front lines in Ukraine during 2026.\n\nThe Ukrainian leader made the comments as Moscow and Kyiv executed a massive swap involving 500 prisoners of war from each side in Belarus.\n\nMeanwhile, US Secretary of State Marco Rubio noted that he held a mostly casual exchange with Russian Foreign Minister Sergey Lavrov, emphasizing the need for continued dialogue.\n\nDo you think this statement could bring both sides closer to a deal? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Ukraine #Russia #Zelenskyy",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-16T18:16+05:00",
@@ -41,5 +41,23 @@
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRVVSZG5IZ2tlX3NOVHRpY0ZOTXZxVl85ME5zemx4QlZCSi1VUDluUjhhNmljUGFlV2FCQnFVZjV6TDBkZTM0eWwzZ3kwQ1IxUkpHXzNrUVlCblpJSXpkT29BdEV0RzZsOUx6RGZtamQzbVIzVm1xVTBWVTl2SUxsdVpZdmRIR203V3RucGZFOEVMZnhjcFZJUVVoUUEzVHR1UEx0eVMzTUNHWFFlaHhlN1lmSG9YMWFObGZjd1BBczQ4SEhMS1dCRU1xZC1nWEwwam9IM012Mi0?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5"
   ],
-  "issue": 640
+  "issue": 640,
+  "decided_at": "2026-12-16T18:27+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188091030988633",
+      "post_id": "790959357430859_122188091054988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188091030988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/955798623_122188091036988633_1054783318190001748_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGeDzDU3GsLM8dwJVF3M8LNXf-b1Da3c0td_5vUNrdzSw5fCyvYk1Bshr8m7ub5ZKROar3FqZ0gDmcqQ4saLiCP&_nc_ohc=0GQGW-LiHEsQ7kNvwGXK86r&_nc_oc=AdpixItl_yNENUmPaouijtxv3ie3qHq9U01vqTwPUvwhQfdromTyeI049Fxw8iG6Fj8&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=PefSIey10MSwlmOzyiBkMg&_nc_tpa=Q5bMBQKoriTEabTXd2XhqVNoyq5I3GvgXuZZb-n5nEHspnOpmINZJ05WYo7bP7Y7WC4kwwYY0RGqBk4CyQ&oh=00_AQWnZyEO7WgvqR82ppqLVwMtXsd8Gh0n7vH-alllUYy0zA&oe=6B28674E"
+    },
+    "instagram": {
+      "media_id": "18132023239861581",
+      "permalink": "https://www.instagram.com/p/DhAtZEkmmHz/"
+    },
+    "story": {
+      "media_id": "17932609824433491"
+    }
+  },
+  "published_at": "2026-12-16T18:27+05:00"
 }
