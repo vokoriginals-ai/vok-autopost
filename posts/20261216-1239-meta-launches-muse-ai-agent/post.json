@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "blocking rival assistants",
   "caption": "Meta has brought its AI agent Muse to India just days after cutting off rival AI assistants from WhatsApp. 🤖\n\nAccording to reports, the rollout began with iOS users on December 16, 2026, while Android support is set to follow later. TechCrunch notes that Android holds over 90 percent of the smartphone market share in India, meaning the first wave reaches only a fraction of potential users.\n\nThe AI agent offers features such as shopping help, schedule management, daily briefings and money saving tools. Meta offers two pricing tiers, with the Power plan costing 1799 rupees per month and the Maximum plan costing 8999 rupees per month.\n\nThe launch follows the removal of rival AI agents Instinct and Twin from WhatsApp on December 14, 2026. Developers of those rival agents lost access to a messaging channel owned outright by Meta.\n\nWill you pay for a premium AI assistant on your phone? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Meta #WhatsApp #ArtificialIntelligence",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T12:41+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 625,
   "decided_at": "2026-12-16T13:03+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188079984988633",
+      "post_id": "790959357430859_122188080008988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188079984988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938509825_122188079990988633_8151067571760799190_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHblBEUPEnzl_Xc8Q6z6dvWlEZyrkWk95-URnKuRaT3n1kqOXZADir07CKXwBhfm4cVrV57IrqtPv_vTicVSD2q&_nc_ohc=dfYpDp1UGk4Q7kNvwHCId3X&_nc_oc=AdrZA60j9j-sFznmovRmQgm33-brD5QKjV2MD1PnDBxqxO6GnSIT2KatuUfJbeCVApA&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=YEF-FuND4M705GUJvqlwGg&_nc_tpa=Q5bMBQKlQqdWlghJbuxj0e_YMtBf9UdstC3u_mOAKS8mJQCQLhqGOwjSn6DLqbq3_hNkhXE87z3soPkNVw&oh=00_AQV2TcnNyybDeDcMDjuKyBPInVJUsMJJaEKrgO0J7LwW5A&oe=6B2862AE"
+    },
+    "instagram": {
+      "media_id": "18083493170743388",
+      "permalink": "https://www.instagram.com/p/DhAhtOeDdcr/"
+    },
+    "story": {
+      "media_id": "17878195824639937"
+    }
+  },
+  "published_at": "2026-12-16T16:45+05:00"
 }
