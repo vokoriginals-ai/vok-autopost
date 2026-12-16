@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T06:19:11.840013+05:00",
-   "words": [
-    "hormuz",
-    "projectile",
-    "strait",
-    "struck",
-    "tanker",
-    "ukmto",
-    "unknown"
-   ],
-   "headline": "Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says"
-  },
-  {
-   "at": "2026-12-12T06:19:25.475145+05:00",
-   "words": [
-    "coalition",
-    "crack",
-    "defectors",
-    "eisenkot",
-    "planning",
-    "potential",
-    "reportedly",
-    "steps"
-   ],
-   "headline": "Eisenkot coalition reportedly planning steps to crack down on potential defectors"
-  },
-  {
-   "at": "2026-12-12T06:19:26.440243+05:00",
-   "words": [
-    "broke",
-    "economic",
-    "health",
-    "iran",
-    "once",
-    "praised",
-    "system",
-    "war"
-   ],
-   "headline": "How the U.S. Economic War Broke Iran’s Once-Praised Health System"
-  },
-  {
    "at": "2026-12-12T06:40:21.649668+05:00",
    "words": [
     "alleged",
@@ -22242,6 +22201,114 @@
     "trump"
    ],
    "headline": "Trump says he will discuss AI 'guardrails' with China’s Xi on G20 sidelines"
+  },
+  {
+   "at": "2026-12-16T06:23:08.601849+05:00",
+   "words": [
+    "authorises",
+    "clears",
+    "coming",
+    "expands",
+    "granted",
+    "grants",
+    "internet",
+    "licence",
+    "license",
+    "media",
+    "mideast",
+    "musk",
+    "musk's",
+    "nationwide",
+    "provide",
+    "satellite",
+    "service",
+    "services",
+    "spacex",
+    "starlink",
+    "state",
+    "syria"
+   ],
+   "headline": "Syria authorises SpaceX to provide Starlink internet services"
+  },
+  {
+   "at": "2026-12-16T06:23:31.077301+05:00",
+   "words": [
+    "ceo",
+    "disclosed",
+    "encounters",
+    "erasing",
+    "extend",
+    "foreign",
+    "gains",
+    "huang",
+    "losses",
+    "nationals",
+    "nvidia",
+    "nyt",
+    "return",
+    "sexual",
+    "shares"
+   ],
+   "headline": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports"
+  },
+  {
+   "at": "2026-12-16T06:23:55.869528+05:00",
+   "words": [
+    "donald",
+    "even",
+    "front",
+    "him",
+    "names",
+    "occasion",
+    "right",
+    "trump",
+    "words",
+    "wrongly"
+   ],
+   "headline": "Donald Trump"
+  },
+  {
+   "at": "2026-12-16T06:24:01.112389+05:00",
+   "words": [
+    "democracies",
+    "draw",
+    "ends",
+    "free",
+    "line",
+    "speech"
+   ],
+   "headline": "Where Free-Speech Ends: How Democracies Draw the Line"
+  },
+  {
+   "at": "2026-12-16T06:24:03.409310+05:00",
+   "words": [
+    "activist",
+    "court",
+    "fighting",
+    "home",
+    "mahdawi",
+    "mohsen",
+    "palestinian",
+    "returns"
+   ],
+   "headline": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court"
+  },
+  {
+   "at": "2026-12-16T06:24:04.723784+05:00",
+   "words": [
+    "accusing",
+    "actor",
+    "busfield",
+    "charges",
+    "child",
+    "contact",
+    "criminal",
+    "mexico",
+    "refiles",
+    "sexual",
+    "timothy"
+   ],
+   "headline": "New Mexico refiles charges accusing actor Timothy Busfield of criminal sexual contact with a child"
   }
  ],
  "published": [
