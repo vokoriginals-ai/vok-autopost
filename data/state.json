@@ -21799,6 +21799,39 @@
     "sends"
    ],
    "headline": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya"
+  },
+  {
+   "at": "2026-12-16T16:59:53.318123+05:00",
+   "words": [
+    "advanced",
+    "control",
+    "europeans",
+    "favour",
+    "finds",
+    "national",
+    "performance",
+    "poll",
+    "shows",
+    "trade",
+    "willing"
+   ],
+   "headline": "Europeans favour national control over advanced AI, poll finds"
+  },
+  {
+   "at": "2026-12-16T17:03:26.464827+05:00",
+   "words": [
+    "conjoined",
+    "die",
+    "evacuation",
+    "gaza",
+    "israeli",
+    "medical",
+    "palestinian",
+    "prevent",
+    "restrictions",
+    "twins"
+   ],
+   "headline": "Conjoined Palestinian twins die in Gaza after Israeli restrictions prevent medical evacuation"
   }
  ],
  "published": [
@@ -23972,6 +24005,10 @@
   {
    "at": "2026-12-16T16:59:46.580352+05:00",
    "page": "ai:20261216-1659-anthrax-contaminated-hippo-meat-kills"
+  },
+  {
+   "at": "2026-12-16T17:05:07.242515+05:00",
+   "page": "ai:20261216-1703-nine-month-old-baby-dies"
   }
  ],
  "drip_until": "2026-12-16T17:21:02.006134+05:00",
