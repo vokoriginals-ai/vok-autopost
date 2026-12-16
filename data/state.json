@@ -2,62 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T03:11:56.745893+05:00",
-   "words": [
-    "coast",
-    "fire",
-    "israeli",
-    "kills",
-    "naval",
-    "palestinian",
-    "rafah"
-   ],
-   "headline": "Israeli naval fire kills Palestinian off Rafah coast"
-  },
-  {
-   "at": "2026-12-13T03:11:58.722235+05:00",
-   "words": [
-    "austrian",
-    "back",
-    "beaver",
-    "claims",
-    "creek",
-    "downhill",
-    "huetter",
-    "wins"
-   ],
-   "headline": "Austrian Huetter claims back-to-back Beaver Creek downhill wins"
-  },
-  {
-   "at": "2026-12-13T03:11:59.703086+05:00",
-   "words": [
-    "diplomatic",
-    "lapid",
-    "opposition",
-    "orthodox",
-    "posts",
-    "rails",
-    "shabbat",
-    "work"
-   ],
-   "headline": "Orthodox opposition rails at FM Lapid for posts on Shabbat about his diplomatic work"
-  },
-  {
-   "at": "2026-12-13T03:12:01.077310+05:00",
-   "words": [
-    "bushehr",
-    "claim",
-    "downing",
-    "drone",
-    "guards",
-    "iran",
-    "military",
-    "revolutionary",
-    "south"
-   ],
-   "headline": "Iran’s Revolutionary Guards claim downing of US military drone south of Bushehr"
-  },
-  {
    "at": "2026-12-13T03:33:48.471696+05:00",
    "words": [
     "abraham",
@@ -21757,7 +21701,7 @@
    "page": "ai:20261217-0300-us-supreme-court-to-review"
   }
  ],
- "drip_until": "2026-12-17T03:31:46.529245+05:00",
+ "drip_until": "2026-12-17T03:36:57.261711+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
