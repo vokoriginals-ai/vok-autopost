@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "d!es from hypothermia",
   "caption": "Tragedy strikes Gaza as a displaced infant loses his life to freezing temperatures.\n\nNine month old Kinan Ahmed Raqiq d!ed from hypothermia in a tent in Khan Younis after severe cold temperatures hit the region overnight, according to his father and a doctor at Nasser Hospital. Gaza Civil Defence spokesman Mahmoud Basal confirmed the de@th, pointing to extreme weather and ongoing shortages of winter supplies.\n\nThe de@th comes as a coalition of more than 50 countries and organisations led by the United Kingdom, Qatar and Jordan called on Israel to provide immediate entry of critical shelter and fuel items.\n\nIsraeli caretaker Prime Minister Benjamin Netanyahu responded that Israel allowed in supplies like 91,000 tents and blamed Hamas for the suffering.\n\nHow can the international community better protect displaced families facing freezing conditions? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Gaza #Hypothermia #MiddleEastNews",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-16T17:05+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 639,
   "decided_at": "2026-12-16T17:17+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188083830988633",
+      "post_id": "790959357430859_122188083854988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188083830988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/937676893_122188083836988633_7148285480481527183_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG59UGl0X5SjogTqJXPfsp-k54pdY-YRcSTnil1j5hFxEJ8rrK0CBZXlGbNo7cVmatmTnkoIPJjdZY6oU4iJCoP&_nc_ohc=LmCy_8oXI0cQ7kNvwHRVZ_6&_nc_oc=AdqLnvyc38ByA_Yoi61Jc_ylAe22iWdOyljn93e3VScZKB4MJI4sw8EKy7eLYqlshLI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=cHvifukB_I79DbRO8EvN8Q&_nc_tpa=Q5bMBQJUbNZqgPbxAGydLzhHqo0stMMz7HefSfwQPjjlHu7OlnAzGVGF0fANJFIuO9lJ0iuNMwGTes1qMg&oh=00_AQXkekg9ocvIgL2XK5M7VVIfOg2gDJpkfdQStipvgsesWg&oe=6B286647"
+    },
+    "instagram": {
+      "media_id": "17919690870515306",
+      "permalink": "https://www.instagram.com/p/DhAmDIAoWHp/"
+    },
+    "story": {
+      "media_id": "18143141737648604"
+    }
+  },
+  "published_at": "2026-12-16T17:23+05:00"
 }
