@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "merges Electronic Arts",
   "caption": "Saudi Arabia is shaking up the gaming industry with a massive new mega brand 🎮\n\nAccording to The Hollywood Reporter, Saudi Arabia's Public Investment Fund is merging Electronic Arts and Savvy Games into a single combined company named Savvy Entertainment.\n\nEA chief executive Andrew Wilson will take over as the CEO of the newly formed gaming juggernaut while continuing his current role at EA.\n\nThe massive new company will operate major franchises including EA SPORTS FC, Madden NFL, The Sims, Battlefield, and Pokémon GO.\n\nTurqi Alnowaiser from the Public Investment Fund stated that the move marks a defining milestone in investments across sports and entertainment.\n\nWhat is your favourite video game franchise included in this merger? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #GamingNews #ElectronicArts #SaudiArabia",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T19:44+05:00",
@@ -42,5 +42,21 @@
   ],
   "issue": 642,
   "decided_at": "2026-12-16T20:00+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188142966988633",
+      "post_id": "790959357430859_122188142990988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188142966988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938485952_122188142972988633_8141101898680626919_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF_Rj4eqlLCvqTb7ywyJfcYUpWCI33YnMtSlYIjfdicyxkrLaR0nXa6GevR5rpcSin-ervjpvGOGpddVKJRvzS5&_nc_ohc=xYL4YeLBCV4Q7kNvwGrUvik&_nc_oc=AdpxGk5q0kxsBsTPQ1RA7xgfUlMLtttsxRr5AUbyLsJqP17u08p3RwhOvcbp3eZhYf4&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=P2lGDoG60LvSPhf68woLjg&_nc_tpa=Q5bMBQJGxzEOzkR7PO30O-1TTn3XHwjiP_PSuO3dWXgL3pPS-1_A-D5fAWzHtxCDr6CCh2xC3DHrc04mVA&oh=00_AQXWE5Nn6juip-xxrO8MUihtx__qN2odstq6LMEMw8U5vw&oe=6B28E8D2"
+    },
+    "instagram": {
+      "media_id": "18142873504710740",
+      "permalink": "https://www.instagram.com/p/DhBtEiToKrE/"
+    },
+    "story": {
+      "media_id": "18104423474550416"
+    }
+  },
+  "published_at": "2026-12-17T03:43+05:00"
 }
