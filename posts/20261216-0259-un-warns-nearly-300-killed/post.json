@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "nearly 300 k!lled",
   "caption": "The United Nations has raised serious concerns after nearly 300 people were k!lled during security operations targeting gangs in Haiti. 🌍\n\nAccording to the BBC, UN human rights chief Volker Turk recorded 297 de@ths and 150 injuries between December 2 and 10 in the Carrefour area near Port au Prince. Türk warned that the true casualty toll is likely much higher.\n\nThe operations involved Haitian police, private contractors, and newly arrived troops from El Salvador, who have intensified efforts against powerful criminal groups. While gangs have terrorised locals with violence and extortion, the UN called for a prompt investigation into the tactics used, including ground and air operations.\n\nHaitian Prime Minister Alix Didier Fils Aimé stated that security forces have taken control of previously gang dominated neighbourhoods, while thousands of locals have supported the military deployment.\n\nShould international security forces face stricter oversight during anti gang raids? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Haiti #UnitedNations #PortAuPrince",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T02:59+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 620,
   "decided_at": "2026-12-16T03:17+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188030976988633",
+      "post_id": "790959357430859_122188031012988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188030976988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/961465231_122188030982988633_6643935074703742390_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHXc_xj_qFTiZ7QgTxZDPvK1VnElmOARhrVWcSWY4BGGht6lA3OJJOvFkXrG03jnxZw9UtTve8BSSUYlQlASV2m&_nc_ohc=OYc29M2GiWQQ7kNvwFUNp_d&_nc_oc=AdrZ8WyRKLxmUcB104zgcBaCxxrUdXYAIJagPRF0HdkWEN6lHRq34AhRl3X3S3O2Yck&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=fezR2btUoskk_943E5brBA&_nc_tpa=Q5bMBQJgMEaufUciS8PTRrFzuqwhhacTGjL62pRubM8iefyl_5oExd5tjBwbyUZr5l6BbRdOhpMsf1AcEg&oh=00_AQWZJy13ie62Nmj-kTfX2OOZok3sezlvBrvxfO3KrOX-Ig&oe=6B27CEC7"
+    },
+    "instagram": {
+      "media_id": "18004814871106804",
+      "permalink": "https://www.instagram.com/p/Dg_aprfIAOW/"
+    },
+    "story": {
+      "media_id": "18083697614407356"
+    }
+  },
+  "published_at": "2026-12-16T06:24+05:00"
 }
