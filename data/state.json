@@ -2,95 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T09:22:16.387610+05:00",
-   "words": [
-    "academy",
-    "britain",
-    "cadets",
-    "emirati",
-    "graduate",
-    "military",
-    "officers",
-    "royal",
-    "sandhurst",
-    "uae"
-   ],
-   "headline": "Emirati officers graduate from Sandhurst Royal Military Academy"
-  },
-  {
-   "at": "2026-12-12T09:22:17.197978+05:00",
-   "words": [
-    "does",
-    "face",
-    "hikes",
-    "indian",
-    "levels",
-    "major",
-    "mean",
-    "requirements",
-    "salary",
-    "setback",
-    "workers"
-   ],
-   "headline": "US Hikes H-1B Salary Requirements By Up To 33%: Why Indian IT Workers Could Face Major Setback"
-  },
-  {
-   "at": "2026-12-12T09:22:18.228943+05:00",
-   "words": [
-    "award",
-    "documentary",
-    "naza",
-    "nears",
-    "views",
-    "winning",
-    "youtube"
-   ],
-   "headline": "Award-winning documentary ‘NAZA’ nears 6M YouTube views in 4 days"
-  },
-  {
-   "at": "2026-12-12T09:22:19.179324+05:00",
-   "words": [
-    "deal",
-    "diplomacy",
-    "driven",
-    "funds",
-    "miami",
-    "put",
-    "sovereign",
-    "spotlight",
-    "test",
-    "wealth"
-   ],
-   "headline": "Sovereign wealth funds in Miami spotlight as 'deal-driven diplomacy' put to the test"
-  },
-  {
-   "at": "2026-12-12T09:22:20.084824+05:00",
-   "words": [
-    "china",
-    "mainland",
-    "openai",
-    "sets",
-    "subsidiary"
-   ],
-   "headline": "OpenAI sets up first mainland China subsidiary"
-  },
-  {
-   "at": "2026-12-12T09:22:21.132970+05:00",
-   "words": [
-    "10m",
-    "anxiety",
-    "doechii",
-    "gotye",
-    "hasn't",
-    "paid",
-    "sample",
-    "singer",
-    "sued",
-    "suit"
-   ],
-   "headline": "Doechii sued by singer Gotye, who says in $10M suit he hasn't been paid for sample on her 'Anxiety'"
-  },
-  {
    "at": "2026-12-12T09:43:27.547845+05:00",
    "words": [
     "000",
@@ -22478,6 +22389,97 @@
     "sharjah"
    ],
    "headline": "Sharjah Police launches Ebtasim card with benefits from 775 partners"
+  },
+  {
+   "at": "2026-12-16T09:21:19.170251+05:00",
+   "words": [
+    "adelaide",
+    "australia",
+    "blow",
+    "captain",
+    "cummins",
+    "injury",
+    "massive",
+    "named",
+    "pat",
+    "second",
+    "shoulder",
+    "sidelined",
+    "smith",
+    "test",
+    "zealand"
+   ],
+   "headline": "Pat Cummins sidelined for Adelaide Test with shoulder injury; Smith named Australia captain"
+  },
+  {
+   "at": "2026-12-16T09:21:22.633451+05:00",
+   "words": [
+    "acknowledges",
+    "crack",
+    "foreign",
+    "gaza",
+    "human",
+    "israeli",
+    "minister",
+    "promises",
+    "settler",
+    "terrible",
+    "tragedy",
+    "violence"
+   ],
+   "headline": "Israeli foreign minister acknowledges ‘terrible human tragedy’ in Gaza"
+  },
+  {
+   "at": "2026-12-16T09:23:13.107093+05:00",
+   "words": [
+    "character",
+    "commands",
+    "earns",
+    "respect",
+    "title"
+   ],
+   "headline": "A title commands respect, character earns it"
+  },
+  {
+   "at": "2026-12-16T09:23:21.933334+05:00",
+   "words": [
+    "boss",
+    "care",
+    "faces",
+    "health",
+    "killing",
+    "mangione",
+    "sentencing"
+   ],
+   "headline": "Mangione faces sentencing over killing of US health care boss"
+  },
+  {
+   "at": "2026-12-16T09:24:51.113038+05:00",
+   "words": [
+    "bets",
+    "charged",
+    "denies",
+    "maduro",
+    "polymarket",
+    "raid",
+    "soldier",
+    "wrongdoing"
+   ],
+   "headline": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing"
+  },
+  {
+   "at": "2026-12-16T09:25:00.958574+05:00",
+   "words": [
+    "citizen",
+    "generated",
+    "instagram",
+    "jailed",
+    "kuwaiti",
+    "posts",
+    "sectarian",
+    "three"
+   ],
+   "headline": "Kuwaiti citizen jailed for three years over AI-generated sectarian Instagram posts"
   }
  ],
  "published": [
