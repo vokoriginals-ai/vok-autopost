@@ -2,32 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T09:01:02.470958+05:00",
-   "words": [
-    "brings",
-    "cello",
-    "concert",
-    "michigan",
-    "surprise",
-    "whiteboard"
-   ],
-   "headline": "Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan"
-  },
-  {
-   "at": "2026-12-12T09:01:03.310211+05:00",
-   "words": [
-    "buy",
-    "dilemma",
-    "gold",
-    "hold",
-    "jewelers",
-    "uae",
-    "wait",
-    "weigh"
-   ],
-   "headline": "Buy, hold or wait? UAE jewelers weigh-in on the gold dilemma"
-  },
-  {
    "at": "2026-12-12T09:22:16.387610+05:00",
    "words": [
     "academy",
@@ -22507,7 +22481,6 @@
   }
  ],
  "published": [
-  "2026-12-12T09:01+05:00",
   "2026-12-12T09:32+05:00",
   "2026-12-12T12:16+05:00",
   "2026-12-12T15:53+05:00",
@@ -24609,7 +24582,7 @@
    "page": "ai:20261216-0300-un-demands-investigation-after-nearly"
   }
  ],
- "drip_until": "2026-12-16T09:18:09.438522+05:00",
+ "drip_until": "2026-12-16T09:25:39.526938+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
