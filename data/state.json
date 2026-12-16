@@ -21249,6 +21249,30 @@
     "zelensky"
    ],
    "headline": "Zelenskiy says he would step down if it meant Russia would end the war"
+  },
+  {
+   "at": "2026-12-16T18:56:47.824168+05:00",
+   "words": [
+    "agent",
+    "alex",
+    "anti",
+    "border",
+    "charged",
+    "homicide",
+    "ice",
+    "immigration",
+    "killing",
+    "minneapolis",
+    "minnesota",
+    "murder",
+    "officer",
+    "patrol",
+    "pretti",
+    "pretti's",
+    "protests",
+    "shooting"
+   ],
+   "headline": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis"
   }
  ],
  "published": [
@@ -23433,6 +23457,10 @@
   {
    "at": "2026-12-16T18:16:36.333514+05:00",
    "page": "ai:20261216-1814-volodymyr-zelenskyy-says-he-is"
+  },
+  {
+   "at": "2026-12-16T18:57:37.652654+05:00",
+   "page": "ai:20261216-1856-us-border-agent-charged-with"
   }
  ],
  "drip_until": "2026-12-16T19:03:16.131984+05:00",
