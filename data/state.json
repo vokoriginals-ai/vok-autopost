@@ -2,60 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T14:34:28.942137+05:00",
-   "words": [
-    "anti",
-    "carrefour",
-    "criticise",
-    "efforts",
-    "flee",
-    "gang",
-    "gov",
-    "haitians"
-   ],
-   "headline": "Haitians flee Carrefour, criticise gov’t anti-gang efforts"
-  },
-  {
-   "at": "2026-12-12T14:36:00.731957+05:00",
-   "words": [
-    "battlefield",
-    "geopolitical",
-    "media",
-    "runs",
-    "screens",
-    "social",
-    "through"
-   ],
-   "headline": "The new geopolitical battlefield runs through screens and social media"
-  },
-  {
-   "at": "2026-12-12T14:37:06.147037+05:00",
-   "words": [
-    "exclusive",
-    "father",
-    "fighting",
-    "fled",
-    "lawyer",
-    "madagascar"
-   ],
-   "headline": "Exclusive: The lawyer who fled Madagascar while fighting for her father"
-  },
-  {
-   "at": "2026-12-12T14:37:57.929663+05:00",
-   "words": [
-    "aid",
-    "exploiting",
-    "extorting",
-    "finds",
-    "grip",
-    "hamas",
-    "palestinians",
-    "power",
-    "tighten"
-   ],
-   "headline": "Hamas exploiting UN aid, extorting Palestinians to tighten its grip on power, report finds"
-  },
-  {
    "at": "2026-12-12T14:40:14.005575+05:00",
    "words": [
     "anniversary",
@@ -22548,7 +22494,8 @@
   "2026-12-16T08:37+05:00",
   "2026-12-16T12:44+05:00",
   "2026-12-16T13:11+05:00",
-  "2026-12-16T13:35+05:00"
+  "2026-12-16T13:35+05:00",
+  "2026-12-16T14:38+05:00"
  ],
  "photos": [
   {
@@ -24628,7 +24575,7 @@
    "page": "ai:20261216-1328-state-led-demolitions-in-assam"
   }
  ],
- "drip_until": "2026-12-16T14:53:24.631327+05:00",
+ "drip_until": "2026-12-16T14:58:34.391464+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
