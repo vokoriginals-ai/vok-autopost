@@ -2,83 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T00:23:54.725247+05:00",
-   "words": [
-    "causal",
-    "did",
-    "inference",
-    "reading",
-    "today"
-   ],
-   "headline": "What We Are Reading Today: Causal Inference with DID"
-  },
-  {
-   "at": "2026-12-13T00:23:55.435809+05:00",
-   "words": [
-    "british",
-    "dog",
-    "food",
-    "stockpiled",
-    "water"
-   ],
-   "headline": "British PM says has stockpiled water and dog food"
-  },
-  {
-   "at": "2026-12-13T00:23:57.201355+05:00",
-   "words": [
-    "missile",
-    "plant",
-    "production",
-    "russian",
-    "struck",
-    "ukraine",
-    "used"
-   ],
-   "headline": "Ukraine Says It Struck Russian Plant Used in Missile Production"
-  },
-  {
-   "at": "2026-12-13T00:24:25.858868+05:00",
-   "words": [
-    "activists",
-    "block",
-    "climate",
-    "netherlands",
-    "port",
-    "railway",
-    "rotterdam",
-    "tracks"
-   ],
-   "headline": "Climate activists block railway tracks at Port of Rotterdam in the Netherlands"
-  },
-  {
-   "at": "2026-12-13T00:24:27.020241+05:00",
-   "words": [
-    "auction",
-    "fetches",
-    "french",
-    "hokusai",
-    "iconic",
-    "print",
-    "record"
-   ],
-   "headline": "Iconic Hokusai print fetches record $2.9M at French auction"
-  },
-  {
-   "at": "2026-12-13T00:24:46.819926+05:00",
-   "words": [
-    "clockmaker",
-    "craftsmanship",
-    "driven",
-    "filipino",
-    "finds",
-    "joy",
-    "tech",
-    "timeless",
-    "world"
-   ],
-   "headline": "In a tech-driven world, a Filipino clockmaker finds joy in timeless craftsmanship"
-  },
-  {
    "at": "2026-12-13T00:37:03.223240+05:00",
    "words": [
     "accuses",
@@ -22280,7 +22203,7 @@
    "page": "library:trump-podium.png"
   }
  ],
- "drip_until": "2026-12-17T00:39:06.667993+05:00",
+ "drip_until": "2026-12-17T00:44:41.176234+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
