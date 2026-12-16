@@ -2,55 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T01:23:28.853344+05:00",
-   "words": [
-    "distributes",
-    "draft",
-    "garner",
-    "initiative",
-    "leading",
-    "lebanon",
-    "limiting",
-    "sovereignty",
-    "support",
-    "washington",
-    "weapons"
-   ],
-   "headline": "What is the 'Lebanon Sovereignty Initiative' the US is leading?"
-  },
-  {
-   "at": "2026-12-13T01:23:29.567323+05:00",
-   "words": [
-    "amjad",
-    "asharq",
-    "awsat",
-    "cartoon",
-    "courtesy",
-    "rasmi"
-   ],
-   "headline": "Cartoon by Amjad Rasmi. (Courtesy of Asharq Al-Awsat)"
-  },
-  {
-   "at": "2026-12-13T01:23:30.449073+05:00",
-   "words": [
-    "ben",
-    "bring",
-    "disturbing",
-    "down",
-    "government",
-    "gvir",
-    "include",
-    "levin",
-    "must",
-    "order",
-    "protest",
-    "public",
-    "we",
-    "you"
-   ],
-   "headline": "Ben Gvir: Protest against government must include 'disturbing public order'; Levin: 'We will bring you down'"
-  },
-  {
    "at": "2026-12-13T01:44:51.891881+05:00",
    "words": [
     "around",
@@ -22078,7 +22029,7 @@
    "page": "library:trump-podium.png"
   }
  ],
- "drip_until": "2026-12-17T01:42:53.053158+05:00",
+ "drip_until": "2026-12-17T01:48:03.449266+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
