@@ -2,22 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T21:09:09.578843+05:00",
-   "words": [
-    "abound",
-    "big",
-    "forums",
-    "g20",
-    "global",
-    "head",
-    "leaders",
-    "miami",
-    "questions",
-    "relevance"
-   ],
-   "headline": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums"
-  },
-  {
    "at": "2026-12-12T21:09:22.464132+05:00",
    "words": [
     "attack",
@@ -22818,7 +22802,7 @@
    "page": "ai:20261216-1941-saudi-arabia-public-investment-fund"
   }
  ],
- "drip_until": "2026-12-16T21:23:44.188440+05:00",
+ "drip_until": "2026-12-16T21:28:56.445982+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
