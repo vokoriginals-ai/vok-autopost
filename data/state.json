@@ -2,97 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T07:23:25.671409+05:00",
-   "words": [
-    "11th",
-    "2026",
-    "bulletin",
-    "cartoon",
-    "december",
-    "evening",
-    "iran",
-    "midday"
-   ],
-   "headline": "Iran Update, December 11, 2026"
-  },
-  {
-   "at": "2026-12-12T07:23:26.711036+05:00",
-   "words": [
-    "african",
-    "american",
-    "dies",
-    "freedom",
-    "rider",
-    "robert",
-    "shaped",
-    "singleton",
-    "studies",
-    "ucla"
-   ],
-   "headline": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90"
-  },
-  {
-   "at": "2026-12-12T07:23:27.797882+05:00",
-   "words": [
-    "anti",
-    "challenge",
-    "court",
-    "doping",
-    "horse",
-    "law",
-    "nationwide",
-    "racing",
-    "supreme",
-    "weigh"
-   ],
-   "headline": "Supreme Court to weigh challenge to nationwide horse racing anti-doping law"
-  },
-  {
-   "at": "2026-12-12T07:23:29.043273+05:00",
-   "words": [
-    "balkans",
-    "cold",
-    "cuts",
-    "daily",
-    "demand",
-    "faces",
-    "kosovo",
-    "power",
-    "snap",
-    "surges"
-   ],
-   "headline": "Kosovo faces daily power cuts as demand surges during a cold snap in the Balkans"
-  },
-  {
-   "at": "2026-12-12T07:23:41.591268+05:00",
-   "words": [
-    "frisco",
-    "jackson",
-    "king",
-    "samuel",
-    "sheridan",
-    "show",
-    "taylor"
-   ],
-   "headline": "Samuel L Jackson on his new Taylor Sheridan show Frisco King"
-  },
-  {
-   "at": "2026-12-12T07:23:42.446018+05:00",
-   "words": [
-    "beijing",
-    "chinese",
-    "diplomat",
-    "disputes",
-    "london",
-    "peaceful",
-    "settlement",
-    "top",
-    "uphold",
-    "urges"
-   ],
-   "headline": "Top Chinese diplomat urges Beijing, London to uphold peaceful settlement of disputes"
-  },
-  {
    "at": "2026-12-12T07:44:37.041114+05:00",
    "words": [
     "close",
@@ -22406,6 +22315,119 @@
     "virginia"
    ],
    "headline": "Governors of Missouri and Virginia announce actions over cyberattacks on unemployment systems"
+  },
+  {
+   "at": "2026-12-16T07:28:04.011703+05:00",
+   "words": [
+    "ali",
+    "animal",
+    "arrested",
+    "battery",
+    "case",
+    "charges",
+    "cruelty",
+    "cuba",
+    "dropped",
+    "florida",
+    "flyers",
+    "meat",
+    "officers",
+    "owner",
+    "pilot",
+    "resisting",
+    "slaughterhouse"
+   ],
+   "headline": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers"
+  },
+  {
+   "at": "2026-12-16T07:28:09.059252+05:00",
+   "words": [
+    "100",
+    "afd",
+    "agenda",
+    "deport",
+    "eastern",
+    "far",
+    "gender",
+    "german",
+    "germany",
+    "germany's",
+    "governor",
+    "heart",
+    "inclusive",
+    "lays",
+    "media",
+    "migrants",
+    "office",
+    "organise",
+    "plans",
+    "premier",
+    "puts",
+    "remigration",
+    "right",
+    "state",
+    "terms"
+   ],
+   "headline": "AfD premier plans office to organise 'remigration' from eastern German state"
+  },
+  {
+   "at": "2026-12-16T07:28:15.419331+05:00",
+   "words": [
+    "catholics",
+    "christmas",
+    "dawn",
+    "filipino",
+    "gabi",
+    "kick",
+    "masses",
+    "simbang"
+   ],
+   "headline": "Filipino Catholics kick off 9-day 'Simbang Gabi' dawn masses ahead of Christmas"
+  },
+  {
+   "at": "2026-12-16T07:28:41.038349+05:00",
+   "words": [
+    "2010",
+    "charges",
+    "disaster",
+    "faces",
+    "man",
+    "manslaughter",
+    "mining",
+    "zealand"
+   ],
+   "headline": "Man faces 29 manslaughter charges over 2010 New Zealand mining disaster"
+  },
+  {
+   "at": "2026-12-16T07:29:01.606949+05:00",
+   "words": [
+    "christa",
+    "drugs",
+    "kept",
+    "lawyers",
+    "pike",
+    "secret",
+    "supplier",
+    "tennessee",
+    "test",
+    "used",
+    "wants",
+    "working"
+   ],
+   "headline": "Tennessee is working to test drugs used on Christa Pike but wants supplier kept secret, lawyers says"
+  },
+  {
+   "at": "2026-12-16T07:29:26.439467+05:00",
+   "words": [
+    "administration",
+    "enrollment",
+    "extend",
+    "obamacare",
+    "period",
+    "trump",
+    "wsj"
+   ],
+   "headline": "Trump administration to extend Obamacare enrollment period, WSJ reports"
   }
  ],
  "published": [
