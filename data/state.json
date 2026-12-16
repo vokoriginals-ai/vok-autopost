@@ -2,49 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T02:29:18.798595+05:00",
-   "words": [
-    "congratulates",
-    "foreign",
-    "government",
-    "lapid",
-    "miliband",
-    "secretary"
-   ],
-   "headline": "UK Foreign Secretary Miliband congratulates Lapid on new government"
-  },
-  {
-   "at": "2026-12-13T02:29:19.941237+05:00",
-   "words": [
-    "administration",
-    "computer",
-    "connections",
-    "cuts",
-    "cyberattacks",
-    "security",
-    "social",
-    "some",
-    "states"
-   ],
-   "headline": "Social Security Administration cuts off some computer connections from states amid cyberattacks"
-  },
-  {
-   "at": "2026-12-13T02:29:21.125582+05:00",
-   "words": [
-    "border",
-    "driver",
-    "duty",
-    "fatally",
-    "francisco",
-    "officer",
-    "patrol",
-    "police",
-    "san",
-    "shot"
-   ],
-   "headline": "Off-duty border patrol officer fatally shot driver in San Francisco, police say"
-  },
-  {
    "at": "2026-12-13T02:50:16.601828+05:00",
    "words": [
     "arrests",
@@ -21879,7 +21836,7 @@
    "page": "ai:20261217-0133-four-us-states-sue-openai"
   }
  ],
- "drip_until": "2026-12-17T02:46:34.162071+05:00",
+ "drip_until": "2026-12-17T02:51:44.734109+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
