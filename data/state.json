@@ -2,109 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T00:02:31.989180+05:00",
-   "words": [
-    "alleged",
-    "another",
-    "cellebrite",
-    "coup",
-    "double",
-    "exposes",
-    "firm",
-    "indonesia",
-    "israeli",
-    "jakarta",
-    "palestine",
-    "plot",
-    "standard"
-   ],
-   "headline": "Israeli firm Cellebrite in Indonesia’s alleged coup plot exposes another Jakarta double standard on Palestine"
-  },
-  {
-   "at": "2026-12-13T00:02:53.859138+05:00",
-   "words": [
-    "belgium",
-    "budget",
-    "collapses",
-    "crisis",
-    "government",
-    "long",
-    "months",
-    "spat"
-   ],
-   "headline": "Belgium in crisis as government collapses amid months-long budget spat"
-  },
-  {
-   "at": "2026-12-13T00:03:07.090908+05:00",
-   "words": [
-    "deliver",
-    "eisenkot",
-    "govt",
-    "must",
-    "political",
-    "slogans"
-   ],
-   "headline": "Eisenkot govt must deliver more than political slogans"
-  },
-  {
-   "at": "2026-12-13T00:03:07.968385+05:00",
-   "words": [
-    "doesn",
-    "economic",
-    "eisenkot",
-    "experts",
-    "fallout",
-    "painful",
-    "settler",
-    "tackle",
-    "violence",
-    "warn"
-   ],
-   "headline": "Experts warn of painful economic fallout if Eisenkot doesn’t tackle settler violence"
-  },
-  {
-   "at": "2026-12-13T00:03:08.722235+05:00",
-   "words": [
-    "became",
-    "europe",
-    "flashpoint",
-    "geography",
-    "quirk",
-    "russian",
-    "suddenly"
-   ],
-   "headline": "How a Quirk of Russian Geography Suddenly Became a Flashpoint With Europe"
-  },
-  {
-   "at": "2026-12-13T00:03:09.840740+05:00",
-   "words": [
-    "chinese",
-    "count",
-    "custody",
-    "deaths",
-    "group",
-    "partial",
-    "region",
-    "releases",
-    "research",
-    "xinjiang"
-   ],
-   "headline": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang"
-  },
-  {
-   "at": "2026-12-13T00:03:11.161888+05:00",
-   "words": [
-    "appeals",
-    "california",
-    "court",
-    "funding",
-    "highway",
-    "improperly",
-    "withheld"
-   ],
-   "headline": "Appeals court says US improperly withheld California highway funding"
-  },
-  {
    "at": "2026-12-13T00:23:54.725247+05:00",
    "words": [
     "causal",
@@ -22298,7 +22195,7 @@
    "page": "ai:20261216-2320-british-court-hands-far-right"
   }
  ],
- "drip_until": "2026-12-17T00:19:17.228881+05:00",
+ "drip_until": "2026-12-17T00:24:27.853878+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
