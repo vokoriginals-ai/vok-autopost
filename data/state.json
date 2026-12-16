@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T15:41:27.042546+05:00",
-   "words": [
-    "117",
-    "age",
-    "aged",
-    "british",
-    "caterham",
-    "crowned",
-    "died",
-    "dies",
-    "ethel",
-    "grandma",
-    "grandmother",
-    "great",
-    "oldest",
-    "person",
-    "researchers",
-    "woman",
-    "world",
-    "world's"
-   ],
-   "headline": "World's oldest person, Ethel Caterham, dies aged 117"
-  },
-  {
-   "at": "2026-12-12T15:41:42.258174+05:00",
-   "words": [
-    "army",
-    "demolition",
-    "israeli",
-    "launches",
-    "lebanon",
-    "operations",
-    "renewed",
-    "southern",
-    "strikes"
-   ],
-   "headline": "Israeli army launches renewed strikes, demolition operations in southern Lebanon"
-  },
-  {
-   "at": "2026-12-12T15:41:56.778639+05:00",
-   "words": [
-    "climbs",
-    "death",
-    "houthi",
-    "mideast",
-    "prison",
-    "run",
-    "strike",
-    "toll"
-   ],
-   "headline": "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news"
-  },
-  {
-   "at": "2026-12-12T15:41:58.693363+05:00",
-   "words": [
-    "author",
-    "breaking",
-    "international",
-    "today",
-    "top",
-    "world"
-   ],
-   "headline": "Author | World News, Latest and Breaking News, Top International News Today"
-  },
-  {
-   "at": "2026-12-12T15:41:59.716131+05:00",
-   "words": [
-    "decide",
-    "duterte",
-    "impeachment",
-    "philippines",
-    "sara"
-   ],
-   "headline": "How the Philippines will decide Sara Duterte’s impeachment"
-  },
-  {
-   "at": "2026-12-12T15:42:00.713646+05:00",
-   "words": [
-    "1st",
-    "australia",
-    "early",
-    "runs",
-    "strike",
-    "test",
-    "trail",
-    "zealand"
-   ],
-   "headline": "New Zealand strike early as Australia trail by 26 runs in 1st Test"
-  },
-  {
-   "at": "2026-12-12T15:42:22.760653+05:00",
-   "words": [
-    "bus",
-    "holiday",
-    "kill",
-    "russian",
-    "shape",
-    "strikes",
-    "takes",
-    "truce",
-    "ukraine"
-   ],
-   "headline": "Russian bus strikes kill 25 in Ukraine, as holiday truce takes shape"
-  },
-  {
-   "at": "2026-12-12T15:42:38.178690+05:00",
-   "words": [
-    "abu",
-    "arrest",
-    "cardiac",
-    "dhabi",
-    "emergency",
-    "launches",
-    "network",
-    "patients",
-    "response",
-    "save"
-   ],
-   "headline": "Abu Dhabi launches emergency response network to save cardiac arrest patients"
-  },
-  {
-   "at": "2026-12-12T15:43:13.722066+05:00",
-   "words": [
-    "available",
-    "consumers",
-    "cyber",
-    "immune",
-    "kaspersky",
-    "make"
-   ],
-   "headline": "Kaspersky could make 'cyber-immune' OS available to consumers"
-  },
-  {
    "at": "2026-12-12T16:04:29.375326+05:00",
    "words": [
     "adaptation",
@@ -22222,7 +22089,8 @@
   "2026-12-16T12:44+05:00",
   "2026-12-16T13:11+05:00",
   "2026-12-16T13:35+05:00",
-  "2026-12-16T14:38+05:00"
+  "2026-12-16T14:38+05:00",
+  "2026-12-16T15:43+05:00"
  ],
  "photos": [
   {
@@ -24306,7 +24174,7 @@
    "page": "ai:20261216-1531-india-coal-mine-blast-death"
   }
  ],
- "drip_until": "2026-12-16T15:57:07.432232+05:00",
+ "drip_until": "2026-12-16T16:02:17.543387+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

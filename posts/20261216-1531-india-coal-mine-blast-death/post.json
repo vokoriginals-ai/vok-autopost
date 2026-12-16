@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "de@th toll rises",
   "caption": "Families wait anxiously as the de@th toll climbs after a devastating underground explosion. 🚨\n\nAccording to officials and Reuters, the de@th toll from a coal mine blast in eastern India rose to 18 on Wednesday, with dozens of workers still trapped underground. Rescue efforts have been severely hampered by toxic gases, high heat and blocked debris inside the mine.\n\nThe blast struck the Chinakuri mine in West Bengal state following a build up of methane gas, according to Eastern Coalfields. Officials told Reuters that the chances of finding survivors are bleak as carbon monoxide levels exceed permissible limits.\n\nAn army team and an expert team from Australia are joining the rescue operation. West Bengal Chief Minister Suvendu Adhikari told reporters that a director and an employee of the private company operating the mine have been arrested.\n\nDo you think stricter safety regulations can prevent these tragedies? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #India #CoalMine #BreakingNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-16T15:31+05:00",
@@ -46,5 +46,23 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CbjVfWF9LdkdLOE9MNV9hQjVBaWE3cWc5SmxTbXM1WjQ2SXBRS2pvUkVTWEFaRloybXYtNlYtQWoycEw3OHc5RW9aOEVGdURqNUFuaGlSZXY?oc=5"
   ],
-  "issue": 634
+  "issue": 634,
+  "decided_at": "2026-12-16T15:43+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188072154988633",
+      "post_id": "790959357430859_122188072184988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188072154988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935610537_122188072160988633_1516612185800311103_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHln0cU8U0OxRiMXiQVwy8CkhVq94QB1imSFWr3hAHWKckU-eCHeQM5VP7Kwr9SPzYTUAoki_oLez2SKh-toh7_&_nc_ohc=Hes53FtX83sQ7kNvwEWELwI&_nc_oc=Adp30EXTBhcPzaJMF1E3eY1Ms0PoI11tyRWlQyRb_19RuDMFKI9HsRv4axzFjaX7b1M&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=rX4GvsoRvU7KAh2ajmKgVQ&_nc_tpa=Q5bMBQLC3598qCVNM73C4Tg_Hbwg33XQR6TRDcLAngB5jlllqShemSdIA-ZQ1NRvnBpdJ39KzvG_mR2fSg&oh=00_AQXd2J4YpZ2Y2VpgW3XHAdjup7jDwznI9Jq_rzbi26iKzg&oe=6B283E83"
+    },
+    "instagram": {
+      "media_id": "18130538929900585",
+      "permalink": "https://www.instagram.com/p/DhAaqt0gJQS/"
+    },
+    "story": {
+      "media_id": "18482059885143923"
+    }
+  },
+  "published_at": "2026-12-16T15:43+05:00"
 }
