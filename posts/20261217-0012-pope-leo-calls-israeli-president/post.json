@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raise deep concerns",
   "caption": "Pope Leo held a pre Christmas call with Israeli leaders to address the severe humanitarian crisis in Gaza and rising settler violence in the West Bank.\n\nAccording to reports from multiple outlets, the pontiff and the Israeli president discussed resuming dialogue and the urgent need for peace in the region.\n\nIsaac Herzog also extended an invitation to Pope Leo to visit Israel during their conversation.\n\nWhat are your thoughts on international religious leaders stepping in to address the ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #PopeLeo #Gaza #WestBank",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T00:13+05:00",
@@ -47,5 +47,7 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxONlJYMTNWcHhJZEgtTldueUpaVGVJdnJ0M05mbkhTVU5FMTl0Znc3Mm1hTnAwOWxzbzFLVUluZEhkdE8wcVZPWFk5TU9hZUIwSkV3WHRlNnJDYnJhd3RHRUdPdUZrS2phbXJENjZLV2pfMDRtV1BZdUp4cDlsVnA1ZWpUQ0hnRERManEwZWVQbTRKazBmWDB0aVBsSnhSb1NiRDNfc3B0cVBzNU9MN0JKX2NPcw?oc=5",
     "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss"
   ],
-  "issue": 648
+  "issue": 648,
+  "decided_at": "2026-12-17T00:30+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
