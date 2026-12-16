@@ -22785,6 +22785,40 @@
     "sea"
    ],
    "headline": "China launches 6 satellites from sea aboard Lijian-1 rocket"
+  },
+  {
+   "at": "2026-12-16T13:22:57.887406+05:00",
+   "words": [
+    "arabia",
+    "attacked",
+    "attacks",
+    "claim",
+    "coalition",
+    "cruise",
+    "drones",
+    "fired",
+    "headed",
+    "houthi",
+    "houthis",
+    "intercepted",
+    "intercepts",
+    "launched",
+    "led",
+    "mideast",
+    "missile",
+    "oil",
+    "other",
+    "refinery",
+    "region",
+    "riyadh",
+    "saudi",
+    "shafaq",
+    "six",
+    "targeting",
+    "they",
+    "yemen's"
+   ],
+   "headline": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news"
   }
  ],
  "published": [
@@ -24923,6 +24957,10 @@
   {
    "at": "2026-12-16T13:03:08.619577+05:00",
    "page": "ai:20261216-1302-china-successfully-launches-six-new"
+  },
+  {
+   "at": "2026-12-16T13:23:09.618214+05:00",
+   "page": "ai:20261216-1322-saudi-arabia-intercepts-cruise-missile"
   }
  ],
  "drip_until": "2026-12-16T13:37:10.882554+05:00",

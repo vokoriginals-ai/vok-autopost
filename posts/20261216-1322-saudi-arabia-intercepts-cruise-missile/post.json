@@ -1,0 +1,47 @@
+{
+  "headline": "Saudi Arabia intercepts cruise missile and drones launched by Yemen Houthis",
+  "label": "NEWS",
+  "highlight": "intercepts cruise missile",
+  "caption": "A major escalation unfolds as Saudi air defenses intercept incoming threats near the capital. 🇴🇲\n\nAccording to Anadolu and AP News, the Saudi led coalition successfully intercepted a Houthi cruise missile and drones targeting the Riyadh region.\n\nYemen's Houthis stated that they launched a wave of attacks targeting sites including a Saudi oil refinery, a power station in Riyadh, and the Red Sea port of Jeddah.\n\nThe group also claimed to have targeted the Al Faisaliah Tower and a petrochemical company in the Eastern Province, though Saudi Arabia did not immediately confirm those specific claims according to Reuters.\n\nDo you think these attacks will escalate regional tensions further? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #SaudiArabia #Houthis #Yemen",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": true,
+  "created_at": "2026-12-16T13:23+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261216-1322-saudi-arabia-intercepts-cruise-missile",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Riyadh skyline",
+      "Saudi oil refinery"
+    ],
+    "ideas": [
+      "night city skyline Riyadh",
+      "oil refinery at sunset Saudi Arabia",
+      "military defense smoke sky"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Anadolu",
+    "Middle East Eye",
+    "Newsday",
+    "The New Arab",
+    "شفق نيوز"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVHU1N0dpUTZjMjZYZUVDSE01MU45dkZNLVE3UWVkdmc4elJfSi1OR0YyVWVsQ0d2UzI0X2ZwUk5NQmpGSlNQbmJ4SVZHZ2xxUTZLMjNOREdFTjFlSlJreVdVeU13ZS11TG5UM0RNc25QVGtMQmRuTVU1Ymc4QXR0ZDRZT3hVU3o3QTNfbw?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbG1QWFp1RW01cDJFRERLeGZoMlhpUWVXRE9JQXhTME9zbGpOLS1wV1NSMllBT3d5OGxaemo3TUV2UDZ6VXMtWksyamdYb3ZwSVBUd19EelpfNTNheXlFMjRfWWEzT3Q4b2M3SXEwMG1GSk9leUlMS0tCdjlHc2JhdXo3Y2tlWkRBM2ZibW42NkRXTF9Fc0ZjYWhERDRxR29sektsV1ZjX0loVS1Kei1rSHl1N3pUQ3R5RHNyLV9Ec0cxdV95dmVUcGZEaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXRxZUsxaUtId2k3U0VTZWxVR1Bac1RkTXIweGYwcG1xS2xmZVhEenJITjJpbjBRc0h5ZkI3bVc0Z2xDd1h0ZWo1RkptcU5CV1NVbGZWY1hEWnNfemF5MkN1MTg1SVY0RllTS1dnQlJCVTdLMTNMOFlJdG8xNmNsc3NzMk9IM0w50gGOAUFVX3lxTE9IT0tzS0RHclRxN1ExeVFvRzN3NEgtblRTb3VCN3RPVXFuR040ZUpnekhoMXNwZ1F1ckp3cmozdVQ3QVdIWXBvNjFsM0xsZ2NiTjVpTXJ3aHVmTFozRFNSSFI3ckJvdkN5UGp4Q3BCSHlHSnJZRW5yaVBOTUllQ0RlTnlTRXZuX2J3LUZmbGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3JDM0JxY0dUejlIbG9GcmFYbzNfcmRxMUdnY2R0ZThrZ2JNdmdwTE5NbWRhLXkzLWFrLUQwQlhwYmtsbThnWHlwbHpSNVlJa1N3RG8zdWhxQjNrcnpkVURMTFdKeEoxdGxNcDFSNU1oR1hsN0RZTXdOaU9aWmNZNQ?oc=5",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets"
+  ],
+  "issue": 631
+}
