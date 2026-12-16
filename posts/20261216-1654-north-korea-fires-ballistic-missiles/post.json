@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "fires ballistic missiles",
   "caption": "North Korea just fired ballistic missiles toward the sea following warnings from Pyongyang. 🚀\n\nAccording to South Korea's military, several weapons including at least one close range ballistic missile were launched from a northwestern site on Wednesday afternoon. The launches come just a day after senior North Korean official Kim Jong Sik vowed to strengthen nuclear forces in response to US led threats.\n\nThis marks North Korea's third day of weapons tests in a week following earlier launches on December 9 and 10. South Korea reported that its military has boosted surveillance systems and remains ready to repel any potential provocations.\n\nWashington and Seoul recently reaffirmed their goal to achieve North Korean nuclear disarmament during talks at the Pentagon. Meanwhile, North Korea indicated that further decisive steps to bolster its state nuclear posture will be proposed at a ruling party meeting in late December.\n\nDo you think diplomatic talks can still restart between Washington and Pyongyang? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #NorthKorea #MissileLaunch #Seoul",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-16T16:58+05:00",
@@ -34,5 +34,23 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRy1rZzI4Zm9aV3hfTUhBZG9MbTF6SHhkOVc2aGlkV3RJX0FlTnpzNURoRnFhNWhnb21oSnFFVXdBTkg5bG5aUWV3UlA5RlJkSTVoLVRTTDM?oc=5",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVdQbGt3cndqOHd5TUctQWtPSS1vRlRSaVM0WDk3bE5ORHAydE9PRGIydGFIbmVJampHS3FOWjlyRER2Nk55TkRTZkZZZFB3YlFsU3hTZzNnYWttQXZIazBGcVVyWkV3ckxTWFMwM3UzX09xQVlLR0VaelRzanBPYzNtWUxIeTg0LWpDUm1ZeEpkZ1l0NFJUcWM0RHhJUnJhTzRXaVVlWnpqeFlaZU5rb3V6c2x0QzF5WkxzR0o4ZnNzcUFxZ3pkNEdFS2M1QQ?oc=5"
   ],
-  "issue": 636
+  "issue": 636,
+  "decided_at": "2026-12-16T17:11+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188082570988633",
+      "post_id": "790959357430859_122188082594988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188082570988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935610552_122188082576988633_2868157295378352309_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF4JPxSEUh7OMNcZVCQmBkXy0wYZbqV-ArLTBhlupX4Chomm6puxFrCpoCdMKJ9KCfLDVYIXsvhE_tO0tXEgqRg&_nc_ohc=jqJQvt6yN-kQ7kNvwHXMloO&_nc_oc=AdqLvwngEJpge58f2qxSP4vEuBAa3WpoR2vK4-SEpYGfEEfhJfgOfVKb7hzjxlpFGWs&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=x0y2_r06DcNoeihRleMarA&_nc_tpa=Q5bMBQJjd_2ceIkHyPUV9MdRym2YppfLxbgCAM2COndZEzC8lLAbGM934C_T5oiMvS7sS_88yc_8MtYU5g&oh=00_AQUVEkOPi-vjj3uoss23HJ4fjl6_guAFSRLH7Hw2Tj8TXQ&oe=6B284C68"
+    },
+    "instagram": {
+      "media_id": "17928238797216787",
+      "permalink": "https://www.instagram.com/p/DhAkx8Noelc/"
+    },
+    "story": {
+      "media_id": "18118775114523192"
+    }
+  },
+  "published_at": "2026-12-16T17:11+05:00"
 }
