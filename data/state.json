@@ -2,44 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T01:01:03.296693+05:00",
-   "words": [
-    "americas",
-    "arabia",
-    "challenge",
-    "chamber",
-    "coalition",
-    "corridor",
-    "drones",
-    "east",
-    "eyes",
-    "fired",
-    "global",
-    "gulf",
-    "houthi",
-    "intercepted",
-    "intercepts",
-    "investment",
-    "led",
-    "linking",
-    "miami",
-    "middle",
-    "missiles",
-    "red",
-    "rising",
-    "riyadh",
-    "saudi",
-    "sea",
-    "shipping",
-    "targeting",
-    "toward",
-    "towards",
-    "two",
-    "western"
-   ],
-   "headline": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted"
-  },
-  {
    "at": "2026-12-13T01:03:32.150081+05:00",
    "words": [
     "disarm",
@@ -22165,7 +22127,7 @@
    "page": "library:trump-podium.png"
   }
  ],
- "drip_until": "2026-12-17T01:16:46.284198+05:00",
+ "drip_until": "2026-12-17T01:21:56.914585+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
