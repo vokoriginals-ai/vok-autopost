@@ -2,60 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T08:58:59.519759+05:00",
-   "words": [
-    "delegation",
-    "force",
-    "gaza",
-    "headquarters",
-    "liberian",
-    "stabilisation",
-    "visits"
-   ],
-   "headline": "Liberian delegation visits Gaza stabilisation force headquarters"
-  },
-  {
-   "at": "2026-12-12T08:59:13.888209+05:00",
-   "words": [
-    "500",
-    "arrive",
-    "back",
-    "malaysia",
-    "migrants",
-    "myanmar",
-    "sent"
-   ],
-   "headline": "1,500 migrants sent back by Malaysia arrive in Myanmar"
-  },
-  {
-   "at": "2026-12-12T08:59:48.583906+05:00",
-   "words": [
-    "asks",
-    "cuban",
-    "exile",
-    "intervention",
-    "leaders",
-    "military",
-    "threats"
-   ],
-   "headline": "US asks Cuban leaders to go into exile amid threats of military intervention"
-  },
-  {
-   "at": "2026-12-12T09:00:00.214938+05:00",
-   "words": [
-    "guarantees",
-    "hajaj",
-    "independent",
-    "life",
-    "millions",
-    "musician",
-    "saudi",
-    "singer",
-    "streams"
-   ],
-   "headline": "Millions of streams, no guarantees: Saudi singer Hajaj on life as an independent musician"
-  },
-  {
    "at": "2026-12-12T09:01:02.470958+05:00",
    "words": [
     "brings",
@@ -22471,6 +22417,93 @@
     "wedding"
    ],
    "headline": "US FedEx driver famous for playing Hasidic music for children performs at Jewish wedding"
+  },
+  {
+   "at": "2026-12-16T08:59:32.896119+05:00",
+   "words": [
+    "fire",
+    "jobs",
+    "line",
+    "professions",
+    "replaced",
+    "risk"
+   ],
+   "headline": "Jobs most at risk from AI: In the 'line of fire'"
+  },
+  {
+   "at": "2026-12-16T08:59:57.313860+05:00",
+   "words": [
+    "agree",
+    "announce",
+    "bilateral",
+    "brazil",
+    "canada",
+    "crime",
+    "deal",
+    "deepen",
+    "fight",
+    "free",
+    "g20",
+    "launch",
+    "mexico",
+    "negotiations",
+    "organized",
+    "talks",
+    "ties",
+    "trade"
+   ],
+   "headline": "Canada, Brazil, Mexico to deepen trade ties after G20 talks"
+  },
+  {
+   "at": "2026-12-16T08:59:59.309668+05:00",
+   "words": [
+    "contrasts",
+    "guterres",
+    "nations",
+    "other",
+    "praise",
+    "rebuke"
+   ],
+   "headline": "US rebuke contrasts with praise for Guterres by other nations"
+  },
+  {
+   "at": "2026-12-16T09:00:01.483985+05:00",
+   "words": [
+    "acquisition",
+    "adx",
+    "delists",
+    "l'imad",
+    "ports"
+   ],
+   "headline": "AD Ports delists from ADX after L'imad acquisition"
+  },
+  {
+   "at": "2026-12-16T09:00:27.464491+05:00",
+   "words": [
+    "bids",
+    "farewell",
+    "grand",
+    "late",
+    "mother",
+    "queen",
+    "sirikit",
+    "thailand"
+   ],
+   "headline": "Thailand bids grand farewell to late queen mother Sirikit"
+  },
+  {
+   "at": "2026-12-16T09:00:31.075501+05:00",
+   "words": [
+    "775",
+    "benefits",
+    "card",
+    "ebtasim",
+    "launches",
+    "partners",
+    "police",
+    "sharjah"
+   ],
+   "headline": "Sharjah Police launches Ebtasim card with benefits from 775 partners"
   }
  ],
  "published": [
