@@ -1,0 +1,47 @@
+{
+  "headline": "Iran threatens offensive operations and orders armed forces to break US naval blockade",
+  "label": "BREAKING",
+  "highlight": "break US naval blockade",
+  "caption": "Tensions rise as Iran moves to challenge the US naval blockade on its southern ports. 🌊\n\nAccording to Al Jazeera, the secretary of Iran's Supreme National Security Council, Mohsen Rezaei, announced that armed forces have orders to break and neutralise the US naval blockade.\n\nRezaei warned during state television interviews that Iranian forces would strike US warships without a doubt if they approach Iranian vessels.\n\nAccording to Al Jazeera, the US reintroduced the blockade on July 14 after interim peace talks fell apart, halting most of Iran's crude oil exports by sea.\n\nWill this escalation lead to a direct military confrontation in the region? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Iran #US #MiddleEastNews",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": true,
+  "created_at": "2026-12-16T21:55+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261216-2154-iran-threatens-offensive-operations-and",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "US Navy warship",
+      "Persian Gulf oil tanker"
+    ],
+    "ideas": [
+      "warship at sea patrol",
+      "commercial tanker in the gulf",
+      "naval patrol vessel horizon"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "Anadolu",
+    "Fox News",
+    "Middle East Monitor",
+    "Zamin.uz"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2V2cmtsNUdNTWlPTHhmSFMtbGkxUEVOM2NvOERqMHViYVNuYTBhOGZ3NHlnUjV1N00tUXlzdWNQSllDbmNJR1BoZXE1Q3NKdHJzX0RsV1g3TWhPTURqZGljQ09sbnlLTVhOOF8xb0xadmlRUDhfaWt4dUVOaERhNDF1MHA3RnZLOVEtc1prVWlWQnh0Qlp0MVRLb2hSbE5SZVVPOVJWcUV0TGhNbkN2dEpR?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXBJcVBTa2xtdm9yMmNRdVR4M3ZvVHZqZGJ5Tk16cGpIb1dvYlNwNVNWbGFKanBHWG9xanRXcFBsWGdLTG8tSkl4X2N6b0VOaUZoLVFRSHdiRkMyc0pHT08xMnE1dDRYSHdJYXV1SXo5NnZvdHUwRG5fTXVOb3czbENqd1liMkpmVnVnZURLb3pMRjM0NTJDVEJBVndlTVlqTnpSb2NsUERVOGNMQklF0gG0AUFVX3lxTE9kSHhfdUM5bFlELXFCbjU0RWFCS19NSjBYYmVMYmxyNDRkS1hqTlB3U2FsMHVuZUh6aW5GaTFXNnlqM2Z6dzVhNzc4LWpLZ2NsYkxheWlINk10cFpxVnRuNXNSNFBYMGoyMjZuZDVyTmpmb3FhTXhfYkNQSEdkeU1HLWNSNnhsSk1Qa0hONVVTSWpGUmtOUHhOcC1qSi0zYS1jNjV2RzQwLVVZWVZVb2dZMmJBNw?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXBJcVBTa2xtdm9yMmNRdVR4M3ZvVHZqZGJ5Tk16cGpIb1dvYlNwNVNWbGFKanBHWG9xanRXcFBsWGdLTG8tSkl4X2N6b0VOaUZoLVFRSHdiRkMyc0pHT08xMnE1dDRYSHdJYXV1SXo5NnZvdHUwRG5fTXVOb3czbENqd1liMkpmVnVnZURLb3pMRjM0NTJDVEJBVndlTVlqTnpSb2NsUERVOGNMQklF0gG0AUFVX3lxTE9kSHhfdUM5bFlELXFCbjU0RWFCS19NSjBYYmVMYmxyNDRkS1hqTlB3U2FsMHVuZUh6aW5GaTFXNnlqM2Z6dzVhNzc4LWpLZ2NsYkxheWlINk10cFpxVnRuNXNSNFBYMGoyMjZuZDVyTmpmb3FhTXhfYkNQSEdkeU1HLWNSNnhsSk1Qa0hONVVTSWpGUmtOUHhOcC1qSi0zYS1jNjV2RzQwLVVZWVZVb2dZMmJBNw?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tM1IxQmFOUFI5bHYzWnoyYVExSDVXSWlUb0dUdGpsNDlBcGxmX0tjVTJLSjBHWm5aNEtNMUNBMzhTd2NDTm1FdXFNd25MbzhyUUcwWFpR?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcloySzJkTVVfOTFTdk9NYS0ySlZxZHM3dHM1bm1NTmVIa3VjbU1fUm50T3BLWE0yaWlZVVNqMnhtUklqYkttS3NDd0V4ZjhFS2ZGNWtQR05wZC14M2V5S1hBMlV5RmsyYUhFQmtnRmdVazVtc1NvYW9URE92MGkzaFoxS2dDS1RiQ29ZTmRud1UyMFYtOWRVM3ZkcTd4bFJlZWtqRzBJNXRRc1dZcXF1Ng?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
+    "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss"
+  ],
+  "issue": 643
+}
