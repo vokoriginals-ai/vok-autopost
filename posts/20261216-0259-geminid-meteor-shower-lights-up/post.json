@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "Geminid meteor shower",
   "caption": "Stargazers across the globe witnessed a breathtaking celestial display as the annual Geminid meteor shower lit up the night sky. 🌠\n\nAccording to Space.com, the meteor shower peaked overnight on December 13 to 14, sending bright streaks of light across the atmosphere. Asteroid 3200 Phaethon collided with Earth's atmosphere at almost 80,000 miles per hour.\n\nAstronomers in Abu Dhabi used infrared imaging to capture a dazzling fireball despite city lights. Meanwhile, photographers around the world captured meteors streaking past auroras, the Milky Way, and planets like Jupiter.\n\nThe meteor shower will continue each night until it concludes on December 20 as Earth exits the debris stream.\n\nDid you manage to spot any shooting stars during the peak? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #Geminids #MeteorShower #Space\n\n📸 promo25 / Pixabay",
-  "status": "approved",
+  "status": "published",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-16T03:00+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 621,
   "decided_at": "2026-12-16T03:17+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188041602988633",
+      "post_id": "790959357430859_122188041626988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188041602988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/962479277_122188041608988633_831728783815831139_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFM0AnHPRSRYs_FuP4hkrNyHKq7xP2OkTwcqrvE_Y6RPCs7HeWyrscJkXT17ma0Bi0NImYf9pWQXvXJ1HJebqwv&_nc_ohc=8E8mtmx93coQ7kNvwEnmkSB&_nc_oc=AdrHYQTr3eOEt9i6Rs_bU0YE9okqYGlz4bPN42Ec7oDUMLCPhEDReez7j13bs4iU7Vk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=GXfUJWllClhAKKg-n9Xl2w&_nc_tpa=Q5bMBQKF9WNv6TWceESl9BaYYfn5LNHaNDN1rhdjLIvgEHkCLVTonOEcirq5XG0CUGranMgcucn1FkboFA&oh=00_AQVsFcxJUEOqhsN-MuZrVmEnsjG1wQEpn82mhZ61pdHAYg&oe=6B27E768"
+    },
+    "instagram": {
+      "media_id": "17922709638556349",
+      "permalink": "https://www.instagram.com/p/Dg_p3VQF6fN/"
+    },
+    "story": {
+      "media_id": "18090858539317166"
+    }
+  },
+  "published_at": "2026-12-16T08:37+05:00"
 }
