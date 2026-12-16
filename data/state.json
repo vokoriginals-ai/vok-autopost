@@ -2,75 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T03:11:13.661467+05:00",
-   "words": [
-    "arrests",
-    "government",
-    "israel",
-    "israel's",
-    "leads",
-    "mideast",
-    "protest"
-   ],
-   "headline": "Protest against Israel's new government leads to arrests, and more Mideast news"
-  },
-  {
-   "at": "2026-12-13T03:11:15.120427+05:00",
-   "words": [
-    "afd",
-    "afd's",
-    "anhalt",
-    "berlin",
-    "brandenburg",
-    "demonstrators",
-    "disdain",
-    "far",
-    "fascists",
-    "gate",
-    "germany",
-    "germany's",
-    "party",
-    "political",
-    "protest",
-    "rally",
-    "reality",
-    "right",
-    "rise",
-    "saxony",
-    "some",
-    "state",
-    "they",
-    "thousands",
-    "welcome",
-    "win"
-   ],
-   "headline": "Demonstrators rally near Brandenburg Gate in Berlin against rise of Germany’s far-right AfD party"
-  },
-  {
-   "at": "2026-12-13T03:11:53.775675+05:00",
-   "words": [
-    "act",
-    "brian",
-    "ceo",
-    "compare",
-    "executive",
-    "health",
-    "insurance",
-    "killing",
-    "life",
-    "liken",
-    "luigi",
-    "mangione",
-    "prosecutors",
-    "seek",
-    "sentence",
-    "terrorism",
-    "thompson",
-    "unitedhealthcare"
-   ],
-   "headline": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism"
-  },
-  {
    "at": "2026-12-13T03:11:56.745893+05:00",
    "words": [
     "coast",
@@ -21826,7 +21757,7 @@
    "page": "ai:20261217-0300-us-supreme-court-to-review"
   }
  ],
- "drip_until": "2026-12-17T03:26:35.378287+05:00",
+ "drip_until": "2026-12-17T03:31:46.529245+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
