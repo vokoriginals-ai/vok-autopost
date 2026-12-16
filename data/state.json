@@ -22937,6 +22937,61 @@
     "strikes"
    ],
    "headline": "Russian strikes kill seven in Kiev despite ongoing prisoner exchange"
+  },
+  {
+   "at": "2026-12-16T12:42:56.624033+05:00",
+   "words": [
+    "2027",
+    "china",
+    "enters",
+    "hand",
+    "rumble",
+    "tensions",
+    "trade",
+    "upper"
+   ],
+   "headline": "China enters 2027 with upper hand as US trade tensions rumble on"
+  },
+  {
+   "at": "2026-12-16T12:43:03.047692+05:00",
+   "words": [
+    "bids",
+    "dollar",
+    "importer",
+    "inflows",
+    "modest",
+    "offset",
+    "rupee",
+    "treads",
+    "water"
+   ],
+   "headline": "Rupee treads water as importer dollar bids offset modest inflows"
+  },
+  {
+   "at": "2026-12-16T12:43:24.975133+05:00",
+   "words": [
+    "adding",
+    "campuses",
+    "changing",
+    "college",
+    "concerns",
+    "health",
+    "life",
+    "mental",
+    "student"
+   ],
+   "headline": "AI is changing life on college campuses, adding to concerns about student mental health"
+  },
+  {
+   "at": "2026-12-16T12:43:30.091935+05:00",
+   "words": [
+    "709",
+    "christmas",
+    "cuba",
+    "pardon",
+    "prisoners"
+   ],
+   "headline": "Cuba to pardon 709 prisoners before Christmas"
   }
  ],
  "published": [
@@ -25053,6 +25108,10 @@
   {
    "at": "2026-12-16T12:42:31.091848+05:00",
    "page": "ai:20261216-1241-russian-missile-strikes-kill-seven"
+  },
+  {
+   "at": "2026-12-16T12:43:46.055928+05:00",
+   "page": "ai:20261216-1243-cuba-will-pardon-709-prisoners"
   }
  ],
  "drip_until": "2026-12-16T12:56:31.519007+05:00",
