@@ -21763,6 +21763,42 @@
     "training"
    ],
    "headline": "Saudi Arabia approves agreement to establish joint coordination council with Sudan"
+  },
+  {
+   "at": "2026-12-16T16:59:05.574725+05:00",
+   "words": [
+    "attack",
+    "barrick",
+    "civilians",
+    "coastal",
+    "fire",
+    "highway",
+    "kill",
+    "killing",
+    "militants",
+    "mine",
+    "pakistan",
+    "soldier",
+    "southwestern",
+    "vehicles"
+   ],
+   "headline": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack"
+  },
+  {
+   "at": "2026-12-16T16:59:08.968451+05:00",
+   "words": [
+    "anthrax",
+    "hippo",
+    "hospital",
+    "infected",
+    "kenya",
+    "kills",
+    "meat",
+    "others",
+    "people",
+    "sends"
+   ],
+   "headline": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya"
   }
  ],
  "published": [
@@ -23932,6 +23968,10 @@
   {
    "at": "2026-12-16T16:59:01.693078+05:00",
    "page": "ai:20261216-1658-saudi-arabia-approves-agreement-to"
+  },
+  {
+   "at": "2026-12-16T16:59:46.580352+05:00",
+   "page": "ai:20261216-1659-anthrax-contaminated-hippo-meat-kills"
   }
  ],
  "drip_until": "2026-12-16T17:04:59.214324+05:00",
