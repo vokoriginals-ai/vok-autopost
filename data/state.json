@@ -2,18 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T13:28:01.620495+05:00",
-   "words": [
-    "diplomacy",
-    "g20",
-    "moments",
-    "reflect",
-    "six",
-    "uae"
-   ],
-   "headline": "Six moments that reflect UAE diplomacy at G20"
-  },
-  {
    "at": "2026-12-12T13:28:36.420942+05:00",
    "words": [
     "arriving",
@@ -22819,6 +22807,95 @@
     "yemen's"
    ],
    "headline": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news"
+  },
+  {
+   "at": "2026-12-16T13:23:15.003822+05:00",
+   "words": [
+    "big",
+    "claim",
+    "dawn",
+    "east",
+    "financial",
+    "firstpost",
+    "forces",
+    "gains",
+    "houthi",
+    "hub",
+    "operation",
+    "regime's",
+    "saudi",
+    "thrives",
+    "yemen"
+   ],
+   "headline": "'Operation Dawn of Yemen' Thrives? Saudi Forces Claim Big Houthi Gains | Firstpost Live | 4K"
+  },
+  {
+   "at": "2026-12-16T13:23:21.826321+05:00",
+   "words": [
+    "dune",
+    "etihad",
+    "giant",
+    "mark",
+    "rail",
+    "release",
+    "sandworm",
+    "train",
+    "transformed"
+   ],
+   "headline": "Etihad Rail train transformed into giant sandworm to mark Dune release"
+  },
+  {
+   "at": "2026-12-16T13:26:40.324177+05:00",
+   "words": [
+    "126",
+    "6bn",
+    "bolster",
+    "energy",
+    "grid",
+    "plans",
+    "power",
+    "saudi"
+   ],
+   "headline": "Saudi Energy plans over $126.6bn to bolster power grid"
+  },
+  {
+   "at": "2026-12-16T13:26:43.001353+05:00",
+   "words": [
+    "among",
+    "five",
+    "foreign",
+    "global",
+    "investors",
+    "past",
+    "top",
+    "two",
+    "uae"
+   ],
+   "headline": "UAE among top five global foreign investors in past two years"
+  },
+  {
+   "at": "2026-12-16T13:27:47.530466+05:00",
+   "words": [
+    "alone",
+    "crime",
+    "genocide",
+    "israel",
+    "netanyahu"
+   ],
+   "headline": "Genocide is Israel’s crime, not Netanyahu’s alone"
+  },
+  {
+   "at": "2026-12-16T13:27:51.776594+05:00",
+   "words": [
+    "allies",
+    "europe",
+    "israel",
+    "moved",
+    "normalise",
+    "palestine",
+    "ties"
+   ],
+   "headline": "How Europe’s Palestine allies have moved to normalise ties with Israel"
   }
  ],
  "published": [
@@ -24961,6 +25038,10 @@
   {
    "at": "2026-12-16T13:23:09.618214+05:00",
    "page": "ai:20261216-1322-saudi-arabia-intercepts-cruise-missile"
+  },
+  {
+   "at": "2026-12-16T13:28:32.860728+05:00",
+   "page": "ai:20261216-1327-israel-to-reopen-embassy-in"
   }
  ],
  "drip_until": "2026-12-16T13:37:10.882554+05:00",
