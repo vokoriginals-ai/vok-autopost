@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "intercepts cruise missile",
   "caption": "A major escalation unfolds as Saudi air defenses intercept incoming threats near the capital. 🇴🇲\n\nAccording to Anadolu and AP News, the Saudi led coalition successfully intercepted a Houthi cruise missile and drones targeting the Riyadh region.\n\nYemen's Houthis stated that they launched a wave of attacks targeting sites including a Saudi oil refinery, a power station in Riyadh, and the Red Sea port of Jeddah.\n\nThe group also claimed to have targeted the Al Faisaliah Tower and a petrochemical company in the Eastern Province, though Saudi Arabia did not immediately confirm those specific claims according to Reuters.\n\nDo you think these attacks will escalate regional tensions further? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #SaudiArabia #Houthis #Yemen",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-16T13:23+05:00",
@@ -43,5 +43,23 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3JDM0JxY0dUejlIbG9GcmFYbzNfcmRxMUdnY2R0ZThrZ2JNdmdwTE5NbWRhLXkzLWFrLUQwQlhwYmtsbThnWHlwbHpSNVlJa1N3RG8zdWhxQjNrcnpkVURMTFdKeEoxdGxNcDFSNU1oR1hsN0RZTXdOaU9aWmNZNQ?oc=5",
     "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets"
   ],
-  "issue": 631
+  "issue": 631,
+  "decided_at": "2026-12-16T13:35+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188061354988633",
+      "post_id": "790959357430859_122188061378988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188061354988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/934362064_122188061360988633_923325396214777198_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF-VQrK1F0MjX3jER4q2hbX6kk2uok-iEjqSTa6iT6ISAS49n0fEnBBJQt5lhoIai4khMleRDO_V2xjdW8uW7Bl&_nc_ohc=ci5aoNLe_QEQ7kNvwEugLgw&_nc_oc=AdpZ2w2LT2MhLOzeMgiVWxkspC_e1mZhGMXB72L4Z7aZmyzXitf87s5wTgdHqe4fgrY&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=bTIjVqjClvo6WzPwAALsZQ&_nc_tpa=Q5bMBQL9YZLc-AxjCsp4ksb93ifmBoxuHWabp90iGJN3atmQZNYACYFGxguIm3nDGkPIKENi_-TW4jg5WA&oh=00_AQVUV7u9T6hnZZMBTHH_G1HKFahHqFsJBTKL85oI0dVjhA&oe=6B28127E"
+    },
+    "instagram": {
+      "media_id": "18038648612911743",
+      "permalink": "https://www.instagram.com/p/DhAMB_8D2Ae/"
+    },
+    "story": {
+      "media_id": "18148059676717645"
+    }
+  },
+  "published_at": "2026-12-16T13:35+05:00"
 }

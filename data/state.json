@@ -2,90 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-12T13:32:45.394542+05:00",
-   "words": [
-    "alleges",
-    "billion",
-    "deal",
-    "gold",
-    "mining",
-    "pressure",
-    "reserve",
-    "suit",
-    "venezuela"
-   ],
-   "headline": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal"
-  },
-  {
-   "at": "2026-12-12T13:32:46.684213+05:00",
-   "words": [
-    "encryption",
-    "export",
-    "fears",
-    "licenses",
-    "quantum",
-    "related",
-    "require",
-    "tech"
-   ],
-   "headline": "US to require export licenses for quantum-related tech amid encryption fears"
-  },
-  {
-   "at": "2026-12-12T13:32:57.967934+05:00",
-   "words": [
-    "affected",
-    "cybersecurity",
-    "data",
-    "deloitte",
-    "employee",
-    "incident",
-    "payroll"
-   ],
-   "headline": "Deloitte says US employee payroll data affected by cybersecurity incident"
-  },
-  {
-   "at": "2026-12-12T13:32:58.927542+05:00",
-   "words": [
-    "fed",
-    "management",
-    "purchases",
-    "reserve",
-    "restart"
-   ],
-   "headline": "NY Fed to restart reserve management purchases"
-  },
-  {
-   "at": "2026-12-12T13:32:59.755044+05:00",
-   "words": [
-    "california",
-    "governor",
-    "measures",
-    "orders",
-    "prepare",
-    "safety",
-    "state"
-   ],
-   "headline": "California governor orders state to prepare for new AI safety measures"
-  },
-  {
-   "at": "2026-12-12T13:33:00.896154+05:00",
-   "words": [
-    "afd",
-    "faces",
-    "far",
-    "germany",
-    "historic",
-    "merz",
-    "premiership",
-    "pressure",
-    "resignation",
-    "right",
-    "state",
-    "wins"
-   ],
-   "headline": "Merz faces resignation pressure as far-right AfD wins historic state premiership in Germany"
-  },
-  {
    "at": "2026-12-12T13:48:43.049035+05:00",
    "words": [
     "000",
@@ -22953,7 +22869,8 @@
   "2026-12-16T07:29+05:00",
   "2026-12-16T08:37+05:00",
   "2026-12-16T12:44+05:00",
-  "2026-12-16T13:11+05:00"
+  "2026-12-16T13:11+05:00",
+  "2026-12-16T13:35+05:00"
  ],
  "photos": [
   {
@@ -25033,7 +24950,7 @@
    "page": "ai:20261216-1328-state-led-demolitions-in-assam"
   }
  ],
- "drip_until": "2026-12-16T13:42:23.842210+05:00",
+ "drip_until": "2026-12-16T13:55:32.239516+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
