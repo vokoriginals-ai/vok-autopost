@@ -22922,6 +22922,19 @@
     "plants"
    ],
    "headline": "AI developers plan 130 new US gas plants that could outpollute Germany"
+  },
+  {
+   "at": "2026-12-16T13:02:18.193180+05:00",
+   "words": [
+    "aboard",
+    "china",
+    "launches",
+    "lijian",
+    "rocket",
+    "satellites",
+    "sea"
+   ],
+   "headline": "China launches 6 satellites from sea aboard Lijian-1 rocket"
   }
  ],
  "published": [
@@ -25055,6 +25068,10 @@
   {
    "at": "2026-12-16T13:02:08.890135+05:00",
    "page": "ai:20261216-1301-ai-developers-plan-130-new"
+  },
+  {
+   "at": "2026-12-16T13:03:08.619577+05:00",
+   "page": "ai:20261216-1302-china-successfully-launches-six-new"
   }
  ],
  "drip_until": "2026-12-16T13:15:07.178321+05:00",
