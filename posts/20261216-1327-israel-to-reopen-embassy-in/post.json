@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "diplomatic reset",
   "caption": "Israel is moving to restore diplomatic ties with some of its biggest European critics. 🇪🇺\n\nAccording to Al Jazeera, Israeli Prime Minister Gadi Eisenkot and Foreign Minister Yair Lapid announced plans to reopen the embassy in Dublin and return the ambassador to Spain. The diplomatic outreach follows a call between Eisenkot and European Commission President Ursula von der Leyen, who expressed a willingness to reset relations.\n\nIrish Taoiseach Micheal Martin welcomed the announcement that the embassy would reopen after being closed for two years. Meanwhile, analysts told Al Jazeera that the leadership change offers a chance for Israel to repair its international standing without altering its core policies.\n\nHow should European nations handle diplomatic ties during ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Israel #Ireland #Spain",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-16T13:28+05:00",
@@ -35,5 +35,21 @@
   ],
   "issue": 632,
   "decided_at": "2026-12-16T13:46+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188119278988633",
+      "post_id": "790959357430859_122188119302988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188119278988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/936315247_122188119284988633_8346211944497639960_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEW_1oKpgwnF2n7iq6zclJiPKBTRW2Uq_I8oFNFbZSr8p7wXP3kZGJd1AAkmETm0wgOjVBhYVE_lwWTF5j9Un9b&_nc_ohc=5x2ptMHVV0oQ7kNvwEVUYdl&_nc_oc=Ado4at7wzP0SnaqfuNhpxotLoFWZMeompLAuvB5kTk2mDcoXSXlEX2AzZ7cpROt3Yso&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=RQBaDmsS70ZxFn-MwXgzgA&_nc_tpa=Q5bMBQK-wc7Wwhf4BDNZSZ8UB4nI3Zh8KiHbI6DfVB0U7ABW81PchPxp2ee7kw1yym0pmwJeO4gKn_ZAPg&oh=00_AQV4c_X-ZGS9uVDePLKjnH_sUjm_fynkZKYImyEKB6mI6g&oe=6B28B3F4"
+    },
+    "instagram": {
+      "media_id": "17936042655166014",
+      "permalink": "https://www.instagram.com/p/DhBNpAuEVHk/"
+    },
+    "story": {
+      "media_id": "18401163046164185"
+    }
+  },
+  "published_at": "2026-12-16T23:09+05:00"
 }
