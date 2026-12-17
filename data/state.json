@@ -2,47 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T23:26:40.843778+05:00",
-   "words": [
-    "again",
-    "allowing",
-    "claim",
-    "court",
-    "hear",
-    "overcrowded",
-    "prisons",
-    "scabies",
-    "spread",
-    "through",
-    "wings"
-   ],
-   "headline": "Court to hear claim prisons allowing scabies to spread through overcrowded wings again"
-  },
-  {
-   "at": "2026-12-13T23:26:41.899117+05:00",
-   "words": [
-    "bubble",
-    "fed's",
-    "industry",
-    "kashkari",
-    "seeing",
-    "signs"
-   ],
-   "headline": "Fed's Kashkari says he is not seeing signs AI industry is a bubble"
-  },
-  {
-   "at": "2026-12-13T23:26:42.675485+05:00",
-   "words": [
-    "bruising",
-    "encryption",
-    "nvidia's",
-    "spotlight",
-    "warnings",
-    "weekly"
-   ],
-   "headline": "AI Weekly: Nvidia's bruising week, encryption warnings in the spotlight"
-  },
-  {
    "at": "2026-12-13T23:47:22.358036+05:00",
    "words": [
     "arms",
@@ -15247,6 +15206,51 @@
     "systems"
    ],
    "headline": "Israel inks $5B missile deal with Germany in one of its biggest export agreements"
+  },
+  {
+   "at": "2026-12-17T23:31:25.101016+05:00",
+   "words": [
+    "000",
+    "028",
+    "100",
+    "advancement",
+    "apartheid",
+    "approval",
+    "approved",
+    "approves",
+    "bank",
+    "chief",
+    "clears",
+    "crackdown",
+    "defence",
+    "defense",
+    "despite",
+    "different",
+    "eisenkot",
+    "even",
+    "faces",
+    "fair",
+    "findings",
+    "genocide",
+    "govt",
+    "hails",
+    "homes",
+    "hopeful",
+    "israel",
+    "minister",
+    "occupied",
+    "okays",
+    "plans",
+    "policies",
+    "same",
+    "settlement",
+    "settlements",
+    "settlers",
+    "units",
+    "vows",
+    "west"
+   ],
+   "headline": "New Israel defence minister hails approval of new homes in West Bank settlements even as govt vows crackdown on settlers"
   }
  ],
  "published": [
@@ -17616,6 +17620,10 @@
   {
    "at": "2026-12-17T22:40:07.316089+05:00",
    "page": "ai:20261217-2237-germany-approves-five-billion-dollar"
+  },
+  {
+   "at": "2026-12-17T23:31:47.777190+05:00",
+   "page": "ai:20261217-2331-israel-approves-thousands-of-new"
   }
  ],
  "drip_until": "2026-12-17T23:45:56.492205+05:00",

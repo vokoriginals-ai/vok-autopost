@@ -1,0 +1,49 @@
+{
+  "headline": "Israel approves thousands of new West Bank settlement homes under new government",
+  "label": "NEWS",
+  "highlight": "thousands of new West Bank settlement homes",
+  "caption": "New Israeli leadership faces immediate scrutiny after pushing forward thousands of housing units in the occupied West Bank. 🏠\n\nAccording to reports from Reuters and Dawn, Israel approved the advancement of 3,028 housing units in the occupied West Bank in a joint statement from the defence ministry and civilian affairs body.\n\nDefence Minister Avigdor Liberman welcomed the decision, stating that the government is committed to strengthening settlements and meeting housing needs.\n\nSettlement watchdog Peace Now criticized the move, stating it deepens the occupation and pushes the region further away from a two state solution despite the government pledging to crack down on extremist settlers.\n\nPalestinians and most international b0dies view all Israeli settlements as illegal under international law.\n\nHow will this impact efforts to repair international ties? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Israel #WestBank #MiddleEastNews",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-17T23:31+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261217-2331-israel-approves-thousands-of-new",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "West Bank settlement",
+      "Israeli flag"
+    ],
+    "ideas": [
+      "West Bank settlement aerial view",
+      "construction site in disputed territory",
+      "hills of the West Bank"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "Arab News",
+    "Dawn",
+    "Haaretz",
+    "Middle East Eye",
+    "Middle East Monitor",
+    "Reuters"
+  ],
+  "source_links": [
+    "https://www.dawn.com/news/2051875/new-israel-defence-minister-hails-approval-of-new-homes-in-west-bank-settlements-even-as-govt-vows-crackdown-on-settlers",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-hopeful-vows-fairness-israel-despite-un-genocide-findings-and",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0tleFkzVXBZNXV4bElSZi1jUGhkTTlnWUQ0MEdmcExYdlhXaUN2ZWZLZUI5WTQ3ZUdUdkJ3TF9FQUhCME0ycEZ4TUFKX2VCck1zb0Y0dFNIRnJWcG04M2JMZ2FtV3MwSXZYZW9haVh1WElYazJLZ0RXdkdPUGZOdTVYQnE4WG9tbm85N3VSVGN1ZS14M2xPcUhtSV9oS0NiTjdlTGlHVWd3RFF1cmFidlpn0gG3AUFVX3lxTE03eFItRGI2MEtZSGZyVllsUzlGb2swOG1EaGlsVnpCaXlLN1RsQWxsbUtVQ1dfTGZNamwxUGcwcEFGNmFVend1bXZyVEtNeUE2OWtNUjk1Tk1lUl9RWndCbWxQemlESkZKNDA4N3VTZ29CdnhlLVlJc1lta1g0TkhwVUd0OW9GZ1FEbTVoRWl2LU9HN1lFV1FuU2U4cFZmdjJRTTVkV1I2Skh4R3h1bURFU1M4STgzSQ?oc=5",
+    "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZkFyZTV4S0tLRzhHRU1paDlpWVJwSldiUW9MbGpZNzR3R1lnVU9uRGJScUFjaFlSbUFqMU9NbmVFVm91Q2duZzNfZGZMQnhGd2U2NjZYSldXRnh1MVJTOGRJN2xJeVlQYk1CUVBwZXdhQmFMSG4taXFJUmUzYkNLTXE1UjhiZ2VzVXF2SGI1R291MlpnZ2U3bTdCTUtqNU9qdFZNVUwzcnpoZEVKdHpiRGRZQVJEMzJPZUxEUmNvZ3V6cWY2VXNmMkNrUGk3NlNpcGc4YllSNGpTNlVpYzFod0pnOUxoMUliQ2puX2hTUHJOYXhodVd0NUduUlVVNmp0TEIyVkRQa3BPS2hHdXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUU9yWlJvUEtJRkxndkk4dlBsS2pqVE1rMUJWTUx1NmZ6N0h3d1hGSUtlR1dsOWMxU2VPMTEzTmQ4dDR4MzNnUWZ3RGJjM1lLUzVMYjZST3NvbmpmX21XZmdSeXUxNi16U2QtaEJFbk1acXFJYmtyc0xMMV9JZWdPalhfTzFqSmZqeDktM3puWHdSNnNZcFhWRHFVbFo1NTJvc19mYUNpTXVfekJuYkJ5WUpWRUhCXzI4aUFvVHF6TEI1elE?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakpWcnpuQkcweXZvdUJzbU1TZnBrVnhILXl1NUZJLUhCaTV2andwMXpVLTFfaUhjTHhydHZzU0Z6b3Rfc2tzOEtieFFlUmRaVFEwYm1GUWRVeGtxLXlpcHpIVV9GR19zVVVHVFVRcmdmUEJQZmhvN2tpeERRQXBTZVJ6bWxiUGMyaDV0Tk9NcFNEdjZxcUpMeFVOTFkyUi1WZnFKbXd6Q1RuNXllQU10Y0h2TdIBuAFBVV95cUxPLVljeE1oOWZGQnFqckhlQllPOEVDaHBielBqSWRrbmJqbUNWOHN4RnlrZDdnVmRlSHVlWE9sUWNTZE9Sa3hzR1dMRWNkMjRFNWRSRnVocDRzeGVidjRDZ2k1RFZWNmZ6MlJMWkxWZm1VMDVLR0ZUSFpyNnFDaWtDeHZHWVliUWZhXzc3cllpUXhIdzhMU2N4bUdSb0NNNFJRV3J0bld1blBCRzR6ci1FS3NPR3JWT1pX?oc=5",
+    "https://www.dawn.com/news/2051792/israel-okays-plans-for-3100-homes-in-west-bank"
+  ],
+  "issue": 682
+}
