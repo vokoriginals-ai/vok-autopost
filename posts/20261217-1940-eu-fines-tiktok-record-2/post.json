@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "record 2 billion dollars",
   "caption": "European Union regulators hit TikTok with a record 2 billion dollar fine over addictive designs and risks to user well being. 📱\n\nAccording to Dawn, the European Commission ordered TikTok to make changes, including disabling infinite scroll and preventing minors from using the service at night.\n\nTikTok said it strongly disagreed with the decision and would challenge the fine in court, claiming the move was based on political reasons rather than objective evidence.\n\nByteDance has until May to submit an action plan or face fresh daily fines of up to five percent of its average daily worldwide turnover under the Digital Services Act.\n\nWould you support strict limits on social media scrolling for minors? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #TikTok #EuropeanUnion #TechNews",
-  "status": "approved",
+  "status": "rejected",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T19:42+05:00",
@@ -44,5 +44,5 @@
   ],
   "issue": 680,
   "decided_at": "2026-12-17T19:59+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "VOK already posted this story"
 }
