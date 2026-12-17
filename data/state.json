@@ -18166,10 +18166,30 @@
     "upholds"
    ],
    "headline": "Egypt: Court upholds death sentence for father who killed four children"
+  },
+  {
+   "at": "2026-12-17T13:28:14.206451+05:00",
+   "words": [
+    "ease",
+    "era",
+    "following",
+    "global",
+    "government",
+    "hoping",
+    "image",
+    "isolation",
+    "israel",
+    "netanyahu",
+    "policies",
+    "reset",
+    "reversing",
+    "some",
+    "work"
+   ],
+   "headline": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation"
   }
  ],
  "published": [
-  "2026-12-13T13:23+05:00",
   "2026-12-13T14:23+05:00",
   "2026-12-13T15:24+05:00",
   "2026-12-13T15:43+05:00",
@@ -20461,6 +20481,10 @@
   {
    "at": "2026-12-17T13:12:07.922082+05:00",
    "page": "ai:20261217-1310-egypt-court-upholds-death-sentence"
+  },
+  {
+   "at": "2026-12-17T13:28:24.203673+05:00",
+   "page": "ai:20261217-1328-israel-new-government-reverses-netanyahu"
   }
  ],
  "drip_until": "2026-12-17T13:42:28.521781+05:00",
