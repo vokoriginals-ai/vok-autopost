@@ -1,0 +1,44 @@
+{
+  "headline": "US House rejects 1.15 trillion dollar defence bill amid deep political divisions",
+  "label": "NEWS",
+  "highlight": "1.15 trillion dollar",
+  "caption": "US lawmakers are scrambling to find a way to pass a vital defence measure after opposition from both parties. 🇺🇸\n\nAccording to Dawn, the Republican controlled House voted 216 to 205 against the National Defense Authorization Act on Wednesday. This raised serious concerns that Congress might fail to pass the massive legislation for the first time since 1961.\n\nLawmakers and analysts note that the bill stalled due to sharp divides and objections over military spending and the ongoing war in Iran. The Pentagon will not shut down if the bill fails, but troop pay increases and new construction projects will be put on hold.\n\nSenate leaders stated they might schedule a vote on their own version of the bill in the coming days. However, partisan disagreements over limiting the Iran conflict continue to complicate paths toward a bipartisan agreement.\n\nDo you think Congress will manage to pass the bill before the end of the year? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #USCongress #DefenseBill #Washington",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-17T13:50+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261217-1350-us-house-rejects-1-15",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "US Capitol building",
+      "House of Representatives chamber"
+    ],
+    "ideas": [
+      "US Capitol building exterior",
+      "lawmakers inside government chamber",
+      "historic government building facade"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera",
+    "Anadolu",
+    "Dawn",
+    "TRT World",
+    "The New York Times"
+  ],
+  "source_links": [
+    "https://www.dawn.com/news/2051843/us-house-rejects-defence-policy-bill-raising-concern-it-may-fail-for-the-first-time",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWNEdURkWE5KSUhjZ0xYSFFaS0pydllwU05UdmNiWDAyQy10TDFtNFo5TERINUxFdkpNMkFwQUhZcTVIMEF2QnpmYnlxRDJERE9BY0Z3QWppUHJ1M1VyNHpUcXhZcU0zR2NBdFBCYmgzR2NLQkpmb2x0MjNQRG5jWWlzT085MjlDbnFUUzhMWVVIcVVMaThIWnA1aXRSMklMMkHSAacBQVVfeXFMT1JRTlFZbzhDNEZjakVIYWRqNVlDRENIU3l2YWZYN1ZnSmd1RE9BZ0RISVhhQU9VZGlFUGRuWlFtdHF4TV9YU2hCRGxFc01HNVFDZlRKeVJfc3RJNTJHNXBPSVctSXJ6R0VKVmhDN0kwSTZSQzF0WWIzOC1MeUUzUHNnSmYxOVl5RVpxd3JOQXo4aVZYRGplRUxZMUowcnN3dWdVTFpfTTA?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxUi1MNUdyOWdxWFVlZFJZVFBfMTZrSGFOY080cHVkLUVxMndwRVZielNjZ3hXenMzOERJdUcyN1k3TVhfTW8ySFl1RFRheGZ4Yi15T1hwNmo?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTRwdDRsOUhEaHlvVFR5X2FrWjlYM1JqQU5ITVJqb1Y1OFJtZGNJOVVEdjZIOXNTMG8wMzBEWjdQWUdjeEhzMnI0MGFCTWFiRmE2QUg5dGlKcEYxUDBnWmtDeVpmSDV0Q29DcEZSeTRBM2ZDU0ljRUZDY2NZbEdySVNhWkRKRDRIb2c?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkRWYi1FbkttR0F2alRtMzd6bU9QZHVSVFIxNjg3VEFDQnNWMDNpVGpBNml4M0Q4ZEd2bDUwOFBZRTV2Tm9MTGFKVGVRbWVKT09fUVZYQndFN2lleUhvN3kwWHZJT2VPODJlMUZYMmlnSFNDamRjT0Y2Tjdza0FIeGxfWWprTDdrMi1jMWhmdw?oc=5"
+  ],
+  "issue": 667
+}
