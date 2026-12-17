@@ -2,25 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T18:43:04.200681+05:00",
-   "words": [
-    "avisar",
-    "away",
-    "ben",
-    "cost",
-    "horin",
-    "isolation",
-    "israel",
-    "living",
-    "lower",
-    "path",
-    "pledges",
-    "spartan",
-    "taking"
-   ],
-   "headline": "Avisar Ben Horin says Israel taking new path, away from 'Spartan' isolation; pledges to lower cost of living"
-  },
-  {
    "at": "2026-12-13T18:48:29.925152+05:00",
    "words": [
     "claims",
@@ -16602,6 +16583,48 @@
     "wealth"
    ],
    "headline": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth"
+  },
+  {
+   "at": "2026-12-17T18:32:24.364273+05:00",
+   "words": [
+    "1st",
+    "air",
+    "approves",
+    "conscientious",
+    "discharge",
+    "force",
+    "gets",
+    "granted",
+    "iran",
+    "objector",
+    "officer",
+    "pentagon",
+    "receives",
+    "school",
+    "strike",
+    "war"
+   ],
+   "headline": "Air Force officer granted conscientious objector discharge after Iran school strike"
+  },
+  {
+   "at": "2026-12-17T18:42:09.077328+05:00",
+   "words": [
+    "abolish",
+    "burnham",
+    "elected",
+    "house",
+    "lords",
+    "plan",
+    "proposes",
+    "replace",
+    "replacing",
+    "scrap",
+    "senate",
+    "sets",
+    "vows",
+    "world"
+   ],
+   "headline": "UK PM Burnham sets out plan to abolish House of Lords"
   }
  ],
  "published": [
@@ -18937,6 +18960,10 @@
   {
    "at": "2026-12-17T18:27:05.840303+05:00",
    "page": "https://pixabay.com/photos/miner-portrait-black-white-coal-1903641/"
+  },
+  {
+   "at": "2026-12-17T18:44:21.545812+05:00",
+   "page": "ai:20261217-1842-uk-prime-minister-andy-burnham"
   }
  ],
  "drip_until": "2026-12-17T19:02:36.455699+05:00",
