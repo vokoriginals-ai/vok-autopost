@@ -2,80 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T07:54:17.974337+05:00",
-   "words": [
-    "assassination",
-    "changed",
-    "continuation",
-    "eisenkot",
-    "gaza",
-    "hamas",
-    "israel's",
-    "killing",
-    "netanyahu",
-    "orders",
-    "policy",
-    "takes"
-   ],
-   "headline": "Eisenkot orders continuation of Netanyahu’s ‘assassination policy’ in Gaza: Report"
-  },
-  {
-   "at": "2026-12-13T07:54:51.938089+05:00",
-   "words": [
-    "arabs",
-    "calls",
-    "death",
-    "deputy",
-    "israeli",
-    "line",
-    "protest",
-    "red",
-    "respect",
-    "right"
-   ],
-   "headline": "Respect right to protest but 'Death to Arabs' calls red line, Israeli deputy PM says"
-  },
-  {
-   "at": "2026-12-13T07:55:26.092026+05:00",
-   "words": [
-    "andy",
-    "burnham",
-    "g20",
-    "global",
-    "pushes",
-    "rules",
-    "safety"
-   ],
-   "headline": "UK PM Andy Burnham pushes for global AI safety rules at G20"
-  },
-  {
-   "at": "2026-12-13T07:55:52.871437+05:00",
-   "words": [
-    "coach",
-    "dobbins",
-    "jaguars",
-    "play",
-    "steelers"
-   ],
-   "headline": "Jaguars coach: RB J.K. Dobbins to play vs. Steelers"
-  },
-  {
-   "at": "2026-12-13T07:55:53.597545+05:00",
-   "words": [
-    "double",
-    "eisenkot",
-    "fall",
-    "jeopardy",
-    "mangione's",
-    "netanyahu",
-    "ousts",
-    "podcast",
-    "prices",
-    "updated"
-   ],
-   "headline": "PODCAST: Eisenkot ousts Netanyahu, Mangione's double jeopardy, US prices fall (Updated)"
-  },
-  {
    "at": "2026-12-13T08:16:29.354335+05:00",
    "words": [
     "coming",
@@ -20814,7 +20740,7 @@
    "page": "ai:20261217-0450-us-senate-republican-leader-sees"
   }
  ],
- "drip_until": "2026-12-17T08:11:47.340536+05:00",
+ "drip_until": "2026-12-17T08:17:04.337113+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
