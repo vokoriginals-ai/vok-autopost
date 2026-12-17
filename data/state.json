@@ -2,54 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T16:51:24.310344+05:00",
-   "words": [
-    "andy",
-    "burnham's",
-    "change",
-    "plan",
-    "radical",
-    "rayner"
-   ],
-   "headline": "Andy Burnham's 10-year plan about 'radical change', says Rayner"
-  },
-  {
-   "at": "2026-12-13T16:51:28.185765+05:00",
-   "words": [
-    "beijing",
-    "coffee",
-    "fast",
-    "forward",
-    "future",
-    "inside",
-    "machine",
-    "makes",
-    "mall",
-    "man",
-    "robot",
-    "tell",
-    "you"
-   ],
-   "headline": "Fast-forward to the future: Inside Beijing’s robot mall, where you can’t tell machine from man"
-  },
-  {
-   "at": "2026-12-13T16:52:54.808700+05:00",
-   "words": [
-    "again",
-    "china",
-    "fallout",
-    "leaves",
-    "meet",
-    "nvidia",
-    "path",
-    "prepare",
-    "relations",
-    "rockier",
-    "trump"
-   ],
-   "headline": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations"
-  },
-  {
    "at": "2026-12-13T17:17:58.503034+05:00",
    "words": [
     "allies",
@@ -17060,7 +17012,6 @@
   }
  ],
  "published": [
-  "2026-12-13T16:53+05:00",
   "2026-12-13T17:56+05:00",
   "2026-12-13T21:07+05:00",
   "2026-12-13T22:24+05:00",
@@ -19387,7 +19338,7 @@
    "page": "ai:20261217-1639-saudi-linked-oil-tanker-sinks"
   }
  ],
- "drip_until": "2026-12-17T17:10:29.717926+05:00",
+ "drip_until": "2026-12-17T17:16:11.660709+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
