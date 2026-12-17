@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raise deep concerns",
   "caption": "Pope Leo held a pre Christmas call with Israeli leaders to address the severe humanitarian crisis in Gaza and rising settler violence in the West Bank.\n\nAccording to reports from multiple outlets, the pontiff and the Israeli president discussed resuming dialogue and the urgent need for peace in the region.\n\nIsaac Herzog also extended an invitation to Pope Leo to visit Israel during their conversation.\n\nWhat are your thoughts on international religious leaders stepping in to address the ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #PopeLeo #Gaza #WestBank",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T00:13+05:00",
@@ -49,5 +49,21 @@
   ],
   "issue": 648,
   "decided_at": "2026-12-17T00:30+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188172996988633",
+      "post_id": "790959357430859_122188173020988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188172996988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/937207183_122188173002988633_7436085062205997219_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEchmZoc0zNvmEC96mS07VTQ4MIb0dCz7xDgwhvR0LPvDmyT3ukW2c8FLZPbpJ9gEOGvoL_GkROYQoX0GeBo5S0&_nc_ohc=k6IpwiHoprsQ7kNvwE-P4fQ&_nc_oc=AdpIZWMwk_sp6m8VRCa6ZPq20TDGbWV7ESLwbGesvrKMqw3m_2fc0HHVCE-PILei40c&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=zzdskgA8j4KSohl4pT7ssw&_nc_tpa=Q5bMBQIBWhHzk6KUHZW3oPATIbkvrLurfODz39YeBypF13NKGtnidZddHAyDi-R4mTQGF2UD5wjPiPMgBw&oh=00_AQUvLx9FFyTIBtMUKcereBzVoyzN27vZoKMmPNR88lAx4Q&oe=6B29242A"
+    },
+    "instagram": {
+      "media_id": "18141706267748008",
+      "permalink": "https://www.instagram.com/p/DhCNB-rJH8H/"
+    },
+    "story": {
+      "media_id": "18119852957112864"
+    }
+  },
+  "published_at": "2026-12-17T08:22+05:00"
 }
