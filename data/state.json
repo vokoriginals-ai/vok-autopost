@@ -2,80 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T06:11:41.647157+05:00",
-   "words": [
-    "2022",
-    "black",
-    "buffalo",
-    "crime",
-    "jury",
-    "killed",
-    "market",
-    "people",
-    "photos",
-    "scene",
-    "sees"
-   ],
-   "headline": "Jury sees crime scene photos from Buffalo market where 10 Black people were killed in 2022"
-  },
-  {
-   "at": "2026-12-13T06:11:42.562091+05:00",
-   "words": [
-    "between",
-    "clashes",
-    "erupt",
-    "israeli",
-    "netanyahu",
-    "police",
-    "supporters"
-   ],
-   "headline": "Clashes erupt between Netanyahu supporters and Israeli police"
-  },
-  {
-   "at": "2026-12-13T06:11:43.505312+05:00",
-   "words": [
-    "fractured",
-    "irving",
-    "kyrie",
-    "left",
-    "mavericks",
-    "play",
-    "through",
-    "thumb"
-   ],
-   "headline": "Mavericks G Kyrie Irving to play through fractured left thumb"
-  },
-  {
-   "at": "2026-12-13T06:11:44.326680+05:00",
-   "words": [
-    "booth",
-    "busiest",
-    "collinsworth",
-    "cris",
-    "meets",
-    "mike",
-    "record",
-    "tirico",
-    "yet"
-   ],
-   "headline": "Mike Tirico’s busiest year yet meets a booth record with Cris Collinsworth"
-  },
-  {
-   "at": "2026-12-13T06:11:45.013678+05:00",
-   "words": [
-    "bruins",
-    "defenseman",
-    "forearm",
-    "fracture",
-    "least",
-    "lose",
-    "months",
-    "surgery",
-    "zadorov"
-   ],
-   "headline": "Bruins lose defenseman Zadorov for at least 2 months after surgery for forearm fracture"
-  },
-  {
    "at": "2026-12-13T06:27:27.023228+05:00",
    "words": [
     "100",
@@ -21343,7 +21269,7 @@
    "page": "ai:20261217-0450-us-senate-republican-leader-sees"
   }
  ],
- "drip_until": "2026-12-17T06:27:10.235359+05:00",
+ "drip_until": "2026-12-17T06:32:28.121404+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
