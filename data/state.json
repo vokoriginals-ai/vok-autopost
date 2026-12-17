@@ -2,33 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T15:08:20.088317+05:00",
-   "words": [
-    "darfur",
-    "drought",
-    "leave",
-    "photos",
-    "struggling",
-    "survival",
-    "war"
-   ],
-   "headline": "Photos: Drought and war leave Darfur struggling for survival"
-  },
-  {
-   "at": "2026-12-13T15:09:05.631242+05:00",
-   "words": [
-    "casualties",
-    "eisenkot",
-    "office",
-    "palestinian",
-    "since",
-    "took",
-    "tracks",
-    "website"
-   ],
-   "headline": "Website tracks Palestinian casualties since Eisenkot took office"
-  },
-  {
    "at": "2026-12-13T15:11:42.569828+05:00",
    "words": [
     "campaign",
@@ -20000,7 +19973,7 @@
    "page": "library:pete-hegseth.png"
   }
  ],
- "drip_until": "2026-12-17T15:24:40.817113+05:00",
+ "drip_until": "2026-12-17T15:29:49.365965+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
