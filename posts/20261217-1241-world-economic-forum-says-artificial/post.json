@@ -3,7 +3,7 @@
   "label": "VIRAL",
   "highlight": "job creation and displacement",
   "caption": "Artificial intelligence is rapidly reshaping the global workforce by changing how millions of people work every day. 🤖\n\nAccording to the World Economic Forum, artificial intelligence will act as the single largest driver of both job creation and job displacement over the next five years. The report notes that this shift will still result in the net creation of around 400,000 jobs during that period.\n\nA 2025 International Labour Organisation report estimated that 24 percent of the global workforce, representing around 834 million jobs, is directly exposed to generative AI systems. The study found that only 3.3 percent of jobs worldwide could be fully automated by the technology, though that figure rises to 6.2 percent in wealthier countries.\n\nExperts state that screen based roles including accountants, analysts, and researchers face the highest exposure to disruption. Technology leaders such as Anthropic chief Dario Amodei have previously predicted that up to half of white collar jobs could vanish within five years.\n\nWhich jobs do you think are most safe from artificial intelligence? 👇\n\nFollow Vok for more stories like this.\n\n#Vok #VokOriginals #ArtificialIntelligence #FutureOfWork #TechNews\n\n📸 Pexels / Pixabay",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": false,
   "created_at": "2026-12-17T12:42+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.dawn.com/news/2051790/ai-emerges-as-top-driver-of-job-creation-and-displacement"
   ],
-  "issue": 660
+  "issue": 660,
+  "decided_at": "2026-12-17T12:59+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

@@ -2,50 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T12:56:03.243345+05:00",
-   "words": [
-    "asher",
-    "criticizes",
-    "didn't",
-    "easy",
-    "eat",
-    "government",
-    "it's",
-    "join",
-    "mks",
-    "party",
-    "popcorn",
-    "sidelines",
-    "sit",
-    "utj's"
-   ],
-   "headline": "UTJ's Asher criticizes party MKs who didn't join government: 'It's easy to sit on the sidelines and eat popcorn'"
-  },
-  {
-   "at": "2026-12-13T12:56:04.899040+05:00",
-   "words": [
-    "bomb",
-    "casing",
-    "christmas",
-    "decorated",
-    "displays",
-    "senator"
-   ],
-   "headline": "US Senator displays bomb casing decorated for Christmas"
-  },
-  {
-   "at": "2026-12-13T12:57:34.266522+05:00",
-   "words": [
-    "citizens",
-    "exclusion",
-    "government",
-    "israel",
-    "palestinian",
-    "seals"
-   ],
-   "headline": "Israel’s new government seals the exclusion of Palestinian citizens"
-  },
-  {
    "at": "2026-12-13T13:13:17.314130+05:00",
    "words": [
     "12th",
@@ -20516,7 +20472,7 @@
    "page": "ai:20261217-1243-london-police-to-scan-faces"
   }
  ],
- "drip_until": "2026-12-17T13:14:23.478380+05:00",
+ "drip_until": "2026-12-17T13:19:33.061212+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
