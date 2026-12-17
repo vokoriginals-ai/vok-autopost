@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "reverses Netanyahu policies",
   "caption": "Israel is changing course on the global stage. 🌍\n\nAccording to AP News and CNN, Israel is reversing some policies from the Netanyahu era under its new government in an effort to ease its international isolation.\n\nFollowing the transition of power, the new leadership hopes to reset its global image after years of diplomatic friction, according to reports from The Seattle Times.\n\nWhether these policy shifts will successfully repair diplomatic ties remains to be seen as the new administration takes charge.\n\nDo you think this policy change will improve Israel diplomatic relations? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Israel #MiddleEast #Diplomacy",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T13:28+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 666,
   "decided_at": "2026-12-17T13:44+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188226786988633",
+      "post_id": "790959357430859_122188226810988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188226786988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/937322574_122188226792988633_7395517093384352856_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGWCC-XWs-6efZftYaobIVTFMD-07a6eBQUwP7Ttrp4FESz5kNL0rRBOONMhskYeKVPPOysxxIGtAY3SuI7tlDT&_nc_ohc=LtyjvwNxvXEQ7kNvwE48gIJ&_nc_oc=AdpJXU9MhlTPi0-ZTmcW8OSTqpxE2E24yMJyJfGDXXVZiEFIHGO_zdhndmxHiATiM5U&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=5dOqaTQ6KDubYNh6TlJKUQ&_nc_tpa=Q5bMBQIaZzSiuHMZPEG9Np6qYAPs_ticZmCa8N_diS01QcI_tplrWNuiOmd_T_6M8rYNDlBU7j9jrV18Cg&oh=00_AQVmI6smSDfKqFghPA94hZlUydIkGtzXq0sq_TFAXI-Ptw&oe=6B2998CD"
+    },
+    "instagram": {
+      "media_id": "18149812252516269",
+      "permalink": "https://www.instagram.com/p/DhDOHKVCdwv/"
+    },
+    "story": {
+      "media_id": "18200079367400500"
+    }
+  },
+  "published_at": "2026-12-17T17:51+05:00"
 }
