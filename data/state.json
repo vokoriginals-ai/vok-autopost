@@ -2,18 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T18:53:33.839655+05:00",
-   "words": [
-    "dear",
-    "former",
-    "letter",
-    "netanyahu",
-    "short",
-    "very"
-   ],
-   "headline": "Dear former PM Netanyahu–a very short letter"
-  },
-  {
    "at": "2026-12-13T18:54:49.234745+05:00",
    "words": [
     "business",
@@ -16732,7 +16720,8 @@
   "2026-12-17T15:46+05:00",
   "2026-12-17T16:08+05:00",
   "2026-12-17T16:50+05:00",
-  "2026-12-17T17:51+05:00"
+  "2026-12-17T17:51+05:00",
+  "2026-12-17T18:53+05:00"
  ],
  "photos": [
   {
@@ -18992,7 +18981,7 @@
    "page": "ai:20261217-1851-swedish-court-orders-teacher-to"
   }
  ],
- "drip_until": "2026-12-17T18:43:09.114805+05:00",
+ "drip_until": "2026-12-17T19:12:55.358285+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

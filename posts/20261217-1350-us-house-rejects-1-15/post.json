@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "1.15 trillion dollar",
   "caption": "US lawmakers are scrambling to find a way to pass a vital defence measure after opposition from both parties. 🇺🇸\n\nAccording to Dawn, the Republican controlled House voted 216 to 205 against the National Defense Authorization Act on Wednesday. This raised serious concerns that Congress might fail to pass the massive legislation for the first time since 1961.\n\nLawmakers and analysts note that the bill stalled due to sharp divides and objections over military spending and the ongoing war in Iran. The Pentagon will not shut down if the bill fails, but troop pay increases and new construction projects will be put on hold.\n\nSenate leaders stated they might schedule a vote on their own version of the bill in the coming days. However, partisan disagreements over limiting the Iran conflict continue to complicate paths toward a bipartisan agreement.\n\nDo you think Congress will manage to pass the bill before the end of the year? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #USCongress #DefenseBill #Washington",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T13:50+05:00",
@@ -42,5 +42,21 @@
   ],
   "issue": 667,
   "decided_at": "2026-12-17T14:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188234502988633",
+      "post_id": "790959357430859_122188234526988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188234502988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/937047855_122188234508988633_8783334096314763314_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFKUSM3rehRADcb_AZxr7WaiZKfFdl8tBaJkp8V2Xy0Flgg6-HjN6wvliFqrtDQdaKv7SbKUeKwICYcn5V8-E49&_nc_ohc=JejOJtbJT2sQ7kNvwGsDKMP&_nc_oc=Adr9bTbhRw56aYaLaNF72fKFeyQKrHG_5SMM2ZyayVh5C5N2Q3z7jIs9FNk3ugJFinU&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=OlKaiLupYb_pjt92b6nNuw&_nc_tpa=Q5bMBQJwum8r56DzrqT-hM0iX4v2G-rI1vAHOxO8K3HrLQLDSDir4AGbio0uK5R2MPcoOwEtOtJ4bV_Llw&oh=00_AQXwchKlzF7SFTfeEhPWrIIJyPtAlOicqBIu-k9gaobo-Q&oe=6B29C567"
+    },
+    "instagram": {
+      "media_id": "17933189142439576",
+      "permalink": "https://www.instagram.com/p/DhDVKTzD5w-/"
+    },
+    "story": {
+      "media_id": "17949223230385903"
+    }
+  },
+  "published_at": "2026-12-17T18:53+05:00"
 }
