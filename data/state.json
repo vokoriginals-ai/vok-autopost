@@ -2,51 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T06:49:31.101051+05:00",
-   "words": [
-    "alliance",
-    "crown",
-    "defence",
-    "erdogan",
-    "makkah",
-    "outcomes",
-    "prince",
-    "review",
-    "saudi"
-   ],
-   "headline": "Saudi crown prince, Erdogan review Makkah Alliance for Defence outcomes"
-  },
-  {
-   "at": "2026-12-13T06:49:31.867121+05:00",
-   "words": [
-    "beaver",
-    "comfort",
-    "creek",
-    "exploration",
-    "mikaela",
-    "next",
-    "season",
-    "shiffrin",
-    "slalom",
-    "super",
-    "traded"
-   ],
-   "headline": "Mikaela Shiffrin traded slalom comfort for 'exploration season,' with Beaver Creek super-G up next"
-  },
-  {
-   "at": "2026-12-13T06:49:32.764206+05:00",
-   "words": [
-    "field",
-    "fit",
-    "mathematicians",
-    "they",
-    "upends",
-    "wonder",
-    "young"
-   ],
-   "headline": "Young mathematicians wonder where they fit in as AI upends their field"
-  },
-  {
    "at": "2026-12-13T06:49:33.588244+05:00",
    "words": [
     "africa",
@@ -21139,7 +21094,7 @@
    "page": "ai:20261217-0450-us-senate-republican-leader-sees"
   }
  ],
- "drip_until": "2026-12-17T07:04:09.887508+05:00",
+ "drip_until": "2026-12-17T07:09:16.720756+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
