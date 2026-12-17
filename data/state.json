@@ -18187,6 +18187,25 @@
     "wanted"
    ],
    "headline": "London police to scan faces in tourist hotspot in search of wanted criminals"
+  },
+  {
+   "at": "2026-12-17T13:05:19.959178+05:00",
+   "words": [
+    "accused",
+    "allegations",
+    "australia",
+    "china",
+    "chinese",
+    "extradited",
+    "extradites",
+    "former",
+    "marine",
+    "military",
+    "pilot",
+    "pilots",
+    "training"
+   ],
+   "headline": "Australia extradites former US pilot accused of training Chinese military"
   }
  ],
  "published": [
@@ -20470,6 +20489,10 @@
   {
    "at": "2026-12-17T12:43:59.240475+05:00",
    "page": "ai:20261217-1243-london-police-to-scan-faces"
+  },
+  {
+   "at": "2026-12-17T13:07:03.507119+05:00",
+   "page": "ai:20261217-1305-australia-extradites-former-us-pilot"
   }
  ],
  "drip_until": "2026-12-17T13:19:33.061212+05:00",
