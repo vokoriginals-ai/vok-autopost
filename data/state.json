@@ -2,63 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T00:50:31.595261+05:00",
-   "words": [
-    "defense",
-    "drone",
-    "fired",
-    "iran",
-    "last",
-    "officials",
-    "shot",
-    "suspect",
-    "syria"
-   ],
-   "headline": "Defense officials suspect drone shot down last week over Syria was fired by Iran"
-  },
-  {
-   "at": "2026-12-14T00:51:57.314672+05:00",
-   "words": [
-    "agree",
-    "baghdad",
-    "consensus",
-    "disputes",
-    "irbil",
-    "resolve",
-    "through"
-   ],
-   "headline": "Baghdad, Irbil agree to resolve disputes through consensus"
-  },
-  {
-   "at": "2026-12-14T00:51:58.265660+05:00",
-   "words": [
-    "achievements",
-    "atiqa",
-    "fia",
-    "greatest",
-    "historic",
-    "mir",
-    "one",
-    "rising",
-    "stars",
-    "title"
-   ],
-   "headline": "It’s one of my greatest achievements, Atiqa Mir on her historic FIA Rising Stars title"
-  },
-  {
-   "at": "2026-12-14T00:52:04.772922+05:00",
-   "words": [
-    "belgian",
-    "brussels",
-    "capital",
-    "demonstrators",
-    "march",
-    "police",
-    "violence"
-   ],
-   "headline": "Demonstrators march against police violence in Belgian capital Brussels"
-  },
-  {
    "at": "2026-12-14T01:13:11.341329+05:00",
    "words": [
     "coach",
@@ -15078,6 +15021,31 @@
     "violence"
    ],
    "headline": "Anti-government protests block roads in Jerusalem, Tel Aviv"
+  },
+  {
+   "at": "2026-12-18T00:51:47.304861+05:00",
+   "words": [
+    "another",
+    "catches",
+    "downed",
+    "downs",
+    "drone",
+    "fire",
+    "hits",
+    "hitting",
+    "hormuz",
+    "iran",
+    "like",
+    "look",
+    "mine",
+    "phase",
+    "sea",
+    "shafaq",
+    "ship",
+    "strait",
+    "vessel"
+   ],
+   "headline": "Iran: Another vessel hits sea mine in Hormuz strait"
   }
  ],
  "published": [
@@ -17461,6 +17429,10 @@
   {
    "at": "2026-12-18T00:37:55.498014+05:00",
    "page": "ai:20261218-0037-israeli-rioters-attack-palestinian-drivers"
+  },
+  {
+   "at": "2026-12-18T00:52:14.248913+05:00",
+   "page": "ai:20261218-0051-iran-declares-new-phase-in"
   }
  ],
  "drip_until": "2026-12-18T01:08:16.923332+05:00",
