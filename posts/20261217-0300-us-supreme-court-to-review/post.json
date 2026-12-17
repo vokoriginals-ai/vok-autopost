@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "83 million dollar",
   "caption": "The US Supreme Court has agreed to review an 83 million dollar defamation judgement won by writer E Jean Carroll against US President Donald Trump 🏛️\n\nAccording to the BBC, the court will consider a petition filed by the US justice department arguing that federal law protects employees like Trump from personal liability while on the job.\n\nCarroll won the judgement in 2024 after a jury found Trump defamed her in 2019 by denying her s*xual ab*se allegations, which she accused him of committing in a Manhattan department store in the 1990s.\n\nThe justice department claims Trump was a federal employee at the time and made the comments in that capacity, meaning the federal government should have been the defendant instead.\n\nA spokesperson for the justice department said they were pleased with the decision, while a spokesperson for Trump's legal team described the cases as hoaxes.\n\nDo you think the Supreme Court will overturn the verdict against Trump? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #SupremeCourt #DonaldTrump #USNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T03:01+05:00",
@@ -42,5 +42,21 @@
   ],
   "issue": 650,
   "decided_at": "2026-12-17T03:17+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188180070988633",
+      "post_id": "790959357430859_122188180094988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188180070988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/937627946_122188180076988633_4337641817446681420_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFDpcR6Xfm3pA8kRDhBCIAcTpJ0KlsC4GxOknQqWwLgbKPRu33RnbGH4IOqI1BXVS3zpjchz9-DZ9QIsJB5zFvk&_nc_ohc=h14GzcbsGugQ7kNvwEDa28m&_nc_oc=Adq_FwuheTRjoV-NbrVMKf5QCvSWXO0vfNgHe5t-uM_saSmzghiWkB7IoFRtfg6LRKE&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=4my_s8ohIOqnR1p0_yMB3Q&_nc_tpa=Q5bMBQK0JkWoCKMGwpVF5X3fhzKoEr3Nm1kLaUf2plOKC_ShxzWY1V84hcQ5QMOkKIGu9zKnpFkDHj_YnA&oh=00_AQVyF3M2vto4nYqhF2MLiaj-5EVvZTSl2WzaxjaGCEL-PA&oe=6B294B05"
+    },
+    "instagram": {
+      "media_id": "18024431798986744",
+      "permalink": "https://www.instagram.com/p/DhCVAlCkYsy/"
+    },
+    "story": {
+      "media_id": "17956284006083982"
+    }
+  },
+  "published_at": "2026-12-17T09:32+05:00"
 }
