@@ -2,138 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T19:51:33.413729+05:00",
-   "words": [
-    "aleppo",
-    "blast",
-    "force",
-    "forces",
-    "isis",
-    "islamic",
-    "killed",
-    "member",
-    "operation",
-    "security",
-    "special",
-    "state",
-    "suicide",
-    "syrian"
-   ],
-   "headline": "Syrian special forces member killed in ISIS suicide blast in Aleppo"
-  },
-  {
-   "at": "2026-12-13T19:52:03.305405+05:00",
-   "words": [
-    "call",
-    "continued",
-    "coordination",
-    "discuss",
-    "iran",
-    "issues",
-    "libya",
-    "political",
-    "regional"
-   ],
-   "headline": "Iran, Libya discuss regional issues, call for continued political coordination"
-  },
-  {
-   "at": "2026-12-13T19:52:04.258737+05:00",
-   "words": [
-    "adm",
-    "amir",
-    "brig",
-    "eisenkot",
-    "farhi",
-    "gen",
-    "military",
-    "names",
-    "rear",
-    "secretary"
-   ],
-   "headline": "Eisenkot names Brig.-Gen. Amir Farhi as military secretary"
-  },
-  {
-   "at": "2026-12-13T19:52:05.131986+05:00",
-   "words": [
-    "course",
-    "foreign",
-    "israel",
-    "policy",
-    "signals"
-   ],
-   "headline": "Israel signals a new course in foreign policy"
-  },
-  {
-   "at": "2026-12-13T19:52:06.059802+05:00",
-   "words": [
-    "braathen",
-    "completes",
-    "d'isere",
-    "double",
-    "pinheiro",
-    "slalom",
-    "val",
-    "victory",
-    "weekend"
-   ],
-   "headline": "Pinheiro Braathen completes Val d'Isere weekend double with slalom victory"
-  },
-  {
-   "at": "2026-12-13T19:52:27.470692+05:00",
-   "words": [
-    "arsonist",
-    "blogs",
-    "burns",
-    "checks",
-    "church",
-    "identity",
-    "west"
-   ],
-   "headline": "The Blogs: When a church burns, the West checks the arsonist’s identity"
-  },
-  {
-   "at": "2026-12-13T19:52:28.414186+05:00",
-   "words": [
-    "african",
-    "counterpart",
-    "foreign",
-    "iran's",
-    "libyan",
-    "meets",
-    "minister",
-    "tour",
-    "tripoli"
-   ],
-   "headline": "Iran's foreign minister meets Libyan counterpart in Tripoli amid African tour"
-  },
-  {
-   "at": "2026-12-13T19:52:29.101256+05:00",
-   "words": [
-    "full",
-    "morning",
-    "salma",
-    "shah",
-    "sunday"
-   ],
-   "headline": "In full: Sunday Morning With... Salma Shah"
-  },
-  {
-   "at": "2026-12-13T19:52:30.488937+05:00",
-   "words": [
-    "australia",
-    "combat",
-    "companies",
-    "g20",
-    "global",
-    "hacking",
-    "help",
-    "meet",
-    "urges",
-    "wave"
-   ],
-   "headline": "Ahead of G20 meet, Australia urges US AI companies to help combat global hacking wave"
-  },
-  {
    "at": "2026-12-13T20:14:26.502814+05:00",
    "words": [
     "harry",
@@ -18752,7 +18620,7 @@
    "page": "library:ai-trump-pointing-clock.png"
   }
  ],
- "drip_until": "2026-12-17T20:08:23.127159+05:00",
+ "drip_until": "2026-12-17T20:13:33.419500+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

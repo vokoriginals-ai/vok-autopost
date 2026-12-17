@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "hostile Senate questioning",
   "caption": "US Commerce Secretary Howard Lutnick is facing hostile questioning before the Senate Banking Committee in Washington. \n\nAccording to Al Jazeera, lawmakers are scrutinising the Department of Commerce for allegedly failing to stop advanced Nvidia artificial intelligence chips from being funnelled into China through third party countries.\n\nBipartisan members of Congress previously wrote to Lutnick claiming he and other officials resisted taking action despite reports that advanced chips were reaching Beijing.\n\nLutnick has defended his department by pointing the finger at the previous administration, arguing that Biden era rules left gaps that allowed Nvidia to continue doing business with China.\n\nHow should governments handle tech companies bypassing export controls?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Nvidia #USPolitics #TechNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T19:37+05:00",
@@ -36,5 +36,7 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
     "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss"
   ],
-  "issue": 679
+  "issue": 679,
+  "decided_at": "2026-12-17T19:53+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
