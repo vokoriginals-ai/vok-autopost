@@ -2,63 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T18:54:49.234745+05:00",
-   "words": [
-    "business",
-    "economy",
-    "reshaping",
-    "sudan",
-    "trade",
-    "war"
-   ],
-   "headline": "How war is reshaping business, trade and the economy in Sudan"
-  },
-  {
-   "at": "2026-12-13T18:54:50.316779+05:00",
-   "words": [
-    "colleagues",
-    "knesset",
-    "make",
-    "ministers",
-    "party",
-    "relinquish",
-    "seats",
-    "way"
-   ],
-   "headline": "3 more ministers relinquish Knesset seats to make way for party colleagues"
-  },
-  {
-   "at": "2026-12-13T18:54:51.666554+05:00",
-   "words": [
-    "crowd",
-    "injured",
-    "milwaukee",
-    "mosque",
-    "outside",
-    "strikes",
-    "three",
-    "vehicle"
-   ],
-   "headline": "Three injured as vehicle strikes crowd outside Milwaukee Mosque"
-  },
-  {
-   "at": "2026-12-13T18:55:17.882475+05:00",
-   "words": [
-    "ceremony",
-    "former",
-    "handover",
-    "hostile",
-    "miliband",
-    "must",
-    "never",
-    "palestinian",
-    "partner",
-    "state",
-    "there"
-   ],
-   "headline": "Former FM at handover ceremony: There must never be a Palestinian state, UK’s Miliband is hostile and not a partner"
-  },
-  {
    "at": "2026-12-13T19:08:36.519355+05:00",
    "words": [
     "advisable",
@@ -19001,7 +18944,7 @@
    "page": "ai:20261217-1852-israel-kills-six-armed-terrorists"
   }
  ],
- "drip_until": "2026-12-17T18:43:09.114805+05:00",
+ "drip_until": "2026-12-17T19:18:40.633996+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
