@@ -18311,6 +18311,49 @@
     "south"
    ],
    "headline": "South Korea imposes 10-year exam ban on AI-assisted cheating"
+  },
+  {
+   "at": "2026-12-17T12:43:13.740817+05:00",
+   "words": [
+    "iran",
+    "moot",
+    "peace",
+    "process",
+    "push",
+    "renew",
+    "revival"
+   ],
+   "headline": "R4+E4 moot to renew push for US-Iran peace process revival"
+  },
+  {
+   "at": "2026-12-17T12:43:15.772949+05:00",
+   "words": [
+    "asian",
+    "back",
+    "banks",
+    "central",
+    "loom",
+    "rally",
+    "roar",
+    "stocks",
+    "trades"
+   ],
+   "headline": "Asian stocks rally as AI trades roar back, central banks loom"
+  },
+  {
+   "at": "2026-12-17T12:43:17.642585+05:00",
+   "words": [
+    "criminals",
+    "faces",
+    "hotspot",
+    "london",
+    "police",
+    "scan",
+    "search",
+    "tourist",
+    "wanted"
+   ],
+   "headline": "London police to scan faces in tourist hotspot in search of wanted criminals"
   }
  ],
  "published": [
@@ -20590,6 +20633,10 @@
   {
    "at": "2026-12-17T12:43:05.715496+05:00",
    "page": "ai:20261217-1242-south-korea-imposes-10-year"
+  },
+  {
+   "at": "2026-12-17T12:43:59.240475+05:00",
+   "page": "ai:20261217-1243-london-police-to-scan-faces"
   }
  ],
  "drip_until": "2026-12-17T12:54:59.862110+05:00",
