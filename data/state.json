@@ -2,50 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T13:56:55.232639+05:00",
-   "words": [
-    "atiku's",
-    "attack",
-    "candidate",
-    "convoy",
-    "gunmen",
-    "kill",
-    "nigerian",
-    "opposition",
-    "presidential",
-    "supporters"
-   ],
-   "headline": "Gunmen attack Nigerian opposition presidential candidate Atiku's convoy, kill 2 supporters"
-  },
-  {
-   "at": "2026-12-13T13:56:56.242665+05:00",
-   "words": [
-    "act",
-    "bibi",
-    "eisenkot",
-    "fail",
-    "last",
-    "make",
-    "political",
-    "trying"
-   ],
-   "headline": "Bibi’s Last Political Act: Trying to Make Eisenkot Fail"
-  },
-  {
-   "at": "2026-12-13T13:56:57.565166+05:00",
-   "words": [
-    "capable",
-    "combat",
-    "duty",
-    "missile",
-    "nuclear",
-    "puts",
-    "russia",
-    "sarmat"
-   ],
-   "headline": "Russia puts nuclear-capable Sarmat missile on combat duty"
-  },
-  {
    "at": "2026-12-13T14:03:44.682004+05:00",
    "words": [
     "100",
@@ -20394,7 +20350,7 @@
    "page": "ai:20261217-1350-us-house-rejects-1-15"
   }
  ],
- "drip_until": "2026-12-17T14:15:44.837119+05:00",
+ "drip_until": "2026-12-17T14:20:53.927220+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
