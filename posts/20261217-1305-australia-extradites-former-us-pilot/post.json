@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "extradites former US pilot",
   "caption": "A former US Marine Corps pilot has been extradited from Australia to face allegations of training Chinese military pilots. ✈️\n\nAccording to Al Jazeera, Daniel Edmund Duggan was sent to the US after spending four years in custody in Australia while fighting the extradition.\n\nDuggan is accused of four offences, including breaking a US arms embargo and money laundering, according to reports.\n\nHis wife confirmed his departure, stating that he has a great legal team behind him as he prepares to face the charges.\n\nDuggan previously worked in China for a decade and is alleged to have provided training while working for a South African flight school between 2009 and 2012.\n\nShould military veterans face legal action for working with foreign militaries overseas? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Australia #USChina #MilitaryNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T13:07+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 663,
   "decided_at": "2026-12-17T13:22+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188208018988633",
+      "post_id": "790959357430859_122188208042988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188208018988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/938285592_122188208024988633_6758071786814973361_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFZltptby6-wmlGjjWFVBw5a7nZP17jwKNrudk_XuPAo52qC39ImzgRP2jjCFHVpXbqrCYC1D_0SEMbC0thi8Bi&_nc_ohc=loYRJux8sK8Q7kNvwF3CC1a&_nc_oc=Adq3UwuNyihl1yMlGQqpbuY07UKK5Vy1bhovcgbkXwJXpFN26Xpd5WyQAngMW7GWCbA&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=GEz3zEb_S65ZL_o0wB1r1w&_nc_tpa=Q5bMBQJUmYMOSOFth49_6OOb2d2lOQkNqawhwm8yXLZJ90Ww7sVZZQPvoDWxRkvpu8lBj3-y1AhYwxPcYQ&oh=00_AQUPSeKsqvUa-28KOwspBBpL9tix2uqTfPWS8tXyDqxn3w&oe=6B29686F"
+    },
+    "instagram": {
+      "media_id": "17999032515070014",
+      "permalink": "https://www.instagram.com/p/DhC4lWXHYul/"
+    },
+    "story": {
+      "media_id": "18340829926302384"
+    }
+  },
+  "published_at": "2026-12-17T14:43+05:00"
 }
