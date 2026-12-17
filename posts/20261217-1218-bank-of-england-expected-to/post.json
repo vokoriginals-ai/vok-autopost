@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "raise interest rates",
   "caption": "Households in the UK are bracing for another potential interest rate hike as the economic fallout from the Iran war continues.\n\nAccording to Reuters, the Bank of England is likely to raise borrowing costs this week for the second time in just over a month. Inflation is expected to climb from 3.6 percent to more than double the 2 percent target soon.\n\nGovernor Andrew Bailey previously noted that November's rate hike was unlikely to be the last without a resolution to the ongoing Iran conflict. Meanwhile, households are also preparing for a 26 percent increase in energy bills in January.\n\nEconomists and market investors remain divided on how many more rate increases will follow before borrowing costs eventually peak and begin to fall.\n\nHow are rising energy bills and living costs affecting your household budget right now? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #BankOfEngland #Inflation #UKEconomy",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T12:20+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 657,
   "decided_at": "2026-12-17T12:35+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188203644988633",
+      "post_id": "790959357430859_122188203674988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188203644988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/938899598_122188203650988633_5783538999816283694_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeESiEt5aDnajsVZNOMEHocIgOjzcAAf0jCA6PNwAB_SMMAvttiYF9MRJbOHSpknz5o8WsDTfXRWs7B47dxOeoPK&_nc_ohc=_pzZVUlMBGgQ7kNvwFuZBFe&_nc_oc=AdojLkTQloXsQyF7pkWy_qegaLFzo8XTUx6OBIXVqr3kmoPF9ATDXFZCKEdvQ-fXP4Q&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=6rIrWxonCfKSHYfqhwe8_w&_nc_tpa=Q5bMBQJEaVe7u3otiobwTIw_Gp1b5kfVb5fgeQD1Pu4XAWM_YE8AwFnP4jkSgACb7Z9zRMNfSbXK-O4s3Q&oh=00_AQUFLJFsxHLU6TzyWX-BkZ4uPd0ny5jD0f97U2BdwAzbbw&oe=6B298782"
+    },
+    "instagram": {
+      "media_id": "17980386741007357",
+      "permalink": "https://www.instagram.com/p/DhCxMYfHTTR/"
+    },
+    "story": {
+      "media_id": "18043558409851012"
+    }
+  },
+  "published_at": "2026-12-17T13:38+05:00"
 }
