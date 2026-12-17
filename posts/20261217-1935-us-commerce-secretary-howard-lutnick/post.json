@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "hostile Senate questioning",
   "caption": "US Commerce Secretary Howard Lutnick is facing hostile questioning before the Senate Banking Committee in Washington. \n\nAccording to Al Jazeera, lawmakers are scrutinising the Department of Commerce for allegedly failing to stop advanced Nvidia artificial intelligence chips from being funnelled into China through third party countries.\n\nBipartisan members of Congress previously wrote to Lutnick claiming he and other officials resisted taking action despite reports that advanced chips were reaching Beijing.\n\nLutnick has defended his department by pointing the finger at the previous administration, arguing that Biden era rules left gaps that allowed Nvidia to continue doing business with China.\n\nHow should governments handle tech companies bypassing export controls?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Nvidia #USPolitics #TechNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T19:37+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 679,
   "decided_at": "2026-12-17T19:53+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188279064988633",
+      "post_id": "790959357430859_122188279088988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188279064988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937799127_122188279070988633_3842585572998016599_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFtIJdc4lZfq8GzVvuhUQ20nLfsI06iViect-wjTqJWJ99rm3KHCbvxgTY6o7_qR1CgcqoZZqWrbDuGR1F8dR9K&_nc_ohc=ENDWiNcG5fAQ7kNvwF1532T&_nc_oc=Adqu5NEkjYDpYecs36t1BdJwEKgYAANyV18Vvsy5QtcOyjEgPnWpk9FS5fRioVH15Dc&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=RcAJbe14DDQkzfinC4wtew&_nc_tpa=Q5bMBQL3GFTSd0HMXZChKLo2iu6fMvwlHc7zRlXEdlC1mEsbmHfdnYheBycr2KaBbBY_ujJvKO9aS3kASw&oh=00_AQU6Hnt5Vl1CLdZKC_0HO9UX6D1qN6otBxMij4g5kt8G9w&oe=6B2A23F6"
+    },
+    "instagram": {
+      "media_id": "17903397345398377",
+      "permalink": "https://www.instagram.com/p/DhETejRj4vO/"
+    },
+    "story": {
+      "media_id": "17910887301599845"
+    }
+  },
+  "published_at": "2026-12-18T03:57+05:00"
 }
