@@ -2,136 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T05:00:34.255192+05:00",
-   "words": [
-    "arrested",
-    "aviv",
-    "clear",
-    "highway",
-    "injured",
-    "officers",
-    "police",
-    "protesters",
-    "right",
-    "tel",
-    "wing",
-    "work"
-   ],
-   "headline": "24 arrested as police work to clear right-wing protesters on Tel Aviv highway; 5 officers injured"
-  },
-  {
-   "at": "2026-12-13T05:00:35.933624+05:00",
-   "words": [
-    "500",
-    "applications",
-    "battle",
-    "china",
-    "find",
-    "job",
-    "luck",
-    "student's",
-    "top"
-   ],
-   "headline": "500 applications and no luck: A top student's battle to find a job in China"
-  },
-  {
-   "at": "2026-12-13T05:00:37.368652+05:00",
-   "words": [
-    "aid",
-    "displaced",
-    "flooding",
-    "gaza",
-    "israeli",
-    "palestinians",
-    "restrictions",
-    "threatens",
-    "warns"
-   ],
-   "headline": "UN warns Gaza flooding threatens displaced Palestinians amid Israeli aid restrictions"
-  },
-  {
-   "at": "2026-12-13T05:00:42.434887+05:00",
-   "words": [
-    "battle",
-    "capital",
-    "city",
-    "evacuated",
-    "forces",
-    "gangs",
-    "haiti's",
-    "international",
-    "local",
-    "thousands"
-   ],
-   "headline": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs"
-  },
-  {
-   "at": "2026-12-13T05:00:44.823458+05:00",
-   "words": [
-    "despite",
-    "end",
-    "informal",
-    "mining",
-    "peruvian",
-    "protests",
-    "scheme",
-    "senate",
-    "votes"
-   ],
-   "headline": "Peruvian Senate votes to end informal mining scheme despite protests"
-  },
-  {
-   "at": "2026-12-13T05:00:45.552536+05:00",
-   "words": [
-    "board",
-    "ceo",
-    "considers",
-    "laguarta",
-    "pepsico",
-    "replacements",
-    "wsj"
-   ],
-   "headline": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports"
-  },
-  {
-   "at": "2026-12-13T05:00:46.431857+05:00",
-   "words": [
-    "forming",
-    "impact",
-    "peak",
-    "storms",
-    "warming",
-    "waters"
-   ],
-   "headline": "Waters are warming, storms are forming: Where El Niño’s peak will have the most impact"
-  },
-  {
-   "at": "2026-12-13T05:00:47.627326+05:00",
-   "words": [
-    "air",
-    "battle",
-    "defense",
-    "game",
-    "inside",
-    "inspired",
-    "kyiv's",
-    "russia"
-   ],
-   "headline": "Inside the game inspired by Kyiv's air-defense battle with Russia"
-  },
-  {
-   "at": "2026-12-13T05:00:48.444506+05:00",
-   "words": [
-    "apocalypse",
-    "astra",
-    "klein",
-    "naomi",
-    "politics",
-    "taylor"
-   ],
-   "headline": "Naomi Klein and Astra Taylor on the politics of the apocalypse"
-  },
-  {
    "at": "2026-12-13T05:21:44.092383+05:00",
    "words": [
     "aims",
@@ -21478,7 +21348,7 @@
    "page": "ai:20261217-0450-us-senate-republican-leader-sees"
   }
  ],
- "drip_until": "2026-12-17T05:16:09.990058+05:00",
+ "drip_until": "2026-12-17T05:21:21.928605+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
