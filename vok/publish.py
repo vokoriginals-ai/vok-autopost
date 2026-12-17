@@ -115,6 +115,16 @@ def publish(image_path: str, caption: str, targets=("facebook", "instagram"),
         if on_step:
             on_step(result)
 
+    # Threads copy (17 Dec): only when a Threads token is set. Best effort, never fails the post.
+    if os.environ.get("THREADS_TOKEN") and "instagram" in result and "threads" not in result:
+        try:
+            result["threads"] = post_threads(image_url, caption)
+            if on_step:
+                on_step(result)
+        except Exception as e:
+            print(f"threads failed (post itself is fine): {str(e)[:200]}")
+            result["threads"] = {"error": str(e)[:200]}
+
     # Instagram Story copy of the post: extra reach. Best effort, never fails the post.
     if "instagram" in result and "story" not in result and os.environ.get("VOK_STORIES", "1") != "0":
         try:
@@ -125,6 +135,41 @@ def publish(image_path: str, caption: str, targets=("facebook", "instagram"),
             print(f"story failed (post itself is fine): {str(e)[:200]}")
             result["story"] = {"error": str(e)[:200]}
     return result
+
+
+THREADS = "https://graph.threads.net/v1.0"
+
+
+def threads_text(caption: str) -> str:
+    """Threads allows 500 characters: headline paragraph(s) + at most 2 hashtags."""
+    import re
+    body = re.sub(r"\n?#\S+", "", caption).strip()
+    tags = re.findall(r"#\w+", caption)[:2]
+    tail = ("\n\n" + " ".join(tags)) if tags else ""
+    room = 500 - len(tail)
+    if len(body) > room:
+        cut = body[:room - 1]
+        body = cut[:max(cut.rfind(". "), cut.rfind("\n"), 200) + 1].rstrip() or cut
+    return body + tail
+
+
+def post_threads(image_url: str, caption: str) -> dict:
+    tok = os.environ["THREADS_TOKEN"]
+    cid = _call(net.post_form, f"{THREADS}/me/threads",
+                {"media_type": "IMAGE", "image_url": image_url, "text": threads_text(caption),
+                 "access_token": tok})["id"]
+    for _ in range(20):
+        st = _call(net.get_json, f"{THREADS}/{cid}", {"fields": "status,error_message", "access_token": tok})
+        if st.get("status") == "FINISHED":
+            break
+        if st.get("status") == "ERROR":
+            raise RuntimeError(f"threads container error: {st.get('error_message')}")
+        time.sleep(3)
+    mid = _call(net.post_form, f"{THREADS}/me/threads_publish",
+                {"creation_id": cid, "access_token": tok})["id"]
+    link = _call(net.get_json, f"{THREADS}/{mid}", {"fields": "permalink", "access_token": tok}).get("permalink")
+    print(f"posted on Threads: {link}")
+    return {"media_id": mid, "permalink": link}
 
 
 def make_story_image(image_path: str) -> str:
