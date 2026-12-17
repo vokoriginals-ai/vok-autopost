@@ -2,45 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T05:45:06.989219+05:00",
-   "words": [
-    "beat",
-    "crosby",
-    "lightning",
-    "penguins",
-    "regulation",
-    "scores",
-    "shootout"
-   ],
-   "headline": "Penguins beat the Lightning 2-1 as Crosby scores in regulation and the shootout"
-  },
-  {
-   "at": "2026-12-13T05:45:07.791941+05:00",
-   "words": [
-    "game",
-    "iran",
-    "israel",
-    "long",
-    "route",
-    "trump"
-   ],
-   "headline": "The Trump Route: Israel’s Long Game Against Iran"
-  },
-  {
-   "at": "2026-12-13T05:45:08.780374+05:00",
-   "words": [
-    "andrej",
-    "game",
-    "illinois",
-    "penn",
-    "sitting",
-    "star",
-    "state",
-    "stojakovic"
-   ],
-   "headline": "Illinois star Andrej Stojakovic sitting out game vs. Penn State"
-  },
-  {
    "at": "2026-12-13T06:05:04.811608+05:00",
    "words": [
     "amnesty",
@@ -21425,7 +21386,7 @@
    "page": "ai:20261217-0450-us-senate-republican-leader-sees"
   }
  ],
- "drip_until": "2026-12-17T05:59:50.673777+05:00",
+ "drip_until": "2026-12-17T06:04:57.606307+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
