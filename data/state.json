@@ -2,101 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T12:30:13.201640+05:00",
-   "words": [
-    "barrack",
-    "developments",
-    "discuss",
-    "envoy",
-    "iraqi",
-    "regional",
-    "special",
-    "tom"
-   ],
-   "headline": "Iraqi PM and US special envoy Tom Barrack discuss regional developments"
-  },
-  {
-   "at": "2026-12-13T12:30:14.034102+05:00",
-   "words": [
-    "america's",
-    "democracy",
-    "gilded",
-    "oligarchic",
-    "paying",
-    "politics",
-    "price",
-    "republic"
-   ],
-   "headline": "The gilded republic: America's democracy is paying the price of oligarchic politics"
-  },
-  {
-   "at": "2026-12-13T12:30:14.818288+05:00",
-   "words": [
-    "absence",
-    "allies",
-    "amal",
-    "hezbollah",
-    "offset",
-    "old",
-    "protests",
-    "turns"
-   ],
-   "headline": "Hezbollah turns to old allies to offset Amal’s absence from protests"
-  },
-  {
-   "at": "2026-12-13T12:30:15.816344+05:00",
-   "words": [
-    "asset",
-    "diplomatic",
-    "emerges",
-    "key",
-    "prince",
-    "william"
-   ],
-   "headline": "Prince William emerges as key diplomatic asset for UK"
-  },
-  {
-   "at": "2026-12-13T12:30:16.903801+05:00",
-   "words": [
-    "festival",
-    "fun",
-    "inside",
-    "liwa",
-    "love",
-    "village"
-   ],
-   "headline": "“I love Liwa. It’s so fun”: Inside Liwa Village at Liwa Festival"
-  },
-  {
-   "at": "2026-12-13T12:30:18.190830+05:00",
-   "words": [
-    "biggest",
-    "cost",
-    "crime",
-    "israelis",
-    "living",
-    "security",
-    "survey",
-    "worry"
-   ],
-   "headline": "Cost of living is Israelis' biggest worry, ahead of security and crime: Survey"
-  },
-  {
-   "at": "2026-12-13T12:30:52.221346+05:00",
-   "words": [
-    "atmosphere",
-    "condemns",
-    "dangerous",
-    "israel",
-    "joint",
-    "list",
-    "protests",
-    "racist",
-    "slogans"
-   ],
-   "headline": "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests"
-  },
-  {
    "at": "2026-12-13T12:52:48.855923+05:00",
    "words": [
     "airstrikes",
@@ -18420,7 +18325,8 @@
   "2026-12-17T10:13+05:00",
   "2026-12-17T10:55+05:00",
   "2026-12-17T11:33+05:00",
-  "2026-12-17T12:01+05:00"
+  "2026-12-17T12:01+05:00",
+  "2026-12-17T12:35+05:00"
  ],
  "photos": [
   {
@@ -20604,7 +20510,7 @@
    "page": "ai:20261217-1223-us-supreme-court-will-hear"
   }
  ],
- "drip_until": "2026-12-17T12:49:50.716147+05:00",
+ "drip_until": "2026-12-17T12:54:59.862110+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

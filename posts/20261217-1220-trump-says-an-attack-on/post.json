@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "Israel choice",
   "caption": "US President Donald Trump stated that any military action against Iran will be up to Israel to decide. 🇺🇸\n\nAccording to Reuters, Trump remarked that Iran is in a very weakened condition with a collapsed economy, a depleted military, and few missiles remaining. Meanwhile, former Israeli Defense Minister Israel Katz claimed that current Prime Minister Gadi Eisenkot rushed to form a government to prevent a joint strike on Iran.\n\nIn related developments, the IRGC claimed five tankers hit naval mines in the Strait of Hormuz, though US CENTCOM strongly denied the report and stated all primary transit routes remain clear.\n\nDo you think a military strike on Iran will happen soon? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Israel #Iran #DonaldTrump",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-17T12:23+05:00",
@@ -34,5 +34,23 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmRtVlZ1cGVoVUdpS3J3MVduRlNYMk9XazdtN2RGUGhDMk1CbVNua0NRT2JFV3p0Yy1JSzA4TlU2VDV5RTJxaEppclRkTm5ndWoxQ0hEdlc5WlQ2Yy1kd0VtSkplYU1FZF9QQU9oTnpuVnlIMU1uMFRPMVpLeEE0S25pRVFlcVBqUEthZ2dVWVJoS0pzbE1fTE5nSHpxNnM?oc=5",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaHJwc2ljUFp2alFpN0lheXJYY1Rvcjh4UmcwNkwxMkpOWXFqNy1JQmJkOHNEZ1RjMXJhTWluZnF0Y3F1QWc5WHNUWlBYbFc5Q1lrSE9LLXg5UFRfeDR2QkxqU2JtMXZrMjhqX09iSHJ0cmVyWTdva0VyblE4bWJPSFFNOTV2b2s1dUI4Yks1SW5tYkhpRGg4bW40RE9IYzBjUlE3clJXRWxBQkxEU1Fxbm1XWHRfNUdsb290WVUtZWFNY1R6Y3dVem5LZmpIdndL?oc=5"
   ],
-  "issue": 658
+  "issue": 658,
+  "decided_at": "2026-12-17T12:35+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188198034988633",
+      "post_id": "790959357430859_122188198058988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188198034988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-6/938739057_122188198040988633_7423255635010787120_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFxHLGhRFIv54VjPmLjtOc4IZosk4TbA9MhmiyThNsD06nllNL7jrp3pNaqfOPb0x60E42PoAwCKTd7BnV4eoPW&_nc_ohc=oUZN2nEJ3EoQ7kNvwHj_l6a&_nc_oc=Adp7JftWbBZRJHQj7B4LHLPHPmNTqtc7hl8MuZrSyzBblEfGQefd0sG7_VA2yo9tg1k&_nc_zt=23&_nc_ht=scontent-sjc3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=4q6IxGR3T2Xo-EroHs5Fkw&_nc_tpa=Q5bMBQIc3ylzaOWifO3O5pIMLTSlFS70ad9w-xz2Op0x97nlhQSFH7Uzti2wyBZnlQWvz2whVvlfdpg0HQ&oh=00_AQWqg-IW7jr0Voi-_ucuL6Juj2E3adNucEel2eDEPzC0WA&oe=6B296B25"
+    },
+    "instagram": {
+      "media_id": "17999029122026972",
+      "permalink": "https://www.instagram.com/p/DhCp5gWncAP/"
+    },
+    "story": {
+      "media_id": "18133900216845925"
+    }
+  },
+  "published_at": "2026-12-17T12:35+05:00"
 }
