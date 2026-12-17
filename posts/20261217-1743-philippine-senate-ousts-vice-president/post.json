@@ -1,0 +1,51 @@
+{
+  "headline": "Philippine Senate ousts Vice President Sara Duterte and bans her from holding public office",
+  "label": "NEWS",
+  "highlight": "ousts Vice President Sara Duterte",
+  "caption": "The Philippine Senate has voted to convict Vice President Sara Duterte of unexplained wealth in a historic impeachment trial 🇵🇭\n\nAccording to BBC reports, 15 of the 20 senators present voted to find the 48 year old guilty of failing to fully declare her wealth over four years. The ruling makes her the first vice president in the country to be ousted after a conviction.\n\nThe conviction completely blocks her from running for president in 2028, where she was widely seen as the frontrunner. President Ferdinand Marcos stated that the conclusion of the trial removes a major distraction for the government.\n\nWhat does this mean for the future of Philippine politics?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-17T17:46+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261217-1743-philippine-senate-ousts-vice-president",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Sara Duterte",
+    "event": [
+      "Philippine Senate Manila",
+      "Sara Duterte press conference"
+    ],
+    "ideas": [
+      "parliament building exterior Manila",
+      "government press conference microphones",
+      "senate chamber seats and desks"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Al Jazeera",
+    "Anadolu",
+    "BBC",
+    "Gulf News",
+    "NPR",
+    "Reuters",
+    "TRT World",
+    "The National"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+    "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdENVbzZiNG9TV3pWaHRMMG1KU3hJeHVWZDRiOG85OEtDZ0dDdGFtUy0yNmQxSGlpQUxfNTJ1MmNudzljNmpsTHBfQ250Q0pnclhTRTMtcGNRbnNQYjVOWjh0QXh3ZGlEM21yVE9td18ta0hvM3kzYnc4UTNIbF9NdVd0emJMLTA3SmZCLUpkR1ZFSzE4RGFjZ3hZUHdjME90SFAxQjZTNXFjM1VTcGRCcWkzNlc2amlURFZIZnJ4NnhaOWhuZUZwRDNR0gHcAUFVX3lxTE1uQU05dElVRmlfeHF2Y0NQbWdmUElkZ0hOdHJJUGwtdFlGLTlrUEE4MnBqZ0xaOHhSTXFkMTNENDFjUlpweEdOVl9fYmZBTFlHR2tUTHFFTkRSY2dBV3ExMnVpQnRDOWsyZWZ5R0pzdGpRbkVrWVpsWG1HVzNMTkcxY2tsc3BWMkhpb3A1ekV6NGdJZko3RktzUldOODQxLVhQUTkwODlMS0NaZXNFRmNHbS03QVEySXNxMGg5UHdmNjBZelhIQUFzU2tRa1hoSnA0T2hTeEFyMkc0MEY?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BV2RNQzg4bnpENUZORTVYYWJTM3hmeWNSaUxuR3ZObXRDalZKN2dIMGFpV21tM0NLZ1IzbmVmVXJCOERrUGdlajR5cHNWcnFoalhSeDVZTlo?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlp1MWdycWlkSVdBMW81YjVCUFVadFVPOFN4a0lSa0tpVGhna09xMzZIU3ZRLXRjbVBpNzBHc3QtSzB1RUxmQmN2aG9sTXo2Yl9FLXVBclJSWUVHblZSZF9qZDZFcy1ITy0wNlVnNGxJbVZ3cklZNmZUelR0enlOdTA2S2Nycnc1X1REOEFiMFl1Nl9GbGFhX1JZU1gyQmp0Vk5ZZTRxNTIyRXJMemVzQWgyZHNyZTVmbFBfZXR2clgyNzdpMWRETWRiQWNMUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUTdEdEI0WmpsSlRxMjNYRXZHYm1QSnhhbG1Qb2VaanZHa1FmaWJiUDAxRFdsM1RpNHRNRzIzby1NMFJRekVqanVlUkE0aHhoaHIwclFyZEMtRUFraklPdWtZMW1MS2ttR0lmWXBLVXRhbnVCUnVwQ00zZ3NzVzU5c2kwaU1Db1MwbExucGM5ZkpmaEt4RW9HWXNn?oc=5",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss"
+  ],
+  "issue": 671
+}
