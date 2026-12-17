@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "no path",
   "caption": "Lawmakers have failed to reach an agreement on funding restrictions for the ongoing Iran war.\n\nAccording to US Senate Majority Leader John Thune, lawmakers currently do not have a path forward on the issue following comments made on Wednesday.\n\nA recent Reuters poll revealed that 71 percent of Americans want the incoming Congress to end the war.\n\nMeanwhile, incoming Senate Intelligence Committee chair Mark Warner announced plans to investigate the foreign business deals of President Donald Trump's Iran negotiators.\n\nWhat do you think will happen next in Washington? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #USPolitics #IranWar #MiddleEastNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T04:50+05:00",
@@ -42,5 +42,21 @@
   ],
   "issue": 653,
   "decided_at": "2026-12-17T05:06+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188189316988633",
+      "post_id": "790959357430859_122188189340988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188189316988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/935128543_122188189322988633_8120588866602916581_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeERtei3NMtMbd_Kv73t4tDUFE86O5DC1roUTzo7kMLWupGkopUTOX95FvPR6cE_v1ndyuEqYDsJNMJQYJ-LqIfw&_nc_ohc=VnsW4PbhzZ8Q7kNvwGHzVDh&_nc_oc=Adr9YDgqkBCtxZc8x082NTVJyHMXQFDpOWQA8LVUpn6q-Ugr19kk5iAANb3qt2uJh2o&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8KhTWMOZyllxS2TGVCteiQ&_nc_tpa=Q5bMBQIcE8X_ojiMt8pOGhWZFAxhg1z2CpROOr5lZ86sw8Gg5jM1-kSEoyL_0FoB7AUnCgiEL07-OfeamQ&oh=00_AQVqjsmfa0Vy-vB0VXE94YeQKODzVT4Saq5fTsRmScWM-A&oe=6B294839"
+    },
+    "instagram": {
+      "media_id": "18103533464101026",
+      "permalink": "https://www.instagram.com/p/DhCehraFFjz/"
+    },
+    "story": {
+      "media_id": "18178710184458782"
+    }
+  },
+  "published_at": "2026-12-17T10:55+05:00"
 }
