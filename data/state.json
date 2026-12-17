@@ -2,115 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T01:36:04.566777+05:00",
-   "words": [
-    "balance",
-    "cap",
-    "congress",
-    "final",
-    "following",
-    "house",
-    "last",
-    "louisiana",
-    "midterm",
-    "midterms",
-    "republicans",
-    "results",
-    "runoffs",
-    "seats",
-    "settle",
-    "two",
-    "win"
-   ],
-   "headline": "Republicans win final two seats in US Congress"
-  },
-  {
-   "at": "2026-12-14T01:37:04.962337+05:00",
-   "words": [
-    "attack",
-    "condemn",
-    "countries",
-    "eight",
-    "gaza",
-    "israeli"
-   ],
-   "headline": "Eight countries condemn latest Israeli attack on Gaza"
-  },
-  {
-   "at": "2026-12-14T01:37:07.318631+05:00",
-   "words": [
-    "bill",
-    "chief",
-    "conscription",
-    "draft",
-    "idf",
-    "liberman",
-    "meeting",
-    "plan",
-    "sets",
-    "within"
-   ],
-   "headline": "Meeting IDF chief, Liberman sets plan to draft conscription bill within 60 days"
-  },
-  {
-   "at": "2026-12-14T01:37:08.310281+05:00",
-   "words": [
-    "donation",
-    "ensure",
-    "fundraising",
-    "intended",
-    "laws",
-    "proceeds",
-    "uae",
-    "used"
-   ],
-   "headline": "UAE updates donation laws to ensure fundraising proceeds are used as intended"
-  },
-  {
-   "at": "2026-12-14T01:37:09.128904+05:00",
-   "words": [
-    "belmont",
-    "charleston",
-    "colorado",
-    "following",
-    "haynes",
-    "hosts",
-    "northern",
-    "outing",
-    "point",
-    "stanford",
-    "townsend",
-    "visits"
-   ],
-   "headline": "Charleston (SC) visits Belmont following Haynes’ 21-point outing"
-  },
-  {
-   "at": "2026-12-14T01:37:10.389585+05:00",
-   "words": [
-    "faces",
-    "game",
-    "illinois",
-    "iowa",
-    "road",
-    "skid",
-    "western"
-   ],
-   "headline": "Western Illinois faces Iowa on 3-game road skid"
-  },
-  {
-   "at": "2026-12-14T01:37:12.761250+05:00",
-   "words": [
-    "columbus",
-    "cuylle",
-    "following",
-    "game",
-    "goal",
-    "hosts",
-    "york"
-   ],
-   "headline": "New York hosts Columbus following Cuylle’s 2-goal game"
-  },
-  {
    "at": "2026-12-14T01:57:58.783976+05:00",
    "words": [
     "anti",
@@ -17377,7 +17268,7 @@
    "page": "ai:20261218-0051-iran-declares-new-phase-in"
   }
  ],
- "drip_until": "2026-12-18T01:53:55.111645+05:00",
+ "drip_until": "2026-12-18T01:59:04.601522+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
