@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "sixth consecutive record",
   "caption": "The ongoing war has driven gas prices up and forced countries to rely more heavily on coal 🌍\n\nAccording to the International Energy Agency, global coal consumption is expected to reach 8.9 billion tonnes in 2026. Officials stated that global coal demand would have decreased slightly this year without the conflict in the Middle East.\n\nCountries like Germany, Japan and South Korea turned to coal to avoid expensive liquefied natural gas imports. India also saw a 7 percent rise in demand due to a weak monsoon and increased need for air conditioning, while China will account for 55 percent of global consumption.\n\nHow should countries balance energy security during global conflicts? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #EnergyCrisis #GlobalEconomy #USIranWar",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T16:20+05:00",
@@ -48,5 +48,21 @@
   ],
   "issue": 669,
   "decided_at": "2026-12-17T16:40+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188247144988633",
+      "post_id": "790959357430859_122188247168988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188247144988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/938102134_122188247150988633_3348086381377434696_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEnd4tdn4TcETtO6Y0-D8w_n4js2uenbH6fiOza56dsfjeLulXcy8cMXkN_SZVBXTDDowHVjeqSWjtDDYENUWSA&_nc_ohc=cvgdymhsRE0Q7kNvwE21ICG&_nc_oc=AdrLwjYR-4iinjozWZ8Pz9QOB9wbhNCMMwMwIhDbt2r2Jf9_1jLB822n2qKbMnE1RYQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Fdj9NBLWk8Y2ivMjId4pLQ&_nc_tpa=Q5bMBQIbGfnqQBEr50g6MuZuX5kcjFgaswCf9-nqOgBJpFyoLOSwvOrNFZbxN9V55I1fOF5cYIkTq1BwEw&oh=00_AQU4VEuDh2QLaSUY44BpHv7Cy1vtPmsDPk33c610wjWXyw&oe=6B29C274"
+    },
+    "instagram": {
+      "media_id": "18066462281575922",
+      "permalink": "https://www.instagram.com/p/DhDhf6_jgCk/"
+    },
+    "story": {
+      "media_id": "17895907611456790"
+    }
+  },
+  "published_at": "2026-12-17T20:41+05:00"
 }
