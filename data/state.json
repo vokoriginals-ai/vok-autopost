@@ -2,129 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T16:16:06.240186+05:00",
-   "words": [
-    "florida",
-    "g20",
-    "goes",
-    "search",
-    "trump",
-    "weakened",
-    "win"
-   ],
-   "headline": "Weakened Trump goes to G20 in Florida in search of win"
-  },
-  {
-   "at": "2026-12-13T16:16:07.491492+05:00",
-   "words": [
-    "expect",
-    "explainer",
-    "g20",
-    "summit",
-    "week's"
-   ],
-   "headline": "Explainer: What to expect from this week's G20 summit"
-  },
-  {
-   "at": "2026-12-13T16:16:08.694071+05:00",
-   "words": [
-    "do's",
-    "don'ts",
-    "eating",
-    "fruits",
-    "nipah",
-    "outbreak",
-    "safe",
-    "stay",
-    "virus"
-   ],
-   "headline": "Nipah virus outbreak: Do's and don'ts of eating fruits to stay safe"
-  },
-  {
-   "at": "2026-12-13T16:16:09.451588+05:00",
-   "words": [
-    "animals",
-    "awards",
-    "comedy",
-    "made",
-    "photography",
-    "rofl",
-    "wildlife"
-   ],
-   "headline": "Comedy Wildlife Photography Awards: The 14 animals that made us ROFL!"
-  },
-  {
-   "at": "2026-12-13T16:16:10.578503+05:00",
-   "words": [
-    "backs",
-    "candidacy",
-    "french",
-    "green",
-    "hard",
-    "left",
-    "melenchon's",
-    "party",
-    "presidential"
-   ],
-   "headline": "French Green party backs hard-left Melenchon's presidential candidacy"
-  },
-  {
-   "at": "2026-12-13T16:16:12.639785+05:00",
-   "words": [
-    "chinese",
-    "demand",
-    "gulf",
-    "means",
-    "oil",
-    "others",
-    "peaked",
-    "refiner"
-   ],
-   "headline": "Chinese refiner says oil demand has peaked: What it means for Gulf, others"
-  },
-  {
-   "at": "2026-12-13T16:16:48.094337+05:00",
-   "words": [
-    "blast",
-    "cause",
-    "remains",
-    "rises",
-    "serbia",
-    "site",
-    "smoke",
-    "unclear"
-   ],
-   "headline": "Smoke rises from site of Serbia blast as cause remains unclear"
-  },
-  {
-   "at": "2026-12-13T16:16:50.505839+05:00",
-   "words": [
-    "cuba",
-    "declares",
-    "defense",
-    "intervention",
-    "military",
-    "national",
-    "possible",
-    "priority",
-    "top"
-   ],
-   "headline": "Cuba declares national defense top priority amid reports of US military intervention"
-  },
-  {
-   "at": "2026-12-13T16:17:35.650932+05:00",
-   "words": [
-    "attack",
-    "funeral",
-    "missed",
-    "mother's",
-    "quizzed",
-    "reform",
-    "vote"
-   ],
-   "headline": "Reform quizzed over attack on MP who missed vote for mother's funeral"
-  },
-  {
    "at": "2026-12-13T16:38:31.745713+05:00",
    "words": [
     "battles",
@@ -17358,6 +17235,51 @@
     "workers"
    ],
    "headline": "India coal mine blast toll rises to 33, dozens trapped"
+  },
+  {
+   "at": "2026-12-17T16:19:36.664452+05:00",
+   "words": [
+    "2026",
+    "alaska",
+    "blog",
+    "budget",
+    "coal",
+    "consecutive",
+    "consumption",
+    "crisis",
+    "defined",
+    "dollar",
+    "drives",
+    "driving",
+    "due",
+    "east",
+    "ender",
+    "enormous",
+    "global",
+    "high",
+    "iea",
+    "iran",
+    "markets",
+    "mecca",
+    "middle",
+    "offs",
+    "pact",
+    "petroleum",
+    "prices",
+    "projects",
+    "pushed",
+    "realignment",
+    "record",
+    "sell",
+    "sixth",
+    "strategic",
+    "surplus",
+    "trading",
+    "trillion",
+    "use",
+    "war"
+   ],
+   "headline": "US-Iran war drives global coal consumption to sixth consecutive record"
   }
  ],
  "published": [
@@ -19677,6 +19599,10 @@
   {
    "at": "2026-12-17T15:58:10.180255+05:00",
    "page": "ai:20261217-1557-death-toll-rises-to-33"
+  },
+  {
+   "at": "2026-12-17T16:20:04.407774+05:00",
+   "page": "ai:20261217-1619-us-war-on-iran-pushes"
   }
  ],
  "drip_until": "2026-12-17T16:34:17.647553+05:00",
