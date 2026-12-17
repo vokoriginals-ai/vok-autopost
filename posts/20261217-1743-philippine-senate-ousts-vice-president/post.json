@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "ousts Vice President Sara Duterte",
   "caption": "The Philippine Senate has voted to convict Vice President Sara Duterte of unexplained wealth in a historic impeachment trial 🇵🇭\n\nAccording to BBC reports, 15 of the 20 senators present voted to find the 48 year old guilty of failing to fully declare her wealth over four years. The ruling makes her the first vice president in the country to be ousted after a conviction.\n\nThe conviction completely blocks her from running for president in 2028, where she was widely seen as the frontrunner. President Ferdinand Marcos stated that the conclusion of the trial removes a major distraction for the government.\n\nWhat does this mean for the future of Philippine politics?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-17T17:46+05:00",
@@ -47,5 +47,7 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss"
   ],
-  "issue": 671
+  "issue": 671,
+  "decided_at": "2026-12-17T18:02+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
