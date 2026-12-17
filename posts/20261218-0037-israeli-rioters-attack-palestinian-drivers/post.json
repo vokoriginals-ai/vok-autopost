@@ -1,0 +1,45 @@
+{
+  "headline": "Israeli rioters attack Palestinian drivers and police in Jerusalem amid rising protests",
+  "label": "NEWS",
+  "highlight": "attack Palestinian drivers",
+  "caption": "Protesters targeted Palestinian drivers and police officers in Jerusalem during violent demonstrations.\n\nAccording to Middle East Eye, around 300 people gathered on a main road, attacking vehicles and chanting racist ab*se against Palestinians. A bus driver, a female motorist, and motorcyclists were among those targeted during the unrest.\n\nIsraeli police stated they arrested four people suspected of taking part in the riots and formed a special investigative team. Prime Minister Gadi Eisenkot condemned the racist attacks, stating they have no place in Israeli society.\n\nWhat measures can stop this rising violence? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Israel #Jerusalem #MiddleEast",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-18T00:37+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261218-0037-israeli-rioters-attack-palestinian-drivers",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Gadi Eisenkot",
+    "event": [
+      "Jerusalem street protest",
+      "Israeli police"
+    ],
+    "ideas": [
+      "city street police cars at night",
+      "protest crowd behind metal barriers",
+      "police officers standing on a city road"
+    ]
+  },
+  "sources_named": [
+    "Al Arabiya",
+    "Haaretz",
+    "The Jerusalem Post",
+    "Times of Israel",
+    "i24NEWS"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tQmttemdOd1JIYzI5S1AyZHI1RWtNUVo1WFBHYnhTdlJTSFlWSE9HRk9UTWsyWEtNZl9IVkt1N0laclFSa3NXLVR3WnExbGxjZFFBTXAyMURLOUx1?oc=5",
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeUptc25aYkp1aGNsd252QTQzRldhNVVFMnFyOGdGazdpLVhFVlQ1dnV0N0kzcy1odlZBR2VmQ0hwRTRVNG9yZGFpWUN4MGVWU1NXVkI1UUROa2I1ZDUtTTNtLVJ6NUs5ZGFtekFqcWFjeVhEd19YODJxWjRwOU41UG1QN3phQTU3QWc0SkphVkQyYkVuREd2Wk1nd2Y2ajltc3dMdUpxS3ptTWpmd0hLZzZVZ0QzVWZHRTBxemlDeHY4N3RHdFpWYkN0eXBvRW1qRkFvaURHRUIwQ3BxeVpnblBQeWpKTG1yQ3RBeS1xTE9XWHZ2d1NhaWVia0NYZw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMT3ZvMkllSWlaaDRWcGJYcWhPeHJiVGxScWVHNXo3d3ZoeWpHNFpxVEVoTEdPM3QzRUdGWGtHT2RTQjcyT054YzRZNkRHaEYxcjlmTGJSSjdWdnQyejk0cjI1dnRZM09hMmU2RXFqX0JRNzg0Y3lwa1ptZ0RCQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelpnWExVZ0dVZjBlbWppakFzLWZGeHpOSW96V19hTm5PX2dfSndZMFp4RmxXVV8ycy1ZMmFrQjczVW1wM2NqbTNUdnhXY1NvVzVxWDVuYVc3SnFzMmVVRjRMZlBiR2packI1eE9YVVVaby11MFdhX2RwUFE0SlhpdVAyaXNIS1hjZC1RdDRlSXE0UlJfZWp6MGxNZmZkbTRVY3ZXSFlSNzlPX2hrejVCWGlRNWxsYWpxQ19nZ3dR0gHDAUFVX3lxTE9FRTliYW5IS29ZYkR6d3N5OHJxdWxzZUh6dDA4SlhuOTdUR3llSFJtQm9uT3FwdGNOQUF6TW56Zm16amRwSm9BNldha19UYThjMk40OGUyRVZxUlk2UmJUOWpBdm1xSmxIbGlxVkhBXzhsbWF0bTM3Q1JxejZ6MVRyeTVGMi1uVVViaFlfMkZoQjYxRkJLeXNZM3FLU1V0YkRHSXptei12dFAzaXE1REtMak5aY2RBdUN6bG55M1FoT01qNA?oc=5",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZibWdKNWlaYjFBRmgyUmdQc3hvbjAwdnU4WVRWUG9PTjlWOE5xWXV0QXFtaEFreTZZSlhvWHBkV2FmZ0NqbElRZlJ5Skk5dl9YUlhZR3lPTG1OYzFjUEtoUE9JTnZzN1lLR0l5QjZJS2hKZXBiUDJ5emFBdTZqNE8tcWxFOFo1UGdDZDBkSUw1cUZrY01TaHhFWEZBNVUwTVZELWJjb3lzeDVUOV9OUmdjc0llV0NmNGdSNkx2V19RTG8wbFl1TFVFMWFPMmRtRl9iOFhqNUlyS2pjNnJlalUxSS1DaGlTQzU4?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckRyLXRBcEUyWklXd3RhVzBSc2tIelNBQkFfbW55RXZyVFhxcWVQSGE2Mkw2TkVOQ3Q5SF96bmNzRU0tMHZOeFV3WDRHNlI5TmpuVkMtbmFRVTMxVG1La1FnQU9GWEFqaFRmbDIwbldyQVNPT1JnT1ZmYWYyVFpKTUw1MFFMMEw4VFF3QkVQdGl1TVVrNHdzMlJjM0JJUVJsX1RoWEFqUXV4Wm9wSWfSAbMBQVVfeXFMTWNKTldISnZBcUdZQk9tR3Aza1ZrMy1IS1pLYm05R1dBdEpOSHRrN3VrSGRiM3dyWU4zd3BwV2JqSV90aENreV81OWd3MzVDdHZCOTRaRUVhMzlienpoRmhqLVFQWV9vOWNJcWlHNHlVcU5VbU52Y1k0VDg1ZVpzdjhHSGhnek5KdDBNRUN1Y0tOTlc2TXY4NWJyOGI1aHB3MVNDVXVTUlJ3Y2cwYnVnUVluZTg?oc=5"
+  ],
+  "issue": 684
+}
