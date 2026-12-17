@@ -2,23 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T04:19:59.051166+05:00",
-   "words": [
-    "another",
-    "crash",
-    "exercise",
-    "helicopter",
-    "indonesia",
-    "injures",
-    "killed",
-    "kills",
-    "military",
-    "six",
-    "soldiers"
-   ],
-   "headline": "Indonesia military helicopter crash kills six soldiers, injures another"
-  },
-  {
    "at": "2026-12-14T04:24:05.221571+05:00",
    "words": [
     "aides",
@@ -16614,7 +16597,7 @@
    "page": "ai:20261218-0051-iran-declares-new-phase-in"
   }
  ],
- "drip_until": "2026-12-18T04:33:47.900966+05:00",
+ "drip_until": "2026-12-18T04:38:56.969448+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
