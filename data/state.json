@@ -2,131 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T15:54:44.465030+05:00",
-   "words": [
-    "dxb",
-    "lola",
-    "proves",
-    "real",
-    "review",
-    "she",
-    "sole",
-    "thing",
-    "young"
-   ],
-   "headline": "Review: Lola Young proves she’s the real thing at Sole DXB"
-  },
-  {
-   "at": "2026-12-13T15:54:45.547978+05:00",
-   "words": [
-    "2026",
-    "dialogues",
-    "economies",
-    "empowering",
-    "energising",
-    "firstpost",
-    "g20",
-    "people"
-   ],
-   "headline": "Firstpost G20 Dialogues 2026 | Energising Economies, Empowering People"
-  },
-  {
-   "at": "2026-12-13T15:54:46.843025+05:00",
-   "words": [
-    "2026",
-    "cloud",
-    "enterprise",
-    "gitex",
-    "global",
-    "huawei",
-    "products",
-    "rolls"
-   ],
-   "headline": "Huawei Cloud rolls out enterprise AI products at GITEX Global 2026"
-  },
-  {
-   "at": "2026-12-13T15:54:48.160639+05:00",
-   "words": [
-    "getting",
-    "hammadi",
-    "maintains",
-    "perfect",
-    "pfl",
-    "record",
-    "uae",
-    "win",
-    "zamzam"
-   ],
-   "headline": "'Getting the win for the UAE': Zamzam Al Hammadi maintains perfect PFL record"
-  },
-  {
-   "at": "2026-12-13T15:54:49.263032+05:00",
-   "words": [
-    "arabia",
-    "convicted",
-    "crimes",
-    "executes",
-    "man",
-    "related",
-    "saudi",
-    "terrorism"
-   ],
-   "headline": "Saudi Arabia executes man convicted of terrorism-related crimes"
-  },
-  {
-   "at": "2026-12-13T15:55:11.483850+05:00",
-   "words": [
-    "12th",
-    "dubai",
-    "forum",
-    "host",
-    "international",
-    "local",
-    "management",
-    "project",
-    "speakers"
-   ],
-   "headline": "12th Dubai International Project Management Forum to host more than 55 local and international speakers"
-  },
-  {
-   "at": "2026-12-13T15:55:12.550748+05:00",
-   "words": [
-    "address",
-    "g20",
-    "putin",
-    "summit",
-    "via",
-    "videoconference"
-   ],
-   "headline": "Putin to address G20 summit in US via videoconference"
-  },
-  {
-   "at": "2026-12-13T15:55:13.272907+05:00",
-   "words": [
-    "held",
-    "india",
-    "insurance",
-    "mother",
-    "murder",
-    "rs69m",
-    "son"
-   ],
-   "headline": "India: Mother held over son’s murder for Rs69m insurance"
-  },
-  {
-   "at": "2026-12-13T15:55:14.651315+05:00",
-   "words": [
-    "aires",
-    "buenos",
-    "cabildo",
-    "courtyard",
-    "historic",
-    "takes",
-    "tango"
-   ],
-   "headline": "Tango takes over the historic Cabildo courtyard in Buenos Aires"
-  },
-  {
    "at": "2026-12-13T16:16:06.240186+05:00",
    "words": [
     "florida",
@@ -17453,6 +17328,36 @@
     "trillion"
    ],
    "headline": "US House rejects defence policy bill, raising concern it may fail for the first time"
+  },
+  {
+   "at": "2026-12-17T15:57:57.677401+05:00",
+   "words": [
+    "blast",
+    "coal",
+    "dead",
+    "death",
+    "dozens",
+    "enters",
+    "explosion",
+    "fade",
+    "fifth",
+    "grimmer",
+    "grows",
+    "hopes",
+    "india",
+    "many",
+    "mine",
+    "missing",
+    "racing",
+    "reach",
+    "rescue",
+    "rises",
+    "survivors",
+    "toll",
+    "trapped",
+    "workers"
+   ],
+   "headline": "India coal mine blast toll rises to 33, dozens trapped"
   }
  ],
  "published": [
@@ -19767,6 +19672,10 @@
   {
    "at": "2026-12-17T15:20:55.621464+05:00",
    "page": "https://www.whitehouse.gov/gallery/president-donald-j-trump-delivers-remarks-at-the-fbi-national-academy-graduation-ceremony-december-10-2026/#P20261210DT-0374.jpg"
+  },
+  {
+   "at": "2026-12-17T15:58:10.180255+05:00",
+   "page": "ai:20261217-1557-death-toll-rises-to-33"
   }
  ],
  "drip_until": "2026-12-17T16:12:17.237817+05:00",
