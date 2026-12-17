@@ -2,45 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-13T14:22:44.810576+05:00",
-   "words": [
-    "foreign",
-    "israel",
-    "sale",
-    "share",
-    "shareholders",
-    "withheld"
-   ],
-   "headline": "Israel withheld 25% of your share sale? What foreign shareholders can do"
-  },
-  {
-   "at": "2026-12-13T14:23:06.400601+05:00",
-   "words": [
-    "bring",
-    "cancer",
-    "centre",
-    "closer",
-    "home",
-    "sharjah",
-    "thousands",
-    "treatment"
-   ],
-   "headline": "New Sharjah cancer centre to bring treatment closer to home for thousands"
-  },
-  {
-   "at": "2026-12-13T14:23:08.358422+05:00",
-   "words": [
-    "africa",
-    "asbestos",
-    "learning",
-    "poorest",
-    "pupils",
-    "roofs",
-    "south"
-   ],
-   "headline": "South Africa’s poorest pupils still learning under asbestos roofs"
-  },
-  {
    "at": "2026-12-13T14:44:51.845680+05:00",
    "words": [
     "ahead",
@@ -17865,7 +17826,6 @@
   }
  ],
  "published": [
-  "2026-12-13T14:23+05:00",
   "2026-12-13T15:24+05:00",
   "2026-12-13T15:43+05:00",
   "2026-12-13T16:53+05:00",
@@ -20171,7 +20131,7 @@
    "page": "library:pete-hegseth.png"
   }
  ],
- "drip_until": "2026-12-17T14:42:33.019061+05:00",
+ "drip_until": "2026-12-17T14:47:41.496897+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
