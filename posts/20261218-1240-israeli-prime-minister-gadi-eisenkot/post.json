@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "agree to meet soon",
   "caption": "Israeli Prime Minister Gadi Eisenkot and Ukrainian President Volodymyr Zelensky held a phone call and agreed to meet soon according to official statements. 🇳🇱\n\nAccording to the Israeli Prime Minister office, the two leaders discussed strengthening relations between the two countries. Zelensky noted that Eisenkot understands what is happening in Ukraine and the capabilities built up in defence and security.\n\nEisenkot expressed admiration for the resilience of the Ukrainian people and said he looked forward to further developing relations. Relations between the two countries were previously cool under Eisenkot predecessor Benjamin Netanyahu.\n\nUkraine has previously sought to acquire weapons from Israel which is a major arms producer. Israel had refrained from supplying arms to avoid jeopardizing military operations in Syria where it relied on Moscow.\n\nWhat do you think this meeting means for regional relations? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Israel #Ukraine #Diplomacy",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T12:41+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 697,
   "decided_at": "2026-12-18T12:57+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188344632988633",
+      "post_id": "790959357430859_122188344656988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188344632988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938633739_122188344638988633_7494556208799487830_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFvsUWZmo2heaLTtJGPAffya5OsKnAeCXxrk6wqcB4JfB6URfNv5bQyX1gRKTxwrd4VleKad-5IFRyXT1d2X0HI&_nc_ohc=iH-sRYCJsToQ7kNvwHIm5Lo&_nc_oc=Adrv6gi3OmacA0J2V6vaInSo0M3aRpxcnm0LHu0zFcaR6mWJ5rCQ5o33Eeg-em3dqxw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=Mi_DiiHP7I5hoJXMR2657A&_nc_tpa=Q5bMBQK9QQzpWXQMqJ5SYH3oM6uf8BTpHYwQHZ5hwS_0foeKGy_NP-TmXE5u3Tuzd_5BPVi_memI1aLq2g&oh=00_AQUAsQP8sjGShh4yCwrpQdCORmgUvuI-45X0VwPovAl1WA&oe=6B2AFEFF"
+    },
+    "instagram": {
+      "media_id": "18092945591286021",
+      "permalink": "https://www.instagram.com/p/DhFuLK8nonm/"
+    },
+    "story": {
+      "media_id": "18341041651263382"
+    }
+  },
+  "published_at": "2026-12-18T17:10+05:00"
 }
