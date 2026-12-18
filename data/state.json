@@ -2,22 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T19:39:23.120146+05:00",
-   "words": [
-    "accuses",
-    "attack",
-    "attempts",
-    "ben",
-    "eisenkot",
-    "gvir",
-    "hiding",
-    "iranian",
-    "israel",
-    "recent"
-   ],
-   "headline": "Ben Gvir accuses Eisenkot of hiding recent Iranian attempts to attack Israel"
-  },
-  {
    "at": "2026-12-14T19:40:06.155523+05:00",
    "words": [
     "100m",
@@ -13845,7 +13829,7 @@
    "page": "ai:20261218-1927-us-congress-overrides-trump-veto"
   }
  ],
- "drip_until": "2026-12-18T19:53:40.999446+05:00",
+ "drip_until": "2026-12-18T19:59:26.473980+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

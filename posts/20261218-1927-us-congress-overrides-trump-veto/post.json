@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "overrides Trump veto",
   "caption": "US lawmakers have dealt a major blow to Donald Trump by overturning his veto on a bill forcing the release of more files on Jeffrey Epstein 🇺🇸\n\nAccording to Al Jazeera and BBC reports, the House voted to override Trump and the Senate followed with a 98 to 1 vote. This marks the first override of a presidential veto in six years.\n\nTrump had vetoed the bill shortly before a midnight deadline, arguing that it put victims privacy at risk and opened officials to legal attacks. Survivors and victims families have strongly welcomed the congressional vote to overturn the decision.\n\nMeanwhile, according to Reuters, the Department of Justice has threatened to challenge the new Epstein files law and continue backing Trump.\n\nWhat do you think will be revealed when these files are finally made public? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #EpsteinFiles #USCongress #DonaldTrump",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-18T19:28+05:00",
@@ -47,5 +47,7 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlOV2JLUkFjZlRFLUxSZml6M0NGMjNQZGJibXp5Ym80Nm8yNmpDVGtpaU54VDVWTkdfWmJoN1JTOXlFNVJrSVpzejhwbzUxUWI0Q3R4NkdPQUFmTnQ3eThCcm5USTdEcXZ4ZHRrWkZqMW0yVktVOHJYU3haZF93SjcwRTF3SG9Wczg3cUpGS3JvTVo1ZWZTSW8xYzlnaFNaaHhyTWNyX0JSWjNuN1MzR9IBwwFBVV95cUxNcVgzSlNXbnpINnlfa01MSnllcGdiSmlTa2tpMXVpeTZDRk5HaWNiblBhVlEtSXg0Q24yWnphTkd0S0J0R3hlYXBINloxeDhIakp5cG1QU3N1MTN0d3BqTGdpdU1HZHdKdnVNend1dFh4WHlUQWNPeGpaeGlCb3FuQWNiS2M2VkhsM2tmZ2MyR0w3SUU2YW5HamlMdTdvUmYxLVhEQmowZEFEaFdSVXVfY0ZFTFJmOW1iNW1vODE1d0NJeDA?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW9XT2JTM3FqLXJsX09wODJ1R01DWlZTZ1FlSE5KN1JmalNEVGNSdHVFQ05RODVZTEdrazhraGp2SFpjMFdEOVFZV0dzcFNmMkJrMGpwTEhzRHVfMmFBRHcwa1c0dTk5TlFHbDVwQTFOWkcyNmY2Z3RSRnpUZHJLbFY4QVRwMXZHTDNMQUdOSFFtNUdUUWxIem5fZ3BtakU?oc=5"
   ],
-  "issue": 714
+  "issue": 714,
+  "decided_at": "2026-12-18T19:39+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
