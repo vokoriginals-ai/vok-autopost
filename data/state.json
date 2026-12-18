@@ -2,137 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T21:27:07.151814+05:00",
-   "words": [
-    "ask",
-    "british",
-    "cover",
-    "cross",
-    "denial",
-    "government",
-    "harry",
-    "harry's",
-    "home",
-    "interim",
-    "intervene",
-    "mps",
-    "party",
-    "police",
-    "prince",
-    "protection",
-    "provide",
-    "review",
-    "row",
-    "secretary",
-    "security",
-    "urge"
-   ],
-   "headline": "Prince Harry’s security row: MPs urge UK government to provide interim police cover"
-  },
-  {
-   "at": "2026-12-14T21:27:12.554062+05:00",
-   "words": [
-    "deaths",
-    "flu",
-    "iran",
-    "nov",
-    "since"
-   ],
-   "headline": "Iran reports 80 flu deaths since Nov. 22"
-  },
-  {
-   "at": "2026-12-14T21:27:14.763777+05:00",
-   "words": [
-    "000",
-    "arabs",
-    "expelled",
-    "flee",
-    "government",
-    "nearly",
-    "niger",
-    "nigeria",
-    "state"
-   ],
-   "headline": "Nearly 13,000 Arabs expelled from Niger flee to Nigeria: state government"
-  },
-  {
-   "at": "2026-12-14T21:27:16.530711+05:00",
-   "words": [
-    "chief",
-    "defense",
-    "german",
-    "military",
-    "number",
-    "reform",
-    "right",
-    "rising",
-    "show",
-    "track",
-    "volunteers"
-   ],
-   "headline": "Rising number of German volunteers show military reform is on right track: Defense chief"
-  },
-  {
-   "at": "2026-12-14T21:27:38.259823+05:00",
-   "words": [
-    "army",
-    "buildings",
-    "civilian",
-    "demolition",
-    "gaza",
-    "group",
-    "israeli",
-    "rights",
-    "training",
-    "used"
-   ],
-   "headline": "Israeli army used civilian buildings in Gaza for demolition training: Rights group"
-  },
-  {
-   "at": "2026-12-14T21:27:40.808837+05:00",
-   "words": [
-    "accelerates",
-    "africa",
-    "chase",
-    "crash",
-    "deadly",
-    "exit",
-    "firstpost",
-    "somalia",
-    "turkey",
-    "uganda's",
-    "we"
-   ],
-   "headline": "'We Will Chase Turkey Out!': Deadly Crash Accelerates Uganda's Exit From Somalia | Firstpost Africa"
-  },
-  {
-   "at": "2026-12-14T21:28:31.949901+05:00",
-   "words": [
-    "deal",
-    "exceeded",
-    "investment",
-    "otaiba",
-    "targets",
-    "trillion",
-    "uae's",
-    "yousef"
-   ],
-   "headline": "UAE's $1.4 trillion US investment deal has exceeded first-year targets, says Yousef Al Otaiba"
-  },
-  {
-   "at": "2026-12-14T21:28:35.297125+05:00",
-   "words": [
-    "building",
-    "collapses",
-    "congo",
-    "five",
-    "killed",
-    "several",
-    "storey"
-   ],
-   "headline": "Several killed as five-storey building collapses in DR Congo"
-  },
-  {
    "at": "2026-12-14T21:42:40.373860+05:00",
    "words": [
     "flees",
@@ -13168,6 +13037,14 @@
   {
    "at": "2026-12-18T21:00:03.044218+05:00",
    "page": "ai:20261218-2057-death-toll-from-coal-mine"
+  },
+  {
+   "at": "2026-12-18T21:29:00.077846+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_06.jpg"
+  },
+  {
+   "at": "2026-12-18T21:29:00.077865+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_05.jpg"
   }
  ],
  "drip_until": "2026-12-18T21:43:19.703728+05:00",
@@ -13379,6 +13256,10 @@
   {
    "at": "2026-12-18T18:22:59.326360+05:00",
    "post": "20261218-1757-israel-under-fire-after-artillery"
+  },
+  {
+   "at": "2026-12-18T21:27:00.735992+05:00",
+   "post": "20261218-1915-israeli-airstrikes-in-gaza-kill"
   }
  ]
 }
