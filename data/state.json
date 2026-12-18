@@ -2,132 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T22:51:52.031177+05:00",
-   "words": [
-    "blogs",
-    "mentality",
-    "siege",
-    "success"
-   ],
-   "headline": "The Blogs: A Success, Not a Siege, Mentality"
-  },
-  {
-   "at": "2026-12-14T22:51:57.339141+05:00",
-   "words": [
-    "biggest",
-    "conflicts",
-    "deputy",
-    "growth",
-    "obstacle",
-    "premier",
-    "spain's",
-    "wars"
-   ],
-   "headline": "Spain's deputy premier says wars, conflicts are 'biggest obstacle to growth'"
-  },
-  {
-   "at": "2026-12-14T22:51:58.729530+05:00",
-   "words": [
-    "artillery",
-    "houthi",
-    "mbs",
-    "planning",
-    "saudi",
-    "scrambling",
-    "shells",
-    "threat",
-    "vantage"
-   ],
-   "headline": "Is MBS Scrambling for Artillery Shells Amid Houthi Threat? | What is Saudi Planning? | Vantage"
-  },
-  {
-   "at": "2026-12-14T22:51:59.763870+05:00",
-   "words": [
-    "accenture",
-    "did",
-    "firstpost",
-    "iit",
-    "job",
-    "offers",
-    "placement",
-    "shock",
-    "vantage",
-    "withdraw"
-   ],
-   "headline": "IIT Placement Shock: Why Did Accenture Withdraw 80 Job Offers? | Vantage on Firstpost"
-  },
-  {
-   "at": "2026-12-14T22:52:03.408559+05:00",
-   "words": [
-    "dismantle",
-    "eisenkot",
-    "hamas",
-    "months",
-    "office",
-    "pledge",
-    "reiterates",
-    "taking",
-    "within"
-   ],
-   "headline": "Eisenkot reiterates pledge to dismantle Hamas within 18 months of taking office"
-  },
-  {
-   "at": "2026-12-14T22:52:38.821730+05:00",
-   "words": [
-    "black",
-    "blackout",
-    "decker",
-    "employees",
-    "flags",
-    "outage",
-    "plan",
-    "principal",
-    "retirement",
-    "stanley",
-    "tied"
-   ],
-   "headline": "Stanley Black & Decker flags employees' retirement plan blackout tied to Principal outage"
-  },
-  {
-   "at": "2026-12-14T22:52:42.067749+05:00",
-   "words": [
-    "address",
-    "amsterdam",
-    "coffee",
-    "hebrew",
-    "israeli",
-    "served"
-   ],
-   "headline": "An Israeli address in Amsterdam, with coffee served in Hebrew"
-  },
-  {
-   "at": "2026-12-14T22:52:42.893376+05:00",
-   "words": [
-    "attack",
-    "bell",
-    "cyber",
-    "firm",
-    "hit",
-    "investment",
-    "suspected"
-   ],
-   "headline": "Investment firm AJ Bell latest to be hit by suspected cyber-attack"
-  },
-  {
-   "at": "2026-12-14T22:53:15.643489+05:00",
-   "words": [
-    "airstrike",
-    "apparently",
-    "deadly",
-    "made",
-    "munition",
-    "saudi",
-    "used",
-    "yemen"
-   ],
-   "headline": "UK-made munition apparently used in deadly Saudi airstrike on Yemen"
-  },
-  {
    "at": "2026-12-14T23:14:11.127722+05:00",
    "words": [
     "agrees",
@@ -10326,7 +10200,8 @@
   "2026-12-18T19:44+05:00",
   "2026-12-18T20:44+05:00",
   "2026-12-18T21:45+05:00",
-  "2026-12-18T21:56+05:00"
+  "2026-12-18T21:56+05:00",
+  "2026-12-18T22:54+05:00"
  ],
  "photos": [
   {
@@ -12774,7 +12649,7 @@
    "page": "ai:20261218-2248-german-states-back-commission-to"
   }
  ],
- "drip_until": "2026-12-18T23:08:26.901097+05:00",
+ "drip_until": "2026-12-18T23:14:30.346912+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
