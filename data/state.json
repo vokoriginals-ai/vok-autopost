@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T15:09:40.409590+05:00",
-   "words": [
-    "business",
-    "cyber",
-    "matters",
-    "resilience",
-    "rising",
-    "techie",
-    "threats",
-    "tonic"
-   ],
-   "headline": "Techie Tonic: Why business resilience matters amid rising cyber threats"
-  },
-  {
    "at": "2026-12-14T15:21:21.825219+05:00",
    "words": [
     "accuses",
@@ -12239,7 +12225,6 @@
   }
  ],
  "published": [
-  "2026-12-14T15:09+05:00",
   "2026-12-14T16:10+05:00",
   "2026-12-14T16:21+05:00",
   "2026-12-14T17:24+05:00",
@@ -14696,6 +14681,10 @@
   {
    "at": "2026-12-18T14:48:47.451369+05:00",
    "page": "ai:20261218-1448-russia-and-ukraine-exchange-502"
+  },
+  {
+   "at": "2026-12-18T15:17:39.233183+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._(53995023193).jpg"
   }
  ],
  "drip_until": "2026-12-18T15:26:44.394686+05:00",
@@ -14899,6 +14888,10 @@
   {
    "at": "2026-12-18T12:06:58.003954+05:00",
    "post": "20261218-0906-australian-inquiry-finds-no-intelligence"
+  },
+  {
+   "at": "2026-12-18T15:16:02.753016+05:00",
+   "post": "20261218-1448-russia-and-ukraine-exchange-502"
   }
  ]
 }
