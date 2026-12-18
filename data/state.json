@@ -2,45 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T13:31:13.410208+05:00",
-   "words": [
-    "accelerate",
-    "congress",
-    "microsoft",
-    "president",
-    "regulation",
-    "urges"
-   ],
-   "headline": "Microsoft’s president urges US Congress to accelerate AI regulation"
-  },
-  {
-   "at": "2026-12-14T13:31:14.603501+05:00",
-   "words": [
-    "anti",
-    "hatred",
-    "made",
-    "muslim",
-    "respectable"
-   ],
-   "headline": "How anti-Muslim hatred was made respectable in the US"
-  },
-  {
-   "at": "2026-12-14T13:31:16.194334+05:00",
-   "words": [
-    "businesses",
-    "china",
-    "competitive",
-    "edge",
-    "gain",
-    "global",
-    "poured",
-    "six",
-    "study",
-    "trillion"
-   ],
-   "headline": "China poured up to $5 trillion into businesses in six years to gain global competitive edge: Study"
-  },
-  {
    "at": "2026-12-14T13:52:27.650221+05:00",
    "words": [
     "become",
@@ -15144,7 +15105,7 @@
    "page": "ai:20261218-1302-egypt-signs-agreement-with-board"
   }
  ],
- "drip_until": "2026-12-18T13:49:29.518401+05:00",
+ "drip_until": "2026-12-18T13:54:38.775185+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
