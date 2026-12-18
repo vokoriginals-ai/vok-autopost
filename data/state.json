@@ -2,30 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T09:09:31.301163+05:00",
-   "words": [
-    "china",
-    "china's",
-    "diversification",
-    "eu's",
-    "excluding",
-    "mean",
-    "push",
-    "should",
-    "trade"
-   ],
-   "headline": "China's Xi says EU's trade diversification push should not mean excluding China"
-  },
-  {
-   "at": "2026-12-14T09:09:31.994081+05:00",
-   "words": [
-    "america",
-    "americas",
-    "latin"
-   ],
-   "headline": "Americas News ‚ US & Latin America Reports"
-  },
-  {
    "at": "2026-12-14T09:33:06.767667+05:00",
    "words": [
     "hanoi",
@@ -15461,7 +15437,7 @@
    "page": "ai:20261218-0908-us-state-department-takes-multiple"
   }
  ],
- "drip_until": "2026-12-18T09:26:14.867224+05:00",
+ "drip_until": "2026-12-18T09:34:04.020895+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
