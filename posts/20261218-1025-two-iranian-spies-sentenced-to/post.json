@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "sentenced to prison",
   "caption": "Two men convicted of spying for Iran on London based journalists have been handed prison sentences in the United Kingdom.\n\nAccording to AP News, Mostafa Sepahvand was sentenced to nine years while Farhad Javadi Manesh received a four year sentence after being convicted of assisting Iran's Revolutionary Guard.\n\nProsecutors stated that the men used ChatGPT for research and conducted surveillance on targets including journalists Mojtaba Pourmohsen and Kambiz Hosseini in exchange for money and rewards.\n\nJustice Bobbie Cheema Grubb noted that the plot was intercepted by MI5 and Counter Terrorism Policing London before any serious violence was carried out.\n\nThe Iranian Embassy in the UK has categorically rejected allegations of involvement in violent activities or incidents in the United Kingdom.\n\nHow concerned should media workers be about foreign state surveillance in Europe? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #UK #Iran #Espionage",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T10:25+05:00",
@@ -41,5 +41,21 @@
   ],
   "issue": 691,
   "decided_at": "2026-12-18T10:42+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188309964988633",
+      "post_id": "790959357430859_122188309988988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188309964988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937676987_122188309970988633_7913415765535968060_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHMuEJnmeDixtjMf_84ZURvYOIpEkjImFVg4ikSSMiYVcG7KGK1xEOyPh4hZtfrC_xIcPYUtPw0r7aR2lQUAYSe&_nc_ohc=H5mrcyFkkVcQ7kNvwF3W8IJ&_nc_oc=Adq4LV93k6me6dEDSCPM_Md8Ddvh7YTIAhufp_OoP7Iv1k0I-7z4q4KlcctmIyVPeKA&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=4oNBWfvVQq-g4MAS7wig4A&_nc_tpa=Q5bMBQJIXa23Bk7Ti_c3592iw5M7tJe9X6laL_jIsTtLRfv5lXjaPyrBzUQnFCX8CDXRq2eDpbFI87qiYA&oh=00_AQVwexC37xq6t1Vap-XuCPt8lWmQXOyBKjPALnFL7D76zw&oe=6B2AA64D"
+    },
+    "instagram": {
+      "media_id": "18092466353327318",
+      "permalink": "https://www.instagram.com/p/DhFJIx1o6_u/"
+    },
+    "story": {
+      "media_id": "17922560382498879"
+    }
+  },
+  "published_at": "2026-12-18T11:46+05:00"
 }
