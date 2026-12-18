@@ -2,52 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T23:39:19.518560+05:00",
-   "words": [
-    "challenging",
-    "decade",
-    "digital",
-    "g20",
-    "growth",
-    "modi",
-    "most",
-    "pitches",
-    "reforms",
-    "since",
-    "summit",
-    "ww2"
-   ],
-   "headline": "'Most challenging decade since WW2': PM Modi pitches reforms, digital growth at G20 summit"
-  },
-  {
-   "at": "2026-12-14T23:40:09.284679+05:00",
-   "words": [
-    "calls",
-    "deputy",
-    "east",
-    "middle",
-    "minister",
-    "peace",
-    "prime",
-    "spain's"
-   ],
-   "headline": "Spain's deputy prime minister calls for peace in Middle East"
-  },
-  {
-   "at": "2026-12-14T23:40:13.577860+05:00",
-   "words": [
-    "attack",
-    "chef",
-    "guilty",
-    "murder",
-    "pleads",
-    "subway",
-    "teenager",
-    "york"
-   ],
-   "headline": "Teenager pleads not guilty to murder of chef in New York subway attack"
-  },
-  {
    "at": "2026-12-14T23:41:34.371408+05:00",
    "words": [
     "better",
@@ -12535,7 +12489,7 @@
    "page": "ai:20261218-2311-former-german-chancellor-gerhard-schroeder"
   }
  ],
- "drip_until": "2026-12-18T23:54:30.851816+05:00",
+ "drip_until": "2026-12-18T23:59:47.195821+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
