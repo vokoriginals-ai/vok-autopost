@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T20:52:01.372820+05:00",
-   "words": [
-    "commercial",
-    "earth",
-    "india",
-    "magnet",
-    "opens",
-    "plant",
-    "rare",
-    "scale"
-   ],
-   "headline": "India opens first commercial-scale rare earth magnet plant"
-  },
-  {
-   "at": "2026-12-14T20:52:06.662114+05:00",
-   "words": [
-    "challenges",
-    "commandments",
-    "court",
-    "laws",
-    "public",
-    "rebuffs",
-    "requiring",
-    "schools",
-    "states",
-    "supreme",
-    "ten"
-   ],
-   "headline": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools"
-  },
-  {
-   "at": "2026-12-14T20:52:09.371084+05:00",
-   "words": [
-    "authentication",
-    "brands",
-    "bypass",
-    "checks",
-    "email",
-    "fixes",
-    "flaw",
-    "hackers",
-    "impersonate",
-    "let",
-    "microsoft",
-    "softseal"
-   ],
-   "headline": "Microsoft fixes SoftSeal flaw that let hackers impersonate brands and bypass email authentication checks: R..."
-  },
-  {
-   "at": "2026-12-14T20:52:21.236648+05:00",
-   "words": [
-    "diplomat",
-    "g20",
-    "job",
-    "oppose",
-    "push",
-    "stance",
-    "top",
-    "uae"
-   ],
-   "headline": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20"
-  },
-  {
-   "at": "2026-12-14T20:52:22.268559+05:00",
-   "words": [
-    "county",
-    "death",
-    "decades",
-    "measles",
-    "ohio",
-    "wayne"
-   ],
-   "headline": "Ohio reports first measles death in decades, in Wayne County"
-  },
-  {
-   "at": "2026-12-14T20:52:23.189327+05:00",
-   "words": [
-    "2027",
-    "american",
-    "cut",
-    "early",
-    "nine",
-    "north",
-    "plants",
-    "production",
-    "stellantis"
-   ],
-   "headline": "Stellantis to cut production at nine North American plants in early 2027"
-  },
-  {
-   "at": "2026-12-14T20:52:24.559454+05:00",
-   "words": [
-    "cook",
-    "criminal",
-    "fed",
-    "hearing",
-    "house",
-    "investigation",
-    "there",
-    "white"
-   ],
-   "headline": "White House says there is no criminal investigation of the Fed’s Cook before hearing"
-  },
-  {
-   "at": "2026-12-14T20:52:25.957090+05:00",
-   "words": [
-    "2027",
-    "cut",
-    "india",
-    "lng",
-    "petronet",
-    "qatarenergy",
-    "supplies",
-    "third"
-   ],
-   "headline": "QatarEnergy to cut LNG supplies to India’s Petronet by a third in 2027"
-  },
-  {
-   "at": "2026-12-14T20:52:27.356781+05:00",
-   "words": [
-    "chief",
-    "deepening",
-    "departing",
-    "division",
-    "greatest",
-    "major",
-    "obstacle",
-    "peace",
-    "powers"
-   ],
-   "headline": "Departing UN chief to AP: Deepening division of major powers is the greatest obstacle to peace"
-  },
-  {
    "at": "2026-12-14T21:17:34.301362+05:00",
    "words": [
     "announces",
@@ -10754,6 +10621,52 @@
     "tsunami"
    ],
    "headline": "Magnitude 7.1 earthquake strikes near Kuril Islands"
+  },
+  {
+   "at": "2026-12-18T20:57:12.611235+05:00",
+   "words": [
+    "back",
+    "bengal",
+    "blast",
+    "bodies",
+    "break",
+    "coal",
+    "death",
+    "deaths",
+    "eastern",
+    "enter",
+    "explosion",
+    "fade",
+    "families",
+    "fears",
+    "few",
+    "finding",
+    "found",
+    "grow",
+    "hit",
+    "hits",
+    "hopes",
+    "india",
+    "kills",
+    "left",
+    "men",
+    "mine",
+    "miners",
+    "missing",
+    "operators",
+    "private",
+    "remain",
+    "rise",
+    "rises",
+    "sector",
+    "survivors",
+    "toll",
+    "trapped",
+    "want",
+    "west",
+    "workers"
+   ],
+   "headline": "Death toll at explosion-hit coal mine in eastern India rises to 42"
   }
  ],
  "published": [
@@ -13279,6 +13192,10 @@
   {
    "at": "2026-12-18T19:52:50.549657+05:00",
    "page": "ai:20261218-1950-magnitude-7-1-earthquake-strikes"
+  },
+  {
+   "at": "2026-12-18T21:00:03.044218+05:00",
+   "page": "ai:20261218-2057-death-toll-from-coal-mine"
   }
  ],
  "drip_until": "2026-12-18T21:10:16.951364+05:00",
