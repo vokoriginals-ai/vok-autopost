@@ -2,21 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T00:39:01.866381+05:00",
-   "words": [
-    "500",
-    "corleone",
-    "fine",
-    "grave",
-    "mafia",
-    "selfies",
-    "sicily",
-    "tourists",
-    "travelling"
-   ],
-   "headline": "Travelling to Sicily? Corleone to fine tourists €500 for mafia grave selfies"
-  },
-  {
    "at": "2026-12-15T00:45:36.254057+05:00",
    "words": [
     "capabilities",
@@ -9695,7 +9680,8 @@
   "2026-12-18T21:45+05:00",
   "2026-12-18T21:56+05:00",
   "2026-12-18T22:54+05:00",
-  "2026-12-18T23:46+05:00"
+  "2026-12-18T23:46+05:00",
+  "2026-12-19T00:38+05:00"
  ],
  "photos": [
   {
@@ -12147,7 +12133,7 @@
    "page": "ai:20261218-2311-former-german-chancellor-gerhard-schroeder"
   }
  ],
- "drip_until": "2026-12-19T00:53:32.650666+05:00",
+ "drip_until": "2026-12-19T00:58:39.693342+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

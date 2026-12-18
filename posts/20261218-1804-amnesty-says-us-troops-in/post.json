@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "most likely broke laws",
   "caption": "A new report says US military actions during the conflict with Iran put civilian lives at risk. 🏨\n\nAmnesty International stated that US forces who moved into civilian hotels and rented housing in Gulf countries most likely violated the laws of war. According to the report, the US Navy relocated sailors from barracks into densely populated areas in Bahrain as part of a strategy called hiding among the clutter.\n\nThe rights group reviewed guidance indicating personnel used third party sites and stayed at several hotels in case of attacks. Iranian forces subsequently struck residential towers and hotels in Bahrain on March 1, and the Islamic Revolutionary Guard Corps later called for reports on US personnel locations.\n\nUS Defense Secretary Pete Hegseth stated in March that over 90 percent of US personnel had been moved off bases and out of range of Iranian fire, while a Pentagon official declined to comment on outside reports.\n\nHow should international b0dies handle military use of civilian areas during active conflicts? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #AmnestyInternational #USMilitary #MiddleEastNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T18:04+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 706,
   "decided_at": "2026-12-18T18:20+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188380440988633",
+      "post_id": "790959357430859_122188380464988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188380440988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934669803_122188380446988633_4933786264808458149_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF1OSUEkcA-9V3zILqJTjDtB26a8O_IrsEHbprw78iuwU5l4mcu79gQ5smqCBMJT-STUenPEk7lmliyTGU55Z7D&_nc_ohc=X3lwc74nH4UQ7kNvwEJNGJb&_nc_oc=Adopfsv3wu8lL8GfQgJjTaa9jsSUqMKUU3dlmSlpBd1ElGp4H2RTBQLR73E0I-xgDsQ&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=5UUPMkhWsecnl-lGs4dv8w&_nc_tpa=Q5bMBQLZw5zRgQUQKDtoT8euqGWdBZeAHPB3D2qYoc5aaf8tzrZv1h9K1h66j3nPD-O7JkKy5rFRA7oUJQ&oh=00_AQWj6X-jiNsu69QpvMVsBi4G-jNu7oRcd3xH0SSH_eri4w&oe=6B2B5538"
+    },
+    "instagram": {
+      "media_id": "18093344792703078",
+      "permalink": "https://www.instagram.com/p/DhGhhcODAU9/"
+    },
+    "story": {
+      "media_id": "18134235277879545"
+    }
+  },
+  "published_at": "2026-12-19T00:38+05:00"
 }
