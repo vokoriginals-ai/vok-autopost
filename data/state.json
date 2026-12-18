@@ -2,122 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T05:50:04.885101+05:00",
-   "words": [
-    "all",
-    "asia",
-    "banks",
-    "bounce",
-    "central",
-    "eyes",
-    "g20",
-    "nvidia",
-    "preview",
-    "stocks",
-    "weekly"
-   ],
-   "headline": "Asia stocks bounce, eyes on central banks and Nvidia"
-  },
-  {
-   "at": "2026-12-14T05:50:05.891518+05:00",
-   "words": [
-    "boj",
-    "business",
-    "improves",
-    "japan",
-    "mood",
-    "shows",
-    "tankan"
-   ],
-   "headline": "Japan business mood improves, BOJ tankan shows"
-  },
-  {
-   "at": "2026-12-14T05:50:06.997757+05:00",
-   "words": [
-    "2027",
-    "away",
-    "bubble",
-    "fears",
-    "gone",
-    "nears",
-    "waned"
-   ],
-   "headline": "Fears of an AI bubble have waned, but not gone away, as 2027 nears"
-  },
-  {
-   "at": "2026-12-14T05:50:08.375341+05:00",
-   "words": [
-    "ballistic",
-    "city",
-    "four",
-    "houthi",
-    "marib",
-    "missiles",
-    "target",
-    "yemen's"
-   ],
-   "headline": "Four Houthi ballistic missiles target Yemen's Marib city"
-  },
-  {
-   "at": "2026-12-14T05:50:12.666116+05:00",
-   "words": [
-    "billion",
-    "business",
-    "deal",
-    "energy",
-    "north",
-    "sea",
-    "sells",
-    "serica",
-    "worth"
-   ],
-   "headline": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion"
-  },
-  {
-   "at": "2026-12-14T05:50:13.559425+05:00",
-   "words": [],
-   "headline": "أول تساقط كثيف للثلوج هذا الموسم يغطي موسكو"
-  },
-  {
-   "at": "2026-12-14T05:50:14.818139+05:00",
-   "words": [
-    "ambassador",
-    "arraigned",
-    "bahamian",
-    "charges",
-    "chief",
-    "court",
-    "drug",
-    "former",
-    "laundering",
-    "money",
-    "police"
-   ],
-   "headline": "Former Bahamian police chief to be arraigned in US court on money laundering and drug charges, ambassador says"
-  },
-  {
-   "at": "2026-12-14T05:50:15.784702+05:00",
-   "words": [
-    "martin",
-    "northwestern",
-    "savkov",
-    "state",
-    "visits"
-   ],
-   "headline": "Northwestern State visits Savkov and UT Martin"
-  },
-  {
-   "at": "2026-12-14T05:50:16.821898+05:00",
-   "words": [
-    "boston",
-    "carolina",
-    "overtime",
-    "takes",
-    "win"
-   ],
-   "headline": "Carolina takes on Boston after overtime win"
-  },
-  {
    "at": "2026-12-14T06:11:30.155753+05:00",
    "words": [
     "armed",
@@ -16262,7 +16146,7 @@
    "page": "ai:20261218-0051-iran-declares-new-phase-in"
   }
  ],
- "drip_until": "2026-12-18T06:06:37.004710+05:00",
+ "drip_until": "2026-12-18T06:11:45.577427+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
