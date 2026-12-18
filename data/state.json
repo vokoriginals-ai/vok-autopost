@@ -2,48 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T19:53:33.047120+05:00",
-   "words": [
-    "afd",
-    "apology",
-    "demand",
-    "german",
-    "leader",
-    "poland",
-    "prompt",
-    "remarks",
-    "wwii"
-   ],
-   "headline": "German AfD leader’s WWII remarks prompt demand for apology from Poland"
-  },
-  {
-   "at": "2026-12-14T19:54:02.701334+05:00",
-   "words": [
-    "9bn",
-    "reach",
-    "residential",
-    "riyadh",
-    "sales"
-   ],
-   "headline": "Riyadh residential sales reach $4.9bn in Q3, up 32%"
-  },
-  {
-   "at": "2026-12-14T19:54:38.001457+05:00",
-   "words": [
-    "business",
-    "cinema",
-    "dubai",
-    "gold",
-    "gulf",
-    "prayer",
-    "rate",
-    "time",
-    "travel",
-    "uae"
-   ],
-   "headline": "Gulf News: Latest UAE news, Dubai news, Business, travel news, Dubai Gold rate, prayer time, cinema"
-  },
-  {
    "at": "2026-12-14T20:11:31.035841+05:00",
    "words": [
     "actually",
@@ -13609,7 +13567,7 @@
    "page": "ai:20261218-1950-magnitude-7-1-earthquake-strikes"
   }
  ],
- "drip_until": "2026-12-18T20:10:23.699713+05:00",
+ "drip_until": "2026-12-18T20:18:00.826785+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
