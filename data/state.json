@@ -12892,6 +12892,25 @@
     "takes"
    ],
    "headline": "US State Department takes multiple computer systems offline amid cyber breach concerns"
+  },
+  {
+   "at": "2026-12-18T09:42:25.487295+05:00",
+   "words": [
+    "84m",
+    "approves",
+    "cash",
+    "climate",
+    "countries",
+    "damage",
+    "developing",
+    "five",
+    "fund",
+    "help",
+    "loss",
+    "receive",
+    "tranche"
+   ],
+   "headline": "UN climate fund approves $83.6M to help 5 developing countries"
   }
  ],
  "published": [
@@ -15302,6 +15321,10 @@
   {
    "at": "2026-12-18T09:08:53.130595+05:00",
    "page": "ai:20261218-0908-us-state-department-takes-multiple"
+  },
+  {
+   "at": "2026-12-18T09:42:46.477943+05:00",
+   "page": "ai:20261218-0942-un-climate-fund-approves-83"
   }
  ],
  "drip_until": "2026-12-18T09:56:48.260150+05:00",
