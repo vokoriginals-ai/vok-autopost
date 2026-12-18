@@ -2,45 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T14:43:59.906133+05:00",
-   "words": [
-    "around",
-    "diplomats",
-    "hannukah",
-    "light",
-    "spreading",
-    "world"
-   ],
-   "headline": "Spreading the Light of Hannukah with Diplomats From Around the World"
-  },
-  {
-   "at": "2026-12-14T14:44:01.116820+05:00",
-   "words": [
-    "billion",
-    "capital",
-    "copper",
-    "plans",
-    "push",
-    "rio",
-    "tinto",
-    "unlocks"
-   ],
-   "headline": "Rio Tinto plans $4 billion copper push, unlocks $12 billion capital"
-  },
-  {
-   "at": "2026-12-14T14:44:10.408554+05:00",
-   "words": [
-    "debriefing",
-    "entire",
-    "idf",
-    "launches",
-    "oct",
-    "onslaught",
-    "war"
-   ],
-   "headline": "IDF launches 5-day debriefing into entire war, from after Oct. 7 onslaught"
-  },
-  {
    "at": "2026-12-14T15:00:09.812934+05:00",
    "words": [
     "arabia",
@@ -12335,6 +12296,47 @@
     "warn"
    ],
    "headline": "Japan hikes interest rates to highest level since 1995"
+  },
+  {
+   "at": "2026-12-18T14:48:35.800844+05:00",
+   "words": [
+    "diplomacy",
+    "echoed",
+    "envoys",
+    "expansion",
+    "far",
+    "forces",
+    "g20",
+    "goals",
+    "hitler",
+    "increase",
+    "justify",
+    "kushner",
+    "largest",
+    "meet",
+    "military",
+    "modernise",
+    "modernize",
+    "nato",
+    "nuclear",
+    "outlines",
+    "overseen",
+    "plans",
+    "prisoner",
+    "putin",
+    "response",
+    "russia",
+    "russia's",
+    "size",
+    "swap",
+    "ukraine",
+    "use",
+    "vows",
+    "war",
+    "wider",
+    "witkoff"
+   ],
+   "headline": "Ukraine and Russia's largest prisoner swap - how far can diplomacy go?"
   }
  ],
  "published": [
@@ -14789,6 +14791,10 @@
   {
    "at": "2026-12-18T14:06:49.182713+05:00",
    "page": "ai:20261218-1406-japan-central-bank-raises-interest"
+  },
+  {
+   "at": "2026-12-18T14:48:47.451369+05:00",
+   "page": "ai:20261218-1448-russia-and-ukraine-exchange-502"
   }
  ],
  "drip_until": "2026-12-18T15:03:09.333826+05:00",
