@@ -2,52 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T08:24:31.283602+05:00",
-   "words": [
-    "2026",
-    "asia",
-    "global",
-    "gold",
-    "prices",
-    "search",
-    "stories",
-    "top",
-    "trends"
-   ],
-   "headline": "Latest Asia News & Top Stories"
-  },
-  {
-   "at": "2026-12-14T08:24:33.284572+05:00",
-   "words": [
-    "dollar",
-    "headwind",
-    "oil",
-    "rupee's",
-    "strength",
-    "support",
-    "trend",
-    "underlying"
-   ],
-   "headline": "Oil to support rupee's underlying trend, dollar strength a headwind"
-  },
-  {
-   "at": "2026-12-14T08:24:34.650184+05:00",
-   "words": [
-    "2027",
-    "allows",
-    "duty",
-    "free",
-    "imports",
-    "india",
-    "july",
-    "raw",
-    "sugar",
-    "unrestricted",
-    "until"
-   ],
-   "headline": "India allows unrestricted duty-free raw sugar imports until July 2027"
-  },
-  {
    "at": "2026-12-14T08:24:35.757594+05:00",
    "words": [
     "balochistan",
@@ -15675,7 +15629,7 @@
    "page": "library:putin.png"
   }
  ],
- "drip_until": "2026-12-18T08:39:08.654489+05:00",
+ "drip_until": "2026-12-18T08:44:16.984194+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
