@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "catch fire",
   "caption": "Tensions are soaring in the Persian Gulf as Iran moves to break a US naval blockade. 🛢️\n\nIran has announced a new phase of management for the Strait of Hormuz, according to a statement by the Islamic Revolutionary Guard Corps Navy reported by Al Jazeera.\n\nThe Iranian military claimed that four oil tankers caught fire in the strategic waterway, saying two were hit by mines and two by explosives during a ship to ship transfer under US protection.\n\nThe US military refuted the claims regarding mines, while maritime security agency UKMTO reported multiple vessel attacks across regional waters in recent days.\n\nMohsen Rezaei, secretary of Iran Supreme National Security Council, stated that armed forces have received their orders to break the American blockade in stages.\n\nDo you think these escalating moves will completely shut down regional oil traffic? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Iran #StraitOfHormuz #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T00:52+05:00",
@@ -43,5 +43,21 @@
   ],
   "issue": 685,
   "decided_at": "2026-12-18T01:09+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188300274988633",
+      "post_id": "790959357430859_122188300298988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188300274988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/937546827_122188300280988633_253069218251767842_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE1IVOxTSOuriUdebKQ41ZK1owf03YRTNnWjB_TdhFM2cTZ02GRtpry0Of9-HR7C-Ff5TC4keGOk5A2bJWmnumg&_nc_ohc=EsfPS7IdMxEQ7kNvwE_kI88&_nc_oc=AdqAF_n09LrunzJWKfwj6O7WLbVfWjubaJu2kuGYOnOGei7awvMUYg4zVgnbQo4sg9Q&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=R12kujWu6teRjpmvYBe98g&_nc_tpa=Q5bMBQJkC0uAMAYs5KYM5w-Ek-UIZQzT-Hq2TuuIr5-eTzqFL-5GfCX7pbhLYbZhGAngAo_I2coyfF4OeQ&oh=00_AQWnBgQkFnzU-qFRoW0acvMtqzx-hCaVE9WPQt3iOUVeOw&oe=6B2A6C25"
+    },
+    "instagram": {
+      "media_id": "17898594186436884",
+      "permalink": "https://www.instagram.com/p/DhE2KLEgHjh/"
+    },
+    "story": {
+      "media_id": "18397309378229497"
+    }
+  },
+  "published_at": "2026-12-18T09:00+05:00"
 }
