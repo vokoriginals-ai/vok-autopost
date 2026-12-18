@@ -11567,6 +11567,32 @@
     "urges"
    ],
    "headline": "Israel under fire after deadly strike on UN peacekeepers in Syria: What happened?"
+  },
+  {
+   "at": "2026-12-18T18:04:07.843002+05:00",
+   "words": [
+    "accuse",
+    "amnesty",
+    "broke",
+    "cites",
+    "civilian",
+    "gulf",
+    "hid",
+    "hiding",
+    "hotels",
+    "housing",
+    "iran",
+    "laws",
+    "likely",
+    "military",
+    "moved",
+    "offices",
+    "troops",
+    "unlawfully",
+    "violating",
+    "war"
+   ],
+   "headline": "Amnesty Says US Troops Moved Into Gulf Hotels Likely Broke Laws of War"
   }
  ],
  "published": [
@@ -14049,6 +14075,10 @@
   {
    "at": "2026-12-18T17:58:26.846627+05:00",
    "page": "ai:20261218-1757-israel-under-fire-after-artillery"
+  },
+  {
+   "at": "2026-12-18T18:04:25.217419+05:00",
+   "page": "ai:20261218-1804-amnesty-says-us-troops-in"
   }
  ],
  "drip_until": "2026-12-18T18:17:20.664326+05:00",
