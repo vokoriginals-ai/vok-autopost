@@ -13061,6 +13061,26 @@
     "unitedhealthcare"
    ],
    "headline": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO"
+  },
+  {
+   "at": "2026-12-18T12:19:03.148798+05:00",
+   "words": [
+    "accounts",
+    "activity",
+    "apps",
+    "finland",
+    "government",
+    "increased",
+    "intelligence",
+    "messaging",
+    "russian",
+    "signal",
+    "targeted",
+    "targeting",
+    "warns",
+    "workers"
+   ],
+   "headline": "Finland warns of increased ‘Russian intelligence activity’ targeting messaging apps"
   }
  ],
  "published": [
@@ -15487,6 +15507,10 @@
   {
    "at": "2026-12-18T12:14:27.692954+05:00",
    "page": "ai:20261218-1213-luigi-mangione-faces-life-in"
+  },
+  {
+   "at": "2026-12-18T12:19:10.256413+05:00",
+   "page": "ai:20261218-1219-finnish-intelligence-warns-russian-spy"
   }
  ],
  "drip_until": "2026-12-18T12:23:01.597379+05:00",
