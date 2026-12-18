@@ -2,138 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T20:35:18.120722+05:00",
-   "words": [
-    "attack",
-    "cyber",
-    "cyberattack",
-    "global",
-    "meta",
-    "outage",
-    "recover",
-    "rules",
-    "services"
-   ],
-   "headline": "Meta says global outage was not 'cyberattack' as services recover"
-  },
-  {
-   "at": "2026-12-14T20:35:22.743262+05:00",
-   "words": [
-    "agency",
-    "another",
-    "british",
-    "hormuz",
-    "incident",
-    "involving",
-    "maritime",
-    "strait",
-    "tanker"
-   ],
-   "headline": "British maritime agency reports incident involving tanker in Strait of Hormuz"
-  },
-  {
-   "at": "2026-12-14T20:35:49.932125+05:00",
-   "words": [
-    "belgium",
-    "cats",
-    "dedicated",
-    "entirely",
-    "furry",
-    "museum",
-    "opens",
-    "residents"
-   ],
-   "headline": "Belgium opens a museum dedicated entirely to cats, with 34 furry residents"
-  },
-  {
-   "at": "2026-12-14T20:35:52.837434+05:00",
-   "words": [
-    "chemical",
-    "concerned",
-    "defence",
-    "developing",
-    "iran",
-    "secretary",
-    "weapons"
-   ],
-   "headline": "UK concerned by reports of Iran developing chemical weapons, defence secretary says"
-  },
-  {
-   "at": "2026-12-14T20:37:52.987769+05:00",
-   "words": [
-    "apocalyptic",
-    "blast",
-    "left",
-    "little",
-    "serbia's",
-    "site",
-    "standing",
-    "surveying",
-    "very"
-   ],
-   "headline": "'Very little left standing': Surveying Serbia's 'apocalyptic' blast site"
-  },
-  {
-   "at": "2026-12-14T20:37:54.757238+05:00",
-   "words": [
-    "become",
-    "children",
-    "fears",
-    "health",
-    "meals",
-    "scarce",
-    "school",
-    "sparking",
-    "sudan"
-   ],
-   "headline": "School meals in Sudan become scarce, sparking fears about children’s health"
-  },
-  {
-   "at": "2026-12-14T20:37:57.497541+05:00",
-   "words": [
-    "alleged",
-    "beg",
-    "exploitation",
-    "kids",
-    "lights",
-    "lurks",
-    "palestinian",
-    "red",
-    "unchecked",
-    "web"
-   ],
-   "headline": "As Palestinian kids beg at red lights, an alleged web of exploitation lurks unchecked"
-  },
-  {
-   "at": "2026-12-14T20:37:58.821768+05:00",
-   "words": [
-    "broadcasting",
-    "eamonn",
-    "funeral",
-    "gather",
-    "holmes",
-    "mourners",
-    "remember",
-    "titan"
-   ],
-   "headline": "Mourners at Eamonn Holmes' funeral gather to remember 'titan of broadcasting'"
-  },
-  {
-   "at": "2026-12-14T20:37:59.810978+05:00",
-   "words": [
-    "damaged",
-    "debut",
-    "frank",
-    "home",
-    "lloyd",
-    "major",
-    "publicly",
-    "restorations",
-    "wright"
-   ],
-   "headline": "A damaged Frank Lloyd Wright home to debut publicly after major restorations"
-  },
-  {
    "at": "2026-12-14T20:52:01.372820+05:00",
    "words": [
     "commercial",
@@ -13412,7 +13280,7 @@
    "page": "ai:20261218-1950-magnitude-7-1-earthquake-strikes"
   }
  ],
- "drip_until": "2026-12-18T20:50:24.097079+05:00",
+ "drip_until": "2026-12-18T20:59:25.005959+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
