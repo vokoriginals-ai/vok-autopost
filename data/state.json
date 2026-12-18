@@ -2,49 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T22:33:14.685238+05:00",
-   "words": [
-    "akira",
-    "disrupts",
-    "group",
-    "multinational",
-    "operation",
-    "police",
-    "ransomware"
-   ],
-   "headline": "Multinational operation disrupts Akira ransomware group, police say"
-  },
-  {
-   "at": "2026-12-14T22:33:38.271438+05:00",
-   "words": [
-    "access",
-    "investigating",
-    "issue",
-    "microsoft",
-    "multiple",
-    "network",
-    "services",
-    "stopping"
-   ],
-   "headline": "Microsoft investigating 'network issue' stopping access to multiple services"
-  },
-  {
-   "at": "2026-12-14T22:35:01.244456+05:00",
-   "words": [
-    "blame",
-    "cases",
-    "hesitancy",
-    "high",
-    "kosovo",
-    "measles",
-    "misinformation",
-    "officials",
-    "record",
-    "vaccine"
-   ],
-   "headline": "Measles cases in Kosovo record high as officials blame misinformation for vaccine hesitancy"
-  },
-  {
    "at": "2026-12-14T22:51:52.031177+05:00",
    "words": [
     "blogs",
@@ -10231,7 +10188,6 @@
   }
  ],
  "published": [
-  "2026-12-14T22:35+05:00",
   "2026-12-14T23:42+05:00",
   "2026-12-15T00:46+05:00",
   "2026-12-15T01:50+05:00",
@@ -12780,7 +12736,7 @@
    "page": "ai:20261218-2227-four-un-peacekeepers-killed-in"
   }
  ],
- "drip_until": "2026-12-18T22:53:00.213206+05:00",
+ "drip_until": "2026-12-18T22:58:07.688299+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
