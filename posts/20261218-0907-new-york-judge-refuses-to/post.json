@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "refuses to move",
   "caption": "A brutal subway attack sparks a major debate over New York juvenile justice laws. \n\nA Brooklyn judge refused to move the case of 17 year old Naizaya Gaddist to Family Court, citing the severity of the injuries sustained by 42 year old Liang Jiecai during a November subway attack, according to AP News and Al Jazeera. Gaddist has pleaded not guilty to m*rder and manslaughter charges.\n\nAccording to Al Jazeera, three suspects are involved in the fatal incident, including a 15 year old girl facing misdemeanour charges and a 12 year old boy who cannot be prosecuted as an adult because the minimum age for m*rder is 13.\n\nThe case has ignited public pressure and calls from Republican State Senator Andrew Lanza to introduce new legislation requiring children aged 12 and older accused of homicide to be prosecuted in adult court.\n\nShould juveniles accused of violent crimes always be tried as adults? Let us know your thoughts below? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #NewYork #JuvenileJustice #CrimeNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T09:07+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 687,
   "decided_at": "2026-12-18T09:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188304558988633",
+      "post_id": "790959357430859_122188304582988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188304558988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937151596_122188304564988633_2773936545556818194_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGsyVSa9mdEzeSH9SV8wr75BalI7CkTHugFqUjsKRMe6Hg56KbyA1QMyWinolDmYn8_KIV_-UlG_O54fJvNha-7&_nc_ohc=d3fmK3LnlvYQ7kNvwHmikCH&_nc_oc=AdrRKXVpseXqs1ZrnHTITtVWKYNC1r5CoNITWL6eOJ3qhYcEfSLxACkfZBovXQKTTOo&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=jKsiVMFOk1f3_SNgyWLSoA&_nc_tpa=Q5bMBQLDuQYJThGpKSWSsd5SD22-p_QkcmdaFb-2Vkf_tZY-2uQKL5Ud1gfd6fW8Clw0ZmDrxs8FTphpkg&oh=00_AQVApbkO5Ou6NT6X2e6wSiVyhkfdkX95bekCoMRJBHj2sA&oe=6B2A9144"
+    },
+    "instagram": {
+      "media_id": "17989476027129823",
+      "permalink": "https://www.instagram.com/p/DhE9apPJLjM/"
+    },
+    "story": {
+      "media_id": "18138106075666723"
+    }
+  },
+  "published_at": "2026-12-18T10:04+05:00"
 }
