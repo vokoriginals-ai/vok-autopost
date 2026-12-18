@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "humanitarian crisis",
   "caption": "Cardinal Pierbattista Pizzaballa arrived in Gaza for an annual pastoral visit ahead of Christmas. ⛪\n\nAccording to reports, the Latin Patriarch of Jerusalem visited a flooded tent camp in Gaza City and met with displaced Palestinian families facing severe hardship.\n\nPizzaballa stated that they witnessed a total disaster where people are in need of absolutely everything, as reported by The Associated Press.\n\nHe also visited clergy at St Porphyrius Orthodox Church and met with Catholic Palestinians sheltering at Holy Family Catholic Church, where he will preside over a Christmas Mass.\n\nWhat message does this visit send to the world this holiday season?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Gaza #Christmas #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T12:40+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 696,
   "decided_at": "2026-12-18T12:57+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188333472988633",
+      "post_id": "790959357430859_122188333538988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188333472988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/938873432_122188333490988633_865392492518951852_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE0XubxVnOejNPkZ2IzvsqPGlTOq0ggGJ0aVM6rSCAYnRQZAKFSv7t7uTplRN3-P_-cUcdpN4nNjFsKQq75LAUz&_nc_ohc=bbC0YlBzIroQ7kNvwGStJCs&_nc_oc=Adp1ncC0GnKbxfUVycP_xqaiw6H--jWUs-NWC3rPPQ8tDeW2NjsCFKeTwcuR62UxGmY&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=sPXOsSR53xN1lgnRDEALdw&_nc_tpa=Q5bMBQK4WWC0zww-NEL6Q-KB4XQmEDc3Fw8zY3x5kjFu0LR8YD1cDJyjSq1zWub-MGxowW8FmBfhp7d9cw&oh=00_AQXP7R-O_1JJI6WMDEJ0zoA3JLZNSVR3oZwmfdKE5rnTmg&oe=6B2AD16B"
+    },
+    "instagram": {
+      "media_id": "18124141718075637",
+      "permalink": "https://www.instagram.com/p/DhFeziXnghG/"
+    },
+    "story": {
+      "media_id": "18395843791233417"
+    }
+  },
+  "published_at": "2026-12-18T14:55+05:00"
 }
