@@ -2,20 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T16:48:21.166785+05:00",
-   "words": [
-    "african",
-    "counter",
-    "courts",
-    "iran",
-    "isolation",
-    "pro",
-    "russia",
-    "states"
-   ],
-   "headline": "Iran Courts Pro-Russia African States to Counter US Isolation"
-  },
-  {
    "at": "2026-12-14T17:11:43.188321+05:00",
    "words": [
     "effect",
@@ -11896,6 +11882,35 @@
     "urges"
    ],
    "headline": "WHO chief calls for truce to contain Ebola outbreak in DRC"
+  },
+  {
+   "at": "2026-12-18T16:53:14.352062+05:00",
+   "words": [
+    "attacks",
+    "canada",
+    "canada's",
+    "canadian",
+    "carney",
+    "centers",
+    "centres",
+    "cities",
+    "citizens",
+    "cut",
+    "cyber",
+    "cyberattacks",
+    "entire",
+    "leave",
+    "mark",
+    "minister",
+    "prepare",
+    "preparedness",
+    "prime",
+    "shut",
+    "urban",
+    "urges",
+    "warns"
+   ],
+   "headline": "Canada's Carney warns cyberattacks could cut off urban centres"
   }
  ],
  "published": [
@@ -14370,6 +14385,10 @@
   {
    "at": "2026-12-18T16:37:14.913558+05:00",
    "page": "ai:20261218-1634-who-chief-urges-truce-in"
+  },
+  {
+   "at": "2026-12-18T16:54:33.667647+05:00",
+   "page": "ai:20261218-1653-canadian-prime-minister-mark-carney"
   }
  ],
  "drip_until": "2026-12-18T17:07:32.872172+05:00",
