@@ -2,145 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T21:42:40.373860+05:00",
-   "words": [
-    "flees",
-    "indiana",
-    "killed",
-    "lockdown",
-    "mall",
-    "man",
-    "old",
-    "prompts",
-    "shooting",
-    "shopping",
-    "suspect",
-    "university"
-   ],
-   "headline": "19-year-old killed in shooting at Indiana shopping mall near university"
-  },
-  {
-   "at": "2026-12-14T21:42:46.906097+05:00",
-   "words": [
-    "campaign",
-    "etisalat",
-    "hosted",
-    "lana",
-    "now",
-    "nusseibeh's",
-    "owned",
-    "provider",
-    "uae",
-    "website"
-   ],
-   "headline": "Lana Nusseibeh's campaign website now hosted by UAE-owned provider Etisalat"
-  },
-  {
-   "at": "2026-12-14T21:43:26.198179+05:00",
-   "words": [
-    "beirut",
-    "force",
-    "hezbollah",
-    "paralyze",
-    "parts",
-    "show",
-    "supporters"
-   ],
-   "headline": "In show of force, Hezbollah supporters paralyze parts of Beirut"
-  },
-  {
-   "at": "2026-12-14T21:43:32.095544+05:00",
-   "words": [
-    "1000",
-    "a350",
-    "air",
-    "airbus",
-    "expansion",
-    "eyes",
-    "haul",
-    "india",
-    "india's",
-    "long",
-    "unveils"
-   ],
-   "headline": "Air India unveils India's first Airbus A350-1000, eyes long-haul expansion"
-  },
-  {
-   "at": "2026-12-14T21:43:40.832184+05:00",
-   "words": [
-    "africa",
-    "bases",
-    "burkina",
-    "faso",
-    "firstpost",
-    "foreign",
-    "ibrahim",
-    "no",
-    "traore",
-    "troops",
-    "warns",
-    "western"
-   ],
-   "headline": "'No Western Bases': Ibrahim Traore Warns of Foreign Troops Near Burkina Faso | Firstpost Africa"
-  },
-  {
-   "at": "2026-12-14T21:43:48.930208+05:00",
-   "words": [
-    "died",
-    "girl",
-    "guilty",
-    "killing",
-    "love",
-    "men",
-    "stabbing",
-    "teenage",
-    "triangle",
-    "two"
-   ],
-   "headline": "Two men guilty over killing of teenage girl who died in love triangle stabbing"
-  },
-  {
-   "at": "2026-12-14T21:43:49.988228+05:00",
-   "words": [
-    "decline",
-    "euro",
-    "extends",
-    "g20",
-    "gets",
-    "rise",
-    "stocks",
-    "summit",
-    "way"
-   ],
-   "headline": "Stocks rise, euro extends decline as G20 summit gets under way"
-  },
-  {
-   "at": "2026-12-14T21:43:55.844394+05:00",
-   "words": [
-    "alleged",
-    "colombia",
-    "extradite",
-    "kill",
-    "plot",
-    "president",
-    "seeks",
-    "suspects"
-   ],
-   "headline": "Colombia seeks to extradite suspects to US over alleged plot to kill president"
-  },
-  {
-   "at": "2026-12-14T21:43:56.722404+05:00",
-   "words": [
-    "digital",
-    "gitex",
-    "municipality",
-    "services",
-    "sharjah",
-    "unveils"
-   ],
-   "headline": "Sharjah Municipality unveils 10 new digital services at GITEX"
-  },
-  {
    "at": "2026-12-14T22:05:05.405351+05:00",
    "words": [
     "china",
@@ -10637,7 +10498,8 @@
   "2026-12-18T19:21+05:00",
   "2026-12-18T19:33+05:00",
   "2026-12-18T19:44+05:00",
-  "2026-12-18T20:44+05:00"
+  "2026-12-18T20:44+05:00",
+  "2026-12-18T21:45+05:00"
  ],
  "photos": [
   {
@@ -13073,7 +12935,7 @@
    "page": "ai:20261218-2140-at-least-15-migrants-die"
   }
  ],
- "drip_until": "2026-12-18T21:59:08.785228+05:00",
+ "drip_until": "2026-12-18T22:05:50.139137+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
