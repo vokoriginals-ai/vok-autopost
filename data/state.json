@@ -2,35 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T18:39:29.728941+05:00",
-   "words": [
-    "arabian",
-    "aramco",
-    "archie",
-    "championship",
-    "claims",
-    "consecutive",
-    "fourth",
-    "owen",
-    "saudi",
-    "victory"
-   ],
-   "headline": "Archie Owen claims fourth consecutive victory in Aramco F4 Saudi Arabian Championship"
-  },
-  {
-   "at": "2026-12-14T18:39:30.995771+05:00",
-   "words": [
-    "america's",
-    "deep",
-    "dependence",
-    "explained",
-    "spotlight",
-    "trump's",
-    "visas"
-   ],
-   "headline": "Explained: How Deep is Trump's America's Dependence on H-1B Visas | Spotlight"
-  },
-  {
    "at": "2026-12-14T18:39:53.559541+05:00",
    "words": [
     "attack",
@@ -13971,7 +13942,7 @@
    "page": "ai:20261218-1806-israel-vows-to-protect-media"
   }
  ],
- "drip_until": "2026-12-18T18:54:26.818264+05:00",
+ "drip_until": "2026-12-18T18:59:34.704377+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
