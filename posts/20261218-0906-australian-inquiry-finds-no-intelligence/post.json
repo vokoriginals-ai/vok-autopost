@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "no intelligence failure",
   "caption": "A major inquiry into antisemitism in Australia concluded there was no intelligence failure by security agencies prior to the Bondi Beach shooting 🇦🇺\n\nThe royal commission published its final report on Friday, stating there was no reasonable basis to claim the attack could have been prevented.\n\nThe 2025 shooting at a Hanukkah celebration in Sydney left 15 people de@d after two gunmen opened fire.\n\nThe inquiry found that the firearms used in the attack were obtained through a flawed licensing process, though not due to individual failure.\n\nThe report also recommended mandatory hate crime recording, gun law reforms and antisemitism education in public schools.\n\nDo you think authorities are doing enough to protect religious minorities? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Australia #BondiBeach #Antisemitism",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T09:06+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 686,
   "decided_at": "2026-12-18T09:25+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188302446988633",
+      "post_id": "790959357430859_122188302470988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188302446988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935413430_122188302452988633_654043998719739510_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHULhSI1jrzbDOTSEyjfcrYVdIId2XG0N9V0gh3ZcbQ3-uMOtKMg7Uhr7xJanllWywTaT3jEHNBZZH7FMYNw9Tq&_nc_ohc=VBhXVDQUFoEQ7kNvwE-JFvM&_nc_oc=AdplQFcFifhTF5oqe-tV7k70VPpKQfr0oTZaF2Cd6PMHkc_AWQrk774KG9VkJd7L_Yc&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=vhpon3VUz3IHenCgPrLx9w&_nc_tpa=Q5bMBQILaLu7lxDjf9Ba1VEgdtvsjFKeONX_ZXYhJTdyzCosqhamd5hYTwZGzdB_G2d5ZU7uBNgFY7JFAQ&oh=00_AQVtWZl-LoGI75A8X0rgplvUvGJ2YbwSRXsBMjccRErFLg&oe=6B2A8AA0"
+    },
+    "instagram": {
+      "media_id": "18106417031537931",
+      "permalink": "https://www.instagram.com/p/DhE5pfvDi4U/"
+    },
+    "story": {
+      "media_id": "18080424053588435"
+    }
+  },
+  "published_at": "2026-12-18T09:31+05:00"
 }
