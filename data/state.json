@@ -2,140 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T12:01:25.491332+05:00",
-   "words": [
-    "000",
-    "2026",
-    "car",
-    "hike",
-    "hikes",
-    "hyundai",
-    "india",
-    "motor",
-    "prices",
-    "raises",
-    "rupees",
-    "sixth",
-    "time",
-    "vehicle"
-   ],
-   "headline": "Hyundai raises car prices for sixth time in 2026, hike of up to Rs 30,000"
-  },
-  {
-   "at": "2026-12-14T12:01:26.383927+05:00",
-   "words": [
-    "fret",
-    "india",
-    "middle",
-    "order",
-    "shine",
-    "stalwarts",
-    "woes"
-   ],
-   "headline": "Stalwarts shine but India fret over middle-order woes"
-  },
-  {
-   "at": "2026-12-14T12:01:27.343785+05:00",
-   "words": [
-    "india's",
-    "november",
-    "prices",
-    "rise",
-    "wholesale"
-   ],
-   "headline": "India's wholesale prices rise 11.92% year-on-year in November"
-  },
-  {
-   "at": "2026-12-14T12:01:28.143844+05:00",
-   "words": [
-    "avoid",
-    "celebrations",
-    "contact",
-    "happy",
-    "irritation",
-    "lenses",
-    "long",
-    "tears",
-    "wedding"
-   ],
-   "headline": "Contact lenses for your wedding: How to avoid irritation during long celebrations and happy tears"
-  },
-  {
-   "at": "2026-12-14T12:01:29.732076+05:00",
-   "words": [
-    "boost",
-    "buy",
-    "connectivity",
-    "etisalat",
-    "firm",
-    "iraqi",
-    "regional",
-    "telecoms",
-    "uae's"
-   ],
-   "headline": "UAE's etisalat to buy 25% of Iraqi telecoms firm iQ to boost regional connectivity"
-  },
-  {
-   "at": "2026-12-14T12:01:30.463063+05:00",
-   "words": [
-    "award",
-    "dubai",
-    "miami",
-    "mission",
-    "restaurant",
-    "story",
-    "tell",
-    "uae's",
-    "winning"
-   ],
-   "headline": "Award-winning Dubai restaurant on mission to tell 'UAE's story' in Miami"
-  },
-  {
-   "at": "2026-12-14T12:01:31.470645+05:00",
-   "words": [
-    "australia",
-    "choice",
-    "coach",
-    "dismisses",
-    "fourth",
-    "lyon",
-    "mcdonald",
-    "slipping",
-    "spinner",
-    "talk"
-   ],
-   "headline": "Australia coach McDonald dismisses talk of Lyon slipping to fourth-choice spinner"
-  },
-  {
-   "at": "2026-12-14T12:01:32.608747+05:00",
-   "words": [
-    "abu",
-    "award",
-    "beautiful",
-    "dhabi's",
-    "museum",
-    "national",
-    "wins",
-    "world's",
-    "zayed"
-   ],
-   "headline": "Abu Dhabi's Zayed National Museum wins world's most beautiful museum award"
-  },
-  {
-   "at": "2026-12-14T12:01:37.374362+05:00",
-   "words": [
-    "australian",
-    "chief",
-    "company",
-    "cyberattacks",
-    "evidence",
-    "links",
-    "models",
-    "openai"
-   ],
-   "headline": "OpenAI chief says no evidence links company’s models to Australian cyberattacks"
-  },
-  {
    "at": "2026-12-14T12:22:52.401792+05:00",
    "words": [
     "american",
@@ -15601,7 +15467,7 @@
    "page": "ai:20261218-1025-two-iranian-spies-sentenced-to"
   }
  ],
- "drip_until": "2026-12-18T12:17:52.563529+05:00",
+ "drip_until": "2026-12-18T12:23:01.597379+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
