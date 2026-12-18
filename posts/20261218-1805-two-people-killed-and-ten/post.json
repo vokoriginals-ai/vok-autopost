@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "Two people k!lled",
   "caption": "A deadly shooting has struck worshippers leaving religious services in Iran. 🕌\n\nTwo people were k!lled and ten others were injured in a shooting targeting Friday prayer worshippers in eastern Iran, according to reports by Middle East Monitor, Firstpost, and Anadolu.\n\nThe attack unfolded outside a mosque as attendees were finishing their prayers.\n\nLocal authorities have not yet released details on the identity of the shooter or the motive behind the attack.\n\nWhat more needs to be done to protect places of worship from violence? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Iran #Shooting #MiddleEastNews",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-18T18:06+05:00",
@@ -36,5 +36,23 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RaNWlGY0ZnV0JCYnBCTGxfMDdzb0ZhQ0dHTEZZbXppUjJfb3ctaVl0VFY5NERQTlM1YzJJVmhmdXNrcllkdHV0QjNJSWZYV3ZfSWVmNk1ObUQtWEhzcnIxUElMTVJWSjFlMnRvNFRNa2RrWmJlcDhIdURndzdSdHRfUmQ0MDQ4ai1aQWJ3R0dyOFRBWVc3ajRoS0gxc1ZyUVNCOEJUX2Zqd3FxQVFB0gG0AUFVX3lxTE11bEk3ZWRFREhoTmdYc180SFVfcXNPa0lNazNYOFNucF82VU54bjhhRFFSQUVZLU9CTnBSWnpXdzdkYTR1bUR4Y3ZCcGhZNUNwcXlybXJUMlFLM2NiUzl2MXprcmxoOUJoMHRNQzJXWURxNW0yZHNuX2JzNFlJcGk4OE1VZVFrX2tDZmNFbDB6WDI3dER3NnlScWpTUFI0RzJ5Qnc1VmtSdmtkMkxpa3cwdEh4Zw?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQi10TzRrNmxvX3ZhZVEtMVZGNXU3MFJpc3JKeVF3ajRYeEZfRl90eWNxT1pBckZXV3J3VUJXTlBqcElHQ1BfWm1pN1Qtbktfd05fa21YSjFFekw4aTFIRURpS2hHa2tYamNQckFWM2JIZU1tVjFYc1B4Wm93NGVyS3E5VWNPRVdtaHdWWk1NX0FFZTlSejBYcnkxQmtoUE5jc21fSkdCUDBuVGVUbEJIZ2VkQ0lycnBpT0xQM25oSlU1NHppdDZj?oc=5"
   ],
-  "issue": 708
+  "issue": 708,
+  "decided_at": "2026-12-18T18:20+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188351016988633",
+      "post_id": "790959357430859_122188351040988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188351016988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938189299_122188351022988633_6856153360918123692_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHoFIld2aR8u-R5WYuqWSItgfnZHxyjb8aB-dkfHKNvxmAeNbq2KI-4EDY6rwQ1TOnidtmjyYHqJgu4_LMUsmdK&_nc_ohc=eFi4bhUC710Q7kNvwE1dPJD&_nc_oc=AdqUwMg-YoUPG7YTQlMBlRS48IpuvRX2xyfT2sHDCrurR8FXxW6YbNiP3OIlremz2i0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=G-ZR_cSddQbYAQLboP2U5Q&_nc_tpa=Q5bMBQKoURhc7t6gBAXowNMIrhBXnjabWf-yvGdMhDUyrRVDTv6bykr9fDR9S5kCfM6KdmWb5F8Lj1pyzQ&oh=00_AQX-j24U2XUlGoGTxID4uQL1JmJwMT_-ur8w6u0IhsNAcQ&oe=6B2AEAED"
+    },
+    "instagram": {
+      "media_id": "18363239233172569",
+      "permalink": "https://www.instagram.com/p/DhF2MOqHsO8/"
+    },
+    "story": {
+      "media_id": "18142772113632374"
+    }
+  },
+  "published_at": "2026-12-18T18:20+05:00"
 }
