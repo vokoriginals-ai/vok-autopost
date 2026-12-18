@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "White House spy scare",
   "caption": "An alleged foreign intelligence asset sparked a spy scare in the heart of government after being spotted with a White House aide.\n\nAccording to the New York Post, an anonymous official cautioned over honeypot tactics used by an Israeli woman who was flagged for previous overtures to visiting Americans.\n\nSources stated the encounter happened during a trip focused on the Gaza peace process in 2025, prompting the FBI to issue a warning to the West Wing.\n\nThe unnamed aide strongly disputed the account, calling the story entirely false and stating he was never contacted by the FBI.\n\nThe Trump administration confirmed a member of the US delegation was approached by a known foreign intelligence asset during an official visit to Israel, adding that officials alerted the delegation before anything inappropriate took place.\n\nDo you think foreign intelligence honeypots are a major security threat to governments today? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #WhiteHouse #Israel #FBI",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T18:05+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 707,
   "decided_at": "2026-12-18T18:20+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188383614988633",
+      "post_id": "790959357430859_122188383638988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188383614988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/936173159_122188383620988633_6479138965673800174_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGw_vl2HXrZ75QlriiW17elwfh9L_0fuEfB-H0v_R-4R2cNSrPsy6ko5m0ZBYjfv-joOj0sAemjzCn9FgctRFjL&_nc_ohc=o02vLV8mvvIQ7kNvwGf8Gsm&_nc_oc=AdqvWpWhqcrVKQg89PAcapwW0mPwJHIrlbnoVxyIKTLM8J26hzFLw_aWsLxe3Lk_oKc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=t17-0yhrxsWrSSZNzV_-qw&_nc_tpa=Q5bMBQI8TNW-1VvJM3uzmCkOccanCUpucjuuyXkOsmwxFeEJMUG0GbqtoZLgbEPmUMkXgubYW17zV5jZ7A&oh=00_AQXjEWj515QSyvQysb4VE-nFNQncGHrSKF4UyYsmO57h-A&oe=6B2B7983"
+    },
+    "instagram": {
+      "media_id": "18045689042662908",
+      "permalink": "https://www.instagram.com/p/DhGnAfVFfKF/"
+    },
+    "story": {
+      "media_id": "18132259105860433"
+    }
+  },
+  "published_at": "2026-12-19T01:26+05:00"
 }
