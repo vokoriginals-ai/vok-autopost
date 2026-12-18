@@ -2,64 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T09:56:29.437422+05:00",
-   "words": [
-    "actor",
-    "aged",
-    "dies",
-    "dollar",
-    "fall",
-    "guy",
-    "lee",
-    "majors",
-    "man",
-    "million",
-    "six",
-    "star",
-    "the",
-    "tv's"
-   ],
-   "headline": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87"
-  },
-  {
-   "at": "2026-12-14T09:57:53.313474+05:00",
-   "words": [
-    "206",
-    "400",
-    "advance",
-    "avengers",
-    "becomes",
-    "biggest",
-    "billion",
-    "booking",
-    "crore",
-    "crosses",
-    "doomsday",
-    "hollywood's",
-    "india",
-    "million",
-    "opener",
-    "pre",
-    "rs1",
-    "sales",
-    "worldwide"
-   ],
-   "headline": "Avengers: Doomsday advance booking crosses Rs 206 crore in India; worldwide pre-sales near $400 million"
-  },
-  {
-   "at": "2026-12-14T09:57:55.348870+05:00",
-   "words": [
-    "across",
-    "airport",
-    "china",
-    "january",
-    "open",
-    "taiwan",
-    "xiamen"
-   ],
-   "headline": "China to open new Xiamen airport just across from Taiwan in January"
-  },
-  {
    "at": "2026-12-14T09:59:35.811314+05:00",
    "words": [
     "aircraft",
@@ -15327,7 +15269,7 @@
    "page": "ai:20261218-0942-un-climate-fund-approves-83"
   }
  ],
- "drip_until": "2026-12-18T10:07:58.114781+05:00",
+ "drip_until": "2026-12-18T10:13:07.107442+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

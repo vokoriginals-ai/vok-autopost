@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "83.6 million dollars",
   "caption": "The world first dedicated fund for climate damage has cleared its first cash payouts 🌍\n\nThe board of the Fund for Responding to Loss and Damage approved 83.6 million dollars for five developing nations during a meeting in Manila, according to Al Jazeera. The money is meant to rebuild damaged infrastructure, restore livelihoods and resettle displaced people.\n\nJamaica was approved for 20 million dollars following Hurricane Melissa, while Somalia will receive 20 million dollars and Ivory Coast 19 million dollars. Vanuatu was granted 18.2 million dollars and Armenia will receive 6.4 million dollars after severe flooding.\n\nCampaigners pointed out that the package meets less than 3 percent of the 2.9 billion dollars requested by developing countries so far. ActionAid USA described the approval as a landmark step but warned the money is a drop in the rising ocean.\n\nWealthy nations have pledged around 820 million dollars since 2022, yet UN figures show the fund had received only 486 million dollars by the end of July.\n\nDo you think wealthy nations are doing enough to pay for global climate damage? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #ClimateChange #LossAndDamage #UN",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T09:42+05:00",
@@ -36,5 +36,7 @@
     "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
   ],
-  "issue": 689
+  "issue": 689,
+  "decided_at": "2026-12-18T09:58+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
