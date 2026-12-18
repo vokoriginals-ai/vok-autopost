@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "83.6 million dollars",
   "caption": "The world first dedicated fund for climate damage has cleared its first cash payouts 🌍\n\nThe board of the Fund for Responding to Loss and Damage approved 83.6 million dollars for five developing nations during a meeting in Manila, according to Al Jazeera. The money is meant to rebuild damaged infrastructure, restore livelihoods and resettle displaced people.\n\nJamaica was approved for 20 million dollars following Hurricane Melissa, while Somalia will receive 20 million dollars and Ivory Coast 19 million dollars. Vanuatu was granted 18.2 million dollars and Armenia will receive 6.4 million dollars after severe flooding.\n\nCampaigners pointed out that the package meets less than 3 percent of the 2.9 billion dollars requested by developing countries so far. ActionAid USA described the approval as a landmark step but warned the money is a drop in the rising ocean.\n\nWealthy nations have pledged around 820 million dollars since 2022, yet UN figures show the fund had received only 486 million dollars by the end of July.\n\nDo you think wealthy nations are doing enough to pay for global climate damage? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #ClimateChange #LossAndDamage #UN",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T09:42+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 689,
   "decided_at": "2026-12-18T09:58+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188308554988633",
+      "post_id": "790959357430859_122188308578988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188308554988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935921409_122188308560988633_5116002518453971135_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGoD3fMq7qkOeKOYZdEHUBbYkdWiWMo3XpiR1aJYyjdemFuznR9D-Pb9ljuAYxSxpMw59R6ynUtsgr2vwiGXfMr&_nc_ohc=hTi6axzq2-8Q7kNvwFoL5xg&_nc_oc=AdpYHJlhvMVUgLmQTjO5u72f3uvOdreyh8TwjeDJgkPiIR6k4zWJZdylvfuFyHIXYtE&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=gljJWUTo9jmYzIK3jhwwQg&_nc_tpa=Q5bMBQIz27MS7-K4dMqmbhu4regQT7xs_w69V6zazVikvwM5QGs80vwb5ZhNLCJlZMNSXlpXYSVCI3l9qA&oh=00_AQVUwgTGV9E7TqGv5jq0LX0dyKwkARGJVMR4FMD5cjJ7OA&oe=6B2AA0A4"
+    },
+    "instagram": {
+      "media_id": "18187367491425992",
+      "permalink": "https://www.instagram.com/p/DhFFdDYDz07/"
+    },
+    "story": {
+      "media_id": "18122433671084507"
+    }
+  },
+  "published_at": "2026-12-18T11:14+05:00"
 }
