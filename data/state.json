@@ -13081,6 +13081,23 @@
     "workers"
    ],
    "headline": "Finland warns of increased ‘Russian intelligence activity’ targeting messaging apps"
+  },
+  {
+   "at": "2026-12-18T12:19:15.127720+05:00",
+   "words": [
+    "1974",
+    "ago",
+    "cypriots",
+    "finally",
+    "greek",
+    "killed",
+    "laid",
+    "martyred",
+    "remains",
+    "rest",
+    "turkish"
+   ],
+   "headline": "Remains of 12 Turkish Cypriots martyred in 1974 finally laid to rest"
   }
  ],
  "published": [
@@ -15511,6 +15528,10 @@
   {
    "at": "2026-12-18T12:19:10.256413+05:00",
    "page": "ai:20261218-1219-finnish-intelligence-warns-russian-spy"
+  },
+  {
+   "at": "2026-12-18T12:20:55.962128+05:00",
+   "page": "ai:20261218-1219-remains-of-12-turkish-cypriots"
   }
  ],
  "drip_until": "2026-12-18T12:23:01.597379+05:00",
