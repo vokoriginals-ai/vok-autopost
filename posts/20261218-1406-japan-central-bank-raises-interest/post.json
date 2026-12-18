@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "31 year high",
   "caption": "Japan just made a major move on its economy 📈\n\nAccording to Al Jazeera, the Bank of Japan raised its benchmark interest rate to 1.5 percent on Friday. This marks the highest level in three decades as policymakers try to control inflation.\n\nThe central bank voted 7 2 in favour of the hike, following previous increases in September and June. Officials cited booming artificial intelligence investment and higher energy costs as factors behind the decision.\n\nEconomists expect borrowing costs to rise further next year despite fragile domestic demand and weak household consumption. \n\nDo you think global interest rates will keep rising next year? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Japan #Economy #Finance",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T14:06+05:00",
@@ -45,5 +45,21 @@
   ],
   "issue": 699,
   "decided_at": "2026-12-18T14:22+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188364348988633",
+      "post_id": "790959357430859_122188364372988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188364348988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/934328457_122188364354988633_2428515045959436471_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHUQWUj3n1hKBfxm35c2hc3Bpy3xs3nftkGnLfGzed-2at9BNk82jz6doEMZZhy6LAp5xu7eef6b-jdrym0OIe8&_nc_ohc=ECK0_U9bnCAQ7kNvwHNN3U5&_nc_oc=Adqym3cjJEh5iUMSvtCsSgKw5xaCFYHpaVSbzu3MYubtoO4FvUZykSS4niXHa4jRqhI&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=ARNpeLTGwbc56JE9zGJtfw&_nc_tpa=Q5bMBQIz4MadbIlACXh-UtxKrw0fU0_cWgsVe8qjnGVB56DdiVMhWBzZcHhrjMSdAVi4Xeql1E80tgwUfA&oh=00_AQUMEsSEhmLlzGHEJiZwHtWe_dj8lvh00V1paNMJ-DKGbQ&oe=6B2B27AB"
+    },
+    "instagram": {
+      "media_id": "17998942707111667",
+      "permalink": "https://www.instagram.com/p/DhGGtQ1lfI0/"
+    },
+    "story": {
+      "media_id": "17888076384628405"
+    }
+  },
+  "published_at": "2026-12-18T20:44+05:00"
 }
