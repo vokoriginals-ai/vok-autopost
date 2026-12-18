@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "overturn fraud conviction",
   "caption": "Disgraced Theranos founder Elizabeth Holmes is fighting to clear her name from prison. ⚖️\n\nAccording to BBC and AP News, lawyers for Holmes filed a motion in a US court accusing federal prosecutors of suppressing critical evidence that was central to her defence. In 2022, Holmes was sentenced to more than 11 years in prison for defrauding investors about her blood testing start up.\n\nThe new legal filing claims that more than 28 million digital files, including patient records and laboratory documents, were falsely characterized as lost or destroyed by Theranos. Holmes maintained her innocence in a statement on X, stating that she believes her inventions worked and that prosecutors secured her conviction through anecdotal evidence.\n\nDo you think her conviction should be reviewed based on this new data? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #ElizabethHolmes #Theranos #USNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T16:34+05:00",
@@ -36,5 +36,7 @@
     "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5"
   ],
-  "issue": 702
+  "issue": 702,
+  "decided_at": "2026-12-18T16:54+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
