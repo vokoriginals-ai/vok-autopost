@@ -2,119 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T05:03:48.365614+05:00",
-   "words": [
-    "eisenkot",
-    "held",
-    "hold",
-    "lago",
-    "mar",
-    "meeting",
-    "next",
-    "talks",
-    "trump",
-    "working"
-   ],
-   "headline": "Trump to hold talks with Eisenkot in Mar-a-Lago next week"
-  },
-  {
-   "at": "2026-12-14T05:04:34.929470+05:00",
-   "words": [
-    "battle",
-    "democrats",
-    "house",
-    "philadelphia",
-    "reclaim",
-    "turn",
-    "white"
-   ],
-   "headline": "Democrats turn to Philadelphia in battle to reclaim White House"
-  },
-  {
-   "at": "2026-12-14T05:04:43.309793+05:00",
-   "words": [
-    "again",
-    "atletico",
-    "five",
-    "hit",
-    "osasuna",
-    "past",
-    "real",
-    "stumble"
-   ],
-   "headline": "Real hit five past Osasuna as Atletico stumble again"
-  },
-  {
-   "at": "2026-12-14T05:04:46.935090+05:00",
-   "words": [],
-   "headline": "أول تساقط كثيف للثلوج هذا الموسم يغطي موسكو"
-  },
-  {
-   "at": "2026-12-14T05:04:48.476516+05:00",
-   "words": [
-    "hit",
-    "indigo",
-    "know",
-    "microsoft",
-    "need",
-    "outage",
-    "passengers"
-   ],
-   "headline": "IndiGo hit by Microsoft outage: What passengers need to know"
-  },
-  {
-   "at": "2026-12-14T05:04:49.626770+05:00",
-   "words": [
-    "claim",
-    "hit",
-    "hormuz",
-    "iranian",
-    "mines",
-    "rejects",
-    "ships"
-   ],
-   "headline": "US rejects Iranian claim that 5 ships hit mines in Hormuz"
-  },
-  {
-   "at": "2026-12-14T05:04:50.455321+05:00",
-   "words": [
-    "agreement",
-    "assets",
-    "bp's",
-    "gas",
-    "natural",
-    "reaches",
-    "shale",
-    "socar",
-    "unit"
-   ],
-   "headline": "BP's US shale unit reaches agreement with SOCAR for natural gas assets"
-  },
-  {
-   "at": "2026-12-14T05:04:51.234519+05:00",
-   "words": [
-    "face",
-    "heart",
-    "mann",
-    "pioneers",
-    "queens",
-    "royals",
-    "sacred"
-   ],
-   "headline": "Mann, Queens Royals to face the Sacred Heart Pioneers"
-  },
-  {
-   "at": "2026-12-14T05:04:52.133644+05:00",
-   "words": [
-    "bondi",
-    "hero",
-    "recovery",
-    "rediscovery",
-    "teenage"
-   ],
-   "headline": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery"
-  },
-  {
    "at": "2026-12-14T05:25:40.979690+05:00",
    "words": [
     "2027",
@@ -14163,7 +14050,8 @@
   "2026-12-18T01:09+05:00",
   "2026-12-18T01:49+05:00",
   "2026-12-18T02:53+05:00",
-  "2026-12-18T03:57+05:00"
+  "2026-12-18T03:57+05:00",
+  "2026-12-18T05:04+05:00"
  ],
  "photos": [
   {
@@ -16459,7 +16347,7 @@
    "page": "ai:20261218-0051-iran-declares-new-phase-in"
   }
  ],
- "drip_until": "2026-12-18T05:19:27.139992+05:00",
+ "drip_until": "2026-12-18T05:24:37.815724+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
