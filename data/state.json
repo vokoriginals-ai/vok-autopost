@@ -2,83 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T19:07:24.436170+05:00",
-   "words": [
-    "affairs",
-    "barak",
-    "ben",
-    "chair",
-    "defense",
-    "finance",
-    "foreign",
-    "knesset",
-    "panels",
-    "pindrus",
-    "powerful",
-    "tapped"
-   ],
-   "headline": "Ben Barak, Pindrus tapped to chair powerful Knesset Foreign Affairs and Defense, Finance panels"
-  },
-  {
-   "at": "2026-12-14T19:07:25.406173+05:00",
-   "words": [
-    "acquisition",
-    "adgm",
-    "apolonia",
-    "completes",
-    "funds",
-    "holdings",
-    "imx",
-    "investment",
-    "limited",
-    "regulated"
-   ],
-   "headline": "Apolonia Investment Holdings completes acquisition of ADGM-Regulated IMX Funds Limited"
-  },
-  {
-   "at": "2026-12-14T19:08:28.486746+05:00",
-   "words": [
-    "bank",
-    "billion",
-    "britain's",
-    "fundraising",
-    "monzo",
-    "valued"
-   ],
-   "headline": "Britain's Monzo Bank valued at $9.4 billion in latest fundraising"
-  },
-  {
-   "at": "2026-12-14T19:08:29.464789+05:00",
-   "words": [
-    "analysts",
-    "anthropic",
-    "bullish",
-    "coverage",
-    "initiate",
-    "ipo",
-    "street",
-    "wall"
-   ],
-   "headline": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO"
-  },
-  {
-   "at": "2026-12-14T19:09:32.242714+05:00",
-   "words": [
-    "above",
-    "backing",
-    "band",
-    "hike",
-    "india's",
-    "inflation",
-    "rate",
-    "rbi",
-    "stays",
-    "steep",
-    "tolerance"
-   ],
-   "headline": "India's inflation stays above tolerance band, backing RBI’s steep rate hike"
-  },
-  {
    "at": "2026-12-14T19:39:23.120146+05:00",
    "words": [
     "accuses",
@@ -11261,6 +11184,29 @@
     "wing"
    ],
    "headline": "Israel vows to protect media after attacks in right-wing protests"
+  },
+  {
+   "at": "2026-12-18T19:09:09.892945+05:00",
+   "words": [
+    "buy",
+    "end",
+    "force",
+    "france",
+    "lebanon",
+    "mandate",
+    "multinational",
+    "nears",
+    "peacekeepers",
+    "security",
+    "seeks",
+    "slow",
+    "south",
+    "time",
+    "unifil",
+    "withdraw",
+    "withdrawal"
+   ],
+   "headline": "Lebanon seeks multinational force before UN peacekeepers withdraw"
   }
  ],
  "published": [
@@ -13760,6 +13706,10 @@
   {
    "at": "2026-12-18T18:07:14.674812+05:00",
    "page": "ai:20261218-1806-israel-vows-to-protect-media"
+  },
+  {
+   "at": "2026-12-18T19:10:19.699070+05:00",
+   "page": "ai:20261218-1909-lebanon-seeks-new-international-security"
   }
  ],
  "drip_until": "2026-12-18T19:25:24.204001+05:00",
