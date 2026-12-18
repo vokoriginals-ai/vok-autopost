@@ -11222,6 +11222,19 @@
     "violations"
    ],
    "headline": "Israel launches airstrikes on 3 areas in southern Lebanon in fresh ceasefire violations"
+  },
+  {
+   "at": "2026-12-18T19:15:00.538059+05:00",
+   "words": [
+    "eisenkot",
+    "foreseeable",
+    "future",
+    "gaza",
+    "israel",
+    "leave",
+    "won"
+   ],
+   "headline": "Eisenkot says Israel won’t leave Gaza for ‘foreseeable future’"
   }
  ],
  "published": [
@@ -13729,6 +13742,10 @@
   {
    "at": "2026-12-18T19:14:44.520148+05:00",
    "page": "ai:20261218-1914-israel-launches-airstrikes-on-three"
+  },
+  {
+   "at": "2026-12-18T19:15:48.763970+05:00",
+   "page": "ai:20261218-1915-israel-prime-minister-gadi-eisenkot"
   }
  ],
  "drip_until": "2026-12-18T19:20:15.722433+05:00",
