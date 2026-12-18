@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "earthquake strikes",
   "caption": "A strong earthquake has shaken the region.\n\nA magnitude 7.1 earthquake struck about 48 miles east of Shikotan, Russia, according to the U.S. Geological Survey.\n\nThe Pacific Tsunami Warning Center issued an alert stating that hazardous waves were possible for coasts within 300 kilometers of the epicenter.\n\nThe tsunami threat was later canceled after it was determined that the danger had passed, according to monitoring centers.\n\nWhat would you do if an earthquake hit your area? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Earthquake #Russia #Tsunami",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T19:52+05:00",
@@ -34,5 +34,7 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdERsbEtibW9ZMWRFMEJfVXpOcXZCZ2l0TEZCQXdQNGUzR0VHM1FKMGFQS1NrMGctZTVoTFFFTFFvOF9ZRm0tYnR3ZG1VRnp1Z3dqY3pjMThrM0pjb3hYalEwZzE1cTRVNFZNX2dRNmVOMm9hb1h1YnVxbk5TMllkYTZHaS1WZVhkX09sLVhNUHNZcjAtS3c?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ1daZXh6NWItN0RYcjhrS29PeU9mMnBwZ2FYQVB4aHZuMUF1b2hRVFNCcnhGVVhYSzRiY1RQMzJxX0swdnhPM0RFRHpzZWxjcnBPTmNaYmFVcDNZeTM2eHFtSml3dDFpbGc5ZHBZd0I2dEktMzZIU1M3ajRqbFFLWGtsZHE2LUU0UWV2NmhodXMxcjFZTVBOVmVHTS1zUEdFUzRwYzgzdHRNV1BiMGJHdFlfRnVPdjZheWJ4azNERVVLd253czk1MNIByAFBVV95cUxNZ1daZXh6NWItN0RYcjhrS29PeU9mMnBwZ2FYQVB4aHZuMUF1b2hRVFNCcnhGVVhYSzRiY1RQMzJxX0swdnhPM0RFRHpzZWxjcnBPTmNaYmFVcDNZeTM2eHFtSml3dDFpbGc5ZHBZd0I2dEktMzZIU1M3ajRqbFFLWGtsZHE2LUU0UWV2NmhodXMxcjFZTVBOVmVHTS1zUEdFUzRwYzgzdHRNV1BiMGJHdFlfRnVPdjZheWJ4azNERVVLd253czk1MA?oc=5"
   ],
-  "issue": 715
+  "issue": 715,
+  "decided_at": "2026-12-18T20:08+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
