@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "overrides Trump veto",
   "caption": "US lawmakers have dealt a major blow to Donald Trump by overturning his veto on a bill forcing the release of more files on Jeffrey Epstein 🇺🇸\n\nAccording to Al Jazeera and BBC reports, the House voted to override Trump and the Senate followed with a 98 to 1 vote. This marks the first override of a presidential veto in six years.\n\nTrump had vetoed the bill shortly before a midnight deadline, arguing that it put victims privacy at risk and opened officials to legal attacks. Survivors and victims families have strongly welcomed the congressional vote to overturn the decision.\n\nMeanwhile, according to Reuters, the Department of Justice has threatened to challenge the new Epstein files law and continue backing Trump.\n\nWhat do you think will be revealed when these files are finally made public? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #EpsteinFiles #USCongress #DonaldTrump",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-18T19:28+05:00",
@@ -49,5 +49,21 @@
   ],
   "issue": 714,
   "decided_at": "2026-12-18T19:39+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188359716988633",
+      "post_id": "790959357430859_122188359746988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188359716988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937962228_122188359722988633_8838022331536415954_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEWskSvqzZNGZKrC_9w6gQrn3vf4EGe_k2fe9_gQZ7-TZa81Np4JKTpK-qN6FbqU1m_04gN2cD0wgsk6pAz-Nmx&_nc_ohc=A5IyUp96z08Q7kNvwEFPZ9_&_nc_oc=Ado5DaS_vhNes_T7676gnlRXZcc5WU8wPjQf-Inja0ofPJblO1e6qMH-GSsUu4tPysI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=5A40sPOVHcjjoki6PwHj8w&_nc_tpa=Q5bMBQJXehqpXBI1yDpSz3f23_e6u5tMe9-3EIx3eIygTxY2BJjcHX40yQ23jfhw_WD621I0-sqt96bUtw&oh=00_AQWpNDsZ_6ZYb1KLJ3bxulfI0iDnwWOfa-bvccvDHphDxA&oe=6B2B1713"
+    },
+    "instagram": {
+      "media_id": "18151288192608860",
+      "permalink": "https://www.instagram.com/p/DhF_2gqnnYJ/"
+    },
+    "story": {
+      "media_id": "18012754589786855"
+    }
+  },
+  "published_at": "2026-12-18T19:44+05:00"
 }

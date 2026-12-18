@@ -2,155 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T19:40:06.155523+05:00",
-   "words": [
-    "100m",
-    "billion",
-    "center",
-    "charitable",
-    "dollar",
-    "donors",
-    "froze",
-    "funds",
-    "gifts",
-    "law",
-    "poverty",
-    "pull",
-    "southern"
-   ],
-   "headline": "Donors pull $100M from billion-dollar charitable funds that froze Southern Poverty Law Center gifts"
-  },
-  {
-   "at": "2026-12-14T19:40:07.411996+05:00",
-   "words": [
-    "2027",
-    "according",
-    "americans",
-    "government",
-    "norc",
-    "poll",
-    "priorities",
-    "top"
-   ],
-   "headline": "These are Americans’ top priorities for the government in 2027, according to a new AP-NORC poll"
-  },
-  {
-   "at": "2026-12-14T19:40:08.992504+05:00",
-   "words": [
-    "activities",
-    "africa",
-    "botched",
-    "circumcisions",
-    "die",
-    "including",
-    "initiation",
-    "men",
-    "south",
-    "young"
-   ],
-   "headline": "24 young men die in South Africa’s initiation activities including botched circumcisions"
-  },
-  {
-   "at": "2026-12-14T19:40:11.739156+05:00",
-   "words": [
-    "bereaved",
-    "commission",
-    "establishment",
-    "gvili",
-    "inquiry",
-    "likud",
-    "mother",
-    "oct",
-    "slams",
-    "state",
-    "talik"
-   ],
-   "headline": "Talik Gvili, Likud MK and bereaved mother, slams establishment of Oct. 7 state commission of inquiry"
-  },
-  {
-   "at": "2026-12-14T19:40:33.554758+05:00",
-   "words": [
-    "bbc",
-    "demands",
-    "explain",
-    "found",
-    "genocide",
-    "herzog",
-    "hosted",
-    "incited",
-    "inquiry"
-   ],
-   "headline": "UK MP demands BBC explain why it hosted Herzog after UN inquiry found he incited genocide"
-  },
-  {
-   "at": "2026-12-14T19:40:55.254190+05:00",
-   "words": [
-    "busy",
-    "futures",
-    "higher",
-    "street",
-    "tick",
-    "wall"
-   ],
-   "headline": "US futures tick higher ahead of busy week for Wall Street"
-  },
-  {
-   "at": "2026-12-14T19:40:56.047551+05:00",
-   "words": [
-    "changed",
-    "conflict",
-    "era",
-    "ministers",
-    "name",
-    "netanyahu",
-    "request",
-    "revival",
-    "war"
-   ],
-   "headline": "Ministers said to request 'War of Revival,' the Netanyahu-era name for the conflict, be changed"
-  },
-  {
-   "at": "2026-12-14T19:40:56.941147+05:00",
-   "words": [
-    "australia's",
-    "corporate",
-    "credit",
-    "funds",
-    "private",
-    "proposes",
-    "regulator",
-    "rules",
-    "tougher"
-   ],
-   "headline": "Australia's corporate regulator proposes tougher rules for private credit funds"
-  },
-  {
-   "at": "2026-12-14T19:40:58.161816+05:00",
-   "words": [
-    "advanced",
-    "assessment",
-    "college",
-    "cyst",
-    "dubai",
-    "hospital",
-    "introduce",
-    "king",
-    "london",
-    "mena",
-    "pancreatic",
-    "tech"
-   ],
-   "headline": "King’s College Hospital London – Dubai first in MENA to introduce advanced tech for pancreatic cyst assessment"
-  },
-  {
-   "at": "2026-12-14T19:40:59.072491+05:00",
-   "words": [
-    "know",
-    "start"
-   ],
-   "headline": "What to know to start your day"
-  },
-  {
    "at": "2026-12-14T19:50:06.441460+05:00",
    "words": [
     "disrupted",
@@ -11413,7 +11264,8 @@
   "2026-12-18T18:09+05:00",
   "2026-12-18T18:20+05:00",
   "2026-12-18T19:21+05:00",
-  "2026-12-18T19:33+05:00"
+  "2026-12-18T19:33+05:00",
+  "2026-12-18T19:44+05:00"
  ],
  "photos": [
   {
@@ -13829,7 +13681,7 @@
    "page": "ai:20261218-1927-us-congress-overrides-trump-veto"
   }
  ],
- "drip_until": "2026-12-18T19:59:26.473980+05:00",
+ "drip_until": "2026-12-18T20:04:37.120048+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
