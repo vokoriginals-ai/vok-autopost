@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "train new Gaza police",
   "caption": "Egypt has signed a major agreement to train a new civilian police force for Gaza.\n\nAccording to the BBC, the deal was agreed with Donald Trump's Board of Peace and the National Committee for the Administration of Gaza as part of plans to replace Hamas.\n\nThe board announced that the agreement with Cairo will help establish foundations for a professional and impartial police force.\n\nDr Ali Shaath, Chief Commissioner of the NCAG, stated that the agreement brings the region closer to restoring public safety and upholding the rule of law.\n\nWould you support a new civilian police force taking over governance in Gaza? \n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Gaza #Egypt #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T13:03+05:00",
@@ -50,5 +50,21 @@
   ],
   "issue": 698,
   "decided_at": "2026-12-18T13:19+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188357370988633",
+      "post_id": "790959357430859_122188357394988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188357370988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938745972_122188357376988633_7797226739042336207_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFLtUsBRIziKgLmP8ePUx4GFq0cPgN4P6QWrRw-A3g_pO2Ql0DIsP83YtP2S4MFIqJepULKDKLykdL-DQNLYMTZ&_nc_ohc=eQaAccm6hMMQ7kNvwHlmVcD&_nc_oc=AdrpqvBk28OLyfuY0KGJPc0IRjLTaeTS9ZMhRtmgE-yubJU4IKvwJxjOHdfwV96dyEA&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=WExf91-Cj7w_gtNXrKkzNQ&_nc_tpa=Q5bMBQI66MVjylTNDUPh64i49FrMumehByPA2dllpLvnM-TYs9PDTgP8wOxa54TvsCs7c3TWAJA2HHnC0A&oh=00_AQX1vY_Mth2Z_J-wXUvvJZB1WAFqDE8qRfAHIWZZGO8oJg&oe=6B2AFD97"
+    },
+    "instagram": {
+      "media_id": "17984755818147997",
+      "permalink": "https://www.instagram.com/p/DhF9JoXHorD/"
+    },
+    "story": {
+      "media_id": "18123138176077908"
+    }
+  },
+  "published_at": "2026-12-18T19:21+05:00"
 }
