@@ -1,0 +1,51 @@
+{
+  "headline": "US Congress overrides Trump veto to force release of Epstein files in rare vote",
+  "label": "NEWS",
+  "highlight": "overrides Trump veto",
+  "caption": "US lawmakers have dealt a major blow to Donald Trump by overturning his veto on a bill forcing the release of more files on Jeffrey Epstein 🇺🇸\n\nAccording to Al Jazeera and BBC reports, the House voted to override Trump and the Senate followed with a 98 to 1 vote. This marks the first override of a presidential veto in six years.\n\nTrump had vetoed the bill shortly before a midnight deadline, arguing that it put victims privacy at risk and opened officials to legal attacks. Survivors and victims families have strongly welcomed the congressional vote to overturn the decision.\n\nMeanwhile, according to Reuters, the Department of Justice has threatened to challenge the new Epstein files law and continue backing Trump.\n\nWhat do you think will be revealed when these files are finally made public? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #EpsteinFiles #USCongress #DonaldTrump",
+  "status": "pending",
+  "priority": 3,
+  "ai_image": true,
+  "created_at": "2026-12-18T19:28+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261218-1927-us-congress-overrides-trump-veto",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "Donald Trump",
+    "event": [
+      "US Capitol building",
+      "White House Washington"
+    ],
+    "ideas": [
+      "US Capitol building Washington DC",
+      "US Senate chamber interior",
+      "White House exterior dusk"
+    ]
+  },
+  "sources_named": [
+    "AP News",
+    "Al Arabiya",
+    "Al Jazeera",
+    "BBC",
+    "Gulf News",
+    "Reuters",
+    "Sky News",
+    "TRT World",
+    "The National"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFhVekxpS2dxWVpGWTltRmRmUGFNTmpHV3Z2Sm9acXhXRS1QcHdjVnZIUW03dkUwMnFkaTB3aVc3LUJEUzc0NERIYlU5N3ZTQ3N3dWI4QU1aZTJtNG9ERWp1azd3U0d1LU91U0gySmQybnQ2cWpZalFwM1ZmckpDejNxVnBial9KQ1JFUk1JZUZMT0ZWUzVjR3dPSkFacTBzcHV6SFZtd3ZPcXFQdi1QWmY4enRhTVFR?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVGxkeXJuN1NyS2FRN3dORTZHeGV1RUpkQkthUGRVX3pxUTZvRVo4amxHeG5OYmFSMzBMdUlCRWVrLUFWVHZRcmpfZFREclZ5REZjbm42Z1dVeGhEcURlTGh6dHdhbE5oSGFfZ1FlT3RSRy1QR2VhRG15OW9oTEN3NmJ1Wm5HNjA0XzJWY1JadDhoN29UWmd0XzdQNjZEV3dielhKYkN2Zmp2akpwZnR0VGR3SWgzdmZTeFM0WDVhNWltWTdwdHVzUl9WVnFCRm5oLXBya1RheXlfU2pvUno0VkNB0gHnAUFVX3lxTFBwN2oxT3VBQjl1N1BCRzk3cFpQY2ZueFF5X2pjWXdrdW9pN21ST0M1ckdpbE1xNDJxRG0tQTR1LV94N0xQVW5KaXRIaS1oaURZMjdrTjhlT2JSbTNmMjBnUmJpOXQ0Y3k4X1lGTTVPVkExaERHTzV1dTh2bzdDejJJbFFIQ0lPMFdCcGN6Z0w0aHd5RjNUWldnYlR5NGh3SVFJdGtobWx0cGVZVVhTNUFGRnN5OFZxX2RJYmFiUlNlOTl3bmgwaGJMOXFkSjZmWDZtY3NBMTNMVl83ekxQMlNVcU9RbkxQcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUNQN05ab0RtTV9QaWNjSjU5V2haT1o4RmtyRmVNLU5JT0FJZjh1cEp3VmZLWnJ1M1dGemIxQXdpd2tuMF8zVzJWYzNMMGEyenNGNnBMLVMyOG5YUjdiZmhtcFlpSVRmaDhmZjJtcnQ2UVdjSjI2blFpcThYV0ZaaUE3Yi1TY0J5LXZqMnh5UnB6V214T1BEU3c1OWNLcERCWEtyTlI3ZW5fUmNlUjA0cnFSbm94Zm5hcGVob3Z3SmM3QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUV6YUM3ZVI0elBGQmJjU0pDaHo4VEU1a0RLaTBiUURMUkVZXzliMU9RRDhHQnFwREhCQ1BaMmphTV94VnNuMUNndEc1LVdpbm5UV01URW16MktmN3hKemFXcHVhTVJiMmZJTW9FbjlfZFkzR09MckFCUEhrSkJpRF93Z1JGS1p3amtRck5md24wbGRYZ0pMcXdFSlpmRE1E?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlOV2JLUkFjZlRFLUxSZml6M0NGMjNQZGJibXp5Ym80Nm8yNmpDVGtpaU54VDVWTkdfWmJoN1JTOXlFNVJrSVpzejhwbzUxUWI0Q3R4NkdPQUFmTnQ3eThCcm5USTdEcXZ4ZHRrWkZqMW0yVktVOHJYU3haZF93SjcwRTF3SG9Wczg3cUpGS3JvTVo1ZWZTSW8xYzlnaFNaaHhyTWNyX0JSWjNuN1MzR9IBwwFBVV95cUxNcVgzSlNXbnpINnlfa01MSnllcGdiSmlTa2tpMXVpeTZDRk5HaWNiblBhVlEtSXg0Q24yWnphTkd0S0J0R3hlYXBINloxeDhIakp5cG1QU3N1MTN0d3BqTGdpdU1HZHdKdnVNend1dFh4WHlUQWNPeGpaeGlCb3FuQWNiS2M2VkhsM2tmZ2MyR0w3SUU2YW5HamlMdTdvUmYxLVhEQmowZEFEaFdSVXVfY0ZFTFJmOW1iNW1vODE1d0NJeDA?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW9XT2JTM3FqLXJsX09wODJ1R01DWlZTZ1FlSE5KN1JmalNEVGNSdHVFQ05RODVZTEdrazhraGp2SFpjMFdEOVFZV0dzcFNmMkJrMGpwTEhzRHVfMmFBRHcwa1c0dTk5TlFHbDVwQTFOWkcyNmY2Z3RSRnpUZHJLbFY4QVRwMXZHTDNMQUdOSFFtNUdUUWxIem5fZ3BtakU?oc=5"
+  ],
+  "issue": 714
+}
