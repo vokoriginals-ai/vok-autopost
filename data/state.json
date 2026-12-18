@@ -2,58 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T05:27:49.116318+05:00",
-   "words": [
-    "boy",
-    "detention",
-    "ice",
-    "old",
-    "recounts"
-   ],
-   "headline": "7 year old boy recounts 73 days in ICE detention"
-  },
-  {
-   "at": "2026-12-14T05:29:03.334725+05:00",
-   "words": [],
-   "headline": "أول تساقط كثيف للثلوج هذا الموسم يغطي موسكو"
-  },
-  {
-   "at": "2026-12-14T05:29:06.822675+05:00",
-   "words": [
-    "2028",
-    "choose",
-    "convention",
-    "democrats",
-    "host",
-    "national",
-    "party",
-    "philadelphia"
-   ],
-   "headline": "Democrats choose Philadelphia to host the party’s 2028 national convention"
-  },
-  {
-   "at": "2026-12-14T05:29:10.174049+05:00",
-   "words": [
-    "apocalypse",
-    "blew",
-    "explosives",
-    "neighbors",
-    "plant",
-    "visions"
-   ],
-   "headline": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up"
-  },
-  {
-   "at": "2026-12-14T05:29:12.311140+05:00",
-   "words": [
-    "blogs",
-    "dinner",
-    "shabbat",
-    "thought"
-   ],
-   "headline": "The Blogs: I Thought It Was Just Shabbat Dinner"
-  },
-  {
    "at": "2026-12-14T05:50:04.885101+05:00",
    "words": [
     "all",
@@ -16314,7 +16262,7 @@
    "page": "ai:20261218-0051-iran-declares-new-phase-in"
   }
  ],
- "drip_until": "2026-12-18T05:45:54.987628+05:00",
+ "drip_until": "2026-12-18T05:51:03.356879+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
