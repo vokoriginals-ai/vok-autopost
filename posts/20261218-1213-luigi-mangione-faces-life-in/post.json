@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "life in prison",
   "caption": "Luigi Mangione faces federal sentencing today for the 2024 k!lling of UnitedHealthcare chief executive Brian Thompson. ⚖️\n\nAccording to Al Jazeera, prosecutors are seeking a life sentence for Mangione, who pleaded guilty in August to two federal stalking charges resulting in de@th. His defence has requested a 25 year sentence, citing his chronic back pain and frustration with the health insurance system.\n\nThompson was shot outside a New York City hotel in December 2024, with shell casings recovered from the scene bearing words used by critics of insurers. The case has sparked intense debate over the US healthcare system, with supporters raising funds for his defence while the victim family demands life imprisonment.\n\nMangione also faces a separate state m*rder trial in February, meaning today decision is not the final word in his legal battle.\n\nHow should the justice system handle crimes fueled by public anger at corporate systems? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #LuigiMangione #USHealthcare #ManhattanCourt",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T12:14+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 692,
   "decided_at": "2026-12-18T12:32+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188314566988633",
+      "post_id": "790959357430859_122188314590988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188314566988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935552128_122188314572988633_2618762900986030857_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeG-8Cf9TxMr53aVG1ekZJpXbeNYThExX0Zt41hOETFfRgTP3T_qwcUO3JdxmeJbS5bevWTjFAsi_74lf0mdAIsG&_nc_ohc=jFioEXs53gMQ7kNvwHHLQSc&_nc_oc=AdrTJVwt0sI9XiP8oAyUQCKZwtFre1IGIfG551NLEB0dpf7INHMm92lDIvwg1cyyL1A&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=tDe98ChRHyNqCgoQFlg4vg&_nc_tpa=Q5bMBQLeGsANCKER3_in1aEAYp7S9BoXl1OW2JaPZ2cbslo64ii3ElRpupHSNqa6-ZpIZknADFQOSaiaEQ&oh=00_AQUKHPtAq8MCkIAPzpdZ_i6CCzCC0D5mgjw_E84q8vl5Qw&oe=6B2AB39B"
+    },
+    "instagram": {
+      "media_id": "18107504333386074",
+      "permalink": "https://www.instagram.com/p/DhFP_z0D0kY/"
+    },
+    "story": {
+      "media_id": "18378232234215576"
+    }
+  },
+  "published_at": "2026-12-18T12:46+05:00"
 }
