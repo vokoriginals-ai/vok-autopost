@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "refuses to move",
   "caption": "A brutal subway attack sparks a major debate over New York juvenile justice laws. \n\nA Brooklyn judge refused to move the case of 17 year old Naizaya Gaddist to Family Court, citing the severity of the injuries sustained by 42 year old Liang Jiecai during a November subway attack, according to AP News and Al Jazeera. Gaddist has pleaded not guilty to m*rder and manslaughter charges.\n\nAccording to Al Jazeera, three suspects are involved in the fatal incident, including a 15 year old girl facing misdemeanour charges and a 12 year old boy who cannot be prosecuted as an adult because the minimum age for m*rder is 13.\n\nThe case has ignited public pressure and calls from Republican State Senator Andrew Lanza to introduce new legislation requiring children aged 12 and older accused of homicide to be prosecuted in adult court.\n\nShould juveniles accused of violent crimes always be tried as adults? Let us know your thoughts below? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #NewYork #JuvenileJustice #CrimeNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T09:07+05:00",
@@ -35,5 +35,7 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2tqZ2xEbkdEeDJ1bzRZRHRvSnhYMHJTc2FnVGp6UDB2RDFSNzdzR2JtVlc0Q3RpbjFtWWxNZ3g0b3NHWVpzeWNYQm5yaTRWQmx0MTZxaG05czFQOERWd1FxOHhvb2pwODkzYzlqamdsM2VlU2VLanc3ejlTdDRDOWNpMUc0V0pFbVd2NlFhSzFHNGwwZk1ibXYyS2ZEcV9HUTREb19oQ194am5IMWY3TXdnWQ?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5"
   ],
-  "issue": 687
+  "issue": 687,
+  "decided_at": "2026-12-18T09:25+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "computer systems offline",
   "caption": "The US State Department has taken multiple computer systems offline following a potential security incident according to internal memos and news reports 💻\n\nAccording to Reuters and Anadolu, the department decided to pull several systems offline out of caution while investigating the security situation.\n\nFurther details about the exact nature of the breach or potential culprits have not yet been fully disclosed by officials as the review continues.\n\nWhat do you think is behind this major security breach? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #USNews #CyberSecurity #StateDepartment",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T09:08+05:00",
@@ -36,5 +36,7 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMXhOTWN6X1lFd0pTRHIwYVQzbTdLR3pQWDcxXzN1ekdnZmNndXdWZ1E2aXhfbmtacFcxNW1hcl95R0hhazRxcl95V3dRX3BYX2JxaVBIT1hOSGZVRlVsbkRRMlV1QkpRbjJkZE5DOXBCZnNWUFFVRDg4UHYyOXpDZlAwWGoyRUlZUDRLVDR0VDNaYnZlQ3o2cFFtLVQ5NW5WNHZpbzBnS0c5STlleHhUMDliUdIBxgFBVV95cUxNTFMwZFRpaklobkNkU0djYjFnOHZvekpmUjRmMXVoTzJsYXl6eG4zWWE4NzQ2STNBcGdqS2ppSWxXZlVOREpfYzZWZ19jNFQ4RjB5dFI0ZjhkVU85Vl9wU2tuVUxVN2plUlZZSFNlbEkzLWoxeHJhcWRZT2hsRF83ZUxJSUV0Q05qYW00X2t0NW5CaDFMcHBkakpkbUtMcFdEZVhsU0oxQWk4UUY2b2tlcEFUOEo5SjM5bHhyMGZWX2FRVEdPWkE?oc=5"
   ],
-  "issue": 688
+  "issue": 688,
+  "decided_at": "2026-12-18T09:25+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
