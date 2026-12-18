@@ -10392,6 +10392,23 @@
     "shipwreck"
    ],
    "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island"
+  },
+  {
+   "at": "2026-12-18T22:03:10.978837+05:00",
+   "words": [
+    "airstrike",
+    "backed",
+    "children",
+    "houthi",
+    "iran",
+    "killed",
+    "kills",
+    "mideast",
+    "other",
+    "rebels",
+    "yemen"
+   ],
+   "headline": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news"
   }
  ],
  "published": [
@@ -12934,6 +12951,10 @@
   {
    "at": "2026-12-18T21:40:41.099081+05:00",
    "page": "ai:20261218-2140-at-least-15-migrants-die"
+  },
+  {
+   "at": "2026-12-18T22:03:20.788080+05:00",
+   "page": "ai:20261218-2203-iran-backed-houthi-rebels-say"
   }
  ],
  "drip_until": "2026-12-18T22:16:43.236229+05:00",
