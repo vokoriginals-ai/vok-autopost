@@ -2,37 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T01:10:50.351328+05:00",
-   "words": [
-    "afd",
-    "agreements",
-    "bsw",
-    "cancel",
-    "germany",
-    "gets",
-    "left",
-    "media",
-    "populist",
-    "public",
-    "support"
-   ],
-   "headline": "Germany’s AfD gets left-populist BSW support to cancel public media agreements"
-  },
-  {
-   "at": "2026-12-15T01:11:33.717501+05:00",
-   "words": [
-    "cuts",
-    "factory",
-    "glut",
-    "inventory",
-    "plans",
-    "reduce",
-    "stellantis",
-    "winter"
-   ],
-   "headline": "Stellantis plans winter factory cuts to reduce inventory glut"
-  },
-  {
    "at": "2026-12-15T02:12:03.318340+05:00",
    "words": [
     "2020",
@@ -12006,7 +11975,7 @@
    "page": "ai:20261219-0059-eight-nations-call-for-end"
   }
  ],
- "drip_until": "2026-12-19T01:30:28.461231+05:00",
+ "drip_until": "2026-12-19T01:35:35.611360+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
