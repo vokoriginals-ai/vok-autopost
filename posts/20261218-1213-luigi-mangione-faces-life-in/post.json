@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "life in prison",
   "caption": "Luigi Mangione faces federal sentencing today for the 2024 k!lling of UnitedHealthcare chief executive Brian Thompson. ⚖️\n\nAccording to Al Jazeera, prosecutors are seeking a life sentence for Mangione, who pleaded guilty in August to two federal stalking charges resulting in de@th. His defence has requested a 25 year sentence, citing his chronic back pain and frustration with the health insurance system.\n\nThompson was shot outside a New York City hotel in December 2024, with shell casings recovered from the scene bearing words used by critics of insurers. The case has sparked intense debate over the US healthcare system, with supporters raising funds for his defence while the victim family demands life imprisonment.\n\nMangione also faces a separate state m*rder trial in February, meaning today decision is not the final word in his legal battle.\n\nHow should the justice system handle crimes fueled by public anger at corporate systems? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #LuigiMangione #USHealthcare #ManhattanCourt",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T12:14+05:00",
@@ -34,5 +34,7 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
     "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss"
   ],
-  "issue": 692
+  "issue": 692,
+  "decided_at": "2026-12-18T12:32+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
