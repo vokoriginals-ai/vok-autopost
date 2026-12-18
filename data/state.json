@@ -2,112 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T06:54:53.835957+05:00",
-   "words": [
-    "235",
-    "airport",
-    "antoine",
-    "assembly",
-    "breaking",
-    "check",
-    "country",
-    "cross",
-    "cup",
-    "curated",
-    "cyr",
-    "daily",
-    "davos",
-    "december",
-    "design",
-    "flight",
-    "giovanni",
-    "headline",
-    "headlines",
-    "here",
-    "heritage",
-    "honour",
-    "international",
-    "khmer",
-    "lap",
-    "national",
-    "poland",
-    "school",
-    "sports",
-    "strona",
-    "takes",
-    "techo",
-    "ticco",
-    "today",
-    "today's",
-    "top",
-    "tvp",
-    "ukraine",
-    "wins",
-    "world",
-    "wrong",
-    "you"
-   ],
-   "headline": "World News: Top & Breaking World News Today"
-  },
-  {
-   "at": "2026-12-14T06:54:55.590210+05:00",
-   "words": [
-    "data",
-    "focus",
-    "gold",
-    "holds",
-    "inflation",
-    "steady"
-   ],
-   "headline": "Gold holds steady with inflation data in focus"
-  },
-  {
-   "at": "2026-12-14T06:54:57.455756+05:00",
-   "words": [
-    "alarm",
-    "deaths",
-    "elephant",
-    "habitats",
-    "kenya",
-    "raise",
-    "shrinking",
-    "wildlife"
-   ],
-   "headline": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats"
-  },
-  {
-   "at": "2026-12-14T06:55:02.101124+05:00",
-   "words": [
-    "await",
-    "bank",
-    "central",
-    "decisions",
-    "dollar",
-    "firms",
-    "key",
-    "slew",
-    "traders"
-   ],
-   "headline": "Dollar firms as traders await slew of key central bank decisions"
-  },
-  {
-   "at": "2026-12-14T06:55:03.132687+05:00",
-   "words": [
-    "alert",
-    "emergency",
-    "issued",
-    "mall",
-    "reported",
-    "shooting"
-   ],
-   "headline": "US: Emergency alert issued after reported mall shooting"
-  },
-  {
-   "at": "2026-12-14T06:55:04.258079+05:00",
-   "words": [],
-   "headline": "أول تساقط كثيف للثلوج هذا الموسم يغطي موسكو"
-  },
-  {
    "at": "2026-12-14T06:55:25.986222+05:00",
    "words": [
     "avalanche",
@@ -16034,7 +15928,7 @@
    "page": "library:putin.png"
   }
  ],
- "drip_until": "2026-12-18T07:09:26.894669+05:00",
+ "drip_until": "2026-12-18T07:15:16.040818+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
