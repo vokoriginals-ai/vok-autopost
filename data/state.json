@@ -2,56 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T15:24:55.026906+05:00",
-   "words": [
-    "200",
-    "airline",
-    "biggest",
-    "cancels",
-    "flights",
-    "india's",
-    "microsoft",
-    "outage"
-   ],
-   "headline": "India's biggest airline cancels more than 200 flights after Microsoft outage"
-  },
-  {
-   "at": "2026-12-14T15:25:02.572109+05:00",
-   "words": [
-    "anniversary",
-    "beach",
-    "bondi",
-    "hanukkah",
-    "massacre",
-    "sydney",
-    "tributes"
-   ],
-   "headline": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre"
-  },
-  {
-   "at": "2026-12-14T15:25:05.447317+05:00",
-   "words": [
-    "again",
-    "airline",
-    "ground",
-    "national",
-    "somalia's",
-    "takes"
-   ],
-   "headline": "Somalia's national airline takes off again after 35 years on the ground"
-  },
-  {
-   "at": "2026-12-14T15:25:38.743046+05:00",
-   "words": [
-    "florida",
-    "host",
-    "israeli",
-    "next",
-    "trump"
-   ],
-   "headline": "Trump to host new Israeli PM in Florida next week"
-  },
-  {
    "at": "2026-12-14T15:43:35.885285+05:00",
    "words": [
     "arms",
@@ -14676,7 +14626,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._(53995023193).jpg"
   }
  ],
- "drip_until": "2026-12-18T15:42:40.534527+05:00",
+ "drip_until": "2026-12-18T15:47:58.020274+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
