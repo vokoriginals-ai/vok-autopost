@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "conscientious objector",
   "caption": "A US Air Force officer became the first known service member to secure a conscientious objector discharge during the Iran war. 🇺🇸\n\nAccording to an advocacy group and reports, former 2nd Lieutenant Alejandro Muniz stated that a February 28 strike on an elementary school in southern Iran prompted him to reconsider his service. The strike on the Shajareh Tayyebeh Elementary School k!lled at least 156 people, including 120 schoolchildren, according to a UN fact finding mission.\n\nThe Pentagon launched an investigation into the strike and maintained that it does not target civilians. Muniz applied for conscientious objector status in May with assistance from the Centre on Conscience and War.\n\nAdvocacy groups reported a surge in conscientious objector claims since the Iran war began, exceeding numbers seen during previous conflicts in Iraq and Afghanistan.\n\nWould you support service members leaving military duty over controversial strikes? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #USAirForce #IranWar #ConscientiousObjector",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T12:38+05:00",
@@ -40,5 +40,21 @@
   ],
   "issue": 695,
   "decided_at": "2026-12-18T12:57+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188339628988633",
+      "post_id": "790959357430859_122188339652988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188339628988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938746055_122188339634988633_957535002049123401_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF4ZvLgQyDJxQXA8y41w1fwHNufP2myLycc258_abIvJ2edosnrQ4mF2C4ZeG8jmRgMCx3W6iWT5li0t6xcAM1Q&_nc_ohc=zlmwu67oTdoQ7kNvwF36YBE&_nc_oc=Adpv1GSlKBD4I_RQ4JqIh3Ywk2Rdy0cb-5o3sExlcgr-uHE4xOvd9Dk5-Dj4xdoDbrg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=_XOTYnxLBG_ZDnXQ_r-CfQ&_nc_tpa=Q5bMBQLbWK4sd4TzhB8VRujEcKnkT7RgImHkE6yd8QOV3VvSF5ISSVJr9P79J0lqGzMJndndr39N083urg&oh=00_AQVRTM8v5JZ9nYLcY6dFFrBsSctHUzyxrbQcOUebecGpnw&oe=6B2AF621"
+    },
+    "instagram": {
+      "media_id": "18608659234068350",
+      "permalink": "https://www.instagram.com/p/DhFnGdunhbc/"
+    },
+    "story": {
+      "media_id": "18666159859062675"
+    }
+  },
+  "published_at": "2026-12-18T16:08+05:00"
 }
