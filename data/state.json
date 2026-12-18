@@ -2,141 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T16:26:54.522468+05:00",
-   "words": [
-    "artificial",
-    "best",
-    "discuss",
-    "experts",
-    "friend",
-    "future",
-    "innovation",
-    "intelligence",
-    "regulation"
-   ],
-   "headline": "Artificial intelligence"
-  },
-  {
-   "at": "2026-12-14T16:26:55.479771+05:00",
-   "words": [
-    "accountability",
-    "ago",
-    "communities",
-    "families",
-    "hail",
-    "inquiry",
-    "long",
-    "oct",
-    "should",
-    "southern",
-    "step",
-    "taken",
-    "toward",
-    "victims",
-    "welcome"
-   ],
-   "headline": "Oct. 7 Victims' Families Hail Inquiry as First Step Toward Accountability"
-  },
-  {
-   "at": "2026-12-14T16:27:57.373113+05:00",
-   "words": [
-    "burnham's",
-    "five",
-    "flashpoints",
-    "g20",
-    "looming",
-    "summit",
-    "trump's"
-   ],
-   "headline": "Burnham's G20 flashpoints"
-  },
-  {
-   "at": "2026-12-14T16:27:58.832047+05:00",
-   "words": [
-    "action",
-    "burnham",
-    "chooses",
-    "gaza",
-    "genocide",
-    "real",
-    "take"
-   ],
-   "headline": "Burnham could take real action against Gaza genocide. He chooses not to"
-  },
-  {
-   "at": "2026-12-14T16:28:00.000793+05:00",
-   "words": [
-    "bid",
-    "carnival",
-    "fancy",
-    "guinness",
-    "holds",
-    "lagos",
-    "pet",
-    "pictures",
-    "record",
-    "world"
-   ],
-   "headline": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record"
-  },
-  {
-   "at": "2026-12-14T16:28:01.183323+05:00",
-   "words": [
-    "advanced",
-    "analysis",
-    "astra",
-    "audio",
-    "capabilities",
-    "gpt",
-    "openai",
-    "unveils"
-   ],
-   "headline": "OpenAI unveils GPT-6.3 Astra with advanced audio, video analysis capabilities"
-  },
-  {
-   "at": "2026-12-14T16:31:50.272538+05:00",
-   "words": [
-    "carriers",
-    "drop",
-    "indian",
-    "international",
-    "see",
-    "share",
-    "traffic"
-   ],
-   "headline": "Indian carriers see a 4.6% drop in its share of international traffic"
-  },
-  {
-   "at": "2026-12-14T16:31:51.166240+05:00",
-   "words": [
-    "accrediting",
-    "american",
-    "association",
-    "bar",
-    "despite",
-    "keep",
-    "law",
-    "move",
-    "predict",
-    "schools",
-    "trump"
-   ],
-   "headline": "Despite Trump’s move, law schools predict American Bar Association will keep accrediting"
-  },
-  {
-   "at": "2026-12-14T16:31:52.164845+05:00",
-   "words": [
-    "engagement",
-    "eu's",
-    "israel",
-    "kallas",
-    "priorities",
-    "suggests",
-    "visit"
-   ],
-   "headline": "EU's Kallas to visit Israel, suggests priorities for engagement"
-  },
-  {
    "at": "2026-12-14T16:47:22.235830+05:00",
    "words": [
     "ablaze",
@@ -12032,6 +11897,47 @@
     "witkoff"
    ],
    "headline": "Ukraine and Russia's largest prisoner swap - how far can diplomacy go?"
+  },
+  {
+   "at": "2026-12-18T16:33:13.508529+05:00",
+   "words": [
+    "300",
+    "central",
+    "deployed",
+    "huancavelica",
+    "injures",
+    "killed",
+    "kills",
+    "landslide",
+    "least",
+    "massive",
+    "peru",
+    "police",
+    "rescue",
+    "western"
+   ],
+   "headline": "At least 13 killed in massive landslide in central-western Peru"
+  },
+  {
+   "at": "2026-12-18T16:33:16.616656+05:00",
+   "words": [
+    "apps",
+    "dating",
+    "display",
+    "exhibition",
+    "gaza",
+    "genocide",
+    "images",
+    "israeli",
+    "london",
+    "photos",
+    "rendezvous",
+    "shared",
+    "soldiers",
+    "taken",
+    "use"
+   ],
+   "headline": "A rendezvous with genocide: The images Israeli soldiers use on dating apps"
   }
  ],
  "published": [
@@ -14494,6 +14400,10 @@
   {
    "at": "2026-12-18T15:17:39.233183+05:00",
    "page": "https://commons.wikimedia.org/wiki/File:Ukraine_brings_103_soldiers_home_in_latest_prisoner_exchange_with_russia._(53995023193).jpg"
+  },
+  {
+   "at": "2026-12-18T16:33:28.417932+05:00",
+   "page": "ai:20261218-1633-london-exhibition-displays-photographs-shared"
   }
  ],
  "drip_until": "2026-12-18T16:44:18.592733+05:00",
