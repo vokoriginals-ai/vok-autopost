@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "502 prisoners",
   "caption": "A massive prisoner exchange brings thousands of people home just before the holidays. 🇷🇺🇺🇦\n\nAccording to reports, Russia and Ukraine exchanged 502 prisoners from each side in a deal brokered by US Special Envoys Steve Witkoff and Jared Kushner.\n\nMore than 2,000 prisoners total have been released over two days, marking the largest prisoner of war swap since the conflict began nearly five years ago.\n\nUS Envoy Jared Kushner told reporters that diplomacy is hard, but celebrating the return of prisoners to their families is a great breakthrough.\n\nWhat do you think this means for future peace talks? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Ukraine #Russia #PrisonerSwap",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-18T14:48+05:00",
@@ -44,5 +44,21 @@
   ],
   "issue": 700,
   "decided_at": "2026-12-18T15:01+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188334678988633",
+      "post_id": "790959357430859_122188334702988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188334678988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938412230_122188334684988633_3387366432053572865_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGgTSDV9S2EbqEdSMSBPaDNlKDrsOKHpvOUoOuw4oem861CJkdP2RD3t4SYRbn7SEFNF4NaxzNfC9uRGAjeiAAZ&_nc_ohc=vrBPRCNlUE8Q7kNvwFRMy9Y&_nc_oc=Adqdyn_GAygyGcO6WLnLYiffMBzjWpubJRroqmAdwg9Xj7kdtWkPLxCHdUEWpb4xVes&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=N_bQ2klXeks6VXvhYMWThw&_nc_tpa=Q5bMBQKdwa4gnZJxUuQmIv5_M67PBQ70QSDcdxYTPwXGs9h304FkjJE1jS_2tauw6VkLk69Cq-IXkQ8cGw&oh=00_AQW8W-SiLseGu68-xu8ipBVpYNd7v4SKoQsH8HrSPb4zTw&oe=6B2AD46C"
+    },
+    "instagram": {
+      "media_id": "17879192802658360",
+      "permalink": "https://www.instagram.com/p/DhFgDgintoc/"
+    },
+    "story": {
+      "media_id": "18080040800773536"
+    }
+  },
+  "published_at": "2026-12-18T15:06+05:00"
 }

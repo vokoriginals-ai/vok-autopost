@@ -2,77 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T15:02:45.338521+05:00",
-   "words": [
-    "aid",
-    "complaints",
-    "dutch",
-    "file",
-    "flotilla",
-    "gaza",
-    "israel",
-    "members"
-   ],
-   "headline": "Dutch members of Gaza aid flotilla file complaints against Israel"
-  },
-  {
-   "at": "2026-12-14T15:02:46.489737+05:00",
-   "words": [
-    "bring",
-    "china",
-    "competing",
-    "g20",
-    "interests",
-    "japan",
-    "korea",
-    "south"
-   ],
-   "headline": "China, Japan and South Korea bring competing interests to G20"
-  },
-  {
-   "at": "2026-12-14T15:02:47.832405+05:00",
-   "words": [
-    "chinese",
-    "earthquake",
-    "killed",
-    "mountainous",
-    "region",
-    "scores",
-    "strikes"
-   ],
-   "headline": "Scores killed as earthquake strikes mountainous Chinese region"
-  },
-  {
-   "at": "2026-12-14T15:02:50.465568+05:00",
-   "words": [
-    "daraa",
-    "detain",
-    "forces",
-    "incursion",
-    "israeli",
-    "man",
-    "southern",
-    "syrian"
-   ],
-   "headline": "Israeli forces detain Syrian man during incursion into southern Daraa"
-  },
-  {
-   "at": "2026-12-14T15:06:02.473133+05:00",
-   "words": [
-    "alleges",
-    "centre",
-    "drone",
-    "guidance",
-    "hengam",
-    "hit",
-    "iran",
-    "island",
-    "kuwait",
-    "strike"
-   ],
-   "headline": "Iran says it hit US drone-guidance centre in Kuwait, alleges US strike on Hengam Island"
-  },
-  {
    "at": "2026-12-14T15:09:40.409590+05:00",
    "words": [
     "business",
@@ -12412,7 +12341,8 @@
   "2026-12-18T11:46+05:00",
   "2026-12-18T12:46+05:00",
   "2026-12-18T13:50+05:00",
-  "2026-12-18T14:55+05:00"
+  "2026-12-18T14:55+05:00",
+  "2026-12-18T15:06+05:00"
  ],
  "photos": [
   {
@@ -14768,7 +14698,7 @@
    "page": "ai:20261218-1448-russia-and-ukraine-exchange-502"
   }
  ],
- "drip_until": "2026-12-18T15:21:33.202355+05:00",
+ "drip_until": "2026-12-18T15:26:44.394686+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
