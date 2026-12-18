@@ -2,62 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T00:45:36.254057+05:00",
-   "words": [
-    "capabilities",
-    "chief",
-    "defence",
-    "lowest",
-    "military",
-    "point",
-    "some",
-    "soon",
-    "warns"
-   ],
-   "headline": "Some UK defence capabilities will soon be at lowest point, military chief warns"
-  },
-  {
-   "at": "2026-12-15T00:45:57.885649+05:00",
-   "words": [
-    "arrives",
-    "defense",
-    "egypt",
-    "minister",
-    "national",
-    "official",
-    "turkish",
-    "visit"
-   ],
-   "headline": "Turkish national defense minister arrives in Egypt for official visit"
-  },
-  {
-   "at": "2026-12-15T00:46:06.410403+05:00",
-   "words": [
-    "annual",
-    "city",
-    "dress",
-    "mexico",
-    "race",
-    "santa",
-    "thousands"
-   ],
-   "headline": "Thousands dress up as Santa for annual Mexico City race"
-  },
-  {
-   "at": "2026-12-15T00:46:11.308090+05:00",
-   "words": [
-    "dec",
-    "despite",
-    "guterres",
-    "leave",
-    "office",
-    "spokesman",
-    "successor",
-    "uncertainty"
-   ],
-   "headline": "Guterres to leave office Dec. 31 despite uncertainty over successor: UN spokesman"
-  },
-  {
    "at": "2026-12-15T01:08:43.893092+05:00",
    "words": [
     "competitiveness",
@@ -9575,7 +9519,6 @@
   }
  ],
  "published": [
-  "2026-12-15T00:46+05:00",
   "2026-12-15T01:50+05:00",
   "2026-12-15T02:53+05:00",
   "2026-12-15T03:04+05:00",
@@ -12133,7 +12076,7 @@
    "page": "ai:20261218-2311-former-german-chancellor-gerhard-schroeder"
   }
  ],
- "drip_until": "2026-12-19T01:04:27.379234+05:00",
+ "drip_until": "2026-12-19T01:09:34.123030+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
