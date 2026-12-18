@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "fresh ceasefire violations",
   "caption": "Israeli warplanes hit multiple towns in southern Lebanon in fresh violations of the ongoing ceasefire agreement.\n\nThe Israeli army conducted a large scale explosion in Al Tiri and struck the outskirts of Kfar Tibnit and Aita al Jabal, according to Lebanon state news agency NNA.\n\nAnother strike targeted the vicinity of a school in Khiam, following previous demolitions of educational facilities in Rab Thalathin.\n\nThese attacks come despite a US mediated framework agreement and a ceasefire that took effect earlier this year.\n\nHow can regional ceasefires hold when violations continue to occur daily?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Lebanon #Israel #Ceasefire",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T19:14+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 711,
   "decided_at": "2026-12-18T19:33+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188396094988633",
+      "post_id": "790959357430859_122188396118988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188396094988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938189352_122188396100988633_2688288487928563880_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHto_eqxsIMZv7Je2XQHDm7_Pki94GGOv38-SL3gYY6_V95nUDi9hZxV2gxyMNq3TRr89JNv_SxrZSRnCwCmn8n&_nc_ohc=Z_J1CXb3mMMQ7kNvwFerZ-2&_nc_oc=AdrUISSDPqx2-4fXXudar9Xz5RAPwWOYcsDOKg2pvqxrI7ynX4N1RkmTVGO3YD7msiI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=vYBjnwMnio1yDB36RxWkfA&_nc_tpa=Q5bMBQK7wcUc_Brbv4DFhnwIS_m4TObX_BL0RwgXH3B24aE1x74pbhR-ENgNxfN5gUxFoBI8yqi229vecA&oh=00_AQWQbcyC0WNhzDNd7uBmBGUoiGdHEL52d6SVaemkpkeFYQ&oe=6B2B7D59"
+    },
+    "instagram": {
+      "media_id": "18120121655134572",
+      "permalink": "https://www.instagram.com/p/DhG96wrIKfB/"
+    },
+    "story": {
+      "media_id": "17896154400459274"
+    }
+  },
+  "published_at": "2026-12-19T04:47+05:00"
 }
