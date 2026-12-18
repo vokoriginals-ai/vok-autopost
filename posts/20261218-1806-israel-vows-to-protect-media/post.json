@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "vows to protect media",
   "caption": "Israel promises to protect journalists after recent right wing protests turned violent 🚨\n\nIsrael's new government has vowed to protect journalists in the country after right wing protesters harassed media workers during recent demonstrations. According to reports, demonstrators kicked and shoved a television crew in Jerusalem, while a female reporter was spat upon at a rally in Beersheba.\n\nYair Golan, the new minister for internal security, stated that the government will not allow violence to intimidate journalists or citizens. Golan accused ousted prime minister Benjamin Netanyahu of spreading incitement and hatred against the free press.\n\nNetanyahu previously urged mass protests against Prime Minister Gadi Eisenkot and questioned his legitimacy. While Netanyahu condemned the violence on Thursday, he did not mention that Arab Israelis have been primary targets in the street unrest.\n\nFar right firebrand Itamar Ben Gvir claimed that a lawmaker from his party suffered a fractured hand during police actions at the Jerusalem rally. Netanyahu's Likud party responded by criticizing Golan and warning that his policy of repression would lead to a catastrophe.\n\nHow can governments best protect freedom of the press during massive political unrest? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Israel #Journalism #MiddleEastNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T18:07+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 709,
   "decided_at": "2026-12-18T18:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188387760988633",
+      "post_id": "790959357430859_122188387790988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188387760988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/937483641_122188387766988633_9035962334385838500_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEa5FAuPvWTt9TsGaRnp9E7nJjzMl5Ocr6cmPMyXk5yvpHDDSyVKt6rctpC44SSujGalrsu4gk9bqybtIk0Sq6L&_nc_ohc=z25EHB157B8Q7kNvwHv7nFH&_nc_oc=AdqKhsXaD9_rrd04opa0zSr88xiFwx5FMXQwJv4Vms5hwe2rM617ohSDjCAkxfanGhk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=ki8at75msYm2CV_h7XTRUA&_nc_tpa=Q5bMBQKQCh9ROZjg8FmQ40GaWBPzwJUvNfsve7SlUa2hyoXFs0CJZPaGkR5QHNSxnUJ5iS40ucLupqcQfw&oh=00_AQX3rYoBJqC9nzx5LvKobfLbwAg9UEd3v1osgu_20GAsPg&oe=6B2B7841"
+    },
+    "instagram": {
+      "media_id": "18121056782015487",
+      "permalink": "https://www.instagram.com/p/DhGuKgADu3o/"
+    },
+    "story": {
+      "media_id": "17960516004268991"
+    }
+  },
+  "published_at": "2026-12-19T02:29+05:00"
 }
