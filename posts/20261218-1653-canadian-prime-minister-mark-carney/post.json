@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "cut off urban centres",
   "caption": "Canadian Prime Minister Mark Carney has issued a stark warning that cyberattacks could temporarily cut off major urban centres. 🇨🇦\n\nAccording to TRT World, Carney spoke alongside Singapore Prime Minister Lawrence Wong at an event in Ottawa on Thursday. He urged citizens to prepare for potential disruptions as society grows increasingly dependent on digital networks.\n\nCarney advised Canadians to keep physical maps and a modest amount of cash on hand in case of emergencies. He noted that growing digital interconnectedness has created new vulnerabilities for public utilities and financial institutions.\n\nHe also warned that artificial intelligence is making sophisticated cyber capabilities increasingly accessible to non state actors. Carney called for international cooperation and the creation of a technology stability board to improve global cyber defences.\n\nAre you prepared for a major digital blackout in your city? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Canada #CyberSecurity #MarkCarney",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T16:54+05:00",
@@ -42,5 +42,21 @@
   ],
   "issue": 704,
   "decided_at": "2026-12-18T17:10+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188376702988633",
+      "post_id": "790959357430859_122188376726988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188376702988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/939070029_122188376708988633_7238780541280958950_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFO1LlezJj81wmKx0d18Z6QtFozZmZLzXy0WjNmZkvNfL_sgwjTStiA0kIM2Af8o6yey-s0FUIsLFCSH00v_9ie&_nc_ohc=O2azHZuh_zMQ7kNvwFfRAp5&_nc_oc=AdoZwUXlhYFfyMe-uUcO6cYg65XlmIs-rs6LAp_Kbl7elO-d1vCcGn8_x9_-nm9YaI4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=qEMYI1rQSFeq-gqvYke-bQ&_nc_tpa=Q5bMBQIAZXJW7RZbUC5cipN2a9X99WN_slejOeaVBb-WzKb4ti65FmOzbMw_U5X3Gpl5ik-UtB6SeJRhlA&oh=00_AQXLCdf3cTEEBsmbziw2kXXYnrv59ggjZL42hdXHQYQyug&oe=6B2B379E"
+    },
+    "instagram": {
+      "media_id": "18183698503394071",
+      "permalink": "https://www.instagram.com/p/DhGbiNmkY1G/"
+    },
+    "story": {
+      "media_id": "18141884179649018"
+    }
+  },
+  "published_at": "2026-12-18T23:46+05:00"
 }

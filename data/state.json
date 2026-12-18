@@ -2,94 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T23:41:34.371408+05:00",
-   "words": [
-    "better",
-    "coaching",
-    "even",
-    "followed",
-    "impressive",
-    "job",
-    "kyle",
-    "performance",
-    "season",
-    "shanahan"
-   ],
-   "headline": "Kyle Shanahan followed up an impressive coaching performance with an even better job this season"
-  },
-  {
-   "at": "2026-12-14T23:41:39.190988+05:00",
-   "words": [
-    "2020",
-    "conservative",
-    "election",
-    "leaders",
-    "raffensperger",
-    "recruit",
-    "stood",
-    "trump",
-    "work"
-   ],
-   "headline": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders"
-  },
-  {
-   "at": "2026-12-14T23:41:41.193600+05:00",
-   "words": [
-    "address",
-    "iraq",
-    "issues",
-    "kuwait",
-    "outstanding",
-    "pledge",
-    "postponement"
-   ],
-   "headline": "No more postponement: Iraq and Kuwait pledge to address outstanding issues"
-  },
-  {
-   "at": "2026-12-14T23:41:48.242719+05:00",
-   "words": [
-    "attempts",
-    "circumvent",
-    "finnish",
-    "firms",
-    "russia",
-    "sanctions",
-    "survey"
-   ],
-   "headline": "More than 1 in 5 Finnish firms report attempts to circumvent Russia sanctions: Survey"
-  },
-  {
-   "at": "2026-12-14T23:41:55.315110+05:00",
-   "words": [
-    "demolish",
-    "displacing",
-    "forces",
-    "hebron",
-    "home",
-    "israeli",
-    "palestinians"
-   ],
-   "headline": "Israeli forces demolish home in Hebron, displacing 20 Palestinians"
-  },
-  {
-   "at": "2026-12-14T23:42:16.274741+05:00",
-   "words": [
-    "family",
-    "girl",
-    "golan",
-    "haymanut",
-    "kasau",
-    "make",
-    "meets",
-    "missing",
-    "priority",
-    "search",
-    "top",
-    "vows"
-   ],
-   "headline": "Golan meets family of missing girl Haymanut Kasau, vows to make search top priority"
-  },
-  {
    "at": "2026-12-14T23:58:44.316050+05:00",
    "words": [
     "iran",
@@ -9932,7 +9844,6 @@
   }
  ],
  "published": [
-  "2026-12-14T23:42+05:00",
   "2026-12-15T00:46+05:00",
   "2026-12-15T01:50+05:00",
   "2026-12-15T02:53+05:00",
@@ -10037,7 +9948,8 @@
   "2026-12-18T20:44+05:00",
   "2026-12-18T21:45+05:00",
   "2026-12-18T21:56+05:00",
-  "2026-12-18T22:54+05:00"
+  "2026-12-18T22:54+05:00",
+  "2026-12-18T23:46+05:00"
  ],
  "photos": [
   {
@@ -12489,7 +12401,7 @@
    "page": "ai:20261218-2311-former-german-chancellor-gerhard-schroeder"
   }
  ],
- "drip_until": "2026-12-18T23:59:47.195821+05:00",
+ "drip_until": "2026-12-19T00:06:31.323226+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
