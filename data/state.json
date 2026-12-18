@@ -12981,6 +12981,23 @@
     "wins"
    ],
    "headline": "Air Force officer wins objector status over Iran war"
+  },
+  {
+   "at": "2026-12-18T12:38:43.797200+05:00",
+   "words": [
+    "begins",
+    "christmas",
+    "crisis",
+    "gaza",
+    "highlights",
+    "humanitarian",
+    "jerusalem",
+    "latin",
+    "patriarch",
+    "visit",
+    "visits"
+   ],
+   "headline": "Latin Patriarch of Jerusalem begins Gaza visit ahead of Christmas"
   }
  ],
  "published": [
@@ -15419,6 +15436,10 @@
   {
    "at": "2026-12-18T12:38:38.548543+05:00",
    "page": "ai:20261218-1238-us-air-force-officer-secures"
+  },
+  {
+   "at": "2026-12-18T12:40:22.592446+05:00",
+   "page": "ai:20261218-1238-latin-patriarch-of-jerusalem-visits"
   }
  ],
  "drip_until": "2026-12-18T12:52:47.073889+05:00",
