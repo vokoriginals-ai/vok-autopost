@@ -2,86 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T09:08:03.855385+05:00",
-   "words": [
-    "2026",
-    "another",
-    "beats",
-    "breaking",
-    "championship",
-    "chess",
-    "crown",
-    "defeat",
-    "final",
-    "gukesh",
-    "javokhir",
-    "liberation",
-    "losing",
-    "record",
-    "sindarov",
-    "strange",
-    "uzbekistan",
-    "wasn't",
-    "world"
-   ],
-   "headline": "The strange liberation of D Gukesh: Why losing his world chess crown wasn't just another defeat"
-  },
-  {
-   "at": "2026-12-14T09:08:04.896699+05:00",
-   "words": [
-    "ambassador",
-    "declines",
-    "floats",
-    "ivanka",
-    "next",
-    "she",
-    "trump"
-   ],
-   "headline": "Trump floats Ivanka as next UN ambassador, she declines"
-  },
-  {
-   "at": "2026-12-14T09:08:06.001293+05:00",
-   "words": [
-    "arrives",
-    "delegation",
-    "g2o",
-    "khaled",
-    "lead",
-    "miami",
-    "sheikh",
-    "summit",
-    "uae"
-   ],
-   "headline": "Sheikh Khaled arrives in Miami to lead UAE delegation at G2O summit"
-  },
-  {
-   "at": "2026-12-14T09:08:07.763257+05:00",
-   "words": [
-    "albanese",
-    "australia",
-    "calls",
-    "cyberattacks",
-    "escalate",
-    "human",
-    "oversight"
-   ],
-   "headline": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate"
-  },
-  {
-   "at": "2026-12-14T09:08:45.949062+05:00",
-   "words": [
-    "air",
-    "base",
-    "center",
-    "communications",
-    "destroyed",
-    "drone",
-    "iran",
-    "kuwaiti"
-   ],
-   "headline": "Iran says it destroyed US drone communications center at Kuwaiti air base"
-  },
-  {
    "at": "2026-12-14T09:09:31.301163+05:00",
    "words": [
     "china",
@@ -13091,6 +13011,45 @@
     "york"
    ],
    "headline": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?"
+  },
+  {
+   "at": "2026-12-18T09:07:56.657942+05:00",
+   "words": [
+    "confront",
+    "hezbollah",
+    "lebanon",
+    "manage",
+    "moment",
+    "shift",
+    "stand",
+    "strategy",
+    "truth"
+   ],
+   "headline": "How will Lebanon manage its stand-off with Hezbollah?"
+  },
+  {
+   "at": "2026-12-18T09:08:01.033162+05:00",
+   "words": [
+    "breach",
+    "computer",
+    "concerns",
+    "cyber",
+    "department",
+    "following",
+    "incident",
+    "internal",
+    "memo",
+    "multiple",
+    "offline",
+    "potential",
+    "security",
+    "shows",
+    "some",
+    "state",
+    "systems",
+    "takes"
+   ],
+   "headline": "US State Department takes multiple computer systems offline amid cyber breach concerns"
   }
  ],
  "published": [
@@ -15496,6 +15455,10 @@
   {
    "at": "2026-12-18T09:07:52.436591+05:00",
    "page": "ai:20261218-0907-new-york-judge-refuses-to"
+  },
+  {
+   "at": "2026-12-18T09:08:53.130595+05:00",
+   "page": "ai:20261218-0908-us-state-department-takes-multiple"
   }
  ],
  "drip_until": "2026-12-18T09:20:38.476722+05:00",
