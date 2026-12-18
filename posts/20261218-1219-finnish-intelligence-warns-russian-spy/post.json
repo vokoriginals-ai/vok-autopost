@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "targeting government worker",
   "caption": "Russian intelligence has been trying to hijack messaging app accounts belonging to Finnish citizens according to security officials 🚨\n\nFinland’s Security and Intelligence Service warned that intelligence gathering intensified in 2026, targeting government employees, influencers and private company workers.\n\nThe agency stated that campaigns specifically targeted Signal users working in foreign and security policy alongside defense company executives.\n\nOfficials cautioned that hijacked accounts could give attackers access to private messages and group chats even if users do not share sensitive data.\n\nHave you changed your digital security habits lately? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Finland #CyberSecurity #Russia",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T12:19+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 693,
   "decided_at": "2026-12-18T12:41+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188323506988633",
+      "post_id": "790959357430859_122188323530988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188323506988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938076802_122188323512988633_8965004826703359363_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEt7Y2P9O1eRUzKrHq0NfTqfATenlm3Zpt8BN6eWbdmmxf6GvNA_1U3Cj9xae9nwlW3K3_c8GeU-1fMO1x0ldLz&_nc_ohc=lGcoqKXzN1oQ7kNvwEbBxRO&_nc_oc=AdrvueZ7AHRTC8CH57QznLhkLwfA_8875xYjBbehv9fOl__6QDOAPuGc5jqNNLTmx1Q&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=vvGcsE915aoTwsiZ1QiWpw&_nc_tpa=Q5bMBQKn7dxUQzXWG6qfxK_y416WFa6znjVqSsBA2PmNOvzUydu68Ooly_yUtg3VXBhH_XTISfePPkXMzQ&oh=00_AQXWj-3ViYWN2ePl5302DAjaOhV-ywWV8JN4mPPjK-KfUA&oe=6B2AB6DB"
+    },
+    "instagram": {
+      "media_id": "18099279215678205",
+      "permalink": "https://www.instagram.com/p/DhFXTLCDi0C/"
+    },
+    "story": {
+      "media_id": "18006355122032685"
+    }
+  },
+  "published_at": "2026-12-18T13:50+05:00"
 }
