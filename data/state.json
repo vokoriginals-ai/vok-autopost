@@ -2,96 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T13:29:03.564779+05:00",
-   "words": [
-    "5bn",
-    "billion",
-    "brookfield's",
-    "build",
-    "center",
-    "centre",
-    "chips",
-    "consortium",
-    "data",
-    "designed",
-    "led",
-    "nvidia",
-    "omantel",
-    "radiant",
-    "salalah",
-    "team"
-   ],
-   "headline": "Omantel and Brookfield's Radiant team up to build $1.5bn data centre in Salalah"
-  },
-  {
-   "at": "2026-12-14T13:29:04.855749+05:00",
-   "words": [
-    "access",
-    "best",
-    "championing",
-    "disabilities",
-    "honoured",
-    "kitchen",
-    "lebanon",
-    "women"
-   ],
-   "headline": "Lebanon’s Access Kitchen to be honoured by 50 Best for championing women with disabilities"
-  },
-  {
-   "at": "2026-12-14T13:29:09.368648+05:00",
-   "words": [
-    "backfire",
-    "crash",
-    "dieting",
-    "vacation",
-    "wedding"
-   ],
-   "headline": "Why crash dieting before a wedding or vacation can backfire"
-  },
-  {
-   "at": "2026-12-14T13:29:10.642816+05:00",
-   "words": [
-    "assaults",
-    "crisis",
-    "denounces",
-    "escalating",
-    "gcc",
-    "houthi",
-    "humanitarian",
-    "taiz"
-   ],
-   "headline": "GCC denounces Houthi assaults in Taiz amid escalating humanitarian crisis"
-  },
-  {
-   "at": "2026-12-14T13:29:26.648919+05:00",
-   "words": [
-    "face",
-    "farmers",
-    "next",
-    "perfect",
-    "storm",
-    "ukraine's"
-   ],
-   "headline": "Ukraine's farmers face 'perfect storm' for next year"
-  },
-  {
-   "at": "2026-12-14T13:29:27.783108+05:00",
-   "words": [
-    "again",
-    "bank",
-    "england",
-    "inflation",
-    "iran",
-    "raise",
-    "rates",
-    "risks",
-    "set",
-    "tackle",
-    "war"
-   ],
-   "headline": "Bank of England set to raise rates again to tackle Iran war inflation risks"
-  },
-  {
    "at": "2026-12-14T13:31:13.410208+05:00",
    "words": [
     "accelerate",
@@ -15234,7 +15144,7 @@
    "page": "ai:20261218-1302-egypt-signs-agreement-with-board"
   }
  ],
- "drip_until": "2026-12-18T13:44:09.998266+05:00",
+ "drip_until": "2026-12-18T13:49:29.518401+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
