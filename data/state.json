@@ -11207,6 +11207,21 @@
     "withdrawal"
    ],
    "headline": "Lebanon seeks multinational force before UN peacekeepers withdraw"
+  },
+  {
+   "at": "2026-12-18T19:14:34.966375+05:00",
+   "words": [
+    "airstrikes",
+    "areas",
+    "ceasefire",
+    "fresh",
+    "israel",
+    "launches",
+    "lebanon",
+    "southern",
+    "violations"
+   ],
+   "headline": "Israel launches airstrikes on 3 areas in southern Lebanon in fresh ceasefire violations"
   }
  ],
  "published": [
@@ -13710,9 +13725,13 @@
   {
    "at": "2026-12-18T19:10:19.699070+05:00",
    "page": "ai:20261218-1909-lebanon-seeks-new-international-security"
+  },
+  {
+   "at": "2026-12-18T19:14:44.520148+05:00",
+   "page": "ai:20261218-1914-israel-launches-airstrikes-on-three"
   }
  ],
- "drip_until": "2026-12-18T19:30:41.284107+05:00",
+ "drip_until": "2026-12-18T19:20:15.722433+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
