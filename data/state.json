@@ -2,160 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T13:52:27.650221+05:00",
-   "words": [
-    "become",
-    "candidate",
-    "commission",
-    "conservative",
-    "crowd",
-    "david",
-    "draws",
-    "european",
-    "france",
-    "french",
-    "gains",
-    "known",
-    "large",
-    "lisnard",
-    "little",
-    "lyon",
-    "momentum",
-    "obstacle",
-    "presidential",
-    "race",
-    "rally",
-    "surge",
-    "upending"
-   ],
-   "headline": "French presidential candidate Lisnard draws large crowd at Lyon rally"
-  },
-  {
-   "at": "2026-12-14T13:53:13.834667+05:00",
-   "words": [
-    "hodeidah",
-    "hospital",
-    "houthis",
-    "kills",
-    "people",
-    "saudi",
-    "seven",
-    "strike",
-    "yemen's"
-   ],
-   "headline": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people"
-  },
-  {
-   "at": "2026-12-14T13:53:15.374227+05:00",
-   "words": [
-    "belongs",
-    "big",
-    "celebration",
-    "every",
-    "joys",
-    "moments",
-    "seychelles",
-    "small"
-   ],
-   "headline": "Big Moments, Small Joys: Every Celebration Belongs in Seychelles"
-  },
-  {
-   "at": "2026-12-14T13:53:16.440341+05:00",
-   "words": [
-    "among",
-    "backed",
-    "berkshire",
-    "deal",
-    "houses",
-    "interested",
-    "itochu",
-    "mitsubishi",
-    "sources",
-    "tepco",
-    "trading"
-   ],
-   "headline": "Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say"
-  },
-  {
-   "at": "2026-12-14T13:53:17.371269+05:00",
-   "words": [
-    "bill",
-    "billion",
-    "court",
-    "fight",
-    "indian",
-    "loses",
-    "record",
-    "tax",
-    "volkswagen"
-   ],
-   "headline": "Volkswagen loses Indian court fight over record $1.2 billion tax bill"
-  },
-  {
-   "at": "2026-12-14T13:53:18.474971+05:00",
-   "words": [
-    "2027",
-    "biggest",
-    "drone",
-    "dubai",
-    "eve",
-    "fireworks",
-    "frame",
-    "host",
-    "laser",
-    "show"
-   ],
-   "headline": "Dubai New Year’s Eve 2027: Dubai Frame to host its biggest fireworks, drone and laser show"
-  },
-  {
-   "at": "2026-12-14T13:53:19.748669+05:00",
-   "words": [
-    "approved",
-    "bereaved",
-    "express",
-    "families",
-    "for",
-    "former",
-    "hostages",
-    "moment",
-    "oct",
-    "probe",
-    "relief",
-    "set",
-    "waiting",
-    "we've"
-   ],
-   "headline": "Bereaved families, former hostages express relief as Oct. 7 probe set to be approved: 'Moment we've been waiting for'"
-  },
-  {
-   "at": "2026-12-14T13:54:39.970917+05:00",
-   "words": [
-    "conflict",
-    "deadliest",
-    "nation",
-    "nigeria",
-    "ranks",
-    "second",
-    "ukraine",
-    "world's"
-   ],
-   "headline": "Nigeria ranks world's second-deadliest conflict nation after Ukraine"
-  },
-  {
-   "at": "2026-12-14T13:55:43.794837+05:00",
-   "words": [
-    "angelina",
-    "brad",
-    "daughter",
-    "debut",
-    "jolie",
-    "makes",
-    "pitt's",
-    "shiloh"
-   ],
-   "headline": "Angelina Jolie and Brad Pitt's daughter Shiloh Jolie makes her debut"
-  },
-  {
    "at": "2026-12-14T14:17:29.749276+05:00",
    "words": [
     "chance",
@@ -12656,7 +12502,6 @@
   }
  ],
  "published": [
-  "2026-12-14T13:55+05:00",
   "2026-12-14T15:09+05:00",
   "2026-12-14T16:10+05:00",
   "2026-12-14T16:21+05:00",
@@ -15106,7 +14951,7 @@
    "page": "ai:20261218-1302-egypt-signs-agreement-with-board"
   }
  ],
- "drip_until": "2026-12-18T14:10:16.726437+05:00",
+ "drip_until": "2026-12-18T14:15:54.643260+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
