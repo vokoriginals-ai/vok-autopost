@@ -2,60 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T09:06:59.040589+05:00",
-   "words": [
-    "anyone",
-    "attacks",
-    "bank",
-    "coming",
-    "end",
-    "foreign",
-    "game",
-    "gazans",
-    "human",
-    "in",
-    "israel's",
-    "lapid",
-    "minister",
-    "palestinian",
-    "palestinians",
-    "relations",
-    "rules",
-    "state",
-    "statehood",
-    "suffering",
-    "sum",
-    "tragedy",
-    "violence",
-    "vows",
-    "west",
-    "yair",
-    "years",
-    "zero"
-   ],
-   "headline": "'Anyone Who Attacks Palestinians...': Israel's New Foreign Minister Vows To End Violence In West Bank"
-  },
-  {
-   "at": "2026-12-14T09:07:35.074907+05:00",
-   "words": [
-    "burnham",
-    "call",
-    "g20",
-    "joins",
-    "out",
-    "putin",
-    "respect",
-    "russia",
-    "trump",
-    "uk's",
-    "ukraine",
-    "urges",
-    "via",
-    "vows"
-   ],
-   "headline": "Burnham will call out Putin if he joins G20 via video"
-  },
-  {
    "at": "2026-12-14T09:08:03.855385+05:00",
    "words": [
     "2026",
@@ -13091,6 +13037,60 @@
     "terror"
    ],
    "headline": "Jews in Australia still 'at risk' after Bondi attack, inquiry finds"
+  },
+  {
+   "at": "2026-12-18T09:06:57.021455+05:00",
+   "words": [
+    "close",
+    "dates",
+    "death",
+    "execution",
+    "faced",
+    "free",
+    "glossip",
+    "him",
+    "inmate",
+    "killing",
+    "nine",
+    "oklahoma",
+    "prison",
+    "put",
+    "return",
+    "richard",
+    "row",
+    "walks",
+    "won"
+   ],
+   "headline": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution"
+  },
+  {
+   "at": "2026-12-18T09:07:00.145635+05:00",
+   "words": [
+    "apply",
+    "arrested",
+    "beating",
+    "case",
+    "courts",
+    "deadly",
+    "girl",
+    "jacky",
+    "jiecai",
+    "judge",
+    "justice",
+    "juvenile",
+    "killed",
+    "laws",
+    "liang",
+    "nyc",
+    "old",
+    "press",
+    "releases",
+    "subway",
+    "systems",
+    "view",
+    "york"
+   ],
+   "headline": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?"
   }
  ],
  "published": [
@@ -15492,6 +15492,10 @@
   {
    "at": "2026-12-18T09:06:52.547809+05:00",
    "page": "ai:20261218-0906-australian-inquiry-finds-no-intelligence"
+  },
+  {
+   "at": "2026-12-18T09:07:52.436591+05:00",
+   "page": "ai:20261218-0907-new-york-judge-refuses-to"
   }
  ],
  "drip_until": "2026-12-18T09:20:38.476722+05:00",
