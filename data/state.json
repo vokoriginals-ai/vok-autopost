@@ -2,102 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T17:55:52.915321+05:00",
-   "words": [
-    "air",
-    "defense",
-    "delays",
-    "deliveries",
-    "faces",
-    "further",
-    "interceptor",
-    "ukraine",
-    "zelenskyy"
-   ],
-   "headline": "Zelenskyy says Ukraine faces further delays in air defense interceptor deliveries"
-  },
-  {
-   "at": "2026-12-14T17:56:27.007621+05:00",
-   "words": [
-    "000",
-    "aldar",
-    "dh30bn",
-    "dubai",
-    "homes",
-    "links",
-    "megaproject",
-    "metro",
-    "nearly",
-    "unveils"
-   ],
-   "headline": "Aldar unveils Dh30bn Dubai megaproject with nearly 12,000 homes and Metro links"
-  },
-  {
-   "at": "2026-12-14T17:56:28.074815+05:00",
-   "words": [
-    "app",
-    "cyber",
-    "goes",
-    "incident",
-    "look",
-    "offline",
-    "website"
-   ],
-   "headline": "New Look website and app goes offline after 'cyber incident'"
-  },
-  {
-   "at": "2026-12-14T17:56:29.175178+05:00",
-   "words": [
-    "donald",
-    "g20",
-    "hosts",
-    "house",
-    "inside",
-    "lago",
-    "leaders",
-    "mar",
-    "trump's",
-    "white",
-    "winter"
-   ],
-   "headline": "Mar-a-Lago hosts G20 leaders: Inside Donald Trump's 'Winter White House'"
-  },
-  {
-   "at": "2026-12-14T17:56:30.273709+05:00",
-   "words": [
-    "231",
-    "ball",
-    "captaincy",
-    "debut",
-    "list",
-    "sai",
-    "slams",
-    "smashes",
-    "sudharsan",
-    "thriller",
-    "ton",
-    "vaibhav",
-    "vht"
-   ],
-   "headline": "Vaibhav smashes 42-ball ton on List A captaincy debut; Sai Sudharsan slams 231 in VHT thriller"
-  },
-  {
-   "at": "2026-12-14T17:56:32.628625+05:00",
-   "words": [
-    "armed",
-    "chief",
-    "europe",
-    "forces",
-    "hybrid",
-    "likely",
-    "russia",
-    "step",
-    "warfare",
-    "warns"
-   ],
-   "headline": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns"
-  },
-  {
    "at": "2026-12-14T18:06:59.235005+05:00",
    "words": [
     "commerce",
@@ -11632,6 +11536,37 @@
     "warns"
    ],
    "headline": "Canada's Carney warns cyberattacks could cut off urban centres"
+  },
+  {
+   "at": "2026-12-18T17:57:37.884861+05:00",
+   "words": [
+    "accountability",
+    "attack",
+    "condemns",
+    "deadly",
+    "demand",
+    "denounce",
+    "efforts",
+    "envoys",
+    "fire",
+    "happened",
+    "hurt",
+    "image",
+    "indonesia",
+    "israel",
+    "israeli",
+    "killed",
+    "killing",
+    "nepalese",
+    "peacekeepers",
+    "protesters",
+    "rehabilitate",
+    "russia",
+    "strike",
+    "syria",
+    "urges"
+   ],
+   "headline": "Israel under fire after deadly strike on UN peacekeepers in Syria: What happened?"
   }
  ],
  "published": [
@@ -14110,6 +14045,10 @@
   {
    "at": "2026-12-18T16:54:33.667647+05:00",
    "page": "ai:20261218-1653-canadian-prime-minister-mark-carney"
+  },
+  {
+   "at": "2026-12-18T17:58:26.846627+05:00",
+   "page": "ai:20261218-1757-israel-under-fire-after-artillery"
   }
  ],
  "drip_until": "2026-12-18T18:12:12.872956+05:00",
