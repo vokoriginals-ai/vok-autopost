@@ -2,53 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-14T18:06:59.235005+05:00",
-   "words": [
-    "commerce",
-    "exclusive",
-    "global",
-    "india",
-    "myntra",
-    "penalties",
-    "probe",
-    "tiger",
-    "unit",
-    "walmart",
-    "warns"
-   ],
-   "headline": "EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe"
-  },
-  {
-   "at": "2026-12-14T18:07:00.374011+05:00",
-   "words": [
-    "drama",
-    "end",
-    "iconic",
-    "locks",
-    "love",
-    "namsan",
-    "remove",
-    "seoul's",
-    "tower",
-    "tradition"
-   ],
-   "headline": "The end of a K-drama tradition? Seoul's Namsan Tower to remove its iconic love locks"
-  },
-  {
-   "at": "2026-12-14T18:07:01.805625+05:00",
-   "words": [
-    "activist",
-    "army",
-    "israeli",
-    "occupation",
-    "refusing",
-    "service",
-    "stand",
-    "takes"
-   ],
-   "headline": "Israeli activist takes a stand against occupation by refusing army service"
-  },
-  {
    "at": "2026-12-14T18:17:32.160619+05:00",
    "words": [
     "alongside",
@@ -11641,6 +11594,28 @@
     "wounded"
    ],
    "headline": "2 killed, 10 injured in shooting targeting Friday prayer worshippers in eastern Iran"
+  },
+  {
+   "at": "2026-12-18T18:06:07.338267+05:00",
+   "words": [
+    "arab",
+    "attacks",
+    "emergency",
+    "far",
+    "hold",
+    "israel",
+    "leaders",
+    "media",
+    "meeting",
+    "palestinian",
+    "protect",
+    "protests",
+    "racist",
+    "right",
+    "vows",
+    "wing"
+   ],
+   "headline": "Israel vows to protect media after attacks in right-wing protests"
   }
  ],
  "published": [
@@ -14135,6 +14110,10 @@
   {
    "at": "2026-12-18T18:06:03.327336+05:00",
    "page": "ai:20261218-1805-two-people-killed-and-ten"
+  },
+  {
+   "at": "2026-12-18T18:07:14.674812+05:00",
+   "page": "ai:20261218-1806-israel-vows-to-protect-media"
   }
  ],
  "drip_until": "2026-12-18T18:12:12.872956+05:00",
