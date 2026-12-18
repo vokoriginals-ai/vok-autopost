@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "15 migrants d!e",
   "caption": "Tragedy strikes the Mediterranean once again as a migrant boat crashes into rocks off the coast of Italy. 🚨\n\nAt least 15 migrants have d!ed after a rubber dinghy hit rocks off the Italian island of Lampedusa, according to Italian officials. The victims include eight women and seven children, with local media reporting the children were aged five to 10.\n\nAccording to survivors, 32 people were rescued while several others remain missing. The boat had set off from Zuwara in Libya on Wednesday on one of the world's deadliest migration routes.\n\nItalian Prime Minister Giorgia Meloni expressed her condolences and stated the tragedy highlights the urgent need to stop human traffickers. Italian Red Cross President Rosario Valastro also noted the immense human cost of these routes.\n\nWhat more can be done to stop these dangerous sea crossings? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Italy #Lampedusa #Migration",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-18T21:40+05:00",
@@ -43,5 +43,21 @@
   ],
   "issue": 717,
   "decided_at": "2026-12-18T21:51+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188369826988633",
+      "post_id": "790959357430859_122188369850988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188369826988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936173228_122188369832988633_8635361372738654775_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGIBhci4zqUPa4V9GiBmYx084NxQHSLQ0Tzg3FAdItDRCO03rCu3ELajoBQmIyMCxBhieZsHjG-WP8E4vE7ELSb&_nc_ohc=xlv2leK2Kr0Q7kNvwFOLThZ&_nc_oc=AdqMXw5hYHOiUqd0Uu5mAjXasZEixW4S2eH0kR2z78YNfQ5ukCu920WaGIdtundPTNM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=JlvPlR-aw-R5yTkzF3jrXg&_nc_tpa=Q5bMBQLjh00GtUeYXHQqOxH8u38eYDv3y_tvU6Esc6xuxV-Q5Z_LolutVQJb8_VOi2x7bFR5Y3WQK5cmqA&oh=00_AQVKVoF0j39p2UMrapV_hL6hREKxgTWTkgICoWHaFIze1Q&oe=6B2B3FD2"
+    },
+    "instagram": {
+      "media_id": "18157887655545739",
+      "permalink": "https://www.instagram.com/p/DhGO98_lWjB/"
+    },
+    "story": {
+      "media_id": "18140040224508153"
+    }
+  },
+  "published_at": "2026-12-18T21:56+05:00"
 }
