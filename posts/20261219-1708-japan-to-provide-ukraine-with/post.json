@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "3.5 billion dollars",
   "caption": "Japan is stepping up its support for Ukraine with a major new financial package. 🇺🇦\n\nAccording to Ukrainian President Volodymyr Zelenskyy, Japan will provide an additional 3.5 billion dollars in financial assistance for government budget programmes through World Bank mechanisms.\n\nZelenskyy stated on X that the new funding will strengthen Ukraine financial resilience and complement recently announced Japanese support for the country energy sector ahead of winter.\n\nAccording to Ukraine Finance Ministry, Japan has provided more than 9.8 billion dollars in assistance since February 2022, making it one of Kiev largest bilateral donors.\n\nWhat impact do you think this international aid will have on the ongoing conflict? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Ukraine #Japan #Zelenskyy",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T17:11+05:00",
@@ -37,5 +37,21 @@
   ],
   "issue": 740,
   "decided_at": "2026-12-19T17:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188468376988633",
+      "post_id": "790959357430859_122188468400988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188468376988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938193969_122188468382988633_6562352417177000984_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFOpaAj-zj1C0icnmymsiXMkquDV4jPu7SSq4NXiM-7tCTpcG37QdKaXROH6D-grv6_8Gp-v3dV9brRLsHoiPva&_nc_ohc=Cuo44IuXv3EQ7kNvwEpq3QC&_nc_oc=AdqO01oFAagfxNYRFESsVnhJNirSUT4Iowt8L7KS8LwsHNdoy1VBSvUXSo8Peo1kaTg&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=AL2mIyRKE-7FwiKYQJm6mA&_nc_tpa=Q5bMBQJ-mAZK6glomnfTgfSr9Ykd0NUFrtBin0-kJ8NiayH1NC7sugjzV1mvoGmZr_lV8XJFJsDXZvlFyA&oh=00_AQU9zCzXP0W9ra64dHeadX75YJGcNrbmyoz1mfALbonL1w&oe=6B2C9A1B"
+    },
+    "instagram": {
+      "media_id": "18159629413497366",
+      "permalink": "https://www.instagram.com/p/DhIx3HYDhmE/"
+    },
+    "story": {
+      "media_id": "18141823393632302"
+    }
+  },
+  "published_at": "2026-12-19T21:40+05:00"
 }
