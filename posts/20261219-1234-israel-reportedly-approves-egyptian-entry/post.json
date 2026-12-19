@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "approves Egyptian entry",
   "caption": "Egyptians tasked with a housing project are getting the green light to enter Gaza.\n\nAccording to reports, Israel has agreed to let the Egyptian team enter the territory to work on the housing initiative funded by the United Arab Emirates.\n\nFurther details regarding the exact timeline of the entry and construction phases have not yet been fully detailed in the initial reports.\n\nWill this project help speed up rebuilding efforts in the region?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Gaza #Egypt #UAE",
-  "status": "pending",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T12:34+05:00",
@@ -32,5 +32,23 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcjhsYTlyMWRFeGNGUUhteEpvRXpRaVgwa1VfTWtLTWdFclZXc3NlNVZoZGdRamdLb2ZLSC1PT0VSTGxtZFNRbzVDUW5FZVQ1bGhESHJab0w0MHJzRzh1eUpzRmRWTGw4ZVBqU2JncmNCU2lnTWhZQTBZTzlRX1JHOFNPSG1ZMG44WjBkT01rQ2UxcWZ2alpSVGJ2QW52V1pGejl0ekFNU3hNa3lYcVdBaWRiMWRsQlNKa3RfdFNHNGnSAcYBQVVfeXFMTnNKQ00ydzJYelRpeG80UURKRHh2aGZlT1N5R1RNVms2Zi03WkR1UktsZWpsaWV4eF9rSmFqdGpCOUF2bS14RnAzSjY4Q0ZxNXdHRmFwUDZwM0tiRVk1VzM2enZzLUZDV3E1czlqdDZFYXN1NmxYRzFEV0szeTcxVlBMWlNqMmFEX2Z1XzdjSElxR3paVVVpWkxFdHdGcDhUVVZGdmxEc1Bvb0l1OHAzYkVMcWtVUUZMbWM2MUtWNUt3Zk1fMTR3?oc=5"
   ],
-  "issue": 726
+  "issue": 726,
+  "decided_at": "2026-12-19T13:00+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188430444988633",
+      "post_id": "790959357430859_122188430468988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188430444988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938285683_122188430450988633_2615224566098381209_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFKKIacrbZbwRvgOdjjddQX1HAeUbXFbLzUcB5RtcVsvGzJTslqSRPWK3i5CaD2oGocpkvWUpoKszsK0tYMZ4TL&_nc_ohc=6OvaTuAWQ1MQ7kNvwFEY96J&_nc_oc=AdqT520UlXAkSu5E1jMXnNnde9bV4dCvsyCy1YVTi9oUzfrONOzhgaxepwXRkQZLUAM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=QmU4mcwk2bj-Ovz5e9NcLQ&_nc_tpa=Q5bMBQLHESJmF0kGJ05HzhzJ9HdHE8n49oSLrSbaXvW9KMVdLNRknQxpc4kuncINfYjIPvs53X2E44ls4w&oh=00_AQXj-GpAIVyNGBoJs6LYut94TXons5ECf_rxDC3bCtKUkA&oe=6B2C0662"
+    },
+    "instagram": {
+      "media_id": "18146313760621810",
+      "permalink": "https://www.instagram.com/p/DhH2X7gnYdj/"
+    },
+    "story": {
+      "media_id": "18145721959628212"
+    }
+  },
+  "published_at": "2026-12-19T13:00+05:00"
 }
