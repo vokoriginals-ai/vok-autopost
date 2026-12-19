@@ -9856,6 +9856,24 @@
     "war"
    ],
    "headline": "US Senate to probe Trump’s decision to enter Iran war as Democrats prepare tougher oversight"
+  },
+  {
+   "at": "2026-12-19T17:08:58.462966+05:00",
+   "words": [
+    "68m",
+    "additional",
+    "budget",
+    "japan",
+    "military",
+    "nearly",
+    "pledges",
+    "provide",
+    "support",
+    "sweden",
+    "ukraine",
+    "zelenskyy"
+   ],
+   "headline": "Japan to provide additional $3.5B in budget support to Ukraine: Zelenskyy"
   }
  ],
  "published": [
@@ -12501,6 +12519,10 @@
   {
    "at": "2026-12-19T17:08:52.597644+05:00",
    "page": "ai:20261219-1708-us-senate-will-probe-donald"
+  },
+  {
+   "at": "2026-12-19T17:11:15.184876+05:00",
+   "page": "ai:20261219-1708-japan-to-provide-ukraine-with"
   }
  ],
  "drip_until": "2026-12-19T17:22:43.941220+05:00",
