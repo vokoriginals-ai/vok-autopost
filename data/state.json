@@ -2,81 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-16T00:52:40.923141+05:00",
-   "words": [
-    "brigades",
-    "disbandment",
-    "hezbollah",
-    "iraq",
-    "kataeb",
-    "kataib",
-    "linked",
-    "orders",
-    "three"
-   ],
-   "headline": "Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades"
-  },
-  {
-   "at": "2026-12-16T00:52:47.484853+05:00",
-   "words": [
-    "action",
-    "britain",
-    "clears",
-    "equality",
-    "faces",
-    "green",
-    "motion",
-    "party",
-    "policy",
-    "racism",
-    "watchdog",
-    "zionism"
-   ],
-   "headline": "UK equality watchdog clears Green Party over 'Zionism is racism' motion"
-  },
-  {
-   "at": "2026-12-16T00:53:05.179492+05:00",
-   "words": [
-    "apple",
-    "concerns",
-    "consent",
-    "controversy",
-    "delays",
-    "features",
-    "law",
-    "listening",
-    "privacy",
-    "recording",
-    "release",
-    "smartwatch"
-   ],
-   "headline": "Apple delays release of recording features after consent-law controversy"
-  },
-  {
-   "at": "2026-12-16T00:53:12.423447+05:00",
-   "words": [
-    "approval",
-    "approved",
-    "becomes",
-    "blood",
-    "cancer",
-    "fda",
-    "galleri",
-    "get",
-    "grail's",
-    "healthy",
-    "look",
-    "multi",
-    "one",
-    "people",
-    "should",
-    "test",
-    "win",
-    "you"
-   ],
-   "headline": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?"
-  },
-  {
    "at": "2026-12-16T01:08:56.221400+05:00",
    "words": [
     "administrative",
@@ -9914,7 +9839,6 @@
   }
  ],
  "published": [
-  "2026-12-16T01:03+05:00",
   "2026-12-16T02:07+05:00",
   "2026-12-16T02:47+05:00",
   "2026-12-16T03:11+05:00",
@@ -10022,7 +9946,8 @@
   "2026-12-19T21:40+05:00",
   "2026-12-19T22:34+05:00",
   "2026-12-19T23:26+05:00",
-  "2026-12-20T00:13+05:00"
+  "2026-12-20T00:13+05:00",
+  "2026-12-20T01:02+05:00"
  ],
  "photos": [
   {
@@ -12634,7 +12559,7 @@
    "page": "ai:20261219-2338-eight-tunisian-teenagers-remain-missing"
   }
  ],
- "drip_until": "2026-12-20T01:12:17.782326+05:00",
+ "drip_until": "2026-12-20T01:17:26.978634+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
