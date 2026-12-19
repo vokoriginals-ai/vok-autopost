@@ -2,102 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-16T01:12:33.222034+05:00",
-   "words": [
-    "accuses",
-    "bogota",
-    "bowing",
-    "colombia",
-    "cuba",
-    "cuts",
-    "cutting",
-    "deficit",
-    "diplomatic",
-    "diplomats",
-    "leave",
-    "nicaragua",
-    "orders",
-    "severs",
-    "slams",
-    "spending",
-    "ties",
-    "widening"
-   ],
-   "headline": "Cuba slams Colombia for cutting diplomatic ties, accuses Bogota of bowing to US"
-  },
-  {
-   "at": "2026-12-16T01:13:59.000161+05:00",
-   "words": [
-    "astronauts",
-    "commits",
-    "entering",
-    "europe",
-    "funding",
-    "independent",
-    "nasa",
-    "programme",
-    "race",
-    "reduce",
-    "reliance",
-    "send",
-    "space",
-    "spacex",
-    "votes",
-    "without"
-   ],
-   "headline": "Europe commits first funding to independent space programme to reduce US reliance"
-  },
-  {
-   "at": "2026-12-16T01:14:25.614308+05:00",
-   "words": [
-    "colombia",
-    "concert",
-    "explosion",
-    "injured",
-    "killed",
-    "outside",
-    "pakistan",
-    "police",
-    "southern",
-    "station"
-   ],
-   "headline": "2 killed, 3 injured in explosion outside police station in southern Pakistan"
-  },
-  {
-   "at": "2026-12-16T01:14:54.435089+05:00",
-   "words": [
-    "activist",
-    "advocate",
-    "arrests",
-    "briefly",
-    "crackdown",
-    "critical",
-    "extremists",
-    "hijab",
-    "iran",
-    "militant",
-    "perceived",
-    "relaxation",
-    "woman"
-   ],
-   "headline": "Iran briefly arrests woman activist critical of hijab relaxation: reports"
-  },
-  {
-   "at": "2026-12-16T01:15:12.039088+05:00",
-   "words": [
-    "2nd",
-    "bashir",
-    "becomes",
-    "hijab",
-    "israel",
-    "knesset",
-    "sumaya",
-    "wearing",
-    "woman"
-   ],
-   "headline": "Sumaya Bashir becomes 2nd hijab-wearing woman in Israel’s Knesset"
-  },
-  {
    "at": "2026-12-16T01:16:01.460387+05:00",
    "words": [
     "blue",
@@ -12560,7 +12464,7 @@
    "page": "ai:20261220-0109-romanian-president-blames-russia-for"
   }
  ],
- "drip_until": "2026-12-20T01:28:31.499233+05:00",
+ "drip_until": "2026-12-20T01:35:16.929191+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
