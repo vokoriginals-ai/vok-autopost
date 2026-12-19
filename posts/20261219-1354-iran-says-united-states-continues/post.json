@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "nearly 500 weapons seized",
   "caption": "Tehran claims that the United States is still supplying weapons to insurgents inside the country. 🇮🇷\n\nAccording to Iran state broadcaster Islamic Republic of Iran Broadcasting, nearly 500 smuggled weapons were discovered and seized by the Ministry of Intelligence over the past month.\n\nTehran has previously accused the United States and Israel of instigating and funding anti government protests that impacted the nation.\n\nWhat do you think about these rising tensions between Tehran and Washington? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Iran #UnitedStates #MiddleEastNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T13:54+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 734,
   "decided_at": "2026-12-19T14:12+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188456322988633",
+      "post_id": "790959357430859_122188456346988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188456322988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936960167_122188456328988633_5147995233854208995_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHSLLPNuGKuqrxWeoaRzqk-9ePnW8R6Fjz14-dbxHoWPDza7u7OFvYcfs4tY9VLxzGpzvE8bGSech_FtJjxOdFu&_nc_ohc=yvzKskRW66YQ7kNvwG6GD_A&_nc_oc=AdqIceUvoHjnx5IpZ_DwTZxE0qms8iWet6rVNqTgygH6vPz5uYVAM1z_8gDJVfYrWvs&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=WQaIHiylmWhieV9jn9Ku5g&_nc_tpa=Q5bMBQKusYSuCpFoP19CHrGy0FaQFkaWufxTit9sDb8zm08muvCsFXAetty8rYvlH9OgX1xj9o-HiUBoQw&oh=00_AQW-DOFhbx0al0v9DolQ7y7yFifP4XeO_sxOU9aIyy71xg&oe=6B2C4E6C"
+    },
+    "instagram": {
+      "media_id": "18192661636416885",
+      "permalink": "https://www.instagram.com/p/DhIcOBBDnvi/"
+    },
+    "story": {
+      "media_id": "18024442838736913"
+    }
+  },
+  "published_at": "2026-12-19T18:31+05:00"
 }
