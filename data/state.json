@@ -10010,6 +10010,30 @@
     "weekend"
    ],
    "headline": "France deploys 70,000 police nationwide ahead of cost-of-living protests"
+  },
+  {
+   "at": "2026-12-19T22:55:48.196703+05:00",
+   "words": [
+    "aero",
+    "aerospace",
+    "authorities",
+    "aviation",
+    "breaks",
+    "company",
+    "contained",
+    "control",
+    "defence",
+    "defense",
+    "eastern",
+    "fire",
+    "france",
+    "local",
+    "major",
+    "plant",
+    "safran",
+    "safran's"
+   ],
+   "headline": "Fire at Safran aero plant in Eastern France is under control, authorities say"
   }
  ],
  "published": [
@@ -12719,6 +12743,10 @@
   {
    "at": "2026-12-19T22:13:52.911156+05:00",
    "page": "ai:20261219-2213-france-deploys-70000-police-nationwide"
+  },
+  {
+   "at": "2026-12-19T22:55:57.464475+05:00",
+   "page": "ai:20261219-2255-five-injured-as-major-fire"
   }
  ],
  "drip_until": "2026-12-19T23:10:29.895893+05:00",
