@@ -2,66 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T14:57:34.358629+05:00",
-   "words": [
-    "age",
-    "despite",
-    "dutch",
-    "finds",
-    "half",
-    "limits",
-    "media",
-    "nearly",
-    "olds",
-    "social",
-    "survey",
-    "use"
-   ],
-   "headline": "Nearly half of Dutch 7- to 9-year-olds use social media despite age limits, survey finds"
-  },
-  {
-   "at": "2026-12-15T14:58:24.239108+05:00",
-   "words": [
-    "compensation",
-    "dropped",
-    "fca",
-    "finance",
-    "motor",
-    "regulator",
-    "scheme"
-   ],
-   "headline": "Motor finance compensation scheme dropped by regulator FCA"
-  },
-  {
-   "at": "2026-12-15T14:58:47.723375+05:00",
-   "words": [
-    "2027",
-    "capacity",
-    "licences",
-    "owned",
-    "pilots",
-    "shift",
-    "spending",
-    "tokens"
-   ],
-   "headline": "Tokens, not licences: AI spending to shift from pilots to owned capacity in 2027"
-  },
-  {
-   "at": "2026-12-15T14:59:53.055930+05:00",
-   "words": [
-    "attending",
-    "ceo",
-    "disgruntled",
-    "here",
-    "leadership",
-    "meets",
-    "pepsico",
-    "wife",
-    "workers"
-   ],
-   "headline": "PepsiCo CEO’s wife is attending leadership meets and workers are disgruntled. Here’s why"
-  },
-  {
    "at": "2026-12-15T15:59:32.190795+05:00",
    "words": [
     "2026",
@@ -12595,7 +12535,7 @@
    "page": "ai:20261219-1443-el-nino-floods-submerge-paraguay"
   }
  ],
- "drip_until": "2026-12-19T15:14:40.083605+05:00",
+ "drip_until": "2026-12-19T15:19:59.968053+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
