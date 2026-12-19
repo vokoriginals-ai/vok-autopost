@@ -9949,6 +9949,36 @@
     "strike"
    ],
    "headline": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania"
+  },
+  {
+   "at": "2026-12-19T18:43:19.349093+05:00",
+   "words": [
+    "built",
+    "dubai",
+    "escape",
+    "free",
+    "game",
+    "jaeger",
+    "lecoultre",
+    "watchmaking"
+   ],
+   "headline": "Jaeger-LeCoultre has built a free watchmaking escape game in Dubai"
+  },
+  {
+   "at": "2026-12-19T18:43:22.621117+05:00",
+   "words": [
+    "american",
+    "border",
+    "cacti",
+    "importance",
+    "native",
+    "spiritual",
+    "threatens",
+    "tribe",
+    "trump",
+    "wall"
+   ],
+   "headline": "Trump’s border wall threatens cacti of spiritual importance for a Native American tribe"
   }
  ],
  "published": [
@@ -12630,6 +12660,10 @@
   {
    "at": "2026-12-19T18:41:34.621644+05:00",
    "page": "ai:20261219-1839-smuggling-balloons-carrying-belarus-made"
+  },
+  {
+   "at": "2026-12-19T18:45:50.992593+05:00",
+   "page": "ai:20261219-1843-donald-trump-border-wall-project"
   }
  ],
  "drip_until": "2026-12-19T19:01:52.738923+05:00",
