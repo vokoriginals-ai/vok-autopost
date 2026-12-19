@@ -9911,6 +9911,38 @@
     "yemen's"
    ],
    "headline": "Houthi shelling kills two, including child, in Yemen's besieged Taiz"
+  },
+  {
+   "at": "2026-12-19T14:34:43.781428+05:00",
+   "words": [
+    "ambassador",
+    "army",
+    "britain",
+    "chief",
+    "commander",
+    "former",
+    "resigns",
+    "role",
+    "ukraine",
+    "ukrainian",
+    "zaluzhnyi"
+   ],
+   "headline": "Former Ukrainian commander Zaluzhnyi resigns as ambassador to Britain"
+  },
+  {
+   "at": "2026-12-19T14:39:29.999098+05:00",
+   "words": [
+    "dangerous",
+    "diplomacy",
+    "economic",
+    "iran",
+    "pezeshkian",
+    "pursue",
+    "resist",
+    "war",
+    "warns"
+   ],
+   "headline": "Iran will pursue diplomacy but will resist US 'economic war': Pezeshkian"
   }
  ],
  "published": [
@@ -12532,6 +12564,10 @@
   {
    "at": "2026-12-19T13:56:15.600008+05:00",
    "page": "ai:20261219-1354-houthi-shelling-kills-two-people"
+  },
+  {
+   "at": "2026-12-19T14:39:34.177647+05:00",
+   "page": "library:pezeshkian-2.png"
   }
  ],
  "drip_until": "2026-12-19T14:48:01.456405+05:00",
