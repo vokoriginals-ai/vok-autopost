@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "multi day West Bank operation",
   "caption": "Israeli security forces have launched a large scale operation across the West Bank after a deadly attack.\n\nAccording to the IDF and Shin Bet, troops initiated a multi day counterterrorism operation in Hebron alongside parallel raids in Jenin, Nablus, and east Jerusalem.\n\nAuthorities stated that the sweeping actions aim to locate weapons and terrorist infrastructure following a shooting incident that left two soldiers de@d.\n\nSecurity forces are conducting systematic searches, questioning dozens of suspects, and establishing roadblocks in the affected areas.\n\nHow will these sweeping security measures impact the ongoing tensions in the region? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #WestBank #Israel #Hebron",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-19T12:56+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdTNqV2lheTdhQ0p5b0FicnItd2poa3JpbGdaQUt6NnhEVlNoTnFJZDdENml6d3JQZEFQX2FYS3N2X0Q1QWVqc194S0h4ZDgwMUY0Mk54NE5kN2dTcTBNVUE5WEh0WlBOSUMtb0VJczhMUEJUbXBmcHdzMUtaaGtlbF9jQzYxUTNaaWg4TTFybXdiZDc0ckhLQVV6RVpfVHVob0R4VUYtMkdhX0NuV1ZaQ0dlU1VGUFFOV2ltVmc5dldYQlRpaU1leEQ0ejRDUExpTjIw?oc=5"
   ],
-  "issue": 728
+  "issue": 728,
+  "decided_at": "2026-12-19T13:13+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

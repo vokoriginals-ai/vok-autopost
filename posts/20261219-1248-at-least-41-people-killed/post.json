@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "41 people k!lled",
   "caption": "At least 41 people have been k!lled in airstrikes across Yemen following escalating military attacks.\n\nAccording to Houthi run al Masirah TV, the victims include 11 children and seven women, with 28 others reported injured.\n\nHouthi military spokesperson Yahya Sarea stated that the group targeted power and port facilities in southwestern Saudi Arabia in response to the strikes.\n\nMeanwhile, the Saudi led coalition reported that its air defences intercepted and destroyed two ballistic missiles targeting Jazan.\n\nWill this cycle of escalation ever end in the region? 👇\n\nFollow Vok for more stories like this.\n#Vok #VokOriginals #Yemen #SaudiArabia #MiddleEast",
-  "status": "pending",
+  "status": "rejected",
   "priority": 3,
   "ai_image": false,
   "created_at": "2026-12-19T12:51+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa"
   ],
-  "issue": 727
+  "issue": 727,
+  "decided_at": "2026-12-19T13:13+05:00",
+  "note": "VOK already posted this story"
 }
