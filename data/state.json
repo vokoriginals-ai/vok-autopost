@@ -2,42 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T06:06:14.937332+05:00",
-   "words": [
-    "air",
-    "american",
-    "attack",
-    "base",
-    "behind",
-    "bungled",
-    "claims",
-    "condemns",
-    "covert",
-    "dawn",
-    "drone",
-    "exclusive",
-    "fends",
-    "forces",
-    "hengam",
-    "iran",
-    "iranian",
-    "island",
-    "it's",
-    "kuwait",
-    "mideast",
-    "other",
-    "phase",
-    "renewed",
-    "signaled",
-    "strike",
-    "strongly",
-    "uae",
-    "used",
-    "war"
-   ],
-   "headline": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news"
-  },
-  {
    "at": "2026-12-15T07:23:47.876250+05:00",
    "words": [
     "150",
@@ -9542,7 +9506,6 @@
   }
  ],
  "published": [
-  "2026-12-15T06:11+05:00",
   "2026-12-15T07:11+05:00",
   "2026-12-15T08:12+05:00",
   "2026-12-15T09:04+05:00",
@@ -12112,7 +12075,7 @@
    "page": "library:netanyahu-1.png"
   }
  ],
- "drip_until": "2026-12-19T06:25:47.996243+05:00",
+ "drip_until": "2026-12-19T06:30:55.163097+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
