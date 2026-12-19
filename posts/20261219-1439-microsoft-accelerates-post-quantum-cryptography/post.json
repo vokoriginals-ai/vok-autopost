@@ -1,0 +1,38 @@
+{
+  "headline": "Microsoft accelerates post quantum cryptography transition to 2027 amid growing AI threats",
+  "label": "NEWS",
+  "highlight": "accelerates post quantum",
+  "caption": "Microsoft is speeding up its encryption overhaul 💻\n\nMicrosoft announced it is pushing its goal to secure products and services against encryption attacks to the end of 2027. According to Microsoft, the rapid advancement of artificial intelligence models puts the foundations of online security at risk.\n\nTechnology chief for Microsoft's Azure cloud Mark Russinovich stated that the move will be one of the most consequential security transitions the industry has faced. Companies have been urged to migrate workloads and isolate vulnerable systems following warnings from the NSA regarding AI threats.\n\nWhat steps should companies take to protect their data from advanced AI cyberattacks? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Microsoft #CyberSecurity #ArtificialIntelligence",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-19T14:39+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261219-1439-microsoft-accelerates-post-quantum-cryptography",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Microsoft logo",
+      "server room"
+    ],
+    "ideas": [
+      "server room rack",
+      "cyber security concept screen",
+      "data center hallway"
+    ]
+  },
+  "sources_named": [
+    "Anadolu",
+    "Reuters"
+  ],
+  "source_links": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWplRGRsYlNhdUtRWW9ZYzRwc2dfYTU4Nll6RjR1a2RULVhMRGc3eXNqQjAySEVidXlKWkpRVFZCU2Fxdm8zNkVTVlBuUGxxMFZlU2ZPb3JYWW5BbFZYLWt0WEhtcDMwRzJneEt0TndldC1QZ3RlWjl6ekQ0NlVJandjWGhrNjZkWTV6Wk83Y0JSWGY4MXJMSjNhNjRwczAyRUpSM2FrNDg?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5"
+  ],
+  "issue": 737
+}

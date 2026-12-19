@@ -9943,6 +9943,55 @@
     "warns"
    ],
    "headline": "Iran will pursue diplomacy but will resist US 'economic war': Pezeshkian"
+  },
+  {
+   "at": "2026-12-19T14:39:40.604898+05:00",
+   "words": [
+    "ancient",
+    "christian",
+    "community",
+    "displacement",
+    "gaza",
+    "struggling",
+    "survive",
+    "war"
+   ],
+   "headline": "How Gaza’s ancient Christian community is struggling to survive years of war and displacement"
+  },
+  {
+   "at": "2026-12-19T14:39:42.058106+05:00",
+   "words": [
+    "concerns",
+    "consumer",
+    "december",
+    "discounts",
+    "economic",
+    "grows",
+    "holiday",
+    "improves",
+    "inflation",
+    "remain",
+    "sentiment"
+   ],
+   "headline": "Consumer Sentiment Grows Amid Holiday Discounts—As New Year Economic Concerns Remain"
+  },
+  {
+   "at": "2026-12-19T14:39:44.080034+05:00",
+   "words": [
+    "2027",
+    "cryptography",
+    "encryption",
+    "microsoft",
+    "nsa",
+    "overhaul",
+    "post",
+    "quantum",
+    "speeds",
+    "threats",
+    "transition",
+    "warning"
+   ],
+   "headline": "Microsoft speeds up post-quantum cryptography transition to 2027"
   }
  ],
  "published": [
@@ -12568,6 +12617,10 @@
   {
    "at": "2026-12-19T14:39:34.177647+05:00",
    "page": "library:pezeshkian-2.png"
+  },
+  {
+   "at": "2026-12-19T14:39:58.170599+05:00",
+   "page": "ai:20261219-1439-microsoft-accelerates-post-quantum-cryptography"
   }
  ],
  "drip_until": "2026-12-19T14:48:01.456405+05:00",
