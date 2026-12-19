@@ -2,25 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-16T01:53:15.846317+05:00",
-   "words": [
-    "asia",
-    "compounds",
-    "couple",
-    "entities",
-    "fake",
-    "individuals",
-    "job",
-    "led",
-    "offer",
-    "sanctions",
-    "scam",
-    "southeast",
-    "world"
-   ],
-   "headline": "US sanctions 8 entities, individuals over scam compounds in Southeast Asia"
-  },
-  {
    "at": "2026-12-16T01:58:35.838798+05:00",
    "words": [
     "atrocities",
@@ -9739,6 +9720,35 @@
     "trump"
    ],
    "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel"
+  },
+  {
+   "at": "2026-12-20T01:53:54.188094+05:00",
+   "words": [
+    "apologises",
+    "cancelled",
+    "cancels",
+    "china",
+    "comments",
+    "controversy",
+    "costume",
+    "dalai",
+    "designer",
+    "designer's",
+    "distributor",
+    "dune",
+    "early",
+    "inspired",
+    "lama",
+    "link",
+    "part",
+    "premiere",
+    "remarks",
+    "reported",
+    "scraps",
+    "screenings",
+    "three"
+   ],
+   "headline": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy"
   }
  ],
  "published": [
