@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!lled two children",
   "caption": "Yemeni officials say troops deployed in anticipation of a major Houthi offensive.\n\nAccording to Houthi health ministry spokesperson Anees al Asbahi, an earlier strike k!lled at least seven people and wounded nine, while another strike k!lled two children in Saada.\n\nHouthi controlled media blamed the strikes on Saudi Arabia, though the claims could not be independently verified.\n\nMeanwhile, Saudi backed forces withdrew from areas along the Bab el Mandeb Strait over the weekend to secure Aden.\n\nWhat do you think will happen next in Yemen? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Yemen #Houthis #SaudiArabia",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T22:03+05:00",
@@ -44,5 +44,21 @@
   ],
   "issue": 718,
   "decided_at": "2026-12-18T22:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188411988988633",
+      "post_id": "790959357430859_122188412018988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188411988988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936088590_122188411994988633_4900810322463317771_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHgXY2c6q2UxhpyOVAMgG_EfQBcuokklst9AFy6iSSWy5M6clIAUVo0xGLhjqyU7cJ4JUJyS6o-pVTiTWv2TVYe&_nc_ohc=cgdj998mcIMQ7kNvwGzv13R&_nc_oc=AdqQTb6noCTlnPwi1MO7bYkJrpkGzy58YrLvVwvv0Muzqa2jwJTpitextKtpajUTMas&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=FC4EwewARZYCTUJ2-SnIzg&_nc_tpa=Q5bMBQJwInvT8jQfwo-tlkow0vrumk8tsOr1_EofawOrdREjR6fY-uoRsyKgUyVNGCUmfirkUlnox6fuSg&oh=00_AQUtTh79ysCl-01dVtwS29sDcFpARwZP1bQGYjSyN8Kykw&oe=6B2BAC46"
+    },
+    "instagram": {
+      "media_id": "18199767565406292",
+      "permalink": "https://www.instagram.com/p/DhHTzjnjqBI/"
+    },
+    "story": {
+      "media_id": "18142242139650554"
+    }
+  },
+  "published_at": "2026-12-19T07:58+05:00"
 }
