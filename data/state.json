@@ -2,139 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T12:43:33.978358+05:00",
-   "words": [
-    "assistant",
-    "emails",
-    "errands",
-    "gemini",
-    "google",
-    "handle",
-    "launches"
-   ],
-   "headline": "Google launches Gemini AI assistant to handle emails and errands"
-  },
-  {
-   "at": "2026-12-15T12:43:36.099430+05:00",
-   "words": [
-    "arrests",
-    "bought",
-    "bread",
-    "deportees",
-    "equatorial",
-    "exclusive",
-    "guinea",
-    "hotel",
-    "lawyers",
-    "trump",
-    "workers"
-   ],
-   "headline": "EXCLUSIVE: Equatorial Guinea arrests hotel workers who bought bread for Trump deportees, lawyers say"
-  },
-  {
-   "at": "2026-12-15T12:43:37.731421+05:00",
-   "words": [
-    "bangladesh",
-    "die",
-    "nuclear",
-    "plant",
-    "police",
-    "russian",
-    "three",
-    "workers"
-   ],
-   "headline": "Three Russian workers at nuclear plant die in Bangladesh: police"
-  },
-  {
-   "at": "2026-12-15T12:43:54.643259+05:00",
-   "words": [
-    "among",
-    "carter",
-    "confirmed",
-    "dubai",
-    "jake",
-    "oleksandr",
-    "paul",
-    "sports",
-    "stars",
-    "summit",
-    "usyk",
-    "vince",
-    "world"
-   ],
-   "headline": "Oleksandr Usyk, Vince Carter and Jake Paul among stars confirmed for Dubai World Sports Summit"
-  },
-  {
-   "at": "2026-12-15T12:43:58.519497+05:00",
-   "words": [
-    "anti",
-    "approval",
-    "bill",
-    "controversial",
-    "ghana's",
-    "heads",
-    "lgbt",
-    "president"
-   ],
-   "headline": "Ghana's controversial anti-LGBT bill heads to president for approval"
-  },
-  {
-   "at": "2026-12-15T12:44:42.314709+05:00",
-   "words": [
-    "abound",
-    "conspiracy",
-    "drinking",
-    "flask",
-    "g20",
-    "jinping",
-    "summit",
-    "theories"
-   ],
-   "headline": "Why is Xi Jinping drinking from a flask at G20 Summit? Conspiracy theories abound"
-  },
-  {
-   "at": "2026-12-15T12:45:05.749860+05:00",
-   "words": [
-    "cracked",
-    "cure",
-    "dry",
-    "heels",
-    "ingredients",
-    "key"
-   ],
-   "headline": "3 key ingredients that can cure dry, cracked heels"
-  },
-  {
-   "at": "2026-12-15T12:45:07.581453+05:00",
-   "words": [
-    "amazon",
-    "billions",
-    "chips",
-    "gets",
-    "gives",
-    "meta",
-    "nearly",
-    "nvidia",
-    "pay",
-    "worth"
-   ],
-   "headline": "Nvidia gives Amazon nearly a year to pay for AI chips worth billions; Meta gets 90 days"
-  },
-  {
-   "at": "2026-12-15T12:45:09.093767+05:00",
-   "words": [
-    "600",
-    "cancer",
-    "dubai",
-    "hope",
-    "join",
-    "patients",
-    "run",
-    "support"
-   ],
-   "headline": "Dubai: More than 1,600 join The Hope Run to support cancer patients"
-  },
-  {
    "at": "2026-12-15T13:26:58.945009+05:00",
    "words": [
     "attack",
@@ -9722,6 +9589,55 @@
     "uae"
    ],
    "headline": "Israel said to OK entry to Gaza of Egyptians tasked with building UAE-funded housing project"
+  },
+  {
+   "at": "2026-12-19T12:45:24.110778+05:00",
+   "words": [
+    "another",
+    "congo",
+    "council",
+    "extends",
+    "mandate",
+    "mission",
+    "peacekeeping",
+    "renews",
+    "security"
+   ],
+   "headline": "UN extends peacekeeping mission in DR Congo for a year"
+  },
+  {
+   "at": "2026-12-19T12:48:27.330060+05:00",
+   "words": [
+    "american",
+    "boards",
+    "canada",
+    "change",
+    "court",
+    "drivers",
+    "election",
+    "georgia",
+    "impact",
+    "makeup",
+    "ruling",
+    "state",
+    "supreme"
+   ],
+   "headline": "Georgia will have to change makeup of election boards after state Supreme Court ruling"
+  },
+  {
+   "at": "2026-12-19T12:48:29.441748+05:00",
+   "words": [
+    "attack",
+    "child",
+    "coalition's",
+    "injured",
+    "led",
+    "sanaa",
+    "saudi",
+    "two",
+    "women"
+   ],
+   "headline": "Child, two women injured in Saudi-led coalition's attack on Sanaa"
   }
  ],
  "published": [
