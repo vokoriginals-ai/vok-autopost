@@ -9890,6 +9890,19 @@
     "paris"
    ],
    "headline": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm"
+  },
+  {
+   "at": "2026-12-19T17:35:54.293032+05:00",
+   "words": [
+    "accuses",
+    "blatant",
+    "ceasefire",
+    "disregard",
+    "eisenkot",
+    "gaza",
+    "hamas"
+   ],
+   "headline": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire"
   }
  ],
  "published": [
@@ -12544,6 +12557,10 @@
   {
    "at": "2026-12-19T17:13:20.891780+05:00",
    "page": "ai:20261219-1711-air-france-flight-from-paris"
+  },
+  {
+   "at": "2026-12-19T17:36:46.077581+05:00",
+   "page": "ai:20261219-1735-hamas-accuses-israeli-prime-minister"
   }
  ],
  "drip_until": "2026-12-19T17:54:39.390815+05:00",
