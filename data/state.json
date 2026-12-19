@@ -9874,6 +9874,22 @@
     "zelenskyy"
    ],
    "headline": "Japan to provide additional $3.5B in budget support to Ukraine: Zelenskyy"
+  },
+  {
+   "at": "2026-12-19T17:11:40.809440+05:00",
+   "words": [
+    "air",
+    "alarm",
+    "cargo",
+    "diverted",
+    "flight",
+    "france",
+    "hold",
+    "iceland",
+    "miami",
+    "paris"
+   ],
+   "headline": "Air France flight from Paris to Miami diverted to Iceland after cargo hold alarm"
   }
  ],
  "published": [
@@ -12523,6 +12539,10 @@
   {
    "at": "2026-12-19T17:11:15.184876+05:00",
    "page": "ai:20261219-1708-japan-to-provide-ukraine-with"
+  },
+  {
+   "at": "2026-12-19T17:13:20.891780+05:00",
+   "page": "ai:20261219-1711-air-france-flight-from-paris"
   }
  ],
  "drip_until": "2026-12-19T17:22:43.941220+05:00",
