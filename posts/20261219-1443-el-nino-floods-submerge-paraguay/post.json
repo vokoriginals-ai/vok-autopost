@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "submerge Paraguay village",
   "caption": "Devastating floods have displaced tens of thousands of people and submerged an entire village in Paraguay.\n\nAccording to officials, nearly all 6,000 residents in the village of Nanawa were evacuated after a local river overflowed. More than 32,000 families were forced to flee their homes across the country due to severe weather powered by the El Nino phenomenon.\n\nMeteorologists stated that major rivers including the Paraguay and Pilcomayo swelled rapidly from continuous heavy rains. President Pedro Alliana declared a 30 day state of emergency to manage the unfolding disaster.\n\nWhat can governments do better to protect towns from extreme weather events? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T14:43+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 738,
   "decided_at": "2026-12-19T15:00+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188464536988633",
+      "post_id": "790959357430859_122188464560988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188464536988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938509824_122188464542988633_978532531282469620_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHEqdSt-8lMVfiaDJRMrRCw2i8iIv7NUMDaLyIi_s1QwKpjjcQxjX531_r3KvIpIqv9pNE-SNRsHJifCrySzgDP&_nc_ohc=VdPWZSYxWOEQ7kNvwFpzNW1&_nc_oc=AdqJs9mLxLesG-u0ljViKNJtItDzzn-_2NYNOcRzslGCfQfit6m3EWRqWbXNWWd1IJQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=O3ticu5WHx-L34gD1Ao7Eg&_nc_tpa=Q5bMBQKNPmgEmqNow0pucid2QkyRS1_2Bp2a8h4XxjmTVsEKZlaDd7kq3GWGxah3UFt14LCk744AwEhhwA&oh=00_AQXXWyTvmntb-wEVrFYpciq2CuAqBu5YeRXvKwbJzmXTqg&oe=6B2C6F52"
+    },
+    "instagram": {
+      "media_id": "18082192793452259",
+      "permalink": "https://www.instagram.com/p/DhIq54yCV_T/"
+    },
+    "story": {
+      "media_id": "18105144689678256"
+    }
+  },
+  "published_at": "2026-12-19T20:39+05:00"
 }
