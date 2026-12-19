@@ -2,76 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T08:57:07.614431+05:00",
-   "words": [
-    "conflict",
-    "deepening",
-    "division",
-    "farewell",
-    "guterres",
-    "laments",
-    "nations",
-    "united"
-   ],
-   "headline": "Guterres laments deepening conflict and division in farewell to United Nations"
-  },
-  {
-   "at": "2026-12-15T08:57:10.224530+05:00",
-   "words": [
-    "2027",
-    "bailout",
-    "budget",
-    "bypasses",
-    "enact",
-    "faye",
-    "imf",
-    "parliament",
-    "senegal"
-   ],
-   "headline": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout"
-  },
-  {
-   "at": "2026-12-15T08:57:11.644588+05:00",
-   "words": [
-    "africans",
-    "backyards",
-    "earn",
-    "embrace",
-    "farms",
-    "fight",
-    "hunger",
-    "money",
-    "rooftops",
-    "south",
-    "urban"
-   ],
-   "headline": "From backyards to rooftops, South Africans embrace urban farms to fight hunger and earn money"
-  },
-  {
-   "at": "2026-12-15T08:57:13.764475+05:00",
-   "words": [
-    "aegis",
-    "bite",
-    "budget",
-    "delay",
-    "destroyers",
-    "digital",
-    "exclusive",
-    "explored",
-    "financial",
-    "ionic",
-    "japan",
-    "merger",
-    "mounted",
-    "nscale",
-    "pressures",
-    "recent",
-    "replacing",
-    "sources"
-   ],
-   "headline": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say"
-  },
-  {
    "at": "2026-12-15T09:10:31.714142+05:00",
    "words": [
     "allowing",
@@ -9399,7 +9329,8 @@
   "2026-12-19T04:47+05:00",
   "2026-12-19T05:55+05:00",
   "2026-12-19T06:57+05:00",
-  "2026-12-19T07:58+05:00"
+  "2026-12-19T07:58+05:00",
+  "2026-12-19T09:02+05:00"
  ],
  "photos": [
   {
@@ -11863,7 +11794,7 @@
    "page": "library:netanyahu-1.png"
   }
  ],
- "drip_until": "2026-12-19T09:16:47.245126+05:00",
+ "drip_until": "2026-12-19T09:21:55.497539+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

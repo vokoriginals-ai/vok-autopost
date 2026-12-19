@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "banning far right AfD",
   "caption": "Germany moves closer to a potential ban on the far right Alternative for Germany party. 🇩\n\nAccording to the BBC, Germany's upper house of parliament has voted to set up a commission to examine if a party ban is possible under the constitution. Twelve of Germany's 16 states backed the move after the anti immigrant party took control of the government in Saxony Anhalt.\n\nThe working group will conduct an open minded review and report back by 1 November 2027. If a commission decides to push for a ban, the final decision would rest with Germany's federal constitutional court, where the legal bar is very high.\n\nAfD co leader Alice Weidel condemned the vote as a concerted attack on the opposition. Chancellor Friedrich Merz has previously expressed scepticism that a ban would succeed, arguing that the priority should be to confront the party politically.\n\nDo you think banning political parties is an effective way to stop the rise of far right groups? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Germany #AfD #Politics",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T22:49+05:00",
@@ -44,5 +44,21 @@
   ],
   "issue": 720,
   "decided_at": "2026-12-18T23:05+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188416062988633",
+      "post_id": "790959357430859_122188416086988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188416062988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936712730_122188416068988633_3740512094234447262_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGTiqUO1sJxwVbZ2Hv1d1CjnJreXqQMPzecmt5epAw_N7aiRE7c8I9fil24ob3YTb7NVW6xe0CNOYxHrDjeBi0y&_nc_ohc=JgpoFFh3T4IQ7kNvwFbBHNi&_nc_oc=Adr_31NMf4lBe_8pM4Ls8MY0s-p8RICYctvinpBjfZVQU5tgaEyC6g66YP1_z95lRkY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=0JoYe1qFNoxIt2ycRR1jXQ&_nc_tpa=Q5bMBQL3-Qt69Xd0ovPnqKP82BO7zGKPxvuDlo4o16k__bxtzehot53Y5FxvzYuRA0RALw3WHUwHomtB-A&oh=00_AQXATVIHO-Mb63hHcoM4gF15NPAPAqb4Buu-PPC9zdQ9Fw&oe=6B2BD58F"
+    },
+    "instagram": {
+      "media_id": "17985362937134430",
+      "permalink": "https://www.instagram.com/p/DhHbF-JDaTR/"
+    },
+    "story": {
+      "media_id": "18136754333496581"
+    }
+  },
+  "published_at": "2026-12-19T09:02+05:00"
 }
