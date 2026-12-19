@@ -9971,6 +9971,24 @@
     "safran's"
    ],
    "headline": "Fire at Safran aero plant in Eastern France is under control, authorities say"
+  },
+  {
+   "at": "2026-12-19T23:36:40.296755+05:00",
+   "words": [
+    "bomb",
+    "car",
+    "charges",
+    "commander",
+    "general",
+    "identified",
+    "killed",
+    "kyiv",
+    "military",
+    "senior",
+    "suspect",
+    "ukraine"
+   ],
+   "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general"
   }
  ],
  "published": [
@@ -12684,6 +12702,10 @@
   {
    "at": "2026-12-19T22:55:57.464475+05:00",
    "page": "ai:20261219-2255-five-injured-as-major-fire"
+  },
+  {
+   "at": "2026-12-19T23:37:39.806796+05:00",
+   "page": "ai:20261219-2336-ukraine-identifies-russian-suspect-behind"
   }
  ],
  "drip_until": "2026-12-19T23:52:29.269669+05:00",
