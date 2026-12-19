@@ -2,48 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T05:23:18.373357+05:00",
-   "words": [
-    "aimed",
-    "blockade",
-    "breaking",
-    "clearance",
-    "inexplicable",
-    "iran",
-    "issues",
-    "naval",
-    "official",
-    "orders",
-    "security",
-    "silence",
-    "state",
-    "top",
-    "trump"
-   ],
-   "headline": "The Inexplicable Security Clearance of a Top Trump Official at State"
-  },
-  {
-   "at": "2026-12-15T05:24:03.100857+05:00",
-   "words": [
-    "case",
-    "chief",
-    "classified",
-    "comey",
-    "director",
-    "dismisses",
-    "doj's",
-    "fbi",
-    "head",
-    "james",
-    "judge",
-    "leak",
-    "prosecution",
-    "tosses",
-    "trump"
-   ],
-   "headline": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey"
-  },
-  {
    "at": "2026-12-15T06:06:14.937332+05:00",
    "words": [
     "air",
@@ -12153,7 +12111,7 @@
    "page": "library:netanyahu-1.png"
   }
  ],
- "drip_until": "2026-12-19T05:39:01.426971+05:00",
+ "drip_until": "2026-12-19T05:44:08.466859+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
