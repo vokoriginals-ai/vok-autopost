@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "rises to 42",
   "caption": "The de@th toll from a coal mine explosion in India has risen to 42 after rescuers recovered more b0dies, according to authorities. ⛏️\n\nAccording to Dawn and state run Eastern Coalfields Limited, the blast at the Chinakuri mine in West Bengal struck late on Sunday following a build up of methane gas, initially trapping 58 workers underground.\n\nRescuers have been battling extreme heat and poisonous gases in ongoing recovery operations, with officials stating that hopes of finding any survivors have faded.\n\nPrime Minister Narendra Modi said authorities are working to ensure all possible assistance is provided to the families of the victims as distraught relatives gather outside the site.\n\nWhat safety measures do you think authorities should enforce to prevent such tragedies in industrial mines? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #India #CoalMine #WestBengal",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T21:00+05:00",
@@ -45,5 +45,21 @@
   ],
   "issue": 716,
   "decided_at": "2026-12-18T21:18+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188406858988633",
+      "post_id": "790959357430859_122188406882988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188406858988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938189240_122188406864988633_4253474340818318199_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeGV5cdS4dT3_RtwOL0cu-r5hg2DpJCCCkGGDYOkkIIKQRsbJ-qizZlJj4ysO3IyB3cOy5WvrCp7zLE0Jfsm79bS&_nc_ohc=ITj3LNDJ3DkQ7kNvwElXvNn&_nc_oc=Adqs9ABxApXjRuTDQgOcnfpx4weVHBQ_BngCkgtpYGSC0_nE8E3MkTMEUVCaheUe6JU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=iAP8JLt1qdxbkTWry3C6Pw&_nc_tpa=Q5bMBQJchvLIe_Xp9KyN30uX0ekDLBW-9jZTUTRF4We_2H5BMkfbMS-u9GXZZH-KD9SUSBza371w1xF8fg&oh=00_AQXb2yGXKU5BP18hLWhtfaJMcG5-5N_CtHKBLDybTgnTWw&oe=6B2BC997"
+    },
+    "instagram": {
+      "media_id": "18115066202626130",
+      "permalink": "https://www.instagram.com/p/DhHM2ILnZgo/"
+    },
+    "story": {
+      "media_id": "18154528915561732"
+    }
+  },
+  "published_at": "2026-12-19T06:57+05:00"
 }
