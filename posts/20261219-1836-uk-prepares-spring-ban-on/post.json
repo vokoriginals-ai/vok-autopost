@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "spring ban",
   "caption": "Britain is moving ahead with plans to ban trade from Israeli settlements in the West Bank 🇬🇧\n\nUK Foreign Secretary Ed Miliband announced that detailed proposals banning trade in goods from unlawful Israeli settlements will be published this spring, according to The Guardian.\n\nMiliband previously imposed sanctions on eight entities tied to settlement construction and plans to target services including banking, while maintaining trade with pre 1967 Israel.\n\nHowever, rights groups and sanctions experts including Amnesty International warned the Foreign Office that targeting individual firms amounts to half measures that will fail to stop settlement growth.\n\nThe coalition urged the UK government to introduce a blanket ban on financing and banking services to cut off vital investment for occupied territory construction.\n\nDo you think trade bans alone can stop settlement expansion in the West Bank? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #UK #WestBank #Palestine",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T18:37+05:00",
@@ -35,5 +35,21 @@
   ],
   "issue": 746,
   "decided_at": "2026-12-19T18:53+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188492358988633",
+      "post_id": "790959357430859_122188492382988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188492358988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/962942990_122188492364988633_4384568545288790114_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeF_dw_NgtMr6fl5WL2pvucUE-I-1IArjDQT4j7UgCuMNKKDQUJAAVweVm2q4SrHqajOLuFYLRG_k2Fo3rTDTqxI&_nc_ohc=0EzVN4cWtjoQ7kNvwHGfm4P&_nc_oc=Adpt3Hu5KU8nxdYizgb2J-w7NmZiVsUxi2DlwMZuVMaXEfrjdzD1vkCJP05H0hlbghM&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=KMCAE0WxBsSqs4IBQJk01A&_nc_tpa=Q5bMBQJ1HVGdLvUJDMSr6X7ozATIu_TL4GwmQ8sqW5dDYBmY8mytG5TLi2vK00OW1QN_GCg1fWfo74PwuA&oh=00_AQXCNVDqMf7kLHdJx0qsPHM80HdqP9PA5iqkLLtKYMlmGw&oe=6B2CCD6F"
+    },
+    "instagram": {
+      "media_id": "18034794833866297",
+      "permalink": "https://www.instagram.com/p/DhJSdk0Cc-y/"
+    },
+    "story": {
+      "media_id": "18143007811655995"
+    }
+  },
+  "published_at": "2026-12-20T02:25+05:00"
 }
