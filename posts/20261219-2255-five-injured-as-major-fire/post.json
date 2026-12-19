@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "major fire",
   "caption": "A major fire at a high risk aerospace and defense plant in eastern France has been brought under control.\n\nAccording to Reuters and local authorities, five people were injured in the blaze at the Safran facility located in the Alsace region near Strasbourg.\n\nThe site is classified under European safety regulations for high risk industrial locations.\n\nAuthorities confirmed that emergency teams managed to contain the flames and secure the area after the incident.\n\nWhat do you think caused this industrial fire? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #France #Safran #BreakingNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T22:55+05:00",
@@ -41,5 +41,7 @@
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOandQNGhvaFhtZ3NRT0YyaW1ENWRsVTdBb1Y1U1dxcjJCZTNKRElWeUQxZ2hXM3FGa2xzTTZnelRoVXEtWmJhWFVaNzdRMWtCVkNYOTFiVkhzTnpzZlZoWWVYOElFczVuZ0VwVndhSFBXQlFuMGFZM3Zub01laU9TTTBDTWxXbEU1czBKZ2N3N2V6cXFzOFRKcEpfOTJGcDN3RzZRd09GM1U5NHNmX0ZkVlViMXpyaXhndDJyWUQ1bl_SAcYBQVVfeXFMUG1UTTRzbjRlaER6TUxtbXc0a2ZDeG51c1FNZVQyR0w4bGpfaUNCdDAtV0M0Si1LbGtMR0hPTnd3dmlCRVB4OHA0ODRnTUFEUWZneXdOc0JpejBxaFpWSm05cjhTNkY3cEVGRGtyd3o0R2FuT3NKc2ZMdE96aGlEcVZGWHRpQlZyb1JtVTFPWERTNlI4b3MyU2NlYWJveFpiRjlJMGphY1hHdWg5SnlJQXJISlNTekU3a1VvZmZhSDU0TUNieUhR?oc=5"
   ],
-  "issue": 755
+  "issue": 755,
+  "decided_at": "2026-12-19T23:11+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
