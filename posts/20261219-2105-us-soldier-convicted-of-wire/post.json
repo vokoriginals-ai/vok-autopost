@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "convicted of wire fraud",
   "caption": "A US soldier who helped capture Nicolas Maduro has been found guilty of wire fraud after placing over 400,000 dollars in bets on his removal.\n\nGannon Ken Van Dyke was convicted by a federal jury of wire fraud, though he was acquitted on four other charges including unlawful use of confidential government information.\n\nProsecutors stated that Van Dyke used secret knowledge of the abduction plans to place wagers on Polymarket before the raid in Caracas.\n\nDefence lawyers argued that he viewed the wagers as bets on his own life and did not believe he was breaking the law.\n\nUS District Judge Margaret Garnett set sentencing for June 25, and wire fraud is punishable by up to 20 years in prison.\n\nShould military insiders be banned from using prediction markets on global events?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Venezuela #Polymarket #USMilitary",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T21:05+05:00",
@@ -44,5 +44,7 @@
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnVYQ21WbjdNYk1mY0lzQnZMVFAxaFJhNi1jck9fcTBzUVJTXy1idkR5a2lPcThwMWM5SzdUUm1xUWFTVWJJUWJITFg3Qk84dG5UXy1SeGtPUUFUR3J1Y1ZNSm9ZcDM5bXg4VFlHc2d5bVJ5dEtqeHJrTEd4bVQxdE8xNktCWGpMVlNnQkFOLTlKUlJNOEpoeWZWTXdqejVJQUV5aFA4OGxYY0lqOUluWXBqOTc1cVprNkp5d0JrYlB1cmhQdFZR?oc=5",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWXBqWGVkZW42dUR6QkN2a2ZvWlk1Q1FPWXJHaTRhbGJ4V2NiZDg5MlJHenQzUFdUZ2RVVktzaEhEYW15SUxiUThMbXAwUkF5TWgxWFY2cHV6ZWx4czN2UUtJTlNHNTQ3UXhFY29FUERrcG5GcU12X2p2UTFxWGZsUE1pYVpXS0h2RDVpNFdNWFZzbTE1dDJoOG1FWWNZQ2NPcm96VkNwajVyNW9MOVRlUHZCYURoRkdDaFF4blgxNWFDaHVSekVmSC1JSUM?oc=5"
   ],
-  "issue": 751
+  "issue": 751,
+  "decided_at": "2026-12-19T21:21+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
