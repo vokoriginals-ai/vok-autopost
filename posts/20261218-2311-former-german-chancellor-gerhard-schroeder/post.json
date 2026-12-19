@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "steps down",
   "caption": "Former German chancellor Gerhard Schroeder has stepped down from the supervisory board of Russian retailer Hyperglobus.\n\nAccording to EU Today, Schroeder relinquished his position for an indefinite period due to changes in the European legal framework. The move comes just a day after the European Union adopted its 22nd package of sanctions against Russia.\n\nThe new sanctions include restrictions on EU nationals and politically exposed persons holding positions in the governing b0dies of Russian companies. Hyperglobus stated that it regretted his departure.\n\nSchroeder previously served as German chancellor from 1998 to 2005 and joined Hyperglobus at the end of September. The European Commission noted the measure aims to limit Russian influence and connections through corporate leadership.\n\nWhat are your thoughts on these new EU sanctions against Russia? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #GerhardSchroeder #EUSanctions #Russia",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T23:13+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 721,
   "decided_at": "2026-12-18T23:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188417928988633",
+      "post_id": "790959357430859_122188417952988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188417928988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937096785_122188417934988633_7367657498886005749_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFoaR_1Q1Q342VRKOgSq5qwQQ_XXDSc4eJBD9dcNJzh4v5Tb1cDGAo0T0ITS68Y0Uafvv5lNfzr8oC7AwBTpFyE&_nc_ohc=niK6whtLEf4Q7kNvwE1-Yzf&_nc_oc=Adop9KIFe5QlF9IsuYZg92FtQz4aytTDd4kPBO1h5TMUnaidCXeDI-ztSDTNIUtTqOw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=kP75XKaokfS3BQigcJnwIw&_nc_tpa=Q5bMBQKIZo9AmMXyvcztAaOOkm-yE0EjAiEvT7ObiC6JUKEKeyg60jhGfkxYQH-XFuyTENzihb_3wFYyzQ&oh=00_AQXojZdBHVssu8f5UN4T40At9i1pQVAQaGoac4x5Rny5kQ&oe=6B2BDA7C"
+    },
+    "instagram": {
+      "media_id": "18160827427460342",
+      "permalink": "https://www.instagram.com/p/DhHfV3XjQzx/"
+    },
+    "story": {
+      "media_id": "18183795667446390"
+    }
+  },
+  "published_at": "2026-12-19T09:39+05:00"
 }
