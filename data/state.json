@@ -2,92 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T09:33:24.622845+05:00",
-   "words": [
-    "call",
-    "closeness",
-    "continues",
-    "conveys",
-    "diplomacy",
-    "direct",
-    "iran",
-    "iranians",
-    "pezeshkian",
-    "pope",
-    "president",
-    "secretary",
-    "state",
-    "vatican"
-   ],
-   "headline": "Vatican Secretary of State Continues Direct Diplomacy With Iran’s President"
-  },
-  {
-   "at": "2026-12-15T09:33:26.251530+05:00",
-   "words": [
-    "20th",
-    "abu",
-    "award",
-    "burda",
-    "dhabi",
-    "honoured",
-    "louvre",
-    "winners"
-   ],
-   "headline": "Winners of 20th Al Burda Award honoured at Louvre Abu Dhabi"
-  },
-  {
-   "at": "2026-12-15T09:33:27.370446+05:00",
-   "words": [
-    "facing",
-    "g20",
-    "hogwarts",
-    "moment"
-   ],
-   "headline": "On AI, the G20 is facing its Hogwarts moment"
-  },
-  {
-   "at": "2026-12-15T09:33:29.940544+05:00",
-   "words": [
-    "2027",
-    "calvin",
-    "dates",
-    "dubai",
-    "expect",
-    "harris",
-    "january",
-    "returning",
-    "tickets"
-   ],
-   "headline": "Calvin Harris is returning to Dubai in January 2027: Dates, tickets and what to expect"
-  },
-  {
-   "at": "2026-12-15T09:33:33.224466+05:00",
-   "words": [
-    "another",
-    "anthropic",
-    "australian",
-    "centre",
-    "data",
-    "lease",
-    "signs"
-   ],
-   "headline": "Anthropic signs 15-year lease for another Australian data centre"
-  },
-  {
-   "at": "2026-12-15T09:33:35.407436+05:00",
-   "words": [
-    "donald",
-    "leaders",
-    "really",
-    "tells",
-    "them",
-    "thinks",
-    "trump",
-    "world"
-   ],
-   "headline": "Donald Trump tells world leaders what he really thinks of them"
-  },
-  {
    "at": "2026-12-15T09:55:51.122249+05:00",
    "words": [
     "colombia",
@@ -11945,7 +11859,7 @@
    "page": "library:netanyahu-1.png"
   }
  ],
- "drip_until": "2026-12-19T09:48:26.242150+05:00",
+ "drip_until": "2026-12-19T09:53:55.087617+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
