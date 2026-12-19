@@ -12533,6 +12533,14 @@
   {
    "at": "2026-12-19T14:43:51.816341+05:00",
    "page": "ai:20261219-1443-el-nino-floods-submerge-paraguay"
+  },
+  {
+   "at": "2026-12-19T15:16:54.633248+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_04.jpg"
+  },
+  {
+   "at": "2026-12-19T15:16:54.633269+05:00",
+   "page": "https://commons.wikimedia.org/wiki/File:Smoke_rising_to_the_sky_from_an_Israeli_airstrike_on_Gaza.jpg"
   }
  ],
  "drip_until": "2026-12-19T15:30:19.826452+05:00",
@@ -12753,6 +12761,10 @@
   {
    "at": "2026-12-19T12:08:54.625396+05:00",
    "post": "20261218-2311-former-german-chancellor-gerhard-schroeder"
+  },
+  {
+   "at": "2026-12-19T15:15:00.111961+05:00",
+   "post": "20261219-1323-israeli-airstrike-on-central-gaza"
   }
  ]
 }
