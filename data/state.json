@@ -9931,6 +9931,37 @@
     "withdraws"
    ],
    "headline": "Displaced Iraqis return home as Kataib Hezbollah withdraws"
+  },
+  {
+   "at": "2026-12-19T17:38:32.182762+05:00",
+   "words": [
+    "action",
+    "cities",
+    "execution",
+    "global",
+    "lead",
+    "london",
+    "other",
+    "palestinian",
+    "prisoners",
+    "york"
+   ],
+   "headline": "London, New York and other cities lead global action against the execution of Palestinian prisoners"
+  },
+  {
+   "at": "2026-12-19T17:38:33.885886+05:00",
+   "words": [
+    "attendant",
+    "based",
+    "dies",
+    "dubai",
+    "flight",
+    "flying",
+    "old",
+    "reportedly",
+    "unwell"
+   ],
+   "headline": "29-year old Dubai-based flight attendant reportedly dies after flying unwell"
   }
  ],
  "published": [
@@ -12593,6 +12624,10 @@
   {
    "at": "2026-12-19T17:38:29.036243+05:00",
    "page": "ai:20261219-1736-kataib-hezbollah-fighters-withdraw-from"
+  },
+  {
+   "at": "2026-12-19T17:40:10.901101+05:00",
+   "page": "ai:20261219-1738-29-year-old-dubai-based"
   }
  ],
  "drip_until": "2026-12-19T17:59:47.540225+05:00",
