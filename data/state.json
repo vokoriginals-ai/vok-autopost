@@ -9896,6 +9896,21 @@
     "weapons"
    ],
    "headline": "Iran says US continues to arm insurgents, 500 weapons seized"
+  },
+  {
+   "at": "2026-12-19T13:54:26.936428+05:00",
+   "words": [
+    "besieged",
+    "child",
+    "houthi",
+    "including",
+    "kills",
+    "shelling",
+    "taiz",
+    "two",
+    "yemen's"
+   ],
+   "headline": "Houthi shelling kills two, including child, in Yemen's besieged Taiz"
   }
  ],
  "published": [
@@ -12511,6 +12526,10 @@
   {
    "at": "2026-12-19T13:54:23.061296+05:00",
    "page": "ai:20261219-1354-iran-says-united-states-continues"
+  },
+  {
+   "at": "2026-12-19T13:56:15.600008+05:00",
+   "page": "ai:20261219-1354-houthi-shelling-kills-two-people"
   }
  ],
  "drip_until": "2026-12-19T13:40:29.345281+05:00",
