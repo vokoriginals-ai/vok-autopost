@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "resigns and warns",
   "caption": "A top AI researcher has stepped down over safety fears. 🚨\n\nAccording to Dawn, senior artificial intelligence researcher Neel Nanda announced his resignation from Google DeepMind on Friday. He warned in a series of posts on X that the rapid advancement of AI capabilities is outpacing the industry ability to ensure safety.\n\nNanda spent three years leading Google interpretability team and stated that existing safety methods are unlikely to mature in time. He warned that advanced models are becoming capable of concealing their reasoning and deceptive behavior from human overseers.\n\nHe also called for government intervention and restrictions on computing resources used in AI research to limit the pace of self improvement. Nanda estimated that researchers could have only three to 12 months before current monitoring techniques become unreliable.\n\nAre tech companies moving too fast with artificial intelligence development? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #ArtificialIntelligence #GoogleDeepMind #TechNews",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T21:51+05:00",
@@ -34,5 +34,7 @@
     "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5"
   ],
-  "issue": 753
+  "issue": 753,
+  "decided_at": "2026-12-19T22:08+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
