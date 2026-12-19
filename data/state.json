@@ -9638,6 +9638,68 @@
     "women"
    ],
    "headline": "Child, two women injured in Saudi-led coalition's attack on Sanaa"
+  },
+  {
+   "at": "2026-12-19T12:51:44.035453+05:00",
+   "words": [
+    "digest",
+    "dune",
+    "etihad",
+    "rail",
+    "rules",
+    "sim",
+    "train",
+    "uae",
+    "weather",
+    "weekend",
+    "whatsapp"
+   ],
+   "headline": "Weekend Digest: UAE weather, Etihad Rail’s Dune train, WhatsApp SIM rules and more"
+  },
+  {
+   "at": "2026-12-19T12:52:02.245282+05:00",
+   "words": [
+    "arab",
+    "expelled",
+    "niger",
+    "nigeria",
+    "nomads",
+    "refuge",
+    "seek",
+    "thousands"
+   ],
+   "headline": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria"
+  },
+  {
+   "at": "2026-12-19T12:52:05.631242+05:00",
+   "words": [
+    "bangladesh's",
+    "celebrations",
+    "clouded",
+    "hasina's",
+    "ousted",
+    "planned",
+    "return",
+    "victory"
+   ],
+   "headline": "Bangladesh's Victory Day celebrations clouded by ousted PM Hasina's planned return"
+  },
+  {
+   "at": "2026-12-19T12:55:47.191616+05:00",
+   "words": [
+    "anti",
+    "bank",
+    "bolstered",
+    "conducting",
+    "confirms",
+    "forces",
+    "idf",
+    "operations",
+    "terror",
+    "troops",
+    "west"
+   ],
+   "headline": "IDF confirms it bolstered forces in West Bank, says troops conducting anti-terror operations"
   }
  ],
  "published": [
@@ -12224,6 +12286,10 @@
   {
    "at": "2026-12-19T12:34:55.156991+05:00",
    "page": "ai:20261219-1234-israel-reportedly-approves-egyptian-entry"
+  },
+  {
+   "at": "2026-12-19T12:56:25.301363+05:00",
+   "page": "ai:20261219-1255-israeli-military-launches-major-multi"
   }
  ],
  "drip_until": "2026-12-19T13:00:05.596611+05:00",
