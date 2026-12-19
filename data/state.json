@@ -2,21 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T13:48:22.702589+05:00",
-   "words": [
-    "15th",
-    "2026",
-    "brief",
-    "bulletin",
-    "cartoon",
-    "daily",
-    "december",
-    "iran",
-    "morning"
-   ],
-   "headline": "Iran News in Brief – December 15, 2026"
-  },
-  {
    "at": "2026-12-15T14:52:52.335638+05:00",
    "words": [
     "across",
@@ -9886,6 +9871,31 @@
     "we'll"
    ],
    "headline": "Our activist friend got 10 more years in jail and now he's scared we'll forget him"
+  },
+  {
+   "at": "2026-12-19T13:50:52.174746+05:00",
+   "words": [
+    "cancelled",
+    "chinese",
+    "dune",
+    "part",
+    "premiere",
+    "three"
+   ],
+   "headline": "Chinese premiere of Dune: Part Three cancelled"
+  },
+  {
+   "at": "2026-12-19T13:54:01.779787+05:00",
+   "words": [
+    "500",
+    "arm",
+    "continues",
+    "insurgents",
+    "iran",
+    "seized",
+    "weapons"
+   ],
+   "headline": "Iran says US continues to arm insurgents, 500 weapons seized"
   }
  ],
  "published": [
@@ -12497,6 +12507,10 @@
   {
    "at": "2026-12-19T13:35:46.961460+05:00",
    "page": "ai:20261219-1335-luigi-mangione-sentenced-to-over"
+  },
+  {
+   "at": "2026-12-19T13:54:23.061296+05:00",
+   "page": "ai:20261219-1354-iran-says-united-states-continues"
   }
  ],
  "drip_until": "2026-12-19T13:40:29.345281+05:00",
