@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "35 years",
   "caption": "Luigi Mangione has been sentenced to more than 35 years in prison after admitting to k!lling healthcare boss Brian Thompson in New York.\n\nThe sentencing included emotional testimony and an apology from Mangione regarding the 2024 k!lling.\n\nAccording to BBC reports, the court case concluded with the prison term following his admission of guilt.\n\nWhat justice should be served in high profile cases like this one? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #LuigiMangione #NewYork #CourtNews",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T13:35+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 733,
   "decided_at": "2026-12-19T14:00+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188449176988633",
+      "post_id": "790959357430859_122188449200988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188449176988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937546916_122188449182988633_6147997035658337353_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEGS4B4RVYudLTbn5CpMJUuHdQBKg3R2FMd1AEqDdHYU0GWjh_CEMV2DmnPNTEy6i6iJRSgdX_JTRB-vksVzpth&_nc_ohc=NhozA2IniAwQ7kNvwHkcuQ5&_nc_oc=Adog1UNo-6BQsvoDm0GknAqQVnPmTm1QExOEVuxi7ttcnIyQrqFhkuH2RbJqkR8RPDo&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=fcqiVzZdSlpwSvaff1gatQ&_nc_tpa=Q5bMBQK0bYnV5f65ctVQH6x5_a2aS70lCfycIiK1etlLr9IVpEGG0s__xKai8iw3dJ5lfacWXacoXNk9Tg&oh=00_AQXa7RvMaVnjPgu4hN2elU0c9Shk0RNkklCwY7sM8Z_lzA&oe=6B2C2A1F"
+    },
+    "instagram": {
+      "media_id": "18114581294225765",
+      "permalink": "https://www.instagram.com/p/DhIRefTDc5c/"
+    },
+    "story": {
+      "media_id": "17885211726631846"
+    }
+  },
+  "published_at": "2026-12-19T16:57+05:00"
 }
