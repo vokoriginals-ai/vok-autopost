@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "probe Donald Trump",
   "caption": "The US Senate is launching an official investigation into how President Donald Trump took the country into a war with Iran 🇺🇸🇮🇷\n\nAccording to Al Monitor and Firstpost, senior lawmakers plan to probe the decision making process behind the conflict as Democrats prepare for much tougher oversight.\n\nThe announcement comes amid growing questions regarding the financial costs of the military campaign and increasing public scrutiny over the legality of the engagement.\n\nAdditional reports have also highlighted discussions surrounding military conscientious objectors and corporate profits tied to the ongoing conflict.\n\nDo you think congressional oversight will change the course of this conflict? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #USSenate #IranWar #DonaldTrump",
-  "status": "pending",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-19T17:08+05:00",
@@ -40,5 +40,23 @@
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzhKRzJWZjlXdmZlVUk0RmUzT2doemF5cUE0RkVhOTFXd1BtLUNoam1wWjA0MWxvRDJhY0RmZDI3NjVLUGh3MlJMT0NmZDBpZVRiOVhlU1NpU21mNTZjaUxkOHFsTkFnZllBMzlFajlVdlB1WVFXMjRmQk82ZzltNXpOMVNsX0gtQWFrQlJTbTc0RnVQLVdlRlRFVGFnT2tqM2pPa3NGN0ZRVV9rUE55bnRIR2UxcDJKeWl1TWNRMkctQTFyUHNSMDNuRnRzdHNxOGZmMkxOYmtLV3JEVXc?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdjMxVWlLTE9EbjBDdXRYM1N5ZUU3VDdQTjFzMTlXdFI5RzVkcjFiOEFSZVVrSlE4dnhpdlNsTDU3QkJIZ3hwajBpWUx5b0lPX1BDS0IxbFVQVk9ZS1p4cGp4OWpZOWFxZjE4M3NyWW94QWNpZ0g3dGpncHhIOUVxemhhRWRxVDd3SXZCcmdlQlZ5MWZ5aG5YRHdFY2V4alU?oc=5"
   ],
-  "issue": 739
+  "issue": 739,
+  "decided_at": "2026-12-19T17:18+05:00",
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188450646988633",
+      "post_id": "790959357430859_122188450670988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188450646988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/936888686_122188450652988633_1570309763785676471_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeFK2YuDe2i-q9g2_FrVVubxX82bGAQ3DC9fzZsYBDcML2-mvNdxq2o88k-jMHeVsGtoXUPponr4GgS4m2hJtB3Y&_nc_ohc=YhT0punImV0Q7kNvwF9ySxT&_nc_oc=AdowkLBUHUmoyFVCwDkxWPKJ1yM5iQwy6OTkKHnf_7-REO2mzy37IlDgpPKuoSFziEw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=tdvqZQsXUZ5VIaGP7TprGQ&_nc_tpa=Q5bMBQIDczqkcXybusGTst_lj17QNF4fJ9IvdcPOVpO3fTbP9DLQKKo_clcq0G8iNV6Gem8GFMmLL65ZJw&oh=00_AQXWmiOSyBVd_LkaqZ4SKJkN28ZboNCmZotdAbEcBeop1w&oe=6B2C5B06"
+    },
+    "instagram": {
+      "media_id": "18036862841884082",
+      "permalink": "https://www.instagram.com/p/DhIT7onjk85/"
+    },
+    "story": {
+      "media_id": "17949221946089494"
+    }
+  },
+  "published_at": "2026-12-19T17:18+05:00"
 }
