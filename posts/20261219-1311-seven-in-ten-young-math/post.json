@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "less likely to stay",
   "caption": "Young mathematicians fear artificial intelligence is taking over their careers 📉\n\nA new survey of 268 graduate students and postdoctoral researchers shows that 7 in 10 respondents are now less likely to remain in mathematics. According to the preprint paper launched by three math PhD students, respondents report feeling anxious and less motivated as artificial intelligence cracks problems once chased for decades.\n\nTwo thirds of the participants reported feeling less motivated to work on their research due to the growing possibility of large language models beating them to their goals. Many respondents described feeling pressured to use AI just to keep pace with the changing field.\n\nWhile about half of the respondents remain optimistic about AI potential in theory, roughly four out of five of those optimists are strongly opposed to how things are unfolding in practice. Just 13 percent of all surveyed researchers expressed happiness with the current trajectory of the field.\n\nAre you worried about artificial intelligence taking over your career field? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #ArtificialIntelligence #Mathematics #Career",
-  "status": "pending",
+  "status": "approved",
   "priority": 1,
   "ai_image": true,
   "created_at": "2026-12-19T13:13+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5"
   ],
-  "issue": 731
+  "issue": 731,
+  "decided_at": "2026-12-19T13:43+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }

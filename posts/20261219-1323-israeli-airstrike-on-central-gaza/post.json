@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lls parents",
   "caption": "Tragic news from central Gaza. 💔\n\nAn Israeli airstrike hit a family home in Al Maghazi refugee camp, k!lling a couple and their fifteen year old daughter, according to medical sources at Al Aqsa Martyrs Hospital.\n\nThe victims were identified as Mohammad Adnan Abdulrahman, his wife Suha, and their daughter Alma, while their son was wounded in the attack. Witnesses told Anadolu that civil defence teams extinguished a fire that broke out in the targeted apartment.\n\nIn southern Gaza, Israeli army gunfire injured two Palestinians, including a woman, in separate areas near Khan Younis, according to medical reports.\n\nPalestinian education authorities also reported that an Israeli explosive robot detonation caused a historic school wall to collapse onto classroom tents in Gaza City, damaging desks with no casualties reported.\n\nWill international calls bring an end to the ongoing attacks in Gaza? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Gaza #Palestine #MiddleEast",
-  "status": "pending",
+  "status": "approved",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-19T13:23+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-israeli-airstrike-gazas-maghazi-refugee-camp"
   ],
-  "issue": 732
+  "issue": 732,
+  "decided_at": "2026-12-19T13:43+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
