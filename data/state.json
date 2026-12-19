@@ -2,48 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-16T02:36:05.794981+05:00",
-   "words": [
-    "labs",
-    "military",
-    "recruiting",
-    "russian",
-    "scam",
-    "take"
-   ],
-   "headline": "AI labs take down Russian military recruiting scam"
-  },
-  {
-   "at": "2026-12-16T02:36:13.265497+05:00",
-   "words": [
-    "achieve",
-    "attack",
-    "efforts",
-    "five",
-    "hurting",
-    "kills",
-    "kyiv",
-    "peace",
-    "russia",
-    "zelensky"
-   ],
-   "headline": "Zelensky says Russia kills five in Kyiv attack, hurting efforts to achieve peace"
-  },
-  {
-   "at": "2026-12-16T02:37:16.555329+05:00",
-   "words": [
-    "abused",
-    "boys",
-    "former",
-    "haiti",
-    "missionary",
-    "prison",
-    "sentenced",
-    "sexually"
-   ],
-   "headline": "Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison"
-  },
-  {
    "at": "2026-12-16T02:59:36.143908+05:00",
    "words": [
     "3rd",
@@ -12232,7 +12190,7 @@
    "page": "ai:20261220-0109-romanian-president-blames-russia-for"
   }
  ],
- "drip_until": "2026-12-20T02:55:47.199948+05:00",
+ "drip_until": "2026-12-20T03:01:05.092016+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
