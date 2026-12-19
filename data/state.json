@@ -9992,10 +9992,45 @@
     "warning"
    ],
    "headline": "Microsoft speeds up post-quantum cryptography transition to 2027"
+  },
+  {
+   "at": "2026-12-19T14:40:03.298917+05:00",
+   "words": [
+    "approves",
+    "extremist",
+    "germany",
+    "intelligence",
+    "japan",
+    "overhaul",
+    "policy",
+    "rising",
+    "russian",
+    "security",
+    "sweeping",
+    "threats"
+   ],
+   "headline": "Japan approves sweeping overhaul of its security policy"
+  },
+  {
+   "at": "2026-12-19T14:43:06.787841+05:00",
+   "words": [
+    "displace",
+    "displaces",
+    "flooding",
+    "floods",
+    "nationwide",
+    "nino",
+    "paraguay",
+    "paraguayan",
+    "submerge",
+    "submerges",
+    "thousands",
+    "village"
+   ],
+   "headline": "El Nino flooding submerges Paraguayan village, displaces thousands nationwide"
   }
  ],
  "published": [
-  "2026-12-15T14:40+05:00",
   "2026-12-15T15:43+05:00",
   "2026-12-15T16:44+05:00",
   "2026-12-15T17:44+05:00",
@@ -12621,6 +12656,10 @@
   {
    "at": "2026-12-19T14:39:58.170599+05:00",
    "page": "ai:20261219-1439-microsoft-accelerates-post-quantum-cryptography"
+  },
+  {
+   "at": "2026-12-19T14:43:51.816341+05:00",
+   "page": "ai:20261219-1443-el-nino-floods-submerge-paraguay"
   }
  ],
  "drip_until": "2026-12-19T14:48:01.456405+05:00",
