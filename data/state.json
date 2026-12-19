@@ -10011,6 +10011,37 @@
     "warns"
    ],
    "headline": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast"
+  },
+  {
+   "at": "2026-12-19T22:13:40.928670+05:00",
+   "words": [
+    "000",
+    "bans",
+    "centre",
+    "christmas",
+    "city",
+    "cost",
+    "demonstrations",
+    "deploys",
+    "faces",
+    "fears",
+    "final",
+    "france",
+    "fresh",
+    "imposes",
+    "living",
+    "nationwide",
+    "officers",
+    "paris",
+    "police",
+    "protests",
+    "restrictions",
+    "rush",
+    "shopping",
+    "violence",
+    "weekend"
+   ],
+   "headline": "France deploys 70,000 police nationwide ahead of cost-of-living protests"
   }
  ],
  "published": [
@@ -12715,6 +12746,10 @@
   {
    "at": "2026-12-19T21:51:22.168495+05:00",
    "page": "ai:20261219-2151-google-deepmind-safety-researcher-neel"
+  },
+  {
+   "at": "2026-12-19T22:13:52.911156+05:00",
+   "page": "ai:20261219-2213-france-deploys-70000-police-nationwide"
   }
  ],
  "drip_until": "2026-12-19T22:28:19.511931+05:00",
