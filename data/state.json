@@ -2,32 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T13:26:58.945009+05:00",
-   "words": [
-    "attack",
-    "challenges",
-    "chief",
-    "diplomat",
-    "eisenkot",
-    "faces",
-    "full",
-    "government",
-    "improve",
-    "israel",
-    "lebanon",
-    "mend",
-    "plate",
-    "reset",
-    "seeks",
-    "strikes",
-    "ties",
-    "top",
-    "visits",
-    "west"
-   ],
-   "headline": "EU top chief visits Israel as new government seeks to mend ties with West"
-  },
-  {
    "at": "2026-12-15T13:48:22.702589+05:00",
    "words": [
     "15th",
@@ -9811,6 +9785,64 @@
     "two"
    ],
    "headline": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp"
+  },
+  {
+   "at": "2026-12-19T13:25:31.873328+05:00",
+   "words": [
+    "belgian",
+    "break",
+    "cinema",
+    "inmates",
+    "prison",
+    "stage",
+    "worthy"
+   ],
+   "headline": "Belgian inmates stage prison break worthy of cinema"
+  },
+  {
+   "at": "2026-12-19T13:29:46.104942+05:00",
+   "words": [
+    "body",
+    "crawling",
+    "details",
+    "fell",
+    "floor",
+    "gunfire",
+    "hit",
+    "home",
+    "rihanna",
+    "spirit",
+    "testimony"
+   ],
+   "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony"
+  },
+  {
+   "at": "2026-12-19T13:35:36.857702+05:00",
+   "words": [
+    "beggar",
+    "burden",
+    "cancer",
+    "face",
+    "feel",
+    "financial",
+    "kenya",
+    "like",
+    "patients"
+   ],
+   "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+  },
+  {
+   "at": "2026-12-19T13:35:39.042336+05:00",
+   "words": [
+    "apology",
+    "emotional",
+    "inside",
+    "luigi",
+    "mangione",
+    "sentencing",
+    "testimony"
+   ],
+   "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing"
   }
  ],
  "published": [
@@ -12418,6 +12450,10 @@
   {
    "at": "2026-12-19T13:23:22.845349+05:00",
    "page": "ai:20261219-1323-israeli-airstrike-on-central-gaza"
+  },
+  {
+   "at": "2026-12-19T13:35:46.961460+05:00",
+   "page": "ai:20261219-1335-luigi-mangione-sentenced-to-over"
   }
  ],
  "drip_until": "2026-12-19T13:40:29.340098+05:00",
