@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "blatant disregard",
   "caption": "Hamas has accused the new Israeli leadership of ignoring the ongoing truce in Gaza after comments about long term military deployments.\n\nA senior Hamas official stated that remarks made by Prime Minister Gadi Eisenkot regarding prolonged troop presence show a blatant disregard for the Washington brokered ceasefire.\n\nThe Israeli leader stated during a border visit that military deployment will last a very long time because war objectives have not yet been fully achieved.\n\nHamas maintains that the group remains committed to the agreement and calls for full implementation including reconstruction and the withdrawal of forces.\n\nDo you think the ceasefire in Gaza can survive these tensions?\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Gaza #Hamas #Israel",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T17:36+05:00",
@@ -38,5 +38,21 @@
   ],
   "issue": 742,
   "decided_at": "2026-12-19T17:55+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188478060988633",
+      "post_id": "790959357430859_122188478084988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188478060988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/972154372_122188478066988633_6980939302079084178_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeERaxOnohk7KiCH_wf7X5Vdc8Uevpr4tT1zxR6-mvi1PRsqoNe2sRB76xIsnI-ltjtLt2NEz1_tbptxdK0SJ926&_nc_ohc=S_BlwGGw6tsQ7kNvwE-cxyQ&_nc_oc=AdqB7CnNq4Azk7EXAdW9bItO-UNj6adT2j5uLp95WzZ1jMlsDa6LVqkjVll3-eyE1E4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=sdxphTV5Co1rYvP0j9VMCg&_nc_tpa=Q5bMBQKfRbk-N95_9MBZo8oH3qGeg1SK3eJjQBAZFa3Xn5Fl96i7N3l8ujlJtdWQ4I6m91aoBLVlAYWl4A&oh=00_AQWyK46tC9KfumEs4TOvrbwS03M3m3nZ3UFrNjJMARIvwQ&oe=6B2C9D99"
+    },
+    "instagram": {
+      "media_id": "17877854892601842",
+      "permalink": "https://www.instagram.com/p/DhI-FM_HLhb/"
+    },
+    "story": {
+      "media_id": "17946988773402168"
+    }
+  },
+  "published_at": "2026-12-19T23:26+05:00"
 }
