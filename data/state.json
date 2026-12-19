@@ -2,98 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T07:44:52.661021+05:00",
-   "words": [
-    "000",
-    "announces",
-    "delcy",
-    "guez",
-    "largest",
-    "pardon",
-    "pardons",
-    "people",
-    "presidential",
-    "rodr",
-    "rodriguez",
-    "venezuela"
-   ],
-   "headline": "Venezuela’s Delcy Rodríguez announces pardons for more than 1,000 people"
-  },
-  {
-   "at": "2026-12-15T07:44:57.677735+05:00",
-   "words": [
-    "2026",
-    "breaches",
-    "control",
-    "cyberattacks",
-    "data",
-    "discuss",
-    "leaders",
-    "outages",
-    "recent",
-    "shook",
-    "tech",
-    "world"
-   ],
-   "headline": "World, tech leaders discuss how to control AI amid recent cyberattacks"
-  },
-  {
-   "at": "2026-12-15T07:45:02.316177+05:00",
-   "words": [
-    "agencies",
-    "data",
-    "energy",
-    "exclusive",
-    "hacking",
-    "hit",
-    "patent",
-    "shows",
-    "space",
-    "wave"
-   ],
-   "headline": "US space, energy and patent agencies hit by new AI hacking wave, data shows"
-  },
-  {
-   "at": "2026-12-15T07:45:04.067751+05:00",
-   "words": [
-    "afghanistan",
-    "chi",
-    "diplomacy",
-    "iran",
-    "pakistan",
-    "russia",
-    "step"
-   ],
-   "headline": "Pakistan, Iran, Chi­na and Russia step up diplomacy on Afghanistan"
-  },
-  {
-   "at": "2026-12-15T07:45:10.473407+05:00",
-   "words": [
-    "11m",
-    "colombia",
-    "commits",
-    "funds",
-    "humanitarian",
-    "nepal",
-    "relief",
-    "uae"
-   ],
-   "headline": "UAE commits $11m to UN humanitarian funds for Colombia and Nepal relief"
-  },
-  {
-   "at": "2026-12-15T07:45:12.286045+05:00",
-   "words": [
-    "action",
-    "call",
-    "charles",
-    "emissions",
-    "issues",
-    "king",
-    "methane"
-   ],
-   "headline": "King Charles issues call for action on methane emissions"
-  },
-  {
    "at": "2026-12-15T08:05:54.680113+05:00",
    "words": [
     "35s",
@@ -12147,7 +12055,7 @@
    "page": "library:netanyahu-1.png"
   }
  ],
- "drip_until": "2026-12-19T08:00:56.106108+05:00",
+ "drip_until": "2026-12-19T08:07:57.945991+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
