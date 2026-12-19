@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "earthquake strikes",
   "caption": "A strong earthquake has shaken the region.\n\nA magnitude 7.1 earthquake struck about 48 miles east of Shikotan, Russia, according to the U.S. Geological Survey.\n\nThe Pacific Tsunami Warning Center issued an alert stating that hazardous waves were possible for coasts within 300 kilometers of the epicenter.\n\nThe tsunami threat was later canceled after it was determined that the danger had passed, according to monitoring centers.\n\nWhat would you do if an earthquake hit your area? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Earthquake #Russia #Tsunami",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-18T19:52+05:00",
@@ -36,5 +36,21 @@
   ],
   "issue": 715,
   "decided_at": "2026-12-18T20:08+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188402004988633",
+      "post_id": "790959357430859_122188402028988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188402004988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937941460_122188402010988633_1704051351739070181_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEn4yN3k96eJDB-ADJJlKMqtu1dKg4Y7fy27V0qDhjt_BMZTc2pF2QCDzARRjxgM1zjSU5r_VEqDxkiAohiKYcf&_nc_ohc=s0_s6NrCwzoQ7kNvwFWUtSN&_nc_oc=Adphv6hdLHtEf0A1WvfoxjNqINccTQZ-Li2CVVNPE-s4wPn7L-OiN71bAZdZP4S5vXY&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=_78ctmJmAmTb9X_EEyFC2w&_nc_tpa=Q5bMBQIHmA2bKA4LGZcpqBm4NcGbD0ye5I3VuC-7upSTNLmtVXdWfmieCsb67VS3X5QsCKojkKXLIebKJA&oh=00_AQUDzFRJGVzylpSXXz_YExKyAWq7453OzxIaUyAs9VwUyw&oe=6B2BB415"
+    },
+    "instagram": {
+      "media_id": "18126859709057378",
+      "permalink": "https://www.instagram.com/p/DhHFttxD1jr/"
+    },
+    "story": {
+      "media_id": "18124686778755753"
+    }
+  },
+  "published_at": "2026-12-19T05:55+05:00"
 }
