@@ -3,7 +3,7 @@
   "label": "BREAKING",
   "highlight": "k!lls parents",
   "caption": "Tragic news from central Gaza. 💔\n\nAn Israeli airstrike hit a family home in Al Maghazi refugee camp, k!lling a couple and their fifteen year old daughter, according to medical sources at Al Aqsa Martyrs Hospital.\n\nThe victims were identified as Mohammad Adnan Abdulrahman, his wife Suha, and their daughter Alma, while their son was wounded in the attack. Witnesses told Anadolu that civil defence teams extinguished a fire that broke out in the targeted apartment.\n\nIn southern Gaza, Israeli army gunfire injured two Palestinians, including a woman, in separate areas near Khan Younis, according to medical reports.\n\nPalestinian education authorities also reported that an Israeli explosive robot detonation caused a historic school wall to collapse onto classroom tents in Gaza City, damaging desks with no casualties reported.\n\nWill international calls bring an end to the ongoing attacks in Gaza? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Gaza #Palestine #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-19T13:23+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 732,
   "decided_at": "2026-12-19T13:43+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188435808988633",
+      "post_id": "790959357430859_122188435832988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188435808988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/937445163_122188435814988633_1101772732237627601_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeEmY66NPxV8xa3oHazWCQ6Nmkfp6LuV-gSaR-nou5X6BMtq5YQBAFhpeJXBco5Mnr-DJnGNpGkgbPffr1LNbkkj&_nc_ohc=Xv6AfFCn03YQ7kNvwEDMbEE&_nc_oc=Ado4-JAei821MM_bfcGw3fOHHiCN9bh_7iioDl0O9BSnhQytJ2_RvLNPvitsxoRGVy8&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=DxFrGW1hDqAgCVr5TLN4Nw&_nc_tpa=Q5bMBQLttqg6L4Fa2XDcn5UycAF8F8GqjyJkjJ9oPjOSv-PK4et_yiaq2qWiH7DC1ujWFPi7B0ROheEKHA&oh=00_AQWJ_7lAX0dC_N2MDN9NBOjpUspIuBgGZrdAOosfh394aw&oe=6B2C1D10"
+    },
+    "instagram": {
+      "media_id": "17888492643527348",
+      "permalink": "https://www.instagram.com/p/DhH-mLTDght/"
+    },
+    "story": {
+      "media_id": "18083075177752788"
+    }
+  },
+  "published_at": "2026-12-19T14:12+05:00"
 }

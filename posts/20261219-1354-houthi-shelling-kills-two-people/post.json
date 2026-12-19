@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "k!lls two people",
   "caption": "Two people lost their lives in a recent attack. 💔\n\nHouthi shelling k!lled two people, including a child, and wounded six others near the al Damina and Aqqaqa neighbourhoods in western Taiz, according to the Yemeni government taiz Siege Affairs Office.\n\nMajed al Nuzaili, a spokesperson for Yemen government aligned armed forces, said drones had struck Houthi positions and gatherings in Taiz in recent hours. Air strikes on Houthi supply routes were also continuing.\n\nMeanwhile, Yemen communications ministry said it would pay for Starlink subscriptions for three months to restore internet access in parts of Taiz governorate. The Houthis shut down phone and internet services in Taiz last week, which the ministry warned could isolate more than four million people.\n\nHow should authorities respond to these ongoing communication blackouts and attacks affecting civilians? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n#Vok #VokOriginals #Yemen #Taiz #Houthis",
-  "status": "pending",
+  "status": "approved",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T13:56+05:00",
@@ -32,5 +32,7 @@
   "source_links": [
     "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-shelling-kills-two-including-child-yemens-besieged-taiz"
   ],
-  "issue": 735
+  "issue": 735,
+  "decided_at": "2026-12-19T14:12+05:00",
+  "note": "auto-approved: no reply in 15 min"
 }
