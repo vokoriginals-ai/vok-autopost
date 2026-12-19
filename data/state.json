@@ -9780,6 +9780,22 @@
     "underway"
    ],
    "headline": "US military planning underway for potential operation in Cuba: sources"
+  },
+  {
+   "at": "2026-12-19T13:11:34.826591+05:00",
+   "words": [
+    "evidence",
+    "fear",
+    "jobs",
+    "mounting",
+    "people",
+    "right",
+    "suggests",
+    "taking",
+    "they're",
+    "young"
+   ],
+   "headline": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right"
   }
  ],
  "published": [
@@ -12379,6 +12395,10 @@
   {
    "at": "2026-12-19T13:11:29.937640+05:00",
    "page": "ai:20261219-1310-us-military-conducts-high-level"
+  },
+  {
+   "at": "2026-12-19T13:13:14.938116+05:00",
+   "page": "ai:20261219-1311-seven-in-ten-young-math"
   }
  ],
  "drip_until": "2026-12-19T13:05:14.176906+05:00",
