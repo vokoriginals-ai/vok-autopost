@@ -9989,6 +9989,20 @@
     "ukraine"
    ],
    "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general"
+  },
+  {
+   "at": "2026-12-19T23:38:27.371307+05:00",
+   "words": [
+    "eight",
+    "hunt",
+    "missing",
+    "police",
+    "school",
+    "teenagers",
+    "trip",
+    "tunisian"
+   ],
+   "headline": "Eight Tunisian teenagers missing during UK school trip"
   }
  ],
  "published": [
@@ -12706,6 +12720,10 @@
   {
    "at": "2026-12-19T23:37:39.806796+05:00",
    "page": "ai:20261219-2336-ukraine-identifies-russian-suspect-behind"
+  },
+  {
+   "at": "2026-12-19T23:38:35.862960+05:00",
+   "page": "ai:20261219-2338-eight-tunisian-teenagers-remain-missing"
   }
  ],
  "drip_until": "2026-12-19T23:57:35.984626+05:00",
