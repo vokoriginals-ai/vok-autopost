@@ -2,80 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-15T12:01:42.985758+05:00",
-   "words": [
-    "act",
-    "government",
-    "groups",
-    "israeli",
-    "kallas",
-    "palestinians",
-    "policies",
-    "press",
-    "rights",
-    "toward",
-    "urge",
-    "violations"
-   ],
-   "headline": "Israeli rights groups urge EU to act over violations against Palestinians"
-  },
-  {
-   "at": "2026-12-15T12:02:06.078004+05:00",
-   "words": [
-    "abu",
-    "alive",
-    "arrests",
-    "associate",
-    "baghdadi",
-    "bakr",
-    "burned",
-    "cage",
-    "capture",
-    "centcom",
-    "close",
-    "congratulates",
-    "daesh",
-    "figure",
-    "former",
-    "isis",
-    "jordanian",
-    "killing",
-    "leader",
-    "linked",
-    "operation",
-    "operative",
-    "personnel",
-    "pilot",
-    "senior",
-    "syria",
-    "welcomes"
-   ],
-   "headline": "Syria Arrests Senior ISIS Leader Linked to Baghdadi, CENTCOM Welcomes Operation"
-  },
-  {
-   "at": "2026-12-15T12:02:35.531548+05:00",
-   "words": [
-    "blaze",
-    "control",
-    "decade",
-    "fire",
-    "hadn",
-    "high",
-    "injured",
-    "inspection",
-    "jerusalem",
-    "now",
-    "passed",
-    "people",
-    "rescued",
-    "rise",
-    "seriously",
-    "service",
-    "wounded"
-   ],
-   "headline": "28 wounded in fire at Jerusalem high-rise that hadn’t passed fire inspection in a decade; 53 rescued"
-  },
-  {
    "at": "2026-12-15T12:22:27.878339+05:00",
    "words": [
     "aged",
@@ -12401,7 +12327,7 @@
    "page": "ai:20261219-1136-emirati-diplomat-lana-nusseibeh-sees"
   }
  ],
- "drip_until": "2026-12-19T12:18:54.248053+05:00",
+ "drip_until": "2026-12-19T12:24:44.689904+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",
