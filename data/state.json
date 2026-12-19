@@ -9972,6 +9972,39 @@
     "trump"
    ],
    "headline": "Jensen Huang"
+  },
+  {
+   "at": "2026-12-19T21:05:50.174073+05:00",
+   "words": [
+    "000",
+    "400",
+    "400k",
+    "acquitted",
+    "bet",
+    "bets",
+    "betting",
+    "capture",
+    "case",
+    "convicted",
+    "found",
+    "fraud",
+    "guilty",
+    "helped",
+    "involved",
+    "involving",
+    "maduro",
+    "maduro's",
+    "nicolas",
+    "others",
+    "ouster",
+    "polymarket",
+    "raid",
+    "removal",
+    "soldier",
+    "venezuela",
+    "wire"
+   ],
+   "headline": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others"
   }
  ],
  "published": [
@@ -12664,6 +12697,10 @@
   {
    "at": "2026-12-19T19:42:40.795832+05:00",
    "page": "ai:20261219-1941-nvidia-ceo-jensen-huang-admits"
+  },
+  {
+   "at": "2026-12-19T21:06:00.581876+05:00",
+   "page": "ai:20261219-2105-us-soldier-convicted-of-wire"
   }
  ],
  "drip_until": "2026-12-19T21:20:28.288190+05:00",
