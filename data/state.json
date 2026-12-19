@@ -2,43 +2,6 @@
  "telegram_offset": 0,
  "seen": [
   {
-   "at": "2026-12-16T01:08:56.221400+05:00",
-   "words": [
-    "administrative",
-    "controversy",
-    "entire",
-    "ester",
-    "following",
-    "force",
-    "howe",
-    "leav",
-    "linda",
-    "logan",
-    "mattox",
-    "named",
-    "officer",
-    "oklahoma",
-    "old",
-    "placed",
-    "police",
-    "quits",
-    "reels",
-    "resigned",
-    "resigns",
-    "stop",
-    "tasered",
-    "texas",
-    "town",
-    "town's",
-    "traffic",
-    "treatment",
-    "violent",
-    "whole",
-    "woman"
-   ],
-   "headline": "Entire police force in Oklahoma town resigns after woman (70) is tasered"
-  },
-  {
    "at": "2026-12-16T01:12:33.222034+05:00",
    "words": [
     "accuses",
@@ -9836,6 +9799,40 @@
     "tunisian"
    ],
    "headline": "Eight Tunisian teenagers missing during UK school trip"
+  },
+  {
+   "at": "2026-12-20T01:09:05.462171+05:00",
+   "words": [
+    "accuses",
+    "attacking",
+    "attacks",
+    "black",
+    "blames",
+    "cargo",
+    "coast",
+    "commercial",
+    "condemn",
+    "country's",
+    "drone",
+    "european",
+    "merchant",
+    "nato",
+    "officials",
+    "president",
+    "rise",
+    "romania",
+    "romania's",
+    "romanian",
+    "russia",
+    "sea",
+    "ships",
+    "strikes",
+    "tensions",
+    "three",
+    "vessels",
+    "waters"
+   ],
+   "headline": "European officials condemn drone strikes on ships off Romania's Black Sea coast"
   }
  ],
  "published": [
@@ -12557,6 +12554,10 @@
   {
    "at": "2026-12-19T23:38:35.862960+05:00",
    "page": "ai:20261219-2338-eight-tunisian-teenagers-remain-missing"
+  },
+  {
+   "at": "2026-12-20T01:10:05.721754+05:00",
+   "page": "ai:20261220-0109-romanian-president-blames-russia-for"
   }
  ],
  "drip_until": "2026-12-20T01:17:26.978634+05:00",
