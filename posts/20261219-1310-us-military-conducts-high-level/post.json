@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "potential operation in Cuba",
   "caption": "Top US military officials are reportedly conducting high level planning for a potential operation in Cuba as economic pressure mounts from Washington. According to CNN and Fox News, a planning meeting this week was chaired by top defense officials including the chief of staff to War Secretary Pete Hegseth and the head of U.S. Southern Command Gen. Frank Donovan.\n\nThe planning has largely focused on special operations forces, utilizing nearby bases in Florida, Puerto Rico, and Naval Station Guantanamo Bay. Former officials stated that a massive military buildup would not be necessary due to the island nation's close proximity.\n\nPresident Donald Trump has publicly kept the threat of military intervention on the table, stating he wants to address Cuba before leaving office. Meanwhile, the Cuban government recently announced a presidential pardon for 709 prisoners ahead of the holidays following communication with the Holy See.\n\nWould a US military intervention in Cuba destabilize the region further? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Cuba #USMilitary #Geopolitics",
-  "status": "approved",
+  "status": "published",
   "priority": 3,
   "ai_image": true,
   "created_at": "2026-12-19T13:11+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 730,
   "decided_at": "2026-12-19T13:43+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188434932988633",
+      "post_id": "790959357430859_122188434956988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188434932988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/935470691_122188434938988633_1679042663261244233_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeERn7fTms0etjuxpOoU1ppEwwSgPceBrDrDBKA9x4GsOpQj3NUIXeFJL4vyLA732LBj4zAqBt4o3Qqg0xPcZgPG&_nc_ohc=LIeexqzl_A0Q7kNvwFoq33n&_nc_oc=AdoAyQvLu2eHPbM9i-EOiTxQ5rNcliNQEYHIhh516YNqKUaX6HQlpAZe25T-alpku_Y&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AMAeTUEEAAAA&_nc_gid=JkdZ-0m6JOsVNegPdyHzAw&_nc_tpa=Q5bMBQLOQLde2rJ0aWkSXvcJkS9GHsqU2V4PCJ4sZkSKht5mcFmsC65qQO3ZTuTBKUi7TPUQJrmnsS1Y-A&oh=00_AQW59rs6ZbakqoFC6yv_4pX_Se_cDM4XKyRBZJa_uHLJ5A&oe=6B2C0864"
+    },
+    "instagram": {
+      "media_id": "17981545647149127",
+      "permalink": "https://www.instagram.com/p/DhH9O8rpRcP/"
+    },
+    "story": {
+      "media_id": "18141647845631919"
+    }
+  },
+  "published_at": "2026-12-19T14:00+05:00"
 }
