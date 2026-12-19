@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "attacks on commercial shipping",
   "caption": "Major regional and European powers have united to demand an end to escalating maritime threats. 🚢\n\nAccording to a joint statement published by the Foreign Office, the R4 and E4 blocs held a ministerial meeting in Berlin on Friday to discuss key regional issues and ongoing diplomatic efforts in the Gulf.\n\nThe ministers underscored the critical importance of ensuring safe and secure navigation through the Strait of Hormuz and Bab al Mandab, warning that disrupted sea lanes threaten global supply chains and energy flows.\n\nParticipants strongly condemned the continued attacks carried out by the Houthis against commercial vessels, civilian infrastructure, and residential areas in Yemen and Saudi Arabia.\n\nHow can international coalitions best secure vital global shipping lanes against ongoing threats? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Berlin #Shipping #MiddleEast",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T01:00+05:00",
@@ -44,5 +44,21 @@
   ],
   "issue": 722,
   "decided_at": "2026-12-19T01:15+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188420358988633",
+      "post_id": "790959357430859_122188420382988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188420358988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/936938988_122188420364988633_8211586716742641788_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeE3UJrFMz714FnLkLmnJUB87fbBDppn6Lbt9sEOmmfotkjgRPbuzIeBpl01N0dumvXZS8wcS8IKH_LoQ4Gvj5Cu&_nc_ohc=_2rvjBPucm8Q7kNvwGbHY7V&_nc_oc=Adr2FMJH4vmPB_c2eGodL1KSo06QxAb_ULzHZg1Rqj2Zzo2BbBrfGshAWoKLH_GkW38&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=2QPzq62bxEgMzyfuq9U2cQ&_nc_tpa=Q5bMBQKw69BlZ47Aq4rjS11QqndWrVbnUYqBY0UyJgW5ONxy84nXBSyEi5GoHxgfESl-lkfIBTj8RvrQEQ&oh=00_AQUNhsLXABJzmI4o7BX9lCUbpUK55wo3HhsD9y08yScxKw&oe=6B2BF170"
+    },
+    "instagram": {
+      "media_id": "18087636113534594",
+      "permalink": "https://www.instagram.com/p/DhHjoV5DLoz/"
+    },
+    "story": {
+      "media_id": "18205682548383634"
+    }
+  },
+  "published_at": "2026-12-19T10:16+05:00"
 }
