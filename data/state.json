@@ -9903,6 +9903,34 @@
     "hamas"
    ],
    "headline": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire"
+  },
+  {
+   "at": "2026-12-19T17:36:48.957778+05:00",
+   "words": [
+    "apparent",
+    "blackboard",
+    "blunder",
+    "education",
+    "fire",
+    "iraq",
+    "lesson",
+    "minister",
+    "spelling"
+   ],
+   "headline": "A lesson in spelling? Iraq’s education minister under fire over apparent blackboard blunder"
+  },
+  {
+   "at": "2026-12-19T17:36:51.549305+05:00",
+   "words": [
+    "displaced",
+    "hezbollah",
+    "home",
+    "iraqis",
+    "kataib",
+    "return",
+    "withdraws"
+   ],
+   "headline": "Displaced Iraqis return home as Kataib Hezbollah withdraws"
   }
  ],
  "published": [
@@ -12561,9 +12589,13 @@
   {
    "at": "2026-12-19T17:36:46.077581+05:00",
    "page": "ai:20261219-1735-hamas-accuses-israeli-prime-minister"
+  },
+  {
+   "at": "2026-12-19T17:38:29.036243+05:00",
+   "page": "ai:20261219-1736-kataib-hezbollah-fighters-withdraw-from"
   }
  ],
- "drip_until": "2026-12-19T17:54:39.390815+05:00",
+ "drip_until": "2026-12-19T17:49:18.790215+05:00",
  "quotes_used": [
   "benjamin netanyahu as we promised, no hamas leader will be immune. we will settle accounts with each and every one of th",
   "benjamin netanyahu history will record that for the first time, a government was formed without a jewish majority",

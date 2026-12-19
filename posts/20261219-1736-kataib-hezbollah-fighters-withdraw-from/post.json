@@ -1,0 +1,36 @@
+{
+  "headline": "Kataib Hezbollah fighters withdraw from their stronghold of Jurf al Sakhar in Iraq",
+  "label": "NEWS",
+  "highlight": "withdraw from their stronghold",
+  "caption": "Displaced Iraqis are finally heading back home after armed fighters pulled out.\n\nAccording to Al Jazeera, fighters from the Iran backed group Kataib Hezbollah have withdrawn from their stronghold in Jurf al Sakhar located in central Iraq.\n\nThe strategic withdrawal allows families who were displaced to return to the area after years of being kept away from their properties and lands.\n\nAuthorities have not yet released full details regarding the security arrangements following the sudden departure of the armed faction.\n\nWhat does this withdrawal mean for stability in central Iraq? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #Iraq #KataibHezbollah #MiddleEast",
+  "status": "pending",
+  "priority": 2,
+  "ai_image": true,
+  "created_at": "2026-12-19T17:38+05:00",
+  "targets": [
+    "facebook",
+    "instagram"
+  ],
+  "photo_credit": "",
+  "photo_page": "ai:20261219-1736-kataib-hezbollah-fighters-withdraw-from",
+  "photo_sharpness": 0,
+  "photo_queries": {
+    "person": "",
+    "event": [
+      "Jurf al Sakhar Iraq",
+      "Iraqi town street"
+    ],
+    "ideas": [
+      "empty desert town street Iraq",
+      "traditional Middle Eastern brick houses",
+      "rural road in central Iraq"
+    ]
+  },
+  "sources_named": [
+    "Al Jazeera"
+  ],
+  "source_links": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
+  ],
+  "issue": 743
+}
