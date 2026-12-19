@@ -3,7 +3,7 @@
   "label": "NEWS",
   "highlight": "diverted to Iceland",
   "caption": "An Air France flight heading to Miami was forced to make an emergency landing after a cargo alarm went off mid flight ✈️\n\nAccording to Anadolu and Simple Flying, flight AF92 from Paris to Miami diverted to Iceland on Friday after the Boeing 777 triggered a cargo hold fire indication over the Atlantic.\n\nThe captain activated the fire extinguishing system and the aircraft landed safely at Keflavik International Airport, where emergency services met the jet.\n\nAir France confirmed that no passengers or crew were reported injured, and affected travelers are being flown back on a replacement aircraft.\n\nWould you feel nervous if your flight had to divert mid ocean? 👇\n\nFollow Vok for more stories like this.\n\nNote: AI image used for illustration purposes.\n\n#Vok #VokOriginals #AirFrance #AviationNews #Iceland",
-  "status": "approved",
+  "status": "published",
   "priority": 2,
   "ai_image": true,
   "created_at": "2026-12-19T17:13+05:00",
@@ -34,5 +34,21 @@
   ],
   "issue": 741,
   "decided_at": "2026-12-19T17:29+05:00",
-  "note": "auto-approved: no reply in 15 min"
+  "note": "auto-approved: no reply in 15 min",
+  "result": {
+    "facebook": {
+      "photo_id": "122188474082988633",
+      "post_id": "790959357430859_122188474106988633",
+      "permalink": "https://www.facebook.com/photo.php?fbid=122188474082988633&set=a.122109167888988633&type=3",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938076722_122188474088988633_3214924424767964854_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_eui2=AeHZY6Zgzip6BIBaRZuiT5Pp36YDpvPbJOnfpgOm89sk6el2lRMs_55vtGY0JDwAvKbTBWOJJbg7Al9IfFMboX4R&_nc_ohc=sD0o-oRuSjAQ7kNvwEP6NGF&_nc_oc=AdpgoOagbFd6YqM3YYD5M3K4UNTv2kfdhgrcoRBU7NpC3nl5snxT-stkSgdInwn4Tl8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=uDP5mC-TTKyoqQOZg-26rQ&_nc_tpa=Q5bMBQJSZw6zUbAZ1lVRnoY3vxkEQ6pFGsp1SXnMd04cDqW6rxKy9rCUPjRQUbKsSgixLFpNdHFY7A7B7g&oh=00_AQUuFquKYRZocy-tFI58bmB-1kRwMFDQGSxMhJn5x_hAmg&oe=6B2C7704"
+    },
+    "instagram": {
+      "media_id": "17898340278618005",
+      "permalink": "https://www.instagram.com/p/DhI4GhUjHe9/"
+    },
+    "story": {
+      "media_id": "18131229778911306"
+    }
+  },
+  "published_at": "2026-12-19T22:34+05:00"
 }
